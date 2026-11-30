@@ -155,7 +155,85 @@ def eightfold(ref):
             yield j["name"], place, j.get("canonicalPositionUrl") or f"https://{host}/careers/job/{j['id']}", j.get("t_create")
 
 
-READERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workable": workable, "smartrecruiters": smartrecruiters,
+# ---------------------------------------------------------------- companies with their own careers search
+def html(url: str) -> str:
+    with urllib.request.urlopen(urllib.request.Request(url, headers={**HEADERS, "Accept": "text/html"}), timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def google(_ref):
+    """google.com/about/careers: the results page carries its jobs as JSON (20 a page)."""
+    for query, pages in (("location=India", 15), ("q=intern", 6)):
+        for page in range(1, pages + 1):
+            h = html(f"https://www.google.com/about/careers/applications/jobs/results?{query}&page={page}")
+            m = re.search(r"AF_initDataCallback\(\{key: 'ds:1', hash: '[^']*', data:(.*?), sideChannel: \{\}\}\);</script>", h, re.S)
+            jobs = json.loads(m.group(1))[0] if m else None
+            if not jobs:
+                break
+            for j in jobs:
+                place = " / ".join(loc[0] for loc in (j[9] or []) if loc and loc[0])
+                yield j[1], place, f"https://www.google.com/about/careers/applications/jobs/results/{j[0]}", (j[12] or [None])[0]
+            time.sleep(1)
+
+
+def apple(_ref):
+    """jobs.apple.com: each search page embeds its 20 results."""
+    for query, pages in (("en-in/search?location=india-INDC", 12), ("en-us/search?search=intern", 5)):
+        for page in range(1, pages + 1):
+            h = html(f"https://jobs.apple.com/{query}&page={page}")
+            m = re.search(r'window\.__staticRouterHydrationData = JSON\.parse\("(.*?)"\);', h, re.S)
+            jobs = json.loads(json.loads(f'"{m.group(1)}"'))["loaderData"]["search"]["searchResults"] if m else []
+            if not jobs:
+                break
+            for j in jobs:
+                place = " / ".join(", ".join(x for x in [l.get("city"), l.get("countryName") or l.get("name")] if x) for l in j.get("locations") or [])
+                yield j["postingTitle"], place or "India", f"https://jobs.apple.com/en-in/details/{j['positionId']}/{j.get('transformedPostingTitle', '')}", j.get("postDateInGMT")
+            time.sleep(1)
+
+
+def jpmorgan(_ref):
+    """JPMorgan Chase's Oracle careers site, filtered to India."""
+    base = "https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList"
+    for offset in range(0, 500, 25):
+        it = get(f"{base}&finder=findReqs;siteNumber=CX_1001,selectedLocationsFacet=300000000289360,limit=25,offset={offset},sortBy=POSTING_DATES_DESC")["items"][0]
+        reqs = it.get("requisitionList") or []
+        for j in reqs:
+            yield j["Title"], j.get("PrimaryLocation", ""), f"https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/{j['Id']}", j.get("PostedDate")
+        if len(reqs) < 25:
+            break
+
+
+def goldman(_ref):
+    """higher.gs.com: Goldman Sachs' careers search."""
+    query = "query GetRoles($searchQueryInput: RoleSearchQueryInput!) { roleSearch(searchQueryInput: $searchQueryInput) { totalCount items { roleId jobTitle locations { city country } } } }"
+    for term in ("India", "intern"):
+        for page in range(10):
+            body = {"operationName": "GetRoles", "query": query, "variables": {"searchQueryInput": {
+                "page": {"pageSize": 20, "pageNumber": page}, "sort": {"sortStrategy": "RELEVANCE", "sortOrder": "DESC"},
+                "filters": [], "experiences": ["EARLY_CAREER", "PROFESSIONAL"], "searchTerm": term}}}
+            items = get("https://api-higher.gs.com/gateway/api/v1/graphql", body)["data"]["roleSearch"]["items"]
+            for j in items:
+                place = " / ".join(", ".join(x for x in [l.get("city"), l.get("country")] if x) for l in j.get("locations") or [])
+                yield j["jobTitle"], place, f"https://higher.gs.com/roles/{j['roleId']}", None
+            if len(items) < 20:
+                break
+
+
+def microsoft(_ref):
+    """apply.careers.microsoft.com (Eightfold)."""
+    for query in ("location=India", "query=intern"):
+        for start in range(0, 200, 10):
+            data = get(f"https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&{query}&start={start}").get("data") or {}
+            jobs = data.get("positions") or []
+            for j in jobs:
+                place = " / ".join(j.get("locations") or [j.get("location", "")])
+                yield j["name"], place, f"https://apply.careers.microsoft.com/careers/job/{j['id']}", j.get("postedTs")
+            if len(jobs) < 10:
+                break
+            time.sleep(1)
+
+
+READERS = {"google": google, "apple": apple, "jpmorgan": jpmorgan, "goldman": goldman, "microsoft": microsoft,"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workable": workable, "smartrecruiters": smartrecruiters,
            "workday": workday, "amazon": amazon, "eightfold": eightfold}
 
 
