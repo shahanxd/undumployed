@@ -2,7 +2,7 @@
 
 Every dated entry in this repo, in one place. **Generated** from the At-a-glance tables by `scripts/build_deadlines.py`. To change something, edit the source file and rerun the script.
 
-**Built:** Oct 26, 2026 · **Status key:** 🔴 ≤30 days · 🟠 31–60 · 🟡 61–90 · 🟢 later · `~` approximate window · ⚠️ could not be verified this cycle
+**Built:** Nov 30, 2026 · **Status key:** 🔴 ≤30 days · 🟠 31–60 · 🟡 61–90 · 🟢 later · `~` approximate window · ⚠️ could not be verified this cycle
 
 **Jump to:** [Exact deadlines](#exact-deadlines) · [Approximate windows](#approximate-windows-by-month) · [Rolling](#rolling--always-open) · [Next cycle](#next-cycle--watch)
 
@@ -12,81 +12,67 @@ Every dated entry in this repo, in one place. **Generated** from the At-a-glance
 
 | | Deadline | Opportunity | Type | Funded | Stage |
 |--|----------|-------------|------|--------|-------|
-| 🔴 | **Oct 27, 2026** | [Lindau Nobel Laureate Meeting 2027 (Physiology/Medicine)](fellowships/research-and-networking.md#lindau-nobel-laureate-meetings) | Research / grant | ✅ Stay + meals; travel usually via part… | UG / PG / PhD |
-| 🔴 | **Oct 28, 2026** | [IEEEXtreme 20.0](competitions/competitive-programming.md#ieeextreme) | Competition | ✅ Prize (trip to IEEE conf / cash) | UG / PG |
-| 🔴 | **Oct 28, 2026** | [UGC NET-JRF](fellowships/india.md#ugc-net-jrf) | Fellowship | ✅ ₹37k/mo | PG → PhD |
-| 🔴 | **Oct 29, 2026** | [Conrad Challenge](competitions/case-business-and-research.md#conrad-challenge) | Competition | ✅ Prizes/scholarships; aid for the stag… | HS |
-| 🔴 | **Oct 30, 2026** | [NVIDIA Graduate Fellowship](fellowships/research-and-networking.md#nvidia-graduate-fellowship) | Research / grant | ✅ Up to $60k + paid internship | PhD |
-| 🔴 | **Oct 30, 2026** | [University Rover Challenge 2027](competitions/case-business-and-research.md#university-rover-challenge-urc) | Competition | ✅ Prize | UG / PG |
-| 🔴 | **Oct 31, 2026** | [Central Sector Scholarship (PM-USP CSSS)](fellowships/india.md#central-sector-scholarship-pm-usp-csss) | Fellowship | ✅ ₹12k–20k/yr | UG / PG |
-| 🔴 | **Oct 31, 2026** | [HDFC Parivartan ECSS](fellowships/india.md#hdfc-parivartan-ecss) | Fellowship | ✅ Up to ₹75k | HS / UG / PG |
-| 🔴 | **Oct 31, 2026** | [HRI Prayagraj: Visiting Students Programme (Physics)](internships/research-india.md#hri-prayagraj-visiting-students-programme-physics) | Research internship | ✅ Stipend + 3AC fare + hostel | UG / PG |
-| 🔴 | **Oct 31, 2026** | [Hacktoberfest](open-source/README.md#hacktoberfest) | Open source | ❌ Free to join | HS / UG / PG / PhD |
-| 🔴 | **Oct 31, 2026** | [Panini Linguistics Olympiad → IOL](competitions/case-business-and-research.md#panini-linguistics-olympiad-plo--iol) | Competition | ✅ IOL trip funded | HS |
-| 🔴 | **Oct 31, 2026** | [SAEINDIA Aerothon & Supra](competitions/case-business-and-research.md#saeindia-aerothon--supra) | Competition | ✅ Prizes | UG |
-| 🔴 | **Nov 1, 2026** | [EPFL E3](internships/research-global.md#epfl-e3) | Research internship | ✅ CHF 1,800–2,500/mo + travel | UG / PG |
-| 🔴 | **Nov 1, 2026** | [Max Planck Institutes](internships/research-global.md#max-planck-institutes) | Research internship | ✅ Varies | UG / PG |
-| 🔴 | **Nov 1, 2026** | [NYU Abu Dhabi UG](fellowships/study-abroad.md#nyu-abu-dhabi-undergraduate) | Scholarship | ✅ Full need | HS |
-| 🔴 | **Nov 1, 2026** | [Speedrun (a16z)](startups/README.md#speedrun-a16z) | Startup | ✅ Up to $1M | UG+ / any |
-| 🔴 | **Nov 1, 2026** | [Tata Scholarship at Cornell](fellowships/study-abroad.md#tata-scholarship-at-cornell) | Scholarship | ✅ Full need | HS |
-| 🔴 | **Nov 1, 2026** | [Teach For India Fellowship](fellowships/india.md#teach-for-india-fellowship) | Fellowship | ✅ ₹30k/mo + housing | UG+ |
-| 🔴 | **Nov 1, 2026** | [US need-blind full-need UG](fellowships/study-abroad.md#us-need-blind-full-need-universities) | Scholarship | ✅ Full need | HS |
-| 🔴 | **Nov 2, 2026** | [Imperial President's PhD](fellowships/study-abroad.md#imperial-college-presidents-phd-scholarships) | Scholarship | ✅ Full | PhD |
-| 🔴 | **Nov 2, 2026** | [Y Combinator (YC)](startups/README.md#y-combinator-yc) | Startup | ✅ $500k investment | UG / PG / PhD |
-| 🔴 | **Nov 5, 2026** | [CSIR-UGC NET-JRF](fellowships/india.md#csir-ugc-net-jrf) | Fellowship | ✅ ₹37k/mo | PG → PhD |
-| 🔴 | **Nov 5, 2026** | [Lexsi AI Safety & Alignment Hackathon](hackathons/README.md#lexsi-ai-safety--alignment-hackathon) | Hackathon | ✅ Credits + interviews | UG / PG / PhD |
-| 🔴 | **Nov 6, 2026** | [Lester B. Pearson (UofT)](fellowships/study-abroad.md#lester-b-pearson-international-scholarship-university-of-toronto) | Scholarship | ✅ Full | HS |
-| 🔴 | **Nov 8, 2026** | [Jane Street INSIGHT, WiSE, FOCUS, Bridge](internships/finance-quant-consulting.md#jane-street-insight-wise-focus-bridge) | Internship | ✅ Fully covered | HS / UG / PG |
-| 🔴 | **Nov 10, 2026** | [NITI Aayog Internship](internships/government-and-non-tech.md#niti-aayog-internship) | Internship | ❌ Unpaid | UG / PG / PhD |
-| 🔴 | **Nov 13, 2026** | [Jane Street Graduate Research Fellowship](fellowships/research-and-networking.md#jane-street-graduate-research-fellowship) | Research / grant | ✅ Tuition + $50k | PhD |
-| 🔴 | **Nov 13, 2026** | [Solar Decathlon India](competitions/case-business-and-research.md#solar-decathlon-india) | Competition | ❌ Team fee ₹5,000–7,500; finalists get… | UG / PG |
-| 🔴 | **Nov 15, 2026** | [EPFL Life Sciences Summer Research](internships/research-global.md#epfl-life-sciences-summer-research-program) | Research internship | ✅ Stipend | UG / PG |
-| 🔴 | **Nov 15, 2026** | [Humboldt Research Fellowship](fellowships/research-and-networking.md#humboldt-research-fellowship-postdoc) | Research / grant | ✅ €3,000/mo | Postdoc |
-| 🔴 | **Nov 18, 2026** | [Meta VR Start Developer Competition 2026](hackathons/README.md#meta-vr-start-developer-competition-2026) | Hackathon | ✅ $1M cash, 20 prizes | UG / PG |
-| 🔴 | **Nov 20, 2026** | [Jessup Moot](competitions/case-business-and-research.md#jessup-international-law-moot-court) | Competition | ✅ Travel for India winners to DC | UG / PG |
-| 🔴 | **Nov 21, 2026** | [Olympiad pathway (HBCSE)](fellowships/india.md#olympiad-pathway-hbcse) | Fellowship | ✅ Free; opens NIUS/IISER doors | HS |
-| 🔴 | **Nov 21, 2026** | [ZCO / INOI (Indian Computing Olympiad)](competitions/competitive-programming.md#indian-computing-olympiad-zco--zio--inoi) | Competition | ✅ Fully funded IOI trip | HS |
-| 🔴 | **Nov 25, 2026** | [Gemma 4 Developer Agent Competition (Kaggle)](competitions/case-business-and-research.md#gemma-4-developer-agent-competition-kaggle) | Competition | ✅ $110k prizes | UG / PG / PhD |
-| 🟠 | **Nov 29, 2026** | [AI Safety Camp](internships/research-global.md#ai-safety-camp) | Research internship | ❌ Unpaid, remote | UG / PG / PhD |
-| 🟠 | **Nov 29, 2026** | [Summer@EPFL](internships/research-global.md#summerepfl) | Research internship | ✅ CHF 1,800/mo + travel | UG / PG |
-| 🟠 | **Nov 30, 2026** | [DAAD RISE Germany](internships/research-global.md#daad-rise-germany) | Research internship | ✅ Stipend | UG |
-| 🟠 | **Nov 30, 2026** | [ETH Excellence (ESOP)](fellowships/study-abroad.md#eth-excellence-scholarship--opportunity-programme-esop) | Scholarship | ✅ CHF 13,500/sem + tuition | PG |
-| 🟠 | **Nov 30, 2026** | [Friedrich-Ebert-Stiftung](fellowships/study-abroad.md#friedrich-ebert-stiftung-fes-scholarship) | Scholarship | ✅ €992/mo (master's) / €1,500 (PhD) | PG / PhD |
-| 🟠 | **Nov 30, 2026** | [IAS–INSA–NASI Summer Research Fellowship](internships/research-india.md#iasinsanasi-summer-research-fellowship-srfp) | Research internship | ✅ Stipend + train fare | UG / PG |
-| 🟠 | **Nov 30, 2026** | [NCBS / inStem Bengaluru: summer research](internships/research-india.md#ncbs--instem-bengaluru-summer-research) | Research internship | ✅ Via SRFP / lab funds | UG / PG |
-| 🟠 | **Nov 30, 2026** | [Yenching Academy](fellowships/study-abroad.md#yenching-academy-peking-university) | Scholarship | ✅ Full | PG |
-| 🟠 | **Dec 1, 2026** | [Advent of Code](competitions/competitive-programming.md#advent-of-code) | Competition | ❌ Free | HS / UG / PG |
-| 🟠 | **Dec 1, 2026** | [HKPFS: Hong Kong PhD Fellowship](fellowships/study-abroad.md#hong-kong-phd-fellowship-scheme-hkpfs) | Scholarship | ✅ HK$344k/yr | PhD |
-| 🟠 | **Dec 2, 2026** | [Topcoder](competitions/competitive-programming.md#topcoder) | Competition | ✅ Tournament cash prizes | any |
-| 🟠 | **Dec 5, 2026** | [IMF Fund Internship Program](internships/government-and-non-tech.md#imf-fund-internship-program) | Internship | ✅ Paid + travel | PG / PhD |
-| 🟠 | **Dec 5, 2026** | [Putnam](competitions/competitive-programming.md#putnam-competition) | Competition | ✅ Cash prizes | UG |
-| 🟠 | **Dec 8, 2026** | [Cambridge Trust / Nehru Trust](fellowships/study-abroad.md#cambridge-trust--jawaharlal-nehru-memorial-scholarships) | Scholarship | ✅ Full / partial | PG / PhD |
-| 🟠 | **Dec 8, 2026** | [Gates Cambridge](fellowships/study-abroad.md#gates-cambridge-scholarship) | Scholarship | ✅ Full | PG / PhD |
-| 🟠 | **Dec 8, 2026** | [Harding Distinguished Scholars (Cambridge)](fellowships/study-abroad.md#harding-distinguished-postgraduate-scholars-cambridge) | Scholarship | ✅ Full | PhD |
-| 🟠 | **Dec 8, 2026** | [Shell Eco-marathon](competitions/case-business-and-research.md#shell-eco-marathon) | Competition | ✅ Prizes | UG |
-| 🟠 | **Dec 15, 2026** | [ACM-W Scholarships](fellowships/research-and-networking.md#acm-w-scholarships-for-conference-attendance) | Research / grant | ✅ up to $1,200 | UG / PG / PhD |
-| 🟠 | **Dec 15, 2026** | [EPFL Excellence Fellowship](fellowships/study-abroad.md#epfl-masters-excellence-fellowships) | Scholarship | ✅ CHF 10k/sem | PG |
-| 🟠 | **Dec 15, 2026** | [MBZUAI](fellowships/study-abroad.md#mbzuai-full-scholarship-abu-dhabi) | Scholarship | ✅ PhD funded; MSc only with an assistan… | PG / PhD |
-| 🟠 | **Dec 15, 2026** | [Non-Trivial Fellowship](startups/README.md#non-trivial-fellowship) | Startup | ✅ $10k scholarships + project grants | HS / gap year |
-| 🟡 | **Dec 31, 2026** | [DD Robocon India 2027](competitions/case-business-and-research.md#dd-abu-robocon-india) | Competition | ✅ Travel to ABU Robocon (Solo, Indonesi… | UG |
-| 🟡 | **Dec 31, 2026** | [Winter of Code programs (India)](open-source/README.md#winter-of-code-programs-india) | Open source | ❌ Certificates | HS / UG |
-| 🟡 | **Jan 8, 2027** | [FIRST Tech Challenge India](competitions/case-business-and-research.md#first-tech-challenge-india) | Competition | ❌ ₹46,020 per qualifier + kit | HS |
-| 🟡 | **Jan 8, 2027** | [Weidenfeld-Hoffmann (Oxford)](fellowships/study-abroad.md#weidenfeld-hoffmann-scholarships-oxford) | Scholarship | ✅ Full | PG |
-| 🟡 | **Jan 14, 2027** | [Diamond Challenge](competitions/case-business-and-research.md#diamond-challenge) | Competition | ✅ $100k pool | HS |
-| 🟡 | **Jan 15, 2027** | [GSEA (Global Student Entrepreneur Awards)](competitions/case-business-and-research.md#gsea-global-student-entrepreneur-awards) | Competition | ✅ Cash + global final trip | UG / PG |
-| 🟡 | **Jan 15, 2027** | [TIIP: Academia Sinica](internships/research-global.md#tiip-academia-sinica-taiwan) | Research internship | ✅ Stipend + half airfare | UG / PG |
-| 🟡 | **Jan 21, 2027** | [ACM CHI Student Research Competition](competitions/case-business-and-research.md#acm-chi-student-competitions) | Competition | ❌ No travel funding; winners get US$500… | UG / PG / PhD |
-| 🟡 | **Jan 22, 2027** | [EMBO Postdoctoral Fellowship](fellowships/research-and-networking.md#embo-postdoctoral-fellowships) | Research / grant | ✅ Salary + relocation | Postdoc |
-| 🟢 | **Jan 26, 2027** | [Reach Oxford](fellowships/study-abroad.md#reach-oxford-scholarship) | Scholarship | ✅ Full | HS |
-| 🟢 | **Jan 31, 2027** | [Aalto AScI Summer Research](internships/research-global.md#aalto-asci-summer-research) | Research internship | ✅ Paid €2,000+/mo | UG / PG |
-| 🟢 | **Jan 31, 2027** | [Kleiner Perkins Fellows](startups/README.md#kleiner-perkins-fellows) | Startup | ✅ Paid summer | UG / PG |
-| 🟢 | **Feb 1, 2027** | [Amgen Scholars Asia](internships/research-global.md#amgen-scholars-asia) | Research internship | ✅ Full | UG |
-| 🟢 | **Feb 1, 2027** | [Amgen Scholars Europe](internships/research-global.md#amgen-scholars-europe) | Research internship | ✅ Full | UG |
-| 🟢 | **Feb 1, 2027** | [St. Gallen Global Essay Competition](competitions/case-business-and-research.md#st-gallen-symposium-global-essay-competition) | Competition | ✅ Trip to Switzerland + CHF prizes | PG / PhD |
-| 🟢 | **Feb 11, 2027** | [Heidelberg Laureate Forum 2027](fellowships/research-and-networking.md#heidelberg-laureate-forum) | Research / grant | ✅ Stay + meals; travel grant as fallback | UG / PG / PhD |
-| 🟢 | **Feb 15, 2027** | [NSS Space Settlement Contest](competitions/case-business-and-research.md#nss-gerard-k-oneill-space-settlement-contest) | Competition | ✅ Certificates; $5k scholarship at ISDC… | HS |
-| 🟢 | **Feb 21, 2027** | [Blue Ocean Student Entrepreneur Competition](competitions/case-business-and-research.md#blue-ocean-student-entrepreneur-competition) | Competition | ✅ Cash ($1,000 top prize) | HS |
-| 🟢 | **Feb 28, 2027** | [Twilio Champions](communities/ambassador-programs.md#twilio-champions) | Community | ❌ Free to join (perks) | UG / PG / PhD |
+| 🔴 | **Nov 30, 2026** | [Amazon Future Engineer Scholarship](fellowships/india.md#amazon-future-engineer-scholarship) | Fellowship | ✅ ₹50k/yr + laptop | UG |
+| 🔴 | **Nov 30, 2026** | [Central Sector Scholarship (PM-USP CSSS)](fellowships/india.md#central-sector-scholarship-pm-usp-csss) | Fellowship | ✅ ₹12k–20k/yr | UG / PG |
+| 🔴 | **Nov 30, 2026** | [DAAD RISE Germany](internships/research-global.md#daad-rise-germany) | Research internship | ✅ Stipend | UG |
+| 🔴 | **Nov 30, 2026** | [ETH Excellence (ESOP)](fellowships/study-abroad.md#eth-excellence-scholarship--opportunity-programme-esop) | Scholarship | ✅ CHF 13,500/sem + tuition | PG |
+| 🔴 | **Nov 30, 2026** | [Friedrich-Ebert-Stiftung](fellowships/study-abroad.md#friedrich-ebert-stiftung-fes-scholarship) | Scholarship | ✅ €992/mo (master's) / €1,500 (PhD) | PG / PhD |
+| 🔴 | **Nov 30, 2026** | [IAS–INSA–NASI Summer Research Fellowship](internships/research-india.md#iasinsanasi-summer-research-fellowship-srfp) | Research internship | ✅ Stipend + train fare | UG / PG |
+| 🔴 | **Nov 30, 2026** | [NCBS / inStem Bengaluru: summer research](internships/research-india.md#ncbs--instem-bengaluru-summer-research) | Research internship | ✅ Via SRFP / lab funds | UG / PG |
+| 🔴 | **Nov 30, 2026** | [National Scholarship Portal (NSP) schemes](fellowships/india.md#national-scholarship-portal-nsp-schemes) | Fellowship | ✅ Varies | HS / UG / PG |
+| 🔴 | **Nov 30, 2026** | [PM YASASVI](fellowships/india.md#pm-yasasvi) | Fellowship | ✅ ₹75k–1.25L/yr | HS |
+| 🔴 | **Nov 30, 2026** | [Yenching Academy](fellowships/study-abroad.md#yenching-academy-peking-university) | Scholarship | ✅ Full | PG |
+| 🔴 | **Dec 1, 2026** | [Advent of Code](competitions/competitive-programming.md#advent-of-code) | Competition | ❌ Free | HS / UG / PG |
+| 🔴 | **Dec 1, 2026** | [HKPFS: Hong Kong PhD Fellowship](fellowships/study-abroad.md#hong-kong-phd-fellowship-scheme-hkpfs) | Scholarship | ✅ HK$344k/yr | PhD |
+| 🔴 | **Dec 1, 2026** | [NGSF Internship Program](internships/research-india.md#ngsf-internship-program-next-gen-scientists-foundation) | Research internship | ✅ ₹6,000/mo + train fare | UG / PG |
+| 🔴 | **Dec 2, 2026** | [Gemma 4 Developer Agent Competition (Kaggle)](competitions/case-business-and-research.md#gemma-4-developer-agent-competition-kaggle) | Competition | ✅ $110k prizes | UG / PG / PhD |
+| 🔴 | **Dec 2, 2026** | [Topcoder](competitions/competitive-programming.md#topcoder) | Competition | ✅ Tournament cash prizes | any |
+| 🔴 | **Dec 5, 2026** | [IMF Fund Internship Program](internships/government-and-non-tech.md#imf-fund-internship-program) | Internship | ✅ Paid + travel | PG / PhD |
+| 🔴 | **Dec 5, 2026** | [Putnam](competitions/competitive-programming.md#putnam-competition) | Competition | ✅ Cash prizes | UG |
+| 🔴 | **Dec 6, 2026** | [Teach For India Fellowship](fellowships/india.md#teach-for-india-fellowship) | Fellowship | ✅ ₹30k/mo + housing | UG+ |
+| 🔴 | **Dec 8, 2026** | [Cambridge Trust / Nehru Trust](fellowships/study-abroad.md#cambridge-trust--jawaharlal-nehru-memorial-scholarships) | Scholarship | ✅ Full / partial | PG / PhD |
+| 🔴 | **Dec 8, 2026** | [Gates Cambridge](fellowships/study-abroad.md#gates-cambridge-scholarship) | Scholarship | ✅ Full | PG / PhD |
+| 🔴 | **Dec 8, 2026** | [Harding Distinguished Scholars (Cambridge)](fellowships/study-abroad.md#harding-distinguished-postgraduate-scholars-cambridge) | Scholarship | ✅ Full | PhD |
+| 🔴 | **Dec 8, 2026** | [Shell Eco-marathon](competitions/case-business-and-research.md#shell-eco-marathon) | Competition | ✅ Prizes | UG |
+| 🔴 | **Dec 12, 2026** | [Olympiad pathway (HBCSE)](fellowships/india.md#olympiad-pathway-hbcse) | Fellowship | ✅ Free; opens NIUS/IISER doors | HS |
+| 🔴 | **Dec 15, 2026** | [ACM-W Scholarships](fellowships/research-and-networking.md#acm-w-scholarships-for-conference-attendance) | Research / grant | ✅ up to $1,200 | UG / PG / PhD |
+| 🔴 | **Dec 15, 2026** | [EPFL Excellence Fellowship](fellowships/study-abroad.md#epfl-masters-excellence-fellowships) | Scholarship | ✅ CHF 10k/sem | PG |
+| 🔴 | **Dec 15, 2026** | [HDFC Parivartan ECSS](fellowships/india.md#hdfc-parivartan-ecss) | Fellowship | ✅ Up to ₹75k | HS / UG / PG |
+| 🔴 | **Dec 15, 2026** | [MBZUAI](fellowships/study-abroad.md#mbzuai-full-scholarship-abu-dhabi) | Scholarship | ✅ PhD funded; MSc only with an assistan… | PG / PhD |
+| 🔴 | **Dec 15, 2026** | [Non-Trivial Fellowship](startups/README.md#non-trivial-fellowship) | Startup | ✅ $10k scholarships + project grants | HS / gap year |
+| 🔴 | **Dec 15, 2026** | [Purdue SURF](internships/research-global.md#purdue-surf) | Research internship | ✅ $6,500 stipend | UG |
+| 🔴 | **Dec 25, 2026** | [Bhumi Fellowship](fellowships/india.md#bhumi-fellowship) | Fellowship | ✅ ₹30k/mo | UG+ |
+| 🟠 | **Dec 31, 2026** | [DD Robocon India 2027](competitions/case-business-and-research.md#dd-abu-robocon-india) | Competition | ✅ Travel to ABU Robocon (Solo, Indonesi… | UG |
+| 🟠 | **Dec 31, 2026** | [PM Scholarship Scheme (KSB)](fellowships/india.md#pm-scholarship-scheme-ksb) | Fellowship | ✅ ₹2.5–3k/mo | UG |
+| 🟠 | **Dec 31, 2026** | [Winter of Code programs (India)](open-source/README.md#winter-of-code-programs-india) | Open source | ❌ Certificates | HS / UG |
+| 🟠 | **Jan 1, 2027** | [US need-blind full-need UG](fellowships/study-abroad.md#us-need-blind-full-need-universities) | Scholarship | ✅ Full need | HS |
+| 🟠 | **Jan 2, 2027** | [Tata Scholarship at Cornell](fellowships/study-abroad.md#tata-scholarship-at-cornell) | Scholarship | ✅ Full need | HS |
+| 🟠 | **Jan 5, 2027** | [Google Agent Harness on Physical-Engineering's Last Exam (K…](competitions/case-business-and-research.md#google-agent-harness-on-physical-engineerings-last-exam-kaggle) | Competition | ✅ $400k prizes | UG / PG / PhD |
+| 🟠 | **Jan 6, 2027** | [NFL Big Data Bowl 2027 (Kaggle)](competitions/case-business-and-research.md#nfl-big-data-bowl-2027-kaggle) | Competition | ✅ $100k pool, $45k student track + Comb… | UG / PG |
+| 🟠 | **Jan 7, 2027** | [Conrad Challenge](competitions/case-business-and-research.md#conrad-challenge) | Competition | ✅ Prizes/scholarships; aid for the stag… | HS |
+| 🟠 | **Jan 8, 2027** | [FIRST Tech Challenge India](competitions/case-business-and-research.md#first-tech-challenge-india) | Competition | ❌ ₹46,020 per qualifier + kit | HS |
+| 🟠 | **Jan 8, 2027** | [Weidenfeld-Hoffmann (Oxford)](fellowships/study-abroad.md#weidenfeld-hoffmann-scholarships-oxford) | Scholarship | ✅ Full | PG |
+| 🟠 | **Jan 10, 2027** | [Young India Fellowship](fellowships/india.md#young-india-fellowship) | Fellowship | ✅ 25–100% tuition waiver | UG+ |
+| 🟠 | **Jan 11, 2027** | [Imperial President's PhD](fellowships/study-abroad.md#imperial-college-presidents-phd-scholarships) | Scholarship | ✅ Full | PhD |
+| 🟠 | **Jan 11, 2027** | [Open Agentic Web Challenge (Cognizant AI Lab)](hackathons/README.md#open-agentic-web-challenge-cognizant-ai-lab) | Hackathon | ✅ $13k prizes | UG / PG / PhD |
+| 🟠 | **Jan 14, 2027** | [Diamond Challenge](competitions/case-business-and-research.md#diamond-challenge) | Competition | ✅ $100k pool | HS |
+| 🟠 | **Jan 14, 2027** | [MPIA Summer Internship (Heidelberg)](internships/research-global.md#mpia-summer-internship-heidelberg) | Research internship | ✅ ~€1,000/mo net + travel | UG / PG |
+| 🟠 | **Jan 15, 2027** | [GSEA (Global Student Entrepreneur Awards)](competitions/case-business-and-research.md#gsea-global-student-entrepreneur-awards) | Competition | ✅ Cash + global final trip | UG / PG |
+| 🟠 | **Jan 15, 2027** | [TIIP: Academia Sinica](internships/research-global.md#tiip-academia-sinica-taiwan) | Research internship | ✅ Stipend + half airfare | UG / PG |
+| 🟠 | **Jan 21, 2027** | [ACM CHI Student Research Competition](competitions/case-business-and-research.md#acm-chi-student-competitions) | Competition | ❌ No travel funding; winners get US$500… | UG / PG / PhD |
+| 🟠 | **Jan 22, 2027** | [EMBO Postdoctoral Fellowship](fellowships/research-and-networking.md#embo-postdoctoral-fellowships) | Research / grant | ✅ Salary + relocation | Postdoc |
+| 🟠 | **Jan 26, 2027** | [Reach Oxford](fellowships/study-abroad.md#reach-oxford-scholarship) | Scholarship | ✅ Full | HS |
+| 🟡 | **Jan 31, 2027** | [Aalto AScI Summer Research](internships/research-global.md#aalto-asci-summer-research) | Research internship | ✅ Paid €2,000+/mo | UG / PG |
+| 🟡 | **Jan 31, 2027** | [Kleiner Perkins Fellows](startups/README.md#kleiner-perkins-fellows) | Startup | ✅ Paid summer | UG / PG |
+| 🟡 | **Feb 1, 2027** | [Amgen Scholars Asia](internships/research-global.md#amgen-scholars-asia) | Research internship | ✅ Full | UG |
+| 🟡 | **Feb 1, 2027** | [Amgen Scholars Europe](internships/research-global.md#amgen-scholars-europe) | Research internship | ✅ Full | UG |
+| 🟡 | **Feb 1, 2027** | [Rockefeller University SURF](internships/research-global.md#rockefeller-university-surf) | Research internship | ✅ $6,500 + free housing | UG |
+| 🟡 | **Feb 1, 2027** | [St. Gallen Global Essay Competition](competitions/case-business-and-research.md#st-gallen-symposium-global-essay-competition) | Competition | ✅ Trip to Switzerland + CHF prizes | PG / PhD |
+| 🟡 | **Feb 11, 2027** | [Heidelberg Laureate Forum 2027](fellowships/research-and-networking.md#heidelberg-laureate-forum) | Research / grant | ✅ Stay + meals; travel grant as fallback | UG / PG / PhD |
+| 🟡 | **Feb 15, 2027** | [NSS Space Settlement Contest](competitions/case-business-and-research.md#nss-gerard-k-oneill-space-settlement-contest) | Competition | ✅ Certificates; $5k scholarship at ISDC… | HS |
+| 🟡 | **Feb 21, 2027** | [Blue Ocean Student Entrepreneur Competition](competitions/case-business-and-research.md#blue-ocean-student-entrepreneur-competition) | Competition | ✅ Cash ($1,000 top prize) | HS |
+| 🟡 | **Feb 28, 2027** | [HRI Prayagraj: Visiting Students Programme (Physics)](internships/research-india.md#hri-prayagraj-visiting-students-programme-physics) | Research internship | ✅ Stipend + 3AC fare + hostel | UG / PG |
+| 🟡 | **Feb 28, 2027** | [Twilio Champions](communities/ambassador-programs.md#twilio-champions) | Community | ❌ Free to join (perks) | UG / PG / PhD |
 | 🟢 | **Mar 1, 2027** | [Caltech SURF](internships/research-global.md#caltech-surf) | Research internship | ✅ $8,110 (2026) | UG |
 | 🟢 | **Mar 1, 2027** | [Heinrich Böll Foundation](fellowships/study-abroad.md#heinrich-böll-foundation-scholarship) | Scholarship | ✅ €992–1,300/mo | PG / PhD |
 | 🟢 | **May 14, 2027** | [CFA Research Challenge](competitions/case-business-and-research.md#cfa-institute-research-challenge) | Competition | ✅ Travel for advancing teams | UG / PG |
@@ -97,21 +83,6 @@ Every dated entry in this repo, in one place. **Generated** from the At-a-glance
 Expected from last cycle's pattern. Confirm on the official page once the call is out.
 
 
-### October 2026
-
-| Window | Opportunity | Type | Funded | Stage |
-|--------|-------------|------|--------|-------|
-| ⚠️ Unverified: ~Oct 2026–Jan 2027 | [8VC Fellowship](startups/README.md#8vc-fellowship) | Startup | ✅ Paid summer + housing | UG |
-| `~Oct 2026–Feb 2027` (per programme) | [Erasmus Mundus Joint Masters](fellowships/study-abroad.md#erasmus-mundus-joint-masters) | Scholarship | ✅ €1,400/mo + tuition | PG |
-| `~Oct 2026–Jan 2027` (summer 2027) | [IUSSTF programmes (Khorana / Viterbi)](fellowships/research-and-networking.md#iusstf-programmes) | Research / grant | ✅ Full | UG / PG |
-| `~Sep–Oct 2026` (embassy, UG; check the notice… | [GKS: Undergraduate track](fellowships/study-abroad.md#gks-global-korea-scholarship) | Scholarship | ✅ Full | HS |
-| `⚠️ Unverified: ~Aug–Oct 2026` (Season 18 windo… | [HUL LIME](competitions/case-business-and-research.md#hul-lime) | Competition | ✅ ₹10 lakh + PPI | PG |
-| `~Aug–Oct 2026` + rolling | [Qualcomm India Interim Engineering Intern](internships/tech-companies.md#qualcomm-india-interim-engineering-intern) | Internship | ✅ Paid | UG / PG |
-| `~Aug–Oct 2026` (campus) | [Texas Instruments India](internships/tech-companies.md#texas-instruments-india) | Internship | ✅ Paid | UG / PG |
-| `~Oct 31, 2026` (intl, for Feb–Jul 2027 start) | [Melbourne Graduate Research Scholarships](fellowships/study-abroad.md#university-of-melbourne-graduate-research-scholarships) | Scholarship | ✅ Full | PG / PhD |
-| `~Oct 31, 2026` (post-matric; pre-matric closed… | [National Scholarship Portal (NSP) schemes](fellowships/india.md#national-scholarship-portal-nsp-schemes) | Fellowship | ✅ Varies | HS / UG / PG |
-| `~Oct 31, 2026` (NSP post-matric close) | [PM YASASVI](fellowships/india.md#pm-yasasvi) | Fellowship | ✅ ₹75k–1.25L/yr | HS |
-
 ### November 2026
 
 | Window | Opportunity | Type | Funded | Stage |
@@ -120,37 +91,37 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | Registration open, closes `~Nov 13, 2026` · pre… | [TCS CodeVita Season 14](competitions/competitive-programming.md#tcs-codevita) | Competition | ✅ $20,000 top-3 + finale travel | UG / PG |
 | MoE/SAKSHAT nomination `~late Nov 2026` (only i… | [Commonwealth Master's](fellowships/study-abroad.md#commonwealth-masters--phd-scholarships) | Scholarship | ✅ Full | PG |
 | `~Nov 2026` (2027 call not posted yet; 2026 rou… | [Cooperative AI PhD Fellowship](fellowships/research-and-networking.md#cooperative-ai-phd-fellowship) | Research / grant | ✅ Research budgets; top ~1% get up to $… | UG / PG / PhD |
-| ~Nov 2026–Apr 2027 (2027-29 batch, starts ~Jul… | [Gandhi Fellowship](fellowships/india.md#gandhi-fellowship) | Fellowship | ✅ ₹24,500/mo | UG+ |
 | `~Nov 2026–Jan 2027` (with admission) | [Hong Kong UG entrance scholarships](fellowships/study-abroad.md#hong-kong-undergraduate-entrance-scholarships) | Scholarship | ✅ Full–partial | HS |
 | `~Nov 2026`, rolling; summer 2027 open | [Jane Street Internships (NY / London / HK)](internships/finance-quant-consulting.md#jane-street-internships-ny--london--hk) | Internship | ✅ Paid (~$20k+/month) | UG / PG / PhD |
 | Apps `~Nov 2026` · event Jan 2027 | [MIT Reality Hack](hackathons/README.md#mit-reality-hack) | Hackathon | ❌ No travel (free entry) | UG / PG |
-| ~Nov 2026 | [PM Scholarship Scheme (KSB)](fellowships/india.md#pm-scholarship-scheme-ksb) | Fellowship | ✅ ₹2.5–3k/mo | UG |
 | Apps `~Nov 2026` · event spring 2027 | [PennApps XXVII](hackathons/README.md#pennapps) | Hackathon | ❌ Limited travel | UG / PG |
 | Apply now, closes `~mid-Nov 2026` · event Nov 2… | [hackaTUM (TU Munich)](hackathons/README.md#hackatum-tu-munich) | Hackathon | ❌ No travel; prizes | UG / PG |
 | Arm India opens **Nov 2026**; AMD campus Aug–Nov | [AMD, Arm & Micron India design centres](internships/tech-companies.md#amd-arm--micron-india-design-centres) | Internship | ✅ Paid | UG / PG |
-| `~Sep–Nov 2026` (via your Dean; ask now) | [Aditya Birla Group Scholarship](fellowships/india.md#aditya-birla-group-scholarship) | Fellowship | ✅ ₹1.5–3L/yr | UG / PG |
 | ⚠️ Campus `~Aug–Nov 2026` (Citi, Barclays, DB);… | [Citi, Barclays, Deutsche Bank, BofA India](internships/finance-quant-consulting.md#citi-barclays-deutsche-bank-bofa-india) | Internship | ✅ Paid | UG / PG / MBA |
 | `~Aug–Nov 2026` campus; Ascend next `~Jul 2027` | [D. E. Shaw India + Ascend Educare](internships/finance-quant-consulting.md#d-e-shaw-india--ascend-educare) | Internship | ✅ Paid | UG / PG |
 | `~Oct–Nov 2026` (per country/portal) | [DAAD Research Grants (Doctoral)](fellowships/study-abroad.md#daad-research-grants-doctoral-programmes-in-germany) | Scholarship | ✅ €1,300/mo | PhD |
 | `~Oct–Nov 2026` · rolling since Jul 1; apply now | [Goldman Sachs Summer Analyst India](internships/finance-quant-consulting.md#goldman-sachs-summer-analyst-india) | Internship | ✅ Paid | UG / PG / MBA |
 | ⚠️ Unverified: `~Oct–Nov 2026` (not posted yet) | [Microsoft Explore India](internships/tech-companies.md#microsoft-explore-india) | Internship | ✅ Paid | UG |
-| ~Oct–Nov 2026 (state exam) | [NMMS](fellowships/india.md#nmms) | Fellowship | ✅ ₹12k/yr | HS |
 | `~Aug–Nov 2026` | [Salesforce, Oracle, Cisco, LinkedIn, Sprinklr: campus-cycle…](internships/tech-companies.md#salesforce-oracle-cisco-linkedin-sprinklr-campus-cycle-mncs) | Internship | ✅ Paid | UG / PG |
 | `~Aug–Nov 2026` campus + rolling | [Tower Research Capital India](internships/finance-quant-consulting.md#tower-research-capital-india) | Internship | ✅ Paid | UG / PG / PhD |
 | ⚠️ Unverified: `~Aug–Nov 2026` | [UBS, Nomura, HSBC, Wells Fargo India](internships/finance-quant-consulting.md#ubs-nomura-hsbc-wells-fargo-india) | Internship | ✅ Paid | UG / PG / MBA |
 | `~Aug–Nov 2026`; CodeHers `~Feb–Mar 2027` | [Walmart Global Tech & Target India](internships/tech-companies.md#walmart-global-tech--target-india) | Internship | ✅ Paid | UG / PG |
+| ⚠️ Unverified: ~Nov 30, 2026 (2026-27 call repo… | [ONGC Foundation Scholarship](fellowships/india.md#ongc-foundation-scholarship) | Fellowship | ✅ ₹48k/yr | UG / PG |
 
 ### December 2026
 
 | Window | Opportunity | Type | Funded | Stage |
 |--------|-------------|------|--------|-------|
 | `~Dec 1, 2026` (Aug 2027 intake) / `~Jun 1, 202… | [SINGA (A*STAR)](fellowships/study-abroad.md#singa-singapore-international-graduate-award) | Scholarship | ✅ S$2,700–3,200/mo | PhD |
+| ⚠️ Unverified: ~Dec 7, 2026 (SHE-2025 call repo… | [INSPIRE SHE](fellowships/india.md#inspire-she) | Fellowship | ✅ ₹80k/yr | UG |
 | ~Winter 2026–27 (provisional; 2025 round closed… | [ACX Grants](startups/README.md#acx-grants) | Startup | ✅ Grant | any |
 | `~Dec 2026–Jan 2027` (your course's Dec or Jan… | [Clarendon (Oxford)](fellowships/study-abroad.md#clarendon-fund-oxford) | Scholarship | ✅ Full | PG / PhD |
 | `~Dec 2026–Mar 2027` (via UK univ) | [Commonwealth Shared](fellowships/study-abroad.md#commonwealth-shared-scholarships) | Scholarship | ✅ Full | PG |
+| `~Dec 2026–Feb 2027` (per programme; many still… | [Erasmus Mundus Joint Masters](fellowships/study-abroad.md#erasmus-mundus-joint-masters) | Scholarship | ✅ €1,400/mo + tuition | PG |
 | `~Dec 2026–Jan 2027` (Oxford course deadline) /… | [Felix Scholarship](fellowships/study-abroad.md#felix-scholarship-oxford--reading--soas) | Scholarship | ✅ Full | PG / PhD |
 | Techfest `~Dec 2026` · Shaastra/Kshitij `~Jan 2… | [IIT fest hackathons](hackathons/README.md#iit-fest-hackathons) | Hackathon | ✅ Prize | HS / UG / PG |
-| ~Dec 2026 (2027-28 cycle) | [LAMP Fellowship](fellowships/india.md#lamp-fellowship) | Fellowship | ✅ ₹23k/mo | UG+ |
+| FOCUS, Bridge, FTTP: `~Dec 2026–Jan 2027` · INS… | [Jane Street INSIGHT, WiSE, FOCUS, Bridge](internships/finance-quant-consulting.md#jane-street-insight-wise-focus-bridge) | Internship | ✅ Fully covered | HS / UG / PG |
+| Opens **Nov 29, 2026**; closes `~late Dec 2026`… | [LAMP Fellowship](fellowships/india.md#lamp-fellowship) | Fellowship | ✅ ₹23k/mo | UG+ |
 | `~Dec 2026–Jan 15, 2027` (Aug 2027 intake, with… | [NUS / NTU Research Scholarships](fellowships/study-abroad.md#nus--ntu-research-scholarships) | Scholarship | ✅ S$2,200–3,000/mo + tuition | PhD |
 | `~Dec 2026–Jan 2027` (master's course deadline) | [Oxford-Pershing Square (1+1 MBA)](fellowships/study-abroad.md#oxford-pershing-square-graduate-scholarships) | Scholarship | ✅ Full | PG |
 | `~Dec 2026–Jan 2027` (Spring 2027 round) | [SPAR (AI safety, remote)](fellowships/research-and-networking.md#spar-supervised-program-for-alignment-research) | Research / grant | ❌ Unpaid (expenses covered) | HS / UG / PG / PhD |
@@ -160,8 +131,6 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | `~Dec 2026` (2027 program; window not yet open) | [Yale World Fellows](fellowships/study-abroad.md#yale-world-fellows) | Scholarship | ✅ Full + stipend | PG |
 | `~Dec 16, 2026` (opens Nov 1) | [ETH Zurich SSRF](internships/research-global.md#eth-zurich-ssrf) | Research internship | ✅ CHF 4,000 + travel | UG / PG |
 | `~Dec 20, 2026` | [ICTS Bengaluru: S. N. Bhatt Summer Fellowship](internships/research-india.md#icts-bengaluru-s-n-bhatt-summer-fellowship) | Research internship | ✅ Stipend + accommodation | UG / PG |
-| ⚠️ Unverified: ~Nov–Dec 2026 (no 2026-27 call y… | [ATL Marathon](fellowships/india.md#atl-marathon) | Fellowship | ✅ Prize/internship | HS |
-| `~Nov–Dec 2026` (for 2026-27 first-years) | [Amazon Future Engineer Scholarship](fellowships/india.md#amazon-future-engineer-scholarship) | Fellowship | ✅ ₹50k/yr + laptop | UG |
 | ⚠️ Unverified: `~Sep–Dec 2026` campus; no BCG X… | [BCG Summer Associate / BCG X](internships/finance-quant-consulting.md#bcg-summer-associate--bcg-x) | Internship | ✅ Paid | UG / PG / MBA |
 | ⚠️ Unverified: `~Sep–Dec 2026` campus | [Bain Associate Consultant Intern](internships/finance-quant-consulting.md#bain-associate-consultant-intern) | Internship | ✅ Paid | UG / PG / MBA |
 | `~Sep–Dec 2026` (per course; some already close… | [DAAD EPOS](fellowships/study-abroad.md#daad-epos-development-related-postgraduate-courses) | Scholarship | ✅ €992–1,300/mo | PG / PhD |
@@ -179,8 +148,10 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 
 | Window | Opportunity | Type | Funded | Stage |
 |--------|-------------|------|--------|-------|
+| **Nov 1, 2026** (ED1) / `~Jan 5, 2027` (RD) | [NYU Abu Dhabi UG](fellowships/study-abroad.md#nyu-abu-dhabi-undergraduate) | Scholarship | ✅ Full need | HS |
 | `~Jan 7, 2027` | [UTRIP: UTokyo](internships/research-global.md#utrip-university-of-tokyo) | Research internship | ✅ Housing + meals; airfare for some | UG |
 | `~Jan 8, 2027` (institutions submit; ask your F… | [Eiffel Excellence (France)](fellowships/study-abroad.md#eiffel-excellence-scholarship-france) | Scholarship | ✅ €1,181–1,400/mo | PG / PhD |
+| ⚠️ Unverified: ~Jan 2027 | [8VC Fellowship](startups/README.md#8vc-fellowship) | Startup | ✅ Paid summer + housing | UG |
 | `~Jan 2027` | [AWS Community Builders](communities/ambassador-programs.md#aws-community-builders) | Community | ✅ AWS credits + swag | UG / PG / PhD |
 | ~Jan 2027 and ~Jul 2027 calls (45-day windows) | [BIRAC BIG (Biotechnology Ignition Grant)](startups/README.md#birac-big-biotechnology-ignition-grant) | Startup | ✅ ₹50L grant | PG / PhD / any |
 | `~Jan 2027` (opens Dec) | [CERN Summer Student](internships/research-global.md#cern-summer-student-programme) | Research internship | ✅ CHF 94/day + travel | UG / PG |
@@ -188,6 +159,7 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | `~Jan 2027` | [Cursor Campus Leads](communities/ambassador-programs.md#cursor-campus-leads) | Community | ✅ SF trip + 6 mo Cursor Ultra + event b… | UG / PG |
 | `~Jan 2027` (with university application) | [Danish & Finnish government scholarships](fellowships/study-abroad.md#danish--finnish-government-scholarships) | Scholarship | ✅ Tuition waiver ± stipend | PG |
 | Entrance test `~Jan 2027` (2026: exam Jan 24, r… | [IESO (Earth Science Olympiad)](competitions/case-business-and-research.md#indian-earth-science-olympiad--ieso) | Competition | ✅ IESO trip | HS |
+| `~Jan 2027` (summer 2027; window opened Oct) | [IUSSTF programmes (Khorana / Viterbi)](fellowships/research-and-networking.md#iusstf-programmes) | Research / grant | ✅ Full | UG / PG |
 | `~Jan 2027` (regular round; early round was ~Se… | [KAIST UG international scholarship](fellowships/study-abroad.md#kaist-undergraduate-international-scholarship) | Scholarship | ✅ Tuition + KRW 350k/mo | HS |
 | `~Jan 2027` (Fall 2027; check timeline page) | [KAUST Fellowship](fellowships/study-abroad.md#kaust-fellowship-saudi-arabia) | Scholarship | ✅ Full + $20–30k/yr | PG / PhD |
 | Registration open now · submissions `~Jan 2027` | [Microsoft Imagine Cup 2027](hackathons/README.md#microsoft-imagine-cup) | Hackathon | ✅ Prize (2025: $100k) | UG / PG |
@@ -216,9 +188,12 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | `~Feb 2027` registration | [GirlScript Summer of Code](open-source/README.md#girlscript-summer-of-code-gssoc) | Open source | ❌ Certificates, swag | HS / UG |
 | WorldMUN applications `~Feb 2027` (conference ~… | [Harvard WorldMUN / HMUN India](competitions/case-business-and-research.md#model-un-worldmun--hmun-india) | Competition | ❌ Self-funded (some scholarships) | HS / UG |
 | `~Feb 2027` (Window 1) / `~May 2027` (Window 2) | [JJ/WBGSP (World Bank)](fellowships/study-abroad.md#joint-japanworld-bank-graduate-scholarship-jjwbgsp) | Scholarship | ✅ Full | PG |
+| ~Feb 2027 (opens early Feb) | [Lund University Global Scholarship](fellowships/study-abroad.md#lund-university-global-scholarship) | Scholarship | ✅ Part or full tuition | PG |
+| ~Feb 2027 (set by each university) | [NL Scholarship (Netherlands)](fellowships/study-abroad.md#nl-scholarship-netherlands) | Scholarship | ✅ €5,000, first year | UG / PG |
 | `~Feb 15, 2027` | [NTU Global Connect](internships/research-global.md#ntu-global-connect-programme) | Research internship | ✅ SGD 5,000 + housing | UG / PG |
 | May 2027 cohort: `~early Feb 2027` (Dec 2026 cl… | [Outreachy](open-source/README.md#outreachy) | Open source | ✅ $7,000 / 13 wks | UG / PG / PhD / non… |
-| ~Feb 2027 (R1) · ~Mar 2027 (final) | [Young India Fellowship](fellowships/india.md#young-india-fellowship) | Fellowship | ✅ 25–100% tuition waiver | UG+ |
+| ⚠️ Unverified: ~Feb 2027 (next batch; W27 close… | [Y Combinator (YC)](startups/README.md#y-combinator-yc) | Startup | ✅ $500k investment | UG / PG / PhD |
+| ZIO **Nov 21, 2026** · ZCO Dec 12 · INOI ~Feb 2… | [ZCO / INOI (Indian Computing Olympiad)](competitions/competitive-programming.md#indian-computing-olympiad-zco--zio--inoi) | Competition | ✅ Fully funded IOI trip | HS |
 | `~Feb 16, 2027` | [NCRA-TIFR Pune: VSRP (radio astronomy)](internships/research-india.md#ncra-tifr-pune-vsrp-radio-astronomy) | Research internship | ✅ ₹9,000/mo + travel | UG / PG |
 | `~Feb 20, 2027` | [IISER Pune: Summer Student Programme](internships/research-india.md#iiser-pune-summer-student-programme) | Research internship | ❌ Unpaid (free hostel) | UG / PG |
 | `~Feb 22, 2027` (opens ~Feb 2) | [IIT Kanpur: SURGE](internships/research-india.md#iit-kanpur-surge) | Research internship | ✅ ₹16,000 total (tiered) | UG |
@@ -309,6 +284,7 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | `⚠️ Unverified: 2027 edition not announced; cam… | [Map the System](competitions/case-business-and-research.md#map-the-system) | Competition | ✅ £ prizes; travel to Oxford final | UG / PG |
 | ~Mar–Apr 2027 (results ~May) | [NSRCEL Launchpad (IIM Bangalore)](startups/README.md#nsrcel-launchpad-iim-bangalore) | Startup | ✅ ₹5L grant to top 2 | UG / PG / any |
 | `~Mar–Apr 2027` (summer, via LFX) | [Open Mainframe Project Mentorship](open-source/README.md#open-mainframe-project-mentorship) | Open source | ✅ LFX stipend | UG / PG |
+| Supra 2027 registration closes **Oct 31, 2026**… | [SAEINDIA Aerothon & Supra](competitions/case-business-and-research.md#saeindia-aerothon--supra) | Competition | ✅ Prizes | UG |
 
 ### May 2027
 
@@ -402,6 +378,7 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | [Law firms: CAM, AZB, SAM, Trilegal, Khaitan](internships/government-and-non-tech.md#law-firms-cam-azb-sam-trilegal-khaitan) | Internship | ✅ Small stipend | Law students, penultimate/final yr | `Rolling` (apply 6–12 months ahead) |
 | [Microsoft Research India: Research Fellow](internships/tech-companies.md#microsoft-research-india-research-fellow) | Internship | ✅ Paid | Recent grads (≤3 yrs) from any discipline | `Rolling` (interest form yearly) |
 | [Microsoft SWE Intern India](internships/tech-companies.md#microsoft-swe-intern-india) | Internship | ✅ Paid | Pre-final year UG / PG | `Rolling`, **open now** |
+| [NITI Aayog Internship](internships/government-and-non-tech.md#niti-aayog-internship) | Internship | ❌ Unpaid | UG (2+ yrs done), PG, research scholars | Rolling: applications open 1st–10th of every mo… |
 | [NVIDIA India](internships/tech-companies.md#nvidia-india) | Internship | ✅ Paid | UG/PG/PhD, 12+ weeks | `Rolling` |
 | [Optiver, IMC, Da Vinci: Amsterdam/Sydney/Singapore](internships/finance-quant-consulting.md#optiver-imc-da-vinci-amsterdamsydneysingapore) | Internship | ✅ Paid + relocation | Penultimate year, quant/CS | `Rolling`; 2027 summer reqs open |
 | [PRS Legislative Research](internships/government-and-non-tech.md#prs-legislative-research) | Internship | ❌ Unpaid | Anyone interested in Parliament | `Rolling` |
@@ -426,6 +403,7 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | [ANRF (ex-SERB) International Travel Support](fellowships/research-and-networking.md#anrf-international-travel-support-its) | Research / grant | ✅ Airfare + registration (≤₹50k) | Indian researchers incl. PhD students | Rolling, but apply **60–90 days** before the ev… |
 | [Anthropic Fellows Program](fellowships/research-and-networking.md#anthropic-fellows-program) | Research / grant | ✅ $3,850/week + ~$15k/mo compute | Strong coders with US/UK/Canada work authorization | Rolling: open now for the Jan 2027 cohort |
 | [CSIR Foreign Travel Grant](fellowships/research-and-networking.md#csir-foreign-travel-grant) | Research / grant | ✅ Up to full economy airfare | Young Indian researchers (PhD students, RAs) with… | Rolling: 2–4 months before the event |
+| [Humboldt Research Fellowship](fellowships/research-and-networking.md#humboldt-research-fellowship-postdoc) | Research / grant | ✅ €3,000/mo | Postdoc ≤4 yrs after PhD | Rolling: opened Nov 15, 2026, closes once 800 a… |
 | [ICMR International Travel Fellowship](fellowships/research-and-networking.md#icmr-international-travel-fellowship) | Research / grant | ✅ Airfare + registration | Biomedical researchers ≤45, PhD students | Rolling (≥8 weeks before) |
 | [ICSSR International Travel Grant](fellowships/research-and-networking.md#icssr-international-travel-grant) | Research / grant | ✅ Full cost for PG/PhD/postdoc scholars… | Social-science scholars & faculty with an accepte… | Rolling (≥3 months before) |
 | [ICTS programmes (Bengaluru)](fellowships/research-and-networking.md#icts-tifr-programmes) | Research / grant | ✅ Local hospitality; some travel | UG / PG / PhD in maths/physics/biology | Rolling, per programme (~2–3 months before) |
@@ -455,6 +433,7 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | [ISRO centres: student internships & projects](internships/research-india.md#isro-centres-student-internships--projects) | Research internship | ❌ Unpaid | BE/BTech, ME/MTech, MSc, MCA (PhD for project wor… | `Rolling` (per centre) |
 | [KAIST](internships/research-global.md#kaist) | Research internship | ⚠️ Fees: US$350 + tuition | UG / MSc, TOEFL 80+ | `Rolling` (apply 3+ months ahead, faculty-first) |
 | [KAUST VSRP](internships/research-global.md#kaust-vsrp) | Research internship | ✅ $1,000/mo + housing + flights | 3rd/4th-yr UG / MSc, GPA 3.5+ | `Rolling` |
+| [Max Planck Institutes](internships/research-global.md#max-planck-institutes) | Research internship | ✅ Varies | UG / MSc | `Rolling` (faculty-first); CS portal **Nov 1, 2… |
 | [Microsoft Research India (research internships)](internships/research-india.md#microsoft-research-india) | Research internship | ✅ Paid | Enrolled final-yr UG / MS / PhD | `Rolling` |
 | [RIKEN Student Programs](internships/research-global.md#riken-student-programs) | Research internship | ⚠️ Varies (IPA funded) | UG / MSc / PhD | `Rolling` (institution request); IPA calls Apr… |
 | [Raman Research Institute: Visiting Student Programme](internships/research-india.md#raman-research-institute-visiting-student-programme) | Research internship | ✅ ₹13,000/mo + sleeper fare | Within 1–2 yrs of UG/PG sci/eng | `Rolling` (apply 2+ months ahead) |
@@ -484,6 +463,7 @@ Expected from last cycle's pattern. Confirm on the official page once the call i
 | [Rainmatter (Zerodha)](startups/README.md#rainmatter-zerodha) | Startup | ✅ ₹50L–₹100Cr; Foundation grants | fintech/health founders; climate orgs | Rolling |
 | [Social Alpha EiR Fellowship](startups/README.md#social-alpha-eir-fellowship) | Startup | ✅ ₹60k/month + up to ₹50L seed | science/engineering entrepreneurs | Rolling (quarterly evaluation) |
 | [South Park Commons India](startups/README.md#south-park-commons-india) | Startup | ✅ $1M–$10M once ready; residency free | technical builders, Bengaluru | Rolling |
+| [Speedrun (a16z)](startups/README.md#speedrun-a16z) | Startup | ✅ Up to $1M | very early startups, SF | Rolling: SR008 closed Nov 1; later applications… |
 | [Startup India Seed Fund Scheme (SISFS)](startups/README.md#startup-india-seed-fund-scheme-sisfs) | Startup | ✅ ₹20L grant / ₹50L debt | DPIIT-recognised startups ≤ 2 yrs | Rolling via incubators |
 | [T-Hub (Telangana)](startups/README.md#t-hub-telangana) | Startup | ✅ Program-dependent grants | startups, esp. Hyderabad | Rolling programs |
 | [Villgro](startups/README.md#villgro) | Startup | ✅ Incubation + grants/loans | social enterprises: agri, health, climate | Rolling |
@@ -498,8 +478,7 @@ This cycle has closed, or no date is published. Watch the official site.
 
 | Opportunity | Type | Expected | Funded | Stage |
 |-------------|------|----------|--------|-------|
-| [Cohere Labs Scholars](internships/research-global.md#cohere-labs-scholars-program) | Research internship | `~Fall 2026` (Jan 2027 start) | ✅ Paid, remote | UG / PG / PhD |
-| [Indian Rover Challenge](competitions/case-business-and-research.md#indian-rover-challenge-irc) | Competition | Next: `~Oct 2026` registration (2027 edition no… | ✅ Prize; USD 195 + USD 329 fees | UG |
+| [Qualcomm India Interim Engineering Intern](internships/tech-companies.md#qualcomm-india-interim-engineering-intern) | Internship | `~Aug–Oct 2026` + rolling | ✅ Paid | UG / PG |
 | [BAJA SAEINDIA 2027](competitions/case-business-and-research.md#baja-saeindia) | Competition | Registration closed Apr 8, 2026 · physical roun… | ✅ Prizes | UG |
 | [BARC OCES / DGFS (career program)](internships/government-and-non-tech.md#barc-oces--dgfs-career-program) | Internship | Next: `~Dec 2026–Jan 2027` (2026 cycle closed J… | ✅ ₹74,000/month training stipend | UG (final) / PG |
 | [OpenAI Residency](internships/tech-companies.md#openai-residency) | Internship | Next: `~Dec 2026` | ✅ $18.3k/month | PG / PhD / early ca… |
@@ -520,12 +499,14 @@ This cycle has closed, or no date is published. Watch the official site.
 | [Amazon HackOn](hackathons/README.md#amazon-hackon) | Hackathon | Next: `~May 2027` (6.0 took registrations May 2… | ✅ Prize + PPI | UG / PG |
 | [Maharashtra CM Fellowship](fellowships/india.md#maharashtra-cm-fellowship) | Fellowship | `Next: ~May 2027` (2026-27 closed May 27, 2026) | ✅ ₹61.5k/mo | UG+ |
 | [Schmidt Science Fellows](fellowships/research-and-networking.md#schmidt-science-fellows) | Research / grant | Next: `~May 2027` (university nominates; full a… | ✅ $110k/yr × 1–2 | PhD |
+| [CSIR-UGC NET-JRF](fellowships/india.md#csir-ugc-net-jrf) | Fellowship | Next: June 2027 cycle `~Apr–May 2027` (Dec 2026… | ✅ ₹37k/mo | PG → PhD |
 | [CanSat India (IN-SPACe / ISRO / ASI)](competitions/case-business-and-research.md#cansat-india) | Competition | Next: `~Mar–May 2027` (2026 call closed May 8;… | ✅ Prizes; ₹10,000 team fee | UG |
 | [Conquest (BITS Pilani)](startups/README.md#conquest-bits-pilani) | Startup | Next: ~Mar–May 2027 (2026 edition closed) | ✅ Equity-free grants + investor access | UG / PG / any |
 | [Fulbright-Nehru Master's](fellowships/study-abroad.md#fulbright-nehru-masters-fellowships) | Scholarship | Next: `~Feb–May 2027` (for 2028-29) | ✅ Full | PG |
 | [JSPS Postdoctoral Fellowship](fellowships/research-and-networking.md#jsps-postdoctoral-fellowship-japan) | Research / grant | Next: `~Apr–May 2027` (host submits; 2nd round… | ✅ ¥362k/mo | Postdoc |
 | [Notion Campus Leaders](communities/ambassador-programs.md#notion-campus-leaders) | Community | Next: `~Apr–May 2027` (2026 window closed) | ✅ Event budget + swag + Notion Plus | UG / PG |
 | [Qualcomm Innovation Fellowship India](fellowships/research-and-networking.md#qualcomm-innovation-fellowship-india) | Research / grant | Next: `~Mar–May 2027` | ✅ ₹10L/team | PG / PhD |
+| [UGC NET-JRF](fellowships/india.md#ugc-net-jrf) | Fellowship | Next: June 2027 cycle `~Apr–May 2027` (Dec 2026… | ✅ ₹37k/mo | PG → PhD |
 | [WorldQuant IQC 2027](competitions/competitive-programming.md#worldquant-international-quant-championship-iqc) | Competition | Next: `~Mar–May 2027` (Stage 1; 2026 ran Mar 17… | ✅ up to $20,000 + BRAIN consultancy | UG / PG / PhD |
 | [Neo Scholars](startups/README.md#neo-scholars) | Startup | Next: ~Jun 2027 (2026 closed Jun 14) | ✅ $40k grant | UG |
 | [Vidyadhan Scholarship](fellowships/india.md#vidyadhan-scholarship) | Fellowship | Next: state Class-11 rounds `~Jun 2027` (Mathur… | ✅ ₹10k–75k/yr | HS / UG |
@@ -559,6 +540,7 @@ This cycle has closed, or no date is published. Watch the official site.
 | [Bloomberg Trading Challenge](competitions/competitive-programming.md#bloomberg-trading-challenge) | Competition | Next: registration `~Sep 2027` (2026 closed Oct… | ✅ Prize | UG / PG |
 | [Cal Hacks](hackathons/README.md#cal-hacks-berkeley) | Hackathon | Next: `~Sep 2027` (13.0 apps closed Sep 20, 202… | ✅ Limited travel stipends | UG / PG |
 | [Claude Campus Ambassador (Anthropic)](communities/ambassador-programs.md#claude-campus-ambassador-anthropic) | Community | Next: `~Sep 2027` (2026 window: Sep 1–12) | ✅ US$3,600 stipend + API credits | UG / PG / PhD |
+| [Cohere Labs Scholars](internships/research-global.md#cohere-labs-scholars-program) | Research internship | Next: ~Sep 2027 (for a Jan 2028 start) | ✅ Paid, remote | UG / PG / PhD |
 | [MHacks](hackathons/README.md#mhacks-michigan) | Hackathon | Next: `~Sep 2027` (2026 apps closed Sep 12; eve… | ❌ Limited | UG / PG |
 | [ML Reproducibility Challenge](competitions/case-business-and-research.md#ml-reproducibility-challenge) | Competition | Next: TMLR-acceptance cutoff `~Sep 2027` (2026… | ❌ Publication | UG / PG / PhD |
 | [OPJEMS (OP Jindal)](fellowships/india.md#opjems-op-jindal) | Fellowship | `Next: ~Sep 2027` (2026 registration closed Sep… | ✅ ₹80k engg / ₹1.5L mgmt | UG / PG |
@@ -566,6 +548,7 @@ This cycle has closed, or no date is published. Watch the official site.
 | [ICPC 2026-27 India regionals](competitions/competitive-programming.md#icpc-india-regionals-2026-27) | Competition | Next: `~Jun–Sep 2027` (2026-27 registration clo… | ❌ Team fee + own travel; WF travel cove… | UG / PG |
 | [IIT Bombay: Research Internship Award (semester-long)](internships/research-india.md#iit-bombay-research-internship-award-semester-long) | Research internship | Next: `~Aug–Sep 2027` | ✅ ₹15,000/mo × 4–6 months | UG |
 | [INSPIRE Awards MANAK](competitions/case-business-and-research.md#inspire-awards-manak) | Competition | Next: `~Jun–Sep 2027` (2026 closed Oct 10) | ✅ ₹10,000 per selected idea | HS |
+| [INSPIRE Faculty Fellowship](fellowships/india.md#inspire-faculty-fellowship) | Fellowship | `Next: ~Jul–Sep 2027` (one call a year, adverti… | ✅ ₹1.25L/mo + ₹7L/yr | Post-PhD |
 | [Jane Street SEE India](internships/finance-quant-consulting.md#jane-street-see-india) | Internship | Next: `~Aug–Sep 2027` (closed **Sep 27, 2026**) | ✅ Fully covered | UG |
 | [Kotak Kanya Scholarship](fellowships/india.md#kotak-kanya-scholarship) | Fellowship | Next: `~Jul–Sep 2027` (2026 closed Sep 30) | ✅ Up to ₹1.5L/yr | UG |
 | [Mitacs Globalink](internships/research-global.md#mitacs-globalink) | Research internship | Next: `~Aug–Sep 2027` | ✅ Full | UG |
@@ -573,14 +556,27 @@ This cycle has closed, or no date is published. Watch the official site.
 | [Science Olympiads (NSE → INO → OCSC)](competitions/case-business-and-research.md#science-olympiads-2026-27-nse--ino--ocsc--iphoichoiboioaa) | Competition | Next: NSE 2027 enrolment `~Aug–Sep 2027` (2026… | ✅ Free; international trips funded | HS |
 | [Vidyarthi Vigyan Manthan](competitions/case-business-and-research.md#vidyarthi-vigyan-manthan-vvm) | Competition | Next: registration `~Apr–Sep 2027` (2026 closed… | ✅ Cash + camps | HS |
 | [Wharton Global HS Investment Competition](competitions/case-business-and-research.md#wharton-global-high-school-investment-competition) | Competition | 2026-27 closed **Sep 11, 2026** · Global Finale… | ❌ Free to enter; finalists self-fund tr… | HS |
+| [GKS: Undergraduate track](fellowships/study-abroad.md#gks-global-korea-scholarship) | Scholarship | Next: ~Oct 2027 | ✅ Full | HS |
+| [HUL LIME](competitions/case-business-and-research.md#hul-lime) | Competition | Next: ~Oct 2027 | ✅ ₹10 lakh + PPI | PG |
 | [HackHarvard](hackathons/README.md#hackharvard) | Hackathon | Next: event `~Oct 2027` (2026 ran Oct 16–18) | ❌ Financial aid case-by-case | UG |
+| [Hacktoberfest](open-source/README.md#hacktoberfest) | Open source | Next: ~Oct 2027 | ❌ Free to join | HS / UG / PG / PhD |
+| [IEEEXtreme 20.0](competitions/competitive-programming.md#ieeextreme) | Competition | Next: ~Oct 2027 | ✅ Prize (trip to IEEE conf / cash) | UG / PG |
+| [Indian Rover Challenge](competitions/case-business-and-research.md#indian-rover-challenge-irc) | Competition | Next: ~Oct 2027 | ✅ Prize; USD 195 + USD 329 fees | UG |
 | [Knight-Hennessy Scholars](fellowships/study-abroad.md#knight-hennessy-scholars) | Scholarship | Next: `~Oct 2027` (2027 KHS closed Oct 6; Stanf… | ✅ Full | PG / PhD |
+| [Lindau Nobel Laureate Meeting 2027 (Physiology/Medicine)](fellowships/research-and-networking.md#lindau-nobel-laureate-meetings) | Research / grant | Next: ~Oct 2027 | ✅ Stay + meals; travel usually via part… | UG / PG / PhD |
+| [Melbourne Graduate Research Scholarships](fellowships/study-abroad.md#university-of-melbourne-graduate-research-scholarships) | Scholarship | Next: ~Oct 2027 | ✅ Full | PG / PhD |
+| [NVIDIA Graduate Fellowship](fellowships/research-and-networking.md#nvidia-graduate-fellowship) | Research / grant | Next: ~Oct 2027 | ✅ Up to $60k + paid internship | PhD |
+| [Panini Linguistics Olympiad → IOL](competitions/case-business-and-research.md#panini-linguistics-olympiad-plo--iol) | Competition | Next: ~Oct 2027 | ✅ IOL trip funded | HS |
+| [Texas Instruments India](internships/tech-companies.md#texas-instruments-india) | Internship | Next: ~Oct 2027 | ✅ Paid | UG / PG |
+| [University Rover Challenge 2027](competitions/case-business-and-research.md#university-rover-challenge-urc) | Competition | Next: ~Oct 2027 | ✅ Prize | UG / PG |
 | [AWS Cloud Clubs: Captain](communities/ambassador-programs.md#aws-cloud-clubs-captain) | Community | Next: `~Sep–Oct 2027` (2026 closed Oct 4) | ✅ Credits + cert vouchers + swag | UG / PG |
+| [Aditya Birla Group Scholarship](fellowships/india.md#aditya-birla-group-scholarship) | Fellowship | Next: `~Aug–Oct 2027` via your Dean (2026-27 sc… | ✅ ₹1.5–3L/yr | UG / PG |
 | [Chevening](fellowships/study-abroad.md#chevening-scholarship) | Scholarship | Next: `~Aug–Oct 2027` (2027-28 closed Oct 6) | ✅ Full | PG |
 | [GATE → M.Tech stipend](fellowships/india.md#gate--mtech-stipend) | Fellowship | Next: GATE 2028 registration `~Aug–Oct 2027` (G… | ✅ ₹12,400/mo | UG → PG |
 | [Haryana CM Good Governance Associates](fellowships/india.md#haryana-cm-good-governance-associates) | Fellowship | `Next: ~Aug–Oct 2027` | ✅ ₹90k/mo + travel | UG+ |
 | [IRIS National Fair 2026](competitions/case-business-and-research.md#iris-national-fair-india) | Competition | Next: registration `~Aug–Oct 2027` (2026 closed… | ✅ Fair travel; ISEF trip for winners | HS |
 | [Innohacks 4.0 (KIET, Ghaziabad)](hackathons/README.md#innohacks-40-kiet-ghaziabad) | Hackathon | Next: `~Sep–Oct 2027` (4.0 ran Oct 10–11, 2026) | ✅ Prize | UG |
+| [Jagriti Yatra](fellowships/india.md#jagriti-yatra) | Fellowship | Next: Yatra 2027 applications `~Apr–Oct 2027` (… | ✅ Partial (scholarships) | UG+ |
 | [Junction (Helsinki)](hackathons/README.md#junction-helsinki) | Hackathon | Next: apps `~Sep–Oct 2027` (2026 closed Oct 25;… | ✅ Travel grants (2026 round closed Sep… | UG / PG |
 | [NeurIPS 2026 Financial Assistance](fellowships/research-and-networking.md#neurips-financial-assistance) | Research / grant | Next: `~Sep–Oct 2027` (2026 closed Oct 6) | ✅ Registration + hotel | UG / PG / PhD |
 | [Regeneron ISEF 2027](competitions/case-business-and-research.md#regeneron-isef) | Competition | Next: via IRIS `~Aug–Oct 2027` for ISEF 2028 (I… | ✅ $9M+ awards; trip funded by IRIS | HS |
@@ -589,24 +585,32 @@ This cycle has closed, or no date is published. Watch the official site.
 | [Smart India Hackathon 2026](hackathons/README.md#smart-india-hackathon-sih) | Hackathon | Next: `~Aug–Oct 2027` (SIH 2026 ideas closed Oc… | ✅ ₹1 lakh/PS (typical) | HS / UG / PG |
 | [WUDC 2027 (Ottawa)](competitions/case-business-and-research.md#world-universities-debating-championship-wudc) | Competition | Next: via society `~Aug–Oct 2027` (WUDC 2027: D… | ❌ Self-funded via society | UG / PG |
 | [Wipro Santoor Women's Scholarship](fellowships/india.md#wipro-santoor-womens-scholarship) | Fellowship | Next: `~Aug–Oct 2027` (2026 closed Oct 15) | ✅ ₹30k/yr | UG |
+| [AI Safety Camp](internships/research-global.md#ai-safety-camp) | Research internship | Next: ~Nov 2027 | ❌ Unpaid, remote | UG / PG / PhD |
+| [EPFL E3](internships/research-global.md#epfl-e3) | Research internship | Next: ~Nov 2027 | ✅ CHF 1,800–2,500/mo + travel | UG / PG |
+| [EPFL Life Sciences Summer Research](internships/research-global.md#epfl-life-sciences-summer-research-program) | Research internship | Next: ~Nov 2027 | ✅ Stipend | UG / PG |
+| [Jane Street Graduate Research Fellowship](fellowships/research-and-networking.md#jane-street-graduate-research-fellowship) | Research / grant | Next: ~Nov 2027 | ✅ Tuition + $50k | PhD |
+| [Jessup Moot](competitions/case-business-and-research.md#jessup-international-law-moot-court) | Competition | Next: ~Nov 2027 | ✅ Travel for India winners to DC | UG / PG |
+| [Lester B. Pearson (UofT)](fellowships/study-abroad.md#lester-b-pearson-international-scholarship-university-of-toronto) | Scholarship | Next: ~Nov 2027 | ✅ Full | HS |
+| [Solar Decathlon India](competitions/case-business-and-research.md#solar-decathlon-india) | Competition | Next: ~Nov 2027 | ❌ Team fee ₹5,000–7,500; finalists get… | UG / PG |
+| [Summer@EPFL](internships/research-global.md#summerepfl) | Research internship | Next: ~Nov 2027 | ✅ CHF 1,800/mo + travel | UG / PG |
+| [NMMS](fellowships/india.md#nmms) | Fellowship | Next: `~Aug–Nov 2027` (state exam; 2026-27 NSP… | ✅ ₹12k/yr | HS |
 | [BIRAC E-YUVA](startups/README.md#birac-e-yuva) | Startup | Next: not announced (last closed Dec 15, 2025) | ✅ Fellowship + research grant | UG / PG / PhD |
 | [ERA:AI Fellowship (Cambridge)](fellowships/research-and-networking.md#era-fellowship-cambridge) | Research / grant | Next: not announced (Winter 2027 closed) | ✅ Stipend + meals + travel + visa | UG / PG / PhD |
 | [Formula Bharat 2027](competitions/case-business-and-research.md#formula-bharat) | Competition | Next: FB2028 registration `~mid-2027` (FB2027 e… | ✅ Prizes | UG |
 | [Founders, Inc.](startups/README.md#founders-inc) | Startup | Next: ~mid-2027 (Blueprint II closed Sep 14, 20… | ✅ First check + SF campus | any |
 | [Karnataka Elevate](startups/README.md#karnataka-elevate) | Startup | Next: ~mid-2027 (2026 closed Jul 15) | ✅ Up to ₹50L grant | any |
+| [Lexsi AI Safety & Alignment Hackathon](hackathons/README.md#lexsi-ai-safety--alignment-hackathon) | Hackathon | **Nov 5, 2026** (register) · submit Nov 14 · De… | ✅ Credits + interviews | UG / PG / PhD |
+| [Meta VR Start Developer Competition 2026](hackathons/README.md#meta-vr-start-developer-competition-2026) | Hackathon | **Nov 18, 2026** (submit) | ✅ $1M cash, 20 prizes | UG / PG |
 | [Tamil Nadu TANSEED](startups/README.md#tamil-nadu-tanseed) | Startup | Next: ~late 2026 (8.0 closed Dec 20, 2025) | ✅ ₹10L–₹15L for 3% stake | any |
 | [Tata Social Enterprise Challenge](startups/README.md#tata-social-enterprise-challenge) | Startup | Next: ~mid-2027 (2026 closed Sep 10) | ✅ Prize + incubation | UG / PG / any |
 | [WISE-KIRAN (DST)](fellowships/india.md#wise-kiran-dst) | Fellowship | Next call not announced (last closed Feb 28, 20… | ✅ ₹37k–67k/mo + HRA + grant | PG / PhD+ |
 | [EY Techathon](competitions/case-business-and-research.md#ey-techathon) | Competition | ⚠️ Unverified: 7.0 not announced (6.0 launched… | ✅ ₹3 lakh grand prize + PPI | UG / PG |
 | [Meta Hacker Cup 2026](competitions/competitive-programming.md#meta-hacker-cup) | Competition | ⚠️ No 2026 season announced yet (2025: registra… | ✅ Cash (1st $20,000; top 25 paid) | HS / UG / PG / PhD |
-| [Bhumi Fellowship](fellowships/india.md#bhumi-fellowship) | Fellowship | **Open now** for the 2027 cohort; no published… | ✅ ₹30k/mo | UG+ |
-| [DBT/Wellcome Trust India Alliance](fellowships/india.md#dbtwellcome-trust-india-alliance) | Fellowship | ~Annual | ✅ Up to ₹3.6 Cr / 5 yr | PhD+ |
-| [INSPIRE Faculty Fellowship](fellowships/india.md#inspire-faculty-fellowship) | Fellowship | ~Annual call | ✅ ₹1.25L/mo + ₹7L/yr | Post-PhD |
-| [INSPIRE SHE](fellowships/india.md#inspire-she) | Fellowship | ⚠️ Unverified: no 2025/2026 call issued | ✅ ₹80k/yr | UG |
+| [ATL Marathon](fellowships/india.md#atl-marathon) | Fellowship | ⚠️ Unverified: no 2026-27 call found (Nov 2026) | ✅ Prize/internship | HS |
+| [DBT/Wellcome Trust India Alliance](fellowships/india.md#dbtwellcome-trust-india-alliance) | Fellowship | ~Annual (scheme deadlines announced on the site) | ✅ Up to ₹3.6 Cr / 5 yr | PhD+ |
+| [Gandhi Fellowship](fellowships/india.md#gandhi-fellowship) | Fellowship | **Open now** for the 2027-29 batch; no publishe… | ✅ ₹24,500/mo | UG+ |
 | [Infosys Foundation STEM Stars](fellowships/india.md#infosys-foundation-stem-stars) | Fellowship | ⚠️ Unverified: no official 2026-27 dates | ✅ Up to ₹1L/yr | UG |
-| [Jagriti Yatra](fellowships/india.md#jagriti-yatra) | Fellowship | **Open now**; no published cutoff (Yatra Nov 23… | ✅ Partial (scholarships) | UG+ |
 | [L'Oréal India For Young Women in Science](fellowships/india.md#loréal-india-for-young-women-in-science) | Fellowship | ⚠️ Unverified: no 2026-27 dates on loreal.com | ✅ ₹2.5L | UG |
-| [ONGC Foundation Scholarship](fellowships/india.md#ongc-foundation-scholarship) | Fellowship | ⚠️ Unverified: no 2026-27 call yet | ✅ ₹48k/yr | UG / PG |
 | [PMRF](fellowships/india.md#pmrf) | Fellowship | ⚠️ Paused: no intake since 2023; awaiting minis… | ✅ ₹70–80k/mo + ₹2L/yr | PhD |
 | [Punjab Good Governance Fellowship](fellowships/india.md#punjab-good-governance-fellowship) | Fellowship | ⚠️ Unverified: no open call (2025 intake closed) | ✅ ₹1.2L/mo | UG+ |
 | [SBI Youth for India Fellowship](fellowships/india.md#sbi-youth-for-india-fellowship) | Fellowship | On hold: no 2026-27 intake (SBI Foundation noti… | ✅ ₹21k/mo + ₹1.1L | UG+ |
@@ -626,6 +630,7 @@ This cycle has closed, or no date is published. Watch the official site.
 | [DAAD WISE](internships/research-global.md#daad-wise) | Research internship | ⚠️ Unverified: DAAD lists it as "not available… | ✅ Stipend + travel | UG / PG |
 | [Khorana Program](internships/research-global.md#khorana-program) | Research internship | ⚠️ Paused: no call since Oct 2024 (described as… | ✅ Airfare + stipend | UG / PG |
 | [Samsung PRISM](internships/research-india.md#samsung-prism) | Research internship | ⚠️ Unverified: college-tied, no public deadline | ✅ Prize money (per worklet) | UG / PG |
+| [Tsinghua Global Research Program](internships/research-global.md#tsinghua-global-research-program) | Research internship | **Jan 20 to Mar 31, 2027** | ❌ Fees waived, no stipend | UG / PG |
 | [100X.VC](startups/README.md#100xvc) | Startup | ⚠️ Unverified: class windows not on site | ✅ iSAFE investment | any |
 | [Empresario (IIT Kharagpur)](startups/README.md#empresario-iit-kharagpur) | Startup | ⚠️ Unverified: 2026-27 not announced (2025 regu… | ✅ Prize pool ₹1.2Cr+ | UG / PG / any |
 | [IN-SPACe Seed Fund](startups/README.md#in-space-seed-fund) | Startup | Per call; 2025 round closed, next not announced | ✅ Up to ₹1Cr grant | any |
@@ -634,4 +639,4 @@ This cycle has closed, or no date is published. Watch the official site.
 
 ---
 
-*542 entries across 14 files. Events have their own calendar in [events/README.md](events/README.md). Always verify on the official portal before submitting.*
+*552 entries across 14 files. Events have their own calendar in [events/README.md](events/README.md). Always verify on the official portal before submitting.*

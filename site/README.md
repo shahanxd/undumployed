@@ -26,6 +26,8 @@ Vercel tells browsers to check for a fresh copy of every file on each visit, so 
 | `js/landing.js`, `browse.js`, `deadlines.js`, `events.js`, `perks.js`, `guides.js`, `saved.js` | One module per page. Each mounts into a fresh `<main>`. The URL hash carries all state, so every view can be linked. |
 | `js/menus.js` | The filter dropdowns. Native Popover API, with a small fallback. They become bottom sheets on phones. |
 | `js/drawer.js` | The detail panel: official link, save, add to calendar, copy link, report a problem. Keeps focus inside while open and returns it on close. |
+| `js/hiring.js`, `scripts/fetch_postings.py` | Hiring now: internship and new-grad roles open right now, read every six hours by a GitHub Action from the job boards listed in `internships/hiring-now.md`, and saved to `data/postings.json`. |
+| `scripts/build_pages.py` | Gives every entry, event, section and guide its own address (`/o/cern-summer-student`) with its own title and preview tags, plus `sitemap.xml` and `robots.txt`, so search engines and link previews can read them. It runs at the end of `build_site_data.py`. The app still opens an entry in the side panel over the list. |
 | `js/hero.js`, `css/hero.css`, `assets/scene/` | The bay (see below). The pictures are made by the tools in `scripts/scene/`. |
 | `css/tokens.css` | Colours and type for the two themes: golden (light) and storm (dark). |
 

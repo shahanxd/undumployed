@@ -8,6 +8,7 @@
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
+| [Open Agentic Web Challenge (Cognizant AI Lab)](#open-agentic-web-challenge-cognizant-ai-lab) | **Jan 11, 2027** (8 AM PT submission) | ✅ $13k prizes | 18+ or age of majority, solo or team, online | UG / PG / PhD |
 | [hackaTUM (TU Munich)](#hackatum-tu-munich) | Apply now, closes `~mid-Nov 2026` · event Nov 27–29, 2026 | ❌ No travel; prizes | anyone, teams of 2–4 | UG / PG |
 | [START Hack (St. Gallen)](#start-hack-st-gallen) | Apps `~Dec 2026–Mar 2027` · event ~Mar 2027 | ✅ Prizes | students, individually or in teams | UG / PG |
 | [HackUPC (Barcelona)](#hackupc-barcelona) | Next: apps `~Jan–Mar 2027` · event ~late Apr 2027 | ✅ Partial travel (≤€200 from outside Europe) | students 14+ | HS / UG / PG |
@@ -90,6 +91,25 @@ One-off hackathons that clear the [quality bar](../CONTRIBUTING.md#drops-one-off
 **Reality check:** You need a Quest to build and test properly, and Start membership is an application, so apply today. Three weeks is tight for a new VR app; people with a Unity or Unreal prototype already in hand have the edge. Only 20 prizes, but each one is big.
 
 **Apply:** [start-developer-competition-26.devpost.com](https://start-developer-competition-26.devpost.com/)
+
+---
+
+### Open Agentic Web Challenge (Cognizant AI Lab)
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs; region=remote; funding=prize; citizenship=any; gates=age-limit; format=remote; edition=one-off; expires=2027-01-19 -->
+> **Type:** Online AI-agent hackathon (Cognizant AI Lab with MIT Media Lab NANDA, Mozilla, AWS and others; run on Devpost) | **Location:** Online | **Funded:** ✅ $13,000 prize fund (cash plus Otari credits)
+
+| Field | Details |
+|-------|---------|
+| Deadline | Submit by **Jan 11, 2027** (8:00 AM PT) · judging to Jan 18 · winners ~**Jan 19, 2027** |
+| Who | Individuals at least the age of majority where they live, teams, and organisations. Free to enter. Check the Devpost rules for excluded countries. |
+| Prize | 1st: $5,000 + $1,500 Otari credits. 2nd: $3,000 + $750 credits. 3rd: $2,000 + $500 credits. Plus swag and promotion. |
+| Stage | UG / PG / PhD |
+
+**What it is:** Build publicly accessible, interoperable AI agents or agentic websites, or the tooling and standards that let agents find and work with each other. Starting points include MIT NANDA prototypes, Cognizant's open-source Neuro San framework and Mozilla's Otari router, but you do not have to use them. Winners are announced around the World Economic Forum meeting in Davos.
+
+**Reality check:** The pool is small, only three places win cash, and over 1,100 people had joined when we read the page. The real value is a public agent project with named backers (MIT NANDA, Mozilla, Cognizant AI Lab) on your CV. A short prototype with a clear demo is realistic in the time left.
+
+**Apply:** [cognizant-agenticweb.devpost.com](https://cognizant-agenticweb.devpost.com/)
 
 ---
 

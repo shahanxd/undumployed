@@ -23,6 +23,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map,
                       ".js": "text/javascript", ".mjs": "text/javascript", ".webp": "image/webp", ".webmanifest": "application/manifest+json"}
 
+    def send_head(self):
+        # Like Vercel: /o/cern serves o/cern.html if it exists, any other address without a file extension gets the app
+        path = self.path.split("?", 1)[0].split("#", 1)[0]
+        if path != "/" and "." not in path.rsplit("/", 1)[-1]:
+            page = SITE / (path.strip("/") + ".html")
+            self.path = "/" + page.relative_to(SITE).as_posix() if page.is_file() else "/index.html"
+        return super().send_head()
+
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")
         super().end_headers()

@@ -30,32 +30,37 @@ Built from Delhi, for students in India at any stage (Class 9 → PhD) in any fi
 
 ---
 
-## ⚡ Closing in the next 30 days
+## ⚡ Closing in December 2026
 
 | Deadline | Opportunity | What | For |
 |----------|-------------|------|-----|
-| **Oct 28** | [UGC-NET December 2026](fellowships/india.md#ugc-net-jrf) | The exam behind the ₹37k/month JRF (late fee to Oct 31) | PG holders |
-| **Oct 28** | [IEEEXtreme 20.0](competitions/competitive-programming.md#ieeextreme) | 24-hour team coding contest on Oct 31 (registration, extended) | IEEE student members |
-| **Oct 30** | [NVIDIA Graduate Fellowship](fellowships/research-and-networking.md#nvidia-graduate-fellowship) | Up to $60k + a summer internship at NVIDIA Research | PhD, after year 1 |
-| **Oct 31** | [Central Sector Scholarship](fellowships/india.md#central-sector-scholarship-pm-usp-csss) | ₹12k–20k/yr via NSP | Top-20-percentile Class 12 |
-| **Oct 31** | [HDFC Parivartan ECSS](fellowships/india.md#hdfc-parivartan-ecss) | Up to ₹75k for students from low-income families | Class 1 → PG |
-| **Nov 1** | [Teach For India](fellowships/india.md#teach-for-india-fellowship) | Two-year fellowship, ₹30k/month + housing | Graduates by Jun 2027 |
-| **Nov 1** | [EPFL E3](internships/research-global.md#epfl-e3) | Funded summer research in Lausanne | UG (2 yrs done) / MSc |
-| **Nov 1** | [a16z speedrun SR008](startups/README.md#speedrun-a16z) | Up to $1M, Feb–Apr 2027 in San Francisco | Very early startups |
-| **Nov 2** | [Y Combinator W27](startups/README.md#y-combinator-yc) | $500k for any startup, any country | Founders |
-| **Nov 5** | [CSIR-UGC NET December 2026](fellowships/india.md#csir-ugc-net-jrf) | The science JRF exam (late fee to Nov 9) | M.Sc / final-year science |
-| **Nov 5** | ⚡ [Lexsi AI Safety & Alignment Hackathon](hackathons/README.md#lexsi-ai-safety--alignment-hackathon) | Online post-training hackathon with Cohere Labs and Hugging Face; credits + interviews | Anyone, teams of 1–3 |
-| **Nov 8** | [Jane Street INSIGHT, WiSE, FOCUS](internships/finance-quant-consulting.md#jane-street-insight-wise-focus-bridge) | Fully covered early-career programs | 1st–2nd years, women in tech |
-| **Nov 10** | [NITI Aayog Internship](internships/government-and-non-tech.md#niti-aayog-internship) | Monthly window, Nov 1–10 | UG (2 yrs done), PG |
-| **Nov 13** | [Jane Street Graduate Research Fellowship](fellowships/research-and-networking.md#jane-street-graduate-research-fellowship) | Tuition + $50k stipend | PhD |
-| **Nov 15** | [Humboldt Research Fellowship](fellowships/research-and-networking.md#humboldt-research-fellowship-postdoc) | €3,000/month in Germany | Postdocs |
-| **Nov 18** | ⚡ [Meta VR Start Developer Competition](hackathons/README.md#meta-vr-start-developer-competition-2026) | $1M in cash prizes for hands-first VR apps | 18+ |
-| **Nov 21** | [ZIO (Indian Computing Olympiad)](competitions/competitive-programming.md#indian-computing-olympiad-zco--zio--inoi) | First round of the path to IOI (ZCO Dec 12) | School students |
-| **Nov 25** | ⚡ [Gemma 4 Developer Agent Competition](competitions/case-business-and-research.md#gemma-4-developer-agent-competition-kaggle) | $110k Kaggle competition from Google DeepMind (join by Nov 25) | 18+, teams of up to 5 |
+| **Dec 1** | [NGSF Internship Program](internships/research-india.md#ngsf-internship-program-next-gen-scientists-foundation) | ₹6,000/mo + train fare | UG / PG life-science, Indian institutes, PI-accepted |
+| **Dec 1** | [HKPFS: Hong Kong PhD Fellowship](fellowships/study-abroad.md#hong-kong-phd-fellowship-scheme-hkpfs) | HK$344k/yr | PhD, any field, 8 HK univs |
+| **Dec 1** | [Advent of Code](competitions/competitive-programming.md#advent-of-code) | ❌ Free | anyone |
+| **Dec 2** | [Topcoder](competitions/competitive-programming.md#topcoder) | Tournament cash prizes | Topcoder members |
+| **Dec 2** | ⚡ [Gemma 4 Developer Agent Competition (Kaggle)](competitions/case-business-and-research.md#gemma-4-developer-agent-competition-kaggle) | $110k prizes | 18+, teams of up to 5, online |
+| **Dec 5** | [IMF Fund Internship Program](internships/government-and-non-tech.md#imf-fund-internship-program) | Paid + travel | PhD (econ) / Master's |
+| **Dec 5** | [Putnam](competitions/competitive-programming.md#putnam-competition) | Cash prizes | UG at US/Canadian universities |
+| **Dec 6** | [Teach For India Fellowship](fellowships/india.md#teach-for-india-fellowship) | ₹30k/mo + housing | Graduates by Jun 2027 |
+| **Dec 8** | [Gates Cambridge](fellowships/study-abroad.md#gates-cambridge-scholarship) | Full | PhD / master's, any country |
+| **Dec 8** | [Harding Distinguished Scholars (Cambridge)](fellowships/study-abroad.md#harding-distinguished-postgraduate-scholars-cambridge) | Full | PhD, any field |
+| **Dec 8** | [Cambridge Trust / Nehru Trust](fellowships/study-abroad.md#cambridge-trust--jawaharlal-nehru-memorial-scholarships) | Full / partial | Master's & PhD; Nehru = Indian PhD |
+| **Dec 8** | [Shell Eco-marathon](competitions/case-business-and-research.md#shell-eco-marathon) | Prizes | university teams |
+| **Dec 12** | [Olympiad pathway (HBCSE)](fellowships/india.md#olympiad-pathway-hbcse) | Free; opens NIUS/IISER doors | Class 8–12 |
+| **Dec 15** | [Purdue SURF](internships/research-global.md#purdue-surf) | $6,500 stipend | UG, incl. international institutions |
+| **Dec 15** | [EPFL Excellence Fellowship](fellowships/study-abroad.md#epfl-masters-excellence-fellowships) | CHF 10k/sem | Master's, top results |
+| **Dec 15** | [MBZUAI](fellowships/study-abroad.md#mbzuai-full-scholarship-abu-dhabi) | PhD funded; MSc only with an assistantship / merit award | MSc / PhD in AI |
+| **Dec 15** | [HDFC Parivartan ECSS](fellowships/india.md#hdfc-parivartan-ecss) | Up to ₹75k | Class 1 → PG, income ≤₹2.5L |
+| **Dec 15** | [ACM-W Scholarships](fellowships/research-and-networking.md#acm-w-scholarships-for-conference-attendance) | up to $1,200 | Women students in computing |
+| **Dec 15** | [Non-Trivial Fellowship](startups/README.md#non-trivial-fellowship) | $10k scholarships + project grants | ages 14–20, pre-university |
+| **Dec 25** | [Bhumi Fellowship](fellowships/india.md#bhumi-fellowship) | ₹30k/mo | Ages 20–30, grads/final-year UG; Tamil Nadu |
+| **Dec 31** | [Winter of Code programs (India)](open-source/README.md#winter-of-code-programs-india) | ❌ Certificates | beginners, India |
+| **Dec 31** | [PM Scholarship Scheme (KSB)](fellowships/india.md#pm-scholarship-scheme-ksb) | ₹2.5–3k/mo | Wards of ex-servicemen/ex-Coast Guard |
+| **Dec 31** | [DD Robocon India 2027](competitions/case-business-and-research.md#dd-abu-robocon-india) | Travel to ABU Robocon (Solo, Indonesia) for winner | engineering college teams |
 
 ⚡ = a [drop](drops.md): a one-off that won't come round again.
 
-Also open right now: [IAS–INSA–NASI Summer Research Fellowship (Nov 30)](internships/research-india.md#iasinsanasi-summer-research-fellowship-srfp) · [Summer@EPFL (Nov 29)](internships/research-global.md#summerepfl) · [Microsoft Imagine Cup 2027 (registration open)](hackathons/README.md#microsoft-imagine-cup) · [TreeHacks 2027 (apps open)](hackathons/README.md#treehacks-stanford) · [hackaTUM (Munich, Nov 27–29)](hackathons/README.md#hackatum-tu-munich) · [Goldman Sachs Summer Analyst](internships/finance-quant-consulting.md#goldman-sachs-summer-analyst-india) · [Twilio Champions (to Feb 28)](communities/ambassador-programs.md#twilio-champions) · [Hacktoberfest (ends Oct 31)](open-source/README.md#hacktoberfest).
+Also open right now: [Microsoft Imagine Cup 2027 (registration open)](hackathons/README.md#microsoft-imagine-cup) · [TreeHacks 2027 (apps open)](hackathons/README.md#treehacks-stanford) · [Goldman Sachs Summer Analyst](internships/finance-quant-consulting.md#goldman-sachs-summer-analyst-india) · [Twilio Champions (to Feb 28)](communities/ambassador-programs.md#twilio-champions) · [NITI Aayog Internship (1st–10th of every month)](internships/government-and-non-tech.md#niti-aayog-internship).
 
 → Full list: **[deadlines.md](deadlines.md)**
 
@@ -91,7 +96,7 @@ Deadline conventions: **bold** = exact date from the official page · `~Jan 2027
 
 ## Verification & disclaimer
 
-Every file was re-verified in **September 2026** against official pages, and the **October 2026** sweep re-checked every deadline that had passed or newly opened since. Deadlines move, programs pause, portals break. Always confirm on the official site before you submit. If something is wrong, [open an issue](.github/ISSUE_TEMPLATE) or a PR (see [CONTRIBUTING.md](CONTRIBUTING.md)). Changes are logged in [CHANGELOG.md](CHANGELOG.md).
+Every file was re-verified in **September 2026** against official pages, the **October 2026** sweep re-checked every deadline that had passed or newly opened since, and the **November 2026** sweep rolled passed deadlines forward and added new entries. Deadlines move, programs pause, portals break. Always confirm on the official site before you submit. If something is wrong, [open an issue](.github/ISSUE_TEMPLATE) or a PR (see [CONTRIBUTING.md](CONTRIBUTING.md)). Changes are logged in [CHANGELOG.md](CHANGELOG.md).
 
 Maintainers: after editing entries, run `python scripts/build_deadlines.py`, `python scripts/build_drops.py` and `python scripts/build_site_data.py` to regenerate the calendar, the drops list and the site data. CI checks both on every PR, checks internal links, runs a monthly external link check, and deploys the site on every push to `master`.
 

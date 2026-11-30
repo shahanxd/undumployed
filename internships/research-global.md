@@ -16,18 +16,22 @@
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
+| [MPIA Summer Internship (Heidelberg)](#mpia-summer-internship-heidelberg) | **Jan 14, 2027** | ✅ ~€1,000/mo net + travel | UG / MSc worldwide, astronomy | UG / PG |
+| [Purdue SURF](#purdue-surf) | **Dec 15, 2026** (international, J-1) · priority **Jan 15, 2027** | ✅ $6,500 stipend | UG, incl. international institutions | UG |
+| [Rockefeller University SURF](#rockefeller-university-surf) | **Feb 1, 2027** | ✅ $6,500 + free housing | sophomore / junior, life or physical sci | UG |
+| [Tsinghua Global Research Program](#tsinghua-global-research-program) | **Jan 20 to Mar 31, 2027** | ❌ Fees waived, no stipend | UG / grad outside mainland China, faculty-first | UG / PG |
 | [OIST Research Internship](#oist-research-internship) | Next: `~Apr 15, 2027` for Fall 2027 (Spring closed Oct 15) | ✅ Full | final-2-yr UG / MSc, STEM | UG / PG |
-| [EPFL E3](#epfl-e3) | **Nov 1, 2026** (portal opens Oct) | ✅ CHF 1,800–2,500/mo + travel | UG (2 yrs done) / MSc engineering | UG / PG |
-| [EPFL Life Sciences Summer Research](#epfl-life-sciences-summer-research-program) | **Nov 15, 2026** | ✅ Stipend | UG / 1st-yr MSc life sci | UG / PG |
-| [Summer@EPFL](#summerepfl) | **Nov 29, 2026** | ✅ CHF 1,800/mo + travel | UG (2nd yr+) / MSc in CS, EE, comm | UG / PG |
-| [AI Safety Camp](#ai-safety-camp) | **Nov 29, 2026** (opens Nov 7) | ❌ Unpaid, remote | any | UG / PG / PhD |
+| [EPFL E3](#epfl-e3) | Next: ~Nov 2027 | ✅ CHF 1,800–2,500/mo + travel | UG (2 yrs done) / MSc engineering | UG / PG |
+| [EPFL Life Sciences Summer Research](#epfl-life-sciences-summer-research-program) | Next: ~Nov 2027 | ✅ Stipend | UG / 1st-yr MSc life sci | UG / PG |
+| [Summer@EPFL](#summerepfl) | Next: ~Nov 2027 | ✅ CHF 1,800/mo + travel | UG (2nd yr+) / MSc in CS, EE, comm | UG / PG |
+| [AI Safety Camp](#ai-safety-camp) | Next: ~Nov 2027 | ❌ Unpaid, remote | any | UG / PG / PhD |
 | [DAAD RISE Germany](#daad-rise-germany) | **Nov 30, 2026** | ✅ Stipend | UG at N. American / UK / Irish univs | UG |
 | [TIIP: Academia Sinica](#tiip-academia-sinica-taiwan) | **Jan 15, 2027** | ✅ Stipend + half airfare | final-yr UG / MSc | UG / PG |
 | [Aalto AScI Summer Research](#aalto-asci-summer-research) | **Jan 31, 2027** | ✅ Paid €2,000+/mo | UG / MSc worldwide | UG / PG |
 | [Amgen Scholars Asia](#amgen-scholars-asia) | **Feb 1, 2027** | ✅ Full | UG enrolled in Asia, biosci | UG |
 | [Amgen Scholars Europe](#amgen-scholars-europe) | **Feb 1, 2027** | ✅ Full | UG enrolled in Europe, biosci | UG |
 | [Caltech SURF](#caltech-surf) | **Mar 1, 2027** (opens Nov 1) | ✅ $8,110 (2026) | UG with Caltech mentor | UG |
-| [Cohere Labs Scholars](#cohere-labs-scholars-program) | `~Fall 2026` (Jan 2027 start) | ✅ Paid, remote | any, ML curiosity | UG / PG / PhD |
+| [Cohere Labs Scholars](#cohere-labs-scholars-program) | Next: ~Sep 2027 (for a Jan 2028 start) | ✅ Paid, remote | any, ML curiosity | UG / PG / PhD |
 | [SPAR](#spar) | `~Dec 2026–Jan 2027` (Spring 2027 round) | ❌ Unpaid (expenses covered), remote | HS 13+ to professionals, worldwide | HS / UG / PG / PhD |
 | [Viterbi-IUSSTF](#viterbi-iusstf-usc) | `~Dec 2026` | ✅ Full | Indian 3rd-yr EE/CS, CGPA 8.5+ | UG / PG |
 | [ETH Zurich SSRF](#eth-zurich-ssrf) | `~Dec 16, 2026` (opens Nov 1) | ✅ CHF 4,000 + travel | UG / MSc CS-adjacent | UG / PG |
@@ -389,6 +393,26 @@
 
 ---
 
+### MPIA Summer Internship (Heidelberg)
+<!-- tags: stage=ug,pg; field=physics,cs,ee; region=europe; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research Internship (astronomy and instrumentation) | **Location:** Heidelberg, Germany | **Funded:** ✅ about €1,000/month net + travel support
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 14, 2027** (applications open early Dec 2026) |
+| Duration | Up to 3 months, usually May to Sep 2027 (other months possible) |
+| Who | Bachelor's and master's students anywhere in the world. Not eligible: master's graduates of 2025 or earlier, and current PhD students. Non-EU bachelor's students must still be enrolled, with the degree conferred after the internship ends, and need 4 completed semesters. |
+| Stipend | About €1,000/month net with social benefits, plus travel support |
+| Stage | UG / PG |
+
+**What it is:** The Max Planck Institute for Astronomy offers fully funded summer placements in astronomy research and instrument development. You rank up to five listed projects, and shortlisted applicants are matched to a supervisor.
+
+**Reality check:** One PDF with CV, transcripts and recommendation letters is needed, and letters are checked at the second stage, so ask referees in early December. Strong prior astronomy, physics or coding work counts for more than grades. The bachelor's rule on enrolment and degree date can rule out final-year students who graduate in May or June.
+
+**Apply:** [mpia.de/en/careers/internships/summer](https://www.mpia.de/en/careers/internships/summer)
+
+---
+
 ## North America
 
 ### Mitacs Globalink
@@ -508,6 +532,46 @@
 **Reality check:** Low hit rate. Use this only if you have a concrete link (a paper you can extend, a professor who knows your supervisor). Mitacs is the reliable route.
 
 **Apply:** Direct email to faculty; e.g. [utoronto.ca](https://www.utoronto.ca) · [ubc.ca](https://www.ubc.ca) · [uwaterloo.ca](https://uwaterloo.ca) · [mcgill.ca](https://www.mcgill.ca)
+
+---
+
+### Purdue SURF
+<!-- tags: stage=ug; field=cs,ee,mech,civil,chem,physics,bio,any; region=north-america; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research Internship (engineering and sciences) | **Location:** West Lafayette / Indianapolis, USA | **Funded:** ✅ $6,500 stipend for 10 weeks
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Dec 15, 2026** for international students needing a J-1 visa · priority **Jan 15, 2027** (rolling after) |
+| Duration | 10 weeks, Jun 7 to Jul 30, 2027 (remote week from May 31) |
+| Who | Undergraduates at Purdue, other US institutions and international institutions |
+| Stipend | $6,500, paid bi-weekly |
+| Stage | UG |
+
+**What it is:** A paid 10-week research placement with a Purdue faculty, graduate student or postdoc mentor, with mini-symposia and a final symposium. The stipend is flat and fixed.
+
+**Reality check:** The Dec 15 date is the one that matters for Indian students, because it feeds J-1 paperwork. The page does not say whether housing or flights are covered, so budget for both. Expect competition for a small number of seats.
+
+**Apply:** [engineering.purdue.edu/Engr/Research/EURO/SURF](https://engineering.purdue.edu/Engr/Research/EURO/SURF)
+
+---
+
+### Rockefeller University SURF
+<!-- tags: stage=ug; field=bio,chem,physics,any; region=north-america; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research Internship (life and physical sciences) | **Location:** New York, USA | **Funded:** ✅ $6,500 stipend + free housing for those who cannot commute
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Feb 1, 2027** · decisions mid-Mar 2027 |
+| Duration | 10 weeks, Jun 7 to Aug 13, 2027 |
+| Who | College sophomores and juniors majoring in life or physical sciences. International students are eligible. |
+| Stipend | $6,500 + free housing for non-commuters |
+| Stage | UG |
+
+**What it is:** The Chemers Neustein Summer Undergraduate Research Fellowship at The Rockefeller University. About 25 students are matched to labs by field of interest and work on an individual summer project.
+
+**Reality check:** About 25 places, drawn from a very large pool, so strong research experience and two research-focused recommendation letters matter. The page does not mention flights or visa help, so plan for the J-1 process and travel costs yourself.
+
+**Apply:** [rockefeller.edu/education-and-training/surf/application-information](https://www.rockefeller.edu/education-and-training/surf/application-information)
 
 ---
 
@@ -810,6 +874,26 @@
 **Reality check:** Low yield without a connection; Nov–Feb timing clashes with Indian semesters, so treat cold-emailing as a gap-semester option. At an FRT partner institute, ask the international relations office, which runs the first selection round.
 
 **Apply:** Direct faculty email; [anu.edu.au](https://www.anu.edu.au) · [unsw.edu.au](https://www.unsw.edu.au) · [unimelb.edu.au](https://www.unimelb.edu.au) · FRT via your institute: [science.anu.edu.au → Future Research Talent (India)](https://science.anu.edu.au/study/scholarships/future-research-talent-awards-india)
+
+---
+
+### Tsinghua Global Research Program
+<!-- tags: stage=ug,pg; field=cs,ai,ee,mech,bio,any; region=east-asia; funding=free; citizenship=any; gates=faculty-first,enrolled-only; format=in-person -->
+> **Type:** Research Internship (lab immersion) | **Location:** Beijing, China | **Funded:** ❌ Tuition and application fees waived; other costs are yours
+
+| Field | Details |
+|-------|---------|
+| Deadline | Applications **Jan 20 to Mar 31, 2027** · results in Apr 2027 |
+| Duration | At least 6 weeks within Jun 1 to Sep 30, 2027 (dates agreed with the lab) |
+| Who | Full-time undergraduate or graduate students at universities outside mainland China, with at least one year of undergraduate study done. GPA 3.0/4.0 or equivalent; English proficiency proof (for example TOEFL 78 or IELTS 6.0). |
+| Stipend | None listed. Participants cover other costs. |
+| Stage | UG / PG |
+
+**What it is:** A 6+ week research stay in a Tsinghua lab with one-to-one faculty mentorship, no credit coursework. Themes include AI for science, intelligent manufacturing, energy and life sciences.
+
+**Reality check:** This is faculty-first: you need a mentor's verbal agreement and the mentor must confirm your placement with the international office before your application counts. It is a research experience, not paid work, so budget for flights, housing and a Chinese visa. Useful mainly for a strong lab name and a possible PhD route.
+
+**Apply:** [tsinghua.edu.cn/gjhz/dqyjyxx.htm](https://www.tsinghua.edu.cn/gjhz/dqyjyxx.htm)
 
 ---
 

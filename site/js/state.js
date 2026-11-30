@@ -3,8 +3,9 @@
 const SAVED_KEY = 'undumployed:saved';
 const THEME_KEY = 'undumployed:theme';
 
-export function parseHash(hash = location.hash) {
-  let h = hash.replace(/^#\/?/, '');
+// Every view has a real address (/browse?cat=tech, /o/cern-summer-student), so it can be found, linked and shared.
+export function parseUrl(url = location.pathname + location.search) {
+  let h = url.replace(/^#?\/?/, '');
   const qi = h.indexOf('?');
   const rawQuery = qi >= 0 ? h.slice(qi + 1) : '';
   if (qi >= 0) h = h.slice(0, qi);
@@ -14,17 +15,22 @@ export function parseHash(hash = location.hash) {
   return { route, id, params: new URLSearchParams(rawQuery), rawQuery };
 }
 
-export function hashFor(route, params, id) {
+export function urlFor(route, params, id) {
   const q = params ? (params instanceof URLSearchParams ? params.toString() : new URLSearchParams(params).toString()) : '';
-  const base = route === 'home' ? '#/' : `#/${route}${id ? '/' + encodeURIComponent(id) : ''}`;
+  const base = route === 'home' ? '/' : `/${route}${id ? '/' + encodeURIComponent(id) : ''}`;
   return q ? `${base}?${q}` : base;
 }
 
-export function go(hash) { if (location.hash !== hash) location.hash = hash; }
-export function replaceHash(hash) {
-  if (location.hash === hash) return;
-  history.replaceState(history.state, '', hash);
-  window.dispatchEvent(new HashChangeEvent('hashchange'));
+const here = () => location.pathname + location.search;
+export function go(url) {
+  if (here() === url) return;
+  history.pushState(null, '', url);
+  window.dispatchEvent(new Event('routechange'));
+}
+export function replaceUrl(url) {
+  if (here() === url) return;
+  history.replaceState(history.state, '', url);
+  window.dispatchEvent(new Event('routechange'));
 }
 
 // ------------------------------------------------------------------ saved

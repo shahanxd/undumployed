@@ -21,30 +21,32 @@
 | [GATE → M.Tech stipend](#gate--mtech-stipend) | Next: GATE 2028 registration `~Aug–Oct 2027` (GATE 2027 exams Feb 6–21) | ✅ ₹12,400/mo | Final-year UG engg/science | UG → PG |
 | [Wipro Santoor Women's Scholarship](#wipro-santoor-womens-scholarship) | Next: `~Aug–Oct 2027` (2026 closed Oct 15) | ✅ ₹30k/yr | Girls from govt schools, AP & Maharashtra | UG |
 | [Vidyadhan Scholarship](#vidyadhan-scholarship) | Next: state Class-11 rounds `~Jun 2027` (Mathura STEM closed Oct 25) | ✅ ₹10k–75k/yr | Low-income, after Class 10/12 | HS / UG |
-| [Central Sector Scholarship (PM-USP CSSS)](#central-sector-scholarship-pm-usp-csss) | **Oct 31, 2026** (renewals only; no fresh 2026-27 call yet) | ✅ ₹12k–20k/yr | Top-20-percentile Class 12, income <₹4.5L | UG / PG |
-| [Teach For India Fellowship](#teach-for-india-fellowship) | **Nov 1, 2026** (further rounds to ~Mar 2027) | ✅ ₹30k/mo + housing | Graduates by Jun 2027 | UG+ |
-| [Aditya Birla Group Scholarship](#aditya-birla-group-scholarship) | `~Sep–Nov 2026` (via your Dean; ask now) | ✅ ₹1.5–3L/yr | Top-20 rankers at IITs/IIMs/BITS/XLRI/NLUs | UG / PG |
-| [PM YASASVI](#pm-yasasvi) | `~Oct 31, 2026` (NSP post-matric close) | ✅ ₹75k–1.25L/yr | OBC/EBC/DNT, Class 9 & 11 | HS |
-| [Olympiad pathway (HBCSE)](#olympiad-pathway-hbcse) | Informatics: ZIO **Nov 21, 2026** · ZCO Dec 12; maths/science Next ~Jun 2027 | ✅ Free; opens NIUS/IISER doors | Class 8–12 | HS |
-| [HDFC Parivartan ECSS](#hdfc-parivartan-ecss) | **Oct 31, 2026** | ✅ Up to ₹75k | Class 1 → PG, income ≤₹2.5L | HS / UG / PG |
-| [National Scholarship Portal (NSP) schemes](#national-scholarship-portal-nsp-schemes) | `~Oct 31, 2026` (post-matric; pre-matric closed Aug 31) | ✅ Varies | SC/ST/OBC/minority/PwD/EWS students | HS / UG / PG |
-| [NMMS](#nmms) | ~Oct–Nov 2026 (state exam) | ✅ ₹12k/yr | Class 8, income <₹3.5L | HS |
-| [UGC NET-JRF](#ugc-net-jrf) | **Oct 28, 2026** (Dec 2026 cycle; late fee to Oct 31) | ✅ ₹37k/mo | PG holders, humanities/social sci/commerce | PG → PhD |
-| [PM Scholarship Scheme (KSB)](#pm-scholarship-scheme-ksb) | ~Nov 2026 | ✅ ₹2.5–3k/mo | Wards of ex-servicemen/CAPF | UG |
-| [Amazon Future Engineer Scholarship](#amazon-future-engineer-scholarship) | `~Nov–Dec 2026` (for 2026-27 first-years) | ✅ ₹50k/yr + laptop | Women, first-year CS/IT, income <₹4L | UG |
-| [CSIR-UGC NET-JRF](#csir-ugc-net-jrf) | **Nov 5, 2026** (Dec 2026 cycle; late fee to Nov 9) | ✅ ₹37k/mo | M.Sc/final-year science students | PG → PhD |
-| [ATL Marathon](#atl-marathon) | ⚠️ Unverified: ~Nov–Dec 2026 (no 2026-27 call yet) | ✅ Prize/internship | Class 6–12, any school | HS |
-| [Gandhi Fellowship](#gandhi-fellowship) | ~Nov 2026–Apr 2027 (2027-29 batch, starts ~Jul 2027) | ✅ ₹24,500/mo | Graduates ≤25 (≤29 with work exp) | UG+ |
-| [LAMP Fellowship](#lamp-fellowship) | ~Dec 2026 (2027-28 cycle) | ✅ ₹23k/mo | Graduates ≤25, Indian citizens | UG+ |
+| [Aditya Birla Group Scholarship](#aditya-birla-group-scholarship) | Next: `~Aug–Oct 2027` via your Dean (2026-27 scholars named Oct 31, 2026) | ✅ ₹1.5–3L/yr | Top-20 rankers at IITs/IIMs/BITS/XLRI/NLUs | UG / PG |
+| [UGC NET-JRF](#ugc-net-jrf) | Next: June 2027 cycle `~Apr–May 2027` (Dec 2026 exam Dec 14–19) | ✅ ₹37k/mo | PG holders, humanities/social sci/commerce | PG → PhD |
+| [CSIR-UGC NET-JRF](#csir-ugc-net-jrf) | Next: June 2027 cycle `~Apr–May 2027` (Dec 2026 exam Dec 19, 22, 27) | ✅ ₹37k/mo | M.Sc/final-year science students | PG → PhD |
+| [Jagriti Yatra](#jagriti-yatra) | Next: Yatra 2027 applications `~Apr–Oct 2027` (Yatra 2026 runs Nov 23–Dec 8) | ✅ Partial (scholarships) | Ages 21–27 | UG+ |
+| [Young India Fellowship](#young-india-fellowship) | **Nov 29, 2026** (priority) · **Jan 10, 2027** (Round 1) · **Mar 21, 2027** (Round 2, final) | ✅ 25–100% tuition waiver | Graduates, any discipline, no age limit | UG+ |
+| [LAMP Fellowship](#lamp-fellowship) | Opens **Nov 29, 2026**; closes `~late Dec 2026` (2027-28 cycle) | ✅ ₹23k/mo | Graduates ≤25, Indian citizens | UG+ |
+| [Amazon Future Engineer Scholarship](#amazon-future-engineer-scholarship) | **Nov 30, 2026** (for 2026-27 first-years) | ✅ ₹50k/yr + laptop | Women, first-year B.E./B.Tech (CS/IT preferred), income <₹4L | UG |
+| [Central Sector Scholarship (PM-USP CSSS)](#central-sector-scholarship-pm-usp-csss) | **Nov 30, 2026** (fresh 2026-27 applications; renewals closed Oct 31) | ✅ ₹12k–20k/yr | Top-20-percentile Class 12, income <₹4.5L | UG / PG |
+| [PM YASASVI](#pm-yasasvi) | **Nov 30, 2026** (NSP fresh applications) | ✅ ₹75k–1.25L/yr | OBC/EBC/DNT, Class 9 & 11 | HS |
+| [National Scholarship Portal (NSP) schemes](#national-scholarship-portal-nsp-schemes) | **Nov 30, 2026** (most post-matric & higher-ed schemes; pre-matric closed Oct 31) | ✅ Varies | SC/ST/OBC/minority/PwD/EWS students | HS / UG / PG |
+| [ONGC Foundation Scholarship](#ongc-foundation-scholarship) | ⚠️ Unverified: ~Nov 30, 2026 (2026-27 call reported open from Oct 18) | ✅ ₹48k/yr | SC/ST/OBC/Gen-EWS first-year engg/MBBS/MBA/geo | UG / PG |
+| [Teach For India Fellowship](#teach-for-india-fellowship) | **Dec 6, 2026** (current round; window runs to ~Mar 2027) | ✅ ₹30k/mo + housing | Graduates by Jun 2027 | UG+ |
+| [INSPIRE SHE](#inspire-she) | ⚠️ Unverified: ~Dec 7, 2026 (SHE-2025 call reported open, for 2025 Class 12 passers) | ✅ ₹80k/yr | Top 1% Class 12, B.Sc/Int. M.Sc natural sciences | UG |
+| [Olympiad pathway (HBCSE)](#olympiad-pathway-hbcse) | Informatics: ZCO **Dec 12, 2026** (ZIO held Nov 21); maths/science Next ~Jun 2027 | ✅ Free; opens NIUS/IISER doors | Class 8–12 | HS |
+| [HDFC Parivartan ECSS](#hdfc-parivartan-ecss) | **Dec 15, 2026** (extended from Oct 31) | ✅ Up to ₹75k | Class 1 → PG, income ≤₹2.5L | HS / UG / PG |
+| [Bhumi Fellowship](#bhumi-fellowship) | **Dec 25, 2026** (2027 cohort) | ✅ ₹30k/mo | Ages 20–30, grads/final-year UG; Tamil Nadu | UG+ |
+| [PM Scholarship Scheme (KSB)](#pm-scholarship-scheme-ksb) | **Dec 31, 2026** (fresh 2026-27 applications) | ✅ ₹2.5–3k/mo | Wards of ex-servicemen/ex-Coast Guard | UG |
+| [Gandhi Fellowship](#gandhi-fellowship) | **Open now** for the 2027-29 batch; no published cutoff | ✅ ₹24,500/mo | Graduates by Jun 2027, ≤26 | UG+ |
+| [ATL Marathon](#atl-marathon) | ⚠️ Unverified: no 2026-27 call found (Nov 2026) | ✅ Prize/internship | Class 6–12, any school | HS |
 | [NIUS (HBCSE)](#nius-hbcse) | ~Jan–Mar 2027 | ✅ Travel + stay | First/second-year science UG | UG |
 | [India Fellow](#india-fellow) | ~Jan–May 2027 (18th cohort) | ✅ Stipend | Graduates 20–30 | UG+ |
-| [Young India Fellowship](#young-india-fellowship) | ~Feb 2027 (R1) · ~Mar 2027 (final) | ✅ 25–100% tuition waiver | Graduates, any discipline, no age limit | UG+ |
 | [YUVIKA (ISRO)](#yuvika-isro) | ~Feb–Mar 2027 | ✅ Full (travel, stay) | Class 9 | HS |
 | [DBT-JRF (BET)](#dbt-jrf-bet) | ~Feb–Mar 2027 | ✅ ₹37k/mo | M.Sc/M.Tech biotech & allied | PG → PhD |
 | [TalentSprint WE (Google)](#talentsprint-we-google) | ~Feb–May 2027 (Cohort 7) | ✅ 100% fee + ₹1L | First-year women in CSE/ECE/EEE/IT | UG |
 | [ICMR-JRF](#icmr-jrf) | ~Apr–May 2027 | ✅ ₹37k/mo | M.Sc life/social sci, ≤28 | PG → PhD |
-| [Jagriti Yatra](#jagriti-yatra) | **Open now**; no published cutoff (Yatra Nov 23–Dec 8, 2026) | ✅ Partial (scholarships) | Ages 21–27 | UG+ |
-| [Bhumi Fellowship](#bhumi-fellowship) | **Open now** for the 2027 cohort; no published cutoff | ✅ ₹30k/mo | Ages 20–30, grads/final-year UG; Tamil Nadu | UG+ |
+| [NMMS](#nmms) | Next: `~Aug–Nov 2027` (state exam; 2026-27 NSP applications closed Nov 15) | ✅ ₹12k/yr | Class 8, income <₹3.5L | HS |
 | [Vigyan Jyoti](#vigyan-jyoti) | `Rolling` (Phase VII school registration open since Jul 28, 2026) | ✅ Free camps/visits | Girls, Class 9–12, JNV & partner schools | HS |
 | [Ashoka Young Changemakers](#ashoka-young-changemakers) | `Rolling` (nominations year-round) | ❌ Network, not cash | Under 20 with a running venture | HS / UG |
 | [Tata Trusts Means Grant](#tata-trusts-means-grant) | `Rolling` (2026-27 open) | ✅ Need-based grant | Std VIII → graduation | HS / UG |
@@ -52,21 +54,19 @@
 | [NITI Aayog Young Professionals](#niti-aayog-young-professionals) | `Rolling` (monthly shortlisting) | ✅ ₹70k/mo | Master's or B.Tech/professional degree + 1 yr work exp, ≤32 | PG+ |
 | [Prime Minister's Fellowship for Doctoral Research](#prime-ministers-fellowship-for-doctoral-research) | `Rolling` (within 14 months of PhD admission) | ✅ ~₹1L/mo (half ANRF, half industry) | PhD scholars with an industry partner | PhD |
 | [AICTE Doctoral Fellowship](#aicte-doctoral-fellowship) | `Rolling` (within 2 months of PhD admission) | ✅ ₹37–42k/mo | GATE/CAT/CEED/NET holders, PhD at AICTE institutes, <30 | PhD |
-| [INSPIRE Faculty Fellowship](#inspire-faculty-fellowship) | ~Annual call | ✅ ₹1.25L/mo + ₹7L/yr | PhD holders ≤32 | Post-PhD |
-| [DBT/Wellcome Trust India Alliance](#dbtwellcome-trust-india-alliance) | ~Annual | ✅ Up to ₹3.6 Cr / 5 yr | Final-year PhD → 4 yrs post-PhD, biomedical | PhD+ |
+| [DBT/Wellcome Trust India Alliance](#dbtwellcome-trust-india-alliance) | ~Annual (scheme deadlines announced on the site) | ✅ Up to ₹3.6 Cr / 5 yr | Final-year PhD → 4 yrs post-PhD, biomedical | PhD+ |
 | [TCS Research Scholar Program](#tcs-research-scholar-program) | `Next: ~Jan–Mar 2027` (via institute) | ✅ ₹91k–1.27L/mo + ₹9L grants | Second-year full-time PhD, ≤28, at TCS-invited institutes | PhD |
 | [Lady Meherbai D Tata Scholarship](#lady-meherbai-d-tata-scholarship) | `Next: ~Apr–Jun 2027` (2026-27 closed) | ✅ Grant | Women, overseas master's in social sciences | PG |
 | [Maharashtra CM Fellowship](#maharashtra-cm-fellowship) | `Next: ~May 2027` (2026-27 closed May 27, 2026) | ✅ ₹61.5k/mo | Graduates 21–26, 1 yr work exp, Marathi | UG+ |
 | [Polaris Fellowship](#polaris-fellowship) | `Next: ~May–Jun 2027` (2026 closed Jun 28) | ✅ ₹1L/mo × 6 + ₹4L credits | Builders with proof of work | UG / PG / PhD |
 | [Generation Google Scholarship (APAC)](#generation-google-scholarship-apac) | `Next: ~Jun–Aug 2027` | ✅ USD 2,500 | 2nd/3rd-year CS, under-represented groups | UG |
+| [INSPIRE Faculty Fellowship](#inspire-faculty-fellowship) | `Next: ~Jul–Sep 2027` (one call a year, advertised Jul/Aug) | ✅ ₹1.25L/mo + ₹7L/yr | PhD holders ≤32 | Post-PhD |
 | [Haryana CM Good Governance Associates](#haryana-cm-good-governance-associates) | `Next: ~Aug–Oct 2027` | ✅ ₹90k/mo + travel | Graduates ≤28, >60% throughout | UG+ |
 | [OPJEMS (OP Jindal)](#opjems-op-jindal) | `Next: ~Sep 2027` (2026 registration closed Sep 15, 2026) | ✅ ₹80k engg / ₹1.5L mgmt | Nominated toppers: civil/elec/mech/metallurgy engg; mgmt | UG / PG |
 | [WISE-KIRAN (DST)](#wise-kiran-dst) | Next call not announced (last closed Feb 28, 2025) | ✅ ₹37k–67k/mo + HRA + grant | Women 27–45 (PhD) / 27–60 (post-doc), not in regular jobs | PG / PhD+ |
 | [Visvesvaraya PhD Scheme](#visvesvaraya-phd-scheme) | Via institute; no 2026-27 seat list yet (last: AY 2025-26) | ✅ ₹38,750–43,750/mo | New full-time PhD admits in electronics/IT at MeitY-approved institutes | PhD |
 | [SBI Youth for India Fellowship](#sbi-youth-for-india-fellowship) | On hold: no 2026-27 intake (SBI Foundation notice, May 27, 2026) | ✅ ₹21k/mo + ₹1.1L | Graduates 21–32 | UG+ |
 | [PMRF](#pmrf) | ⚠️ Paused: no intake since 2023; awaiting ministry approval | ✅ ₹70–80k/mo + ₹2L/yr | PhD entrants at IITs/IISc/IISERs/top NITs | PhD |
-| [INSPIRE SHE](#inspire-she) | ⚠️ Unverified: no 2025/2026 call issued | ✅ ₹80k/yr | Top 1% Class 12, B.Sc/Int. M.Sc natural sciences | UG |
-| [ONGC Foundation Scholarship](#ongc-foundation-scholarship) | ⚠️ Unverified: no 2026-27 call yet | ✅ ₹48k/yr | SC/ST/OBC/Gen-EWS first-year engg/MBBS/MBA/geo | UG / PG |
 | [Punjab Good Governance Fellowship](#punjab-good-governance-fellowship) | ⚠️ Unverified: no open call (2025 intake closed) | ✅ ₹1.2L/mo | Graduates with work experience | UG+ |
 | [L'Oréal India For Young Women in Science](#loréal-india-for-young-women-in-science) | ⚠️ Unverified: no 2026-27 dates on loreal.com | ✅ ₹2.5L | Girls after Class 12, science UG, low income | UG |
 | [Infosys Foundation STEM Stars](#infosys-foundation-stem-stars) | ⚠️ Unverified: no official 2026-27 dates | ✅ Up to ₹1L/yr | Girls in STEM/medical UG, low income | UG |
@@ -81,7 +81,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ~Oct–Nov 2026 (state exam; each SCERT sets its own date) |
+| Deadline | Next: `~Aug–Nov 2027` for the state exam (each SCERT sets its own date). For 2026-27, NSP applications from selected and renewing scholars closed Nov 15, 2026 |
 | Duration | 4 years (Class 9–12), renewal on marks |
 | Who | Class 8 students in govt/govt-aided/local-body schools; ≥55% in Class 7 (50% SC/ST); parental income <₹3.5L/yr |
 | Stipend | ₹12,000/yr paid through NSP |
@@ -101,7 +101,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Oct 31, 2026`: the usual NSP close for post-matric fresh applications (Class 11); check the scheme on scholarships.gov.in, since ministries sometimes extend. |
+| Deadline | **Nov 30, 2026**: NSP opened fresh 2026-27 applications for the school scheme on Oct 22 (institute verification to Dec 15). Students from Rajasthan, Kerala and Karnataka were told to wait for a later opening. |
 | Duration | Class 9–10 or Class 11–12 |
 | Who | OBC / EBC / DNT students admitted to Class 9 or 11 in listed "top class" schools; parental income <₹2.5L/yr |
 | Stipend | Covers fees + hostel at approved schools |
@@ -121,7 +121,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Oct 31, 2026** for renewals (institute verification by Nov 15). Fresh 2026-27 applications are not open: NSP lists the scheme for renewal only, so watch NSP announcements |
+| Deadline | **Nov 30, 2026** for fresh 2026-27 applications (institute verification to Dec 15, nodal verification to Dec 31). Renewals closed Oct 31, 2026 |
 | Duration | Up to 5 years |
 | Who | Class 12 passers in the top 20th percentile of their board; parental income <₹4.5L/yr; enrolled in regular UG/PG course; not receiving another scholarship |
 | Stipend | Paid annually via DBT |
@@ -141,7 +141,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Oct 31, 2026` for most post-matric and higher-education schemes (portal open since Jun 1, 2026). Pre-matric schemes and NMMSS closed Aug 31. Some ministries and state portals extend to Nov–Dec (Goa: Nov 30), so check your scheme. |
+| Deadline | **Nov 30, 2026** for most post-matric and higher-education schemes (portal open since Jun 1, 2026; institute verification to Dec 15). Pre-matric schemes closed Oct 31 and NMMSS on Nov 15. Each scheme shows its own dates on NSP's scheme list, so check yours. |
 | Duration | Annual, renewable |
 | Who | Post-Matric SC/ST/OBC; Minority (Pre/Post-Matric, Merit-cum-Means); PwD (Top Class Education for SwD); Top Class Education for SC; state schemes |
 | Stipend | From ₹230/month maintenance to full fees at top institutes (Top Class schemes) |
@@ -161,9 +161,9 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ~Nov 2026 (KSB usually closes fresh applications end-Nov) |
+| Deadline | **Dec 31, 2026** for fresh 2026-27 applications (KSB notice of Aug 1, 2026). The parallel NSP schemes for CAPF/Assam Rifles, Railways and martyred state police close Nov 30, 2026 |
 | Duration | Course duration (up to 5 yrs) |
-| Who | Wards/widows of ex-servicemen, ex-Coast Guard; a parallel CAPF/Assam Rifles scheme via MHA; ≥60% in Class 12; first-year professional degree (engg, medicine, MBA, law etc.) |
+| Who | Wards/widows of ex-servicemen, ex-Coast Guard; ≥60% in Class 12/diploma; first year of a professional degree (engg, medicine, MBA/MCA, law etc.), not lateral entry. Wards of paramilitary personnel apply to the separate NSP scheme |
 | Stipend | Paid annually |
 | Stage | UG |
 
@@ -201,7 +201,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Unverified: last intake was the SHE-2024 batch; no call for 2025 or 2026 on the INSPIRE portal and no closure notice from DST (students report being told the scheme is closed) |
+| Deadline | ⚠️ Unverified: ~Dec 7, 2026. News reports (Nov 16, 2026) say DST has opened the SHE-2025 call for students who passed Class 12 in 2025, closing Dec 7 on the INSPIRE portal. We could not load the portal to confirm. DST had said in Jul 2026 that the scheme was being redesigned, not scrapped |
 | Duration | Up to 5 years (B.Sc/B.S./Int. M.Sc) |
 | Who | Top 1% Class 12 board, or JEE Adv/NEET top-10,000, or IISER/NISER/DAE-CBS admits, or Olympiad medallists; enrolled in **natural sciences** (not engineering); age 17–22 |
 | Stipend | ₹60,000/yr + ₹20,000 summer research mentorship |
@@ -209,7 +209,7 @@
 
 **What it is:** DST's Scholarship for Higher Education, the successor to KVPY. Historically ~12,000 awards a year for basic-science undergrads.
 
-**Reality check:** Do not plan around this. If a 2027 call appears (past pattern: portal opens ~Jan), it will be on the INSPIRE portal only. Ask your department for the SHE endorsement letter early if it does reopen.
+**Reality check:** If you passed Class 12 in 2025 and are in a natural-science degree, check the INSPIRE portal now; the reported call is short and needs a department endorsement letter, so ask for it early. No call has been reported yet for 2026 Class 12 passers. Apply only through online-inspire.gov.in.
 
 **Apply:** [online-inspire.gov.in](https://online-inspire.gov.in)
 
@@ -261,7 +261,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | Maths and science stage 1 for 2026-27 has closed (IOQM held Sep 6, 2026; NSE enrolment closed Sep 14, 2026); next `~Jun–Sep 2027`. Informatics is open: register on iarcs.org.in for **ZIO on Nov 21, 2026** and ZCO on Dec 12, 2026; INOI `~Feb 2027`. |
+| Deadline | Maths and science stage 1 for 2026-27 has closed (IOQM held Sep 6, 2026; NSE enrolment closed Sep 14, 2026); next `~Jun–Sep 2027`. Informatics: ZIO was held Nov 21, 2026; register on iarcs.org.in for **ZCO on Dec 12, 2026**; INOI `~Feb 2027`. |
 | Duration | Stage 1 in Sep–Dec → international rounds ~Jul |
 | Who | Class 8–12 (junior science: Class 8–10; physics/chem/bio/astro: up to Class 12; maths via IOQM) |
 | Stipend | Camp travel + stay covered; INOI/IOI for informatics |
@@ -281,7 +281,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Unverified: AIM's 2026-27 ATL calendar slots the marathon for Jul–Dec 2026, but no 2026-27 call is posted yet. The 2024-25 edition ran Jul 29–Dec 15, 2024 |
+| Deadline | ⚠️ Unverified: AIM's 2026-27 ATL calendar slots the marathon for Jul–Dec 2026, but no 2026-27 call was found as of late Nov 2026. The 2025-26 edition launched Jul 28, 2025; the 2024-25 edition ran Jul 29–Dec 15, 2024 |
 | Duration | ~3 months build + evaluation |
 | Who | Teams of Class 6–12 students from any school in India; an Atal Tinkering Lab is not required |
 | Stipend | Top teams (2024-25): Ministry of Education funding support, Student Internship Programme placements (top 400), entrepreneurship mentoring (top 75), certificates |
@@ -301,7 +301,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Oct 31, 2026** (2026-27 cycle; the same date for school, UG and PG) |
+| Deadline | **Dec 15, 2026** (2026-27 cycle, extended from Oct 31; the same date for school, UG and PG) |
 | Duration | Multi-year: support continues while you stay eligible |
 | Who | Indian students from Class 1 to PG, including diploma/ITI/polytechnic; ≥55% in last exam; family income ≤₹2.5L/yr; preference for those hit by a personal/family crisis in the last 3 years |
 | Stipend | School ₹15k (Class 1–6) / ₹18k (Class 7–12, diploma, ITI, polytechnic); UG ₹30k general / ₹50k professional; PG ₹35k general / ₹75k professional (2026-27) |
@@ -383,7 +383,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Sep–Nov 2026` ("announced only in September"); your Dean's office forwards nominations, so ask now if your institute hasn't circulated it. |
+| Deadline | `Next: ~Aug–Oct 2027`. The 2026-27 round is over: 46 scholars (16 engineering, 15 management, 15 law) were selected at the event on Oct 31, 2026. Your Dean's office forwards nominations, so ask in August. |
 | Duration | Full course |
 | Who | Top 20 entrance-rank students at admission in: IIT Bombay/Delhi/Madras/Kanpur/Kharagpur/Roorkee/Guwahati; IIM A/B/C/L/K/Shillong; XLRI; BITS campuses; NLSIU, NALSAR, NUJS, GNLU, NLU Jodhpur, NLU Delhi |
 | Stipend | 16 engineering + 16 management + 8 law awards a year |
@@ -403,7 +403,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Unverified: no 2026-27 call yet; 2025-26 merit lists were issued on Sep 7, 2026. Watch ongcscholar.org |
+| Deadline | ⚠️ Unverified: ~Nov 30, 2026. Several outlets report the 2026-27 call opened Oct 18 and closes Nov 30, 2026, but ongcscholar.org showed no readable notice when checked. 2025-26 merit lists were issued on Sep 7, 2026 |
 | Duration | Full course |
 | Who | First-year Engineering, MBBS, MBA, or Masters in Geology/Geophysics; ≥60% in Class 12/graduation; age ≤30; family income <₹4.5L/yr (SC/ST) or <₹2L/yr (OBC, General-EWS); 1,000 SC/ST + 500 OBC + 500 General-EWS slots, half reserved for women |
 | Stipend | ₹4,000/month |
@@ -503,15 +503,15 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 2026` for students who started first year in 2026-27: FFE's round usually opens Oct–Nov (last year's closed Nov 30, 2025; aggregators list Dec 31, 2026 for this one, not yet on FFE's portal). Amazon added 500 places for 2026. Results by Mar 31, 2027. |
+| Deadline | **Nov 30, 2026** for students who started first year in 2026-27 (FFE's own posts, Oct 2026; no application fee). Some aggregators show Dec 31, which is FFE's date for its general scholarship, not this one. Results by Mar 31, 2027. |
 | Duration | Until graduation |
-| Who | Women in the first year of a B.E./B.Tech/Integrated M.Tech, preferably CS/IT; Indian citizens; family income under ₹4L/yr; first-generation graduates preferred |
+| Who | Women in the first year of a B.E./B.Tech/Integrated M.Tech, preferably CS/IT, admitted through a state or national entrance rank or counselling (not lateral entry); passed Class 12 in 2024 or later; Indian citizens; gross family income under ₹4L/yr |
 | Stipend | ₹50k/yr until graduation, plus a laptop, mentoring and skill-building |
 | Stage | UG |
 
 **What it is:** Amazon's need-based scholarship for women starting engineering, run by the Foundation for Excellence (FFE). Up to about 500 scholars are picked each year. Scholars also get a chance to interview for an 8-week Amazon internship after second year, an early way into Amazon's intern pipeline.
 
-**Reality check:** Apply in your first year; second-years can't enter. It's women-only and strictly need-based, so income proof is the main filter. Apply as soon as you've joined college rather than waiting for November.
+**Reality check:** Apply in your first year; second-years can't enter. It's women-only and strictly need-based: an FFE volunteer checks your family's finances, and selection is partly first-come, so don't leave it to the last day. If you miss it, FFE's own general scholarship runs to Dec 31.
 
 **Apply:** [ffe.org/amazon-future-engineer](https://ffe.org/amazon-future-engineer/)
 
@@ -601,21 +601,21 @@
 
 ### Young India Fellowship
 <!-- tags: stage=ug,pg,grad; field=any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Type:** Fellowship (1-year PG diploma in liberal studies) | **Location:** Ashoka University, Sonipat | **Funded:** ✅ Every Fellow gets ≥25% tuition waiver; need-based up to 100%
+> **Type:** Fellowship (1-year PG diploma in interdisciplinary studies) | **Location:** Ashoka University, Sonipat | **Funded:** ✅ Every offer includes ≥25% tuition waiver; merit and need-based aid up to 100%
 
 | Field | Details |
 |-------|---------|
-| Deadline | Class of 2028 not yet announced. Expected: Round 1 ~Feb 2027, final ~Mar 2027 (Class of 2027: R1 Feb 23, final Mar 31, 2026). Rolling review. |
-| Duration | 1 year residential, Jul 2027–May 2028 |
-| Who | Completed UG in any discipline (final-years graduating by summer 2027 OK); no age limit (recent cohorts 20–39) |
-| Stipend | Fee: tuition ₹7.98L + residence ₹2.05L (2026-27). Chancellor's (merit) + need-based scholarships; "all Fellows partially or fully funded" |
+| Deadline | Class of 2028 (2027 intake): priority deadline **Nov 29, 2026**, Round 1 **Jan 10, 2027**, Round 2 **Mar 21, 2027** (final). You can apply once per cycle; review is rolling, decisions come at the end of each round. |
+| Duration | 1 year residential, Jul 2027 to early Jul 2028 |
+| Who | Completed UG in any discipline (final-years graduating by summer 2027 OK); no age limit (Class of 2027 ranges 20–33) |
+| Stipend | Fee (2027 intake): tuition ₹7.98L + residence ₹2.28L + meals. Chancellor's Scholarship or a 25% tuition waiver with every offer; need-based form opens for one week after each round's offers; "no admitted Fellow pays the full fee" |
 | Stage | UG+ |
 
-**What it is:** India's best-known liberal-arts fellowship: 300 Fellows, ~30 short courses across disciplines, an experiential learning module with a partner org, and a strong network into policy, consulting, journalism and social sector.
+**What it is:** India's best-known liberal-arts fellowship: about 100 Fellows a year, short courses across disciplines, an experiential learning module with a partner org, and a strong network into policy, consulting, journalism and the social sector.
 
-**Reality check:** It is a paid degree with scholarships, not a stipended fellowship, so you will likely pay something unless need is high. Essays + interview; apply in Round 1 for better scholarship odds.
+**Reality check:** It is a paid diploma with scholarships, not a stipended fellowship, so you may pay something unless need is high. Essays + virtual interview; priority-deadline applicants are interviewed first (by December).
 
-**Apply:** [ashoka.edu.in/yif-admissions](https://www.ashoka.edu.in/yif-admissions/)
+**Apply:** [ashoka.edu.in/yif-admissions](https://www.ashoka.edu.in/yif-admissions/) · portal: [yifapplication.ashoka.edu.in](https://yifapplication.ashoka.edu.in/)
 
 ---
 
@@ -625,9 +625,9 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ~Dec 2026 for 2027-28 (2026-27 closed Dec 21, 2025; applications usually open late Nov) |
+| Deadline | Applications for 2027-28 open **Nov 29, 2026** (PRS notice); close `~late Dec 2026` (2026-27 closed Dec 21, 2025). Online test in January, then interviews; results by end-March |
 | Duration | ~11 months, Jun/Jul 2027 → Apr 2028 (Monsoon to Budget session) |
-| Who | Indian citizens, any UG degree, age ≤25 on Jul 1 of fellowship year |
+| Who | Indian citizens, bachelor's degree completed before the fellowship starts, age ≤25 (2026-27 rule: born on or after Jun 1, 2000) |
 | Stipend | ₹23,000/month; no housing |
 | Stage | UG+ |
 
@@ -641,11 +641,11 @@
 
 ### Teach For India Fellowship
 <!-- tags: stage=ug,pg,grad; field=any; region=india; funding=stipend; citizenship=indian-only; gates=; format=in-person -->
-> **Type:** Teaching + leadership fellowship | **Location:** 10 cities incl. Delhi, Mumbai, Bengaluru, Pune, Hyderabad, Chennai, Kolkata, Ahmedabad | **Funded:** ✅ ₹30,000/month + housing allowance ₹6,000–12,600
+> **Type:** Teaching + leadership fellowship | **Location:** 9 cities: Ahmedabad, Bengaluru, Chennai, Delhi, Gurugram, Hyderabad, Kolkata, Mumbai, Pune | **Funded:** ✅ ₹30,000/month + housing allowance ₹6,000–12,600
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Nov 1, 2026** (Round 2; early-mover Sep 13, 2026 passed); further rounds through ~Feb–Mar 2027, but earlier rounds get city preference |
+| Deadline | **Dec 6, 2026** (11:59 PM IST, current round; the Sep 13 and Nov 1 rounds have passed). The 2027 cycle runs Jul 2026–Mar 2027 with one application per cycle; earlier rounds get city preference |
 | Duration | 2 years, from Jun 2027 (residential institute + full-time teaching Grades 1–10) |
 | Who | Indian citizens/OCI with a bachelor's degree completed by Jun/Jul 2027; any discipline |
 | Stipend | ₹30k/mo + HRA + health cover up to ₹1L; year-1 summer internship option |
@@ -653,7 +653,7 @@
 
 **What it is:** A structured 2-year fellowship: teach full-time in a low-income school, get leadership training, join a 5,000+ alumni network that seeds the education/social sector.
 
-**Reality check:** It is a demanding full-time teaching job. Application → phone interview → assessment centre; results within ~15 working days. Lots of alumni move to edtech, policy, consulting.
+**Reality check:** It is a demanding full-time teaching job. Online application with an English assessment, then an assessment centre (sample teaching, group activity, critical-thinking test, interview), online or in person. Lots of alumni move to edtech, policy, consulting.
 
 **Apply:** [apply.teachforindia.org](https://apply.teachforindia.org/)
 

@@ -56,6 +56,9 @@ ul, ol { margin: 0; }
 html[data-home] .main { position: relative; z-index: 1; padding-top: 0; }
 
 .noscript { max-width: 36rem; margin: 120px auto; padding: 0 var(--gutter); }
+/* the plain summary each address carries for search engines and link previews; the app replaces it */
+.js .seo-copy { display: none; }
+.seo-copy { padding-block: 40px; }
 
 .page-enter { animation: page-enter .28s var(--ease) both; }
 @keyframes page-enter { from { opacity: 0; transform: translateY(6px); } }

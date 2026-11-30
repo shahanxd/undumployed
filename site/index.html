@@ -15,37 +15,38 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/icon-180.png">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/components.css">
-<link rel="stylesheet" href="css/hero.css">
-<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/hero.css">
+<link rel="stylesheet" href="/css/pages.css">
 <!-- fetch every module at once instead of discovering them one import at a time -->
-<link rel="modulepreload" href="js/app.js">
-<link rel="modulepreload" href="js/state.js">
-<link rel="modulepreload" href="js/data.js">
-<link rel="modulepreload" href="js/config.js">
-<link rel="modulepreload" href="js/ui.js">
-<link rel="modulepreload" href="js/filters.js">
-<link rel="modulepreload" href="js/menus.js">
-<link rel="modulepreload" href="js/hero.js">
-<link rel="modulepreload" href="js/landing.js">
-<link rel="modulepreload" href="js/browse.js">
-<link rel="modulepreload" href="js/deadlines.js">
-<link rel="modulepreload" href="js/events.js">
-<link rel="modulepreload" href="js/perks.js">
-<link rel="modulepreload" href="js/guides.js">
-<link rel="modulepreload" href="js/md.js">
-<link rel="modulepreload" href="js/saved.js">
-<link rel="modulepreload" href="js/drawer.js">
-<link rel="modulepreload" href="js/ics.js">
-<link rel="modulepreload" href="js/sparks.js">
+<link rel="modulepreload" href="/js/app.js">
+<link rel="modulepreload" href="/js/state.js">
+<link rel="modulepreload" href="/js/data.js">
+<link rel="modulepreload" href="/js/config.js">
+<link rel="modulepreload" href="/js/ui.js">
+<link rel="modulepreload" href="/js/filters.js">
+<link rel="modulepreload" href="/js/menus.js">
+<link rel="modulepreload" href="/js/hero.js">
+<link rel="modulepreload" href="/js/landing.js">
+<link rel="modulepreload" href="/js/browse.js">
+<link rel="modulepreload" href="/js/deadlines.js">
+<link rel="modulepreload" href="/js/events.js">
+<link rel="modulepreload" href="/js/perks.js">
+<link rel="modulepreload" href="/js/guides.js">
+<link rel="modulepreload" href="/js/md.js">
+<link rel="modulepreload" href="/js/saved.js">
+<link rel="modulepreload" href="/js/hiring.js">
+<link rel="modulepreload" href="/js/drawer.js">
+<link rel="modulepreload" href="/js/ics.js">
+<link rel="modulepreload" href="/js/sparks.js">
 <script>
   // Pick the theme before first paint so there is no flash: saved choice, else the system setting.
   (function () {
@@ -55,12 +56,15 @@
       t = saved === 'storm' || saved === 'golden' ? saved : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'storm' : 'golden');
     } catch (e) {}
     document.documentElement.setAttribute('data-theme', t);
-    // Home gets its picture first of all (a saved item opened from home counts as home).
-    var h = location.hash.replace(/^#\/?/, '');
-    if (!h || h.charAt(0) === '?' || /^[oe]\/[^?]*\?(.*&)?from=home/.test(h)) {
+    document.documentElement.classList.add('js');
+    // Home gets its picture first of all (an entry opened from home counts as home; so do old #/ links).
+    var p = location.pathname, h = location.hash.replace(/^#\/?/, '');
+    if (h && /^#\//.test(location.hash)) { p = '/' + h.split('?')[0]; }
+    var fromHome = /[?&]from=home/.test(location.search + location.hash);
+    if (p === '/' || p === '/index.html' || (/^\/[oe]\//.test(p) && fromHome)) {
       document.documentElement.setAttribute('data-home', '');
       var l = document.createElement('link'); l.rel = 'preload'; l.as = 'image'; l.fetchPriority = 'high';
-      l.href = 'assets/scene/' + (t === 'storm' ? 'night' : 'dusk') + '.webp'; document.head.appendChild(l);
+      l.href = '/assets/scene/' + (t === 'storm' ? 'night' : 'dusk') + '.webp'; document.head.appendChild(l);
     }
   })();
 </script>
@@ -127,23 +131,24 @@
     if (document.documentElement.hasAttribute('data-home')) {
       scene.hidden = false;
       window.__frameScene();
-      img.src = 'assets/scene/' + (document.documentElement.getAttribute('data-theme') === 'storm' ? 'night' : 'dusk') + '.webp';
+      img.src = '/assets/scene/' + (document.documentElement.getAttribute('data-theme') === 'storm' ? 'night' : 'dusk') + '.webp';
     }
   })();
 </script>
 
 <header class="topbar" id="topbar">
-  <a class="brand" href="#/" aria-label="undumployed, home">
+  <a class="brand" href="/" aria-label="undumployed, home">
     <svg class="brand-fly" aria-hidden="true" focusable="false"><use href="#morpho-fly"/></svg>
     <span class="brand-word">undumployed</span>
   </a>
   <nav class="nav" id="nav" aria-label="Main">
-    <a href="#/browse" data-route="browse">Opportunities</a>
-    <a href="#/deadlines" data-route="deadlines">Deadlines</a>
-    <a href="#/events" data-route="events">Events</a>
-    <a href="#/perks" data-route="perks">Perks</a>
-    <a href="#/guides" data-route="guides">Guides</a>
-    <a href="#/saved" data-route="saved">Saved<span class="nav-count" id="saved-count" hidden></span></a>
+    <a href="/browse" data-route="browse">Opportunities</a>
+    <a href="/hiring" data-route="hiring">Hiring now</a>
+    <a href="/deadlines" data-route="deadlines">Deadlines</a>
+    <a href="/events" data-route="events">Events</a>
+    <a href="/perks" data-route="perks">Perks</a>
+    <a href="/guides" data-route="guides">Guides</a>
+    <a href="/saved" data-route="saved">Saved<span class="nav-count" id="saved-count" hidden></span></a>
   </nav>
   <div class="topbar-end">
     <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to the dark storm theme">
@@ -176,7 +181,7 @@
   };
   setTimeout(window.__bootFail, 12000);
 </script>
-<script src="js/vendor/marked.min.js" defer></script>
-<script type="module" src="js/app.js" onerror="window.__bootFail()"></script>
+<script src="/js/vendor/marked.min.js" defer></script>
+<script type="module" src="/js/app.js" onerror="window.__bootFail()"></script>
 </body>
 </html>

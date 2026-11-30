@@ -193,7 +193,7 @@ const measureLetters = () => {
 
 /* ---------- pictures: decoded off the main thread, at no more than the screen needs, and only when a mood calls for them ---------- */
 const upload = async (file, mine) => {
-  const blob = await (await fetch(`assets/scene/${file}.webp`)).blob();
+  const blob = await (await fetch(`/assets/scene/${file}.webp`)).blob();
   const opts = file === 'mask' ? {} : { resizeWidth: Math.min(2560, Math.ceil(vw * Math.min(devicePixelRatio || 1, 1.5) / crop[2])), resizeQuality: 'high' };
   const bmp = await createImageBitmap(blob, opts);
   if (mine !== gen) { bmp.close(); return null; }
@@ -375,7 +375,7 @@ function loop(ts) {
 
 /* ---------- the page ---------- */
 const onPointer = (e) => { if (e.pointerType !== 'touch') { S.ptr = [e.clientX, e.clientY]; S.lastMove = performance.now() / 1000; } };
-const showPlate = () => { plate.src = `assets/scene/${MOODS[homeMood()].file}.webp`; };
+const showPlate = () => { plate.src = `/assets/scene/${MOODS[homeMood()].file}.webp`; };
 
 let mounts = 0;
 

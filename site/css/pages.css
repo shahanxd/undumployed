@@ -80,6 +80,14 @@
 .result-bar strong { color: var(--ink); font-weight: 700; }
 .more { display: flex; justify-content: center; padding: 26px 0 0; }
 
+/* ---- hiring now */
+.hn-search { width: min(100%, 22rem); }
+.hn-note p { margin: -2px 0 12px; max-width: 46rem; font-size: 15px; color: var(--ink-2); }
+.row.is-new .when-main { color: var(--accent); }
+.hn-tag { color: var(--ink-2); font-weight: 600; }
+.hn-out { width: 16px; height: 16px; color: var(--ink-3); }
+.hn-foot { margin-top: 26px; }
+
 /* ---- deadlines */
 .monthbar {
   position: sticky; top: var(--topbar-h); z-index: 5;

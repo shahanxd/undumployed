@@ -8,7 +8,7 @@
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
-| [Hacktoberfest](#hacktoberfest) | **Oct 1–Oct 31, 2026** | ❌ Free to join | anyone, online or at a local Fest | HS / UG / PG / PhD |
+| [Hacktoberfest](#hacktoberfest) | Next: ~Oct 2027 | ❌ Free to join | anyone, online or at a local Fest | HS / UG / PG / PhD |
 | [Winter of Code programs (India)](#winter-of-code-programs-india) | SWoC: **Aug 20–Dec 31, 2026** (open now) · KWoC: `~late Nov 2026` | ❌ Certificates | beginners, India | HS / UG |
 | [MLH Fellowship](#mlh-fellowship) | Spring 2027: `~Oct–Dec 2026`, rolling (Fall 2026 closed) | ✅ "educational stipend" (historically up to $5,000) | 18+, any country | UG / PG |
 | [Season of KDE](#season-of-kde) | `~mid-Jan 2027` (apps open ~Dec) | ❌ Swag + certificate | anyone, code + non-code | HS / UG / PG |

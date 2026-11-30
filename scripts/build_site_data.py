@@ -26,6 +26,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_deadlines as bd  # noqa: E402
+import build_pages  # noqa: E402
 import build_events_calendar as bec  # noqa: E402
 from check_links import slugify  # noqa: E402
 
@@ -594,7 +595,7 @@ def main():
     guides = guides_meta()
     meta = {
         "builtOn": TODAY.isoformat(),
-        "lastVerified": "October 2026",
+        "lastVerified": "November 2026",
         "counts": {"opportunities": len(opps), "events": len(events), "perks": len(perks),
                    "inferredTags": sum(1 for o in opps if o["tagsInferred"]),
                    "unverified": sum(1 for o in opps if o["unverified"]),
@@ -622,6 +623,7 @@ def main():
             dst = OUT / "guides" / Path(rel).name
             ok &= dst.exists() and dst.read_text(encoding="utf-8") == src.read_text(encoding="utf-8")
         print("site/data is up to date" if ok else "site/data is stale - run: python scripts/build_site_data.py")
+        ok &= build_pages.main()
         sys.exit(0 if ok else 1)
     dump("meta.json", meta, False)
     (OUT / "guides").mkdir(parents=True, exist_ok=True)
@@ -629,6 +631,7 @@ def main():
         shutil.copyfile(ROOT / rel, OUT / "guides" / Path(rel).name)
     print(f"wrote site/data: {len(opps)} opportunities ({meta['counts']['inferredTags']} with inferred tags, "
           f"{meta['counts']['unverified']} unverified), {len(events)} events, {len(perks)} perks, {len(guides)} guides")
+    build_pages.main()
 
 
 if __name__ == "__main__":

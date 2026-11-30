@@ -25,20 +25,20 @@ export function rewriteLink(href, fromFile = 'guides/x.md') {
   const name = file.split('/').pop();
   if (file.startsWith('guides/') || file === 'CONTRIBUTING.md') {
     const slug = GUIDE_SLUGS[name];
-    return slug ? `#/guide/${slug}${anchor ? '?h=' + encodeURIComponent(anchor) : ''}` : `${REPO_URL}/blob/${BRANCH}/${full}`;
+    return slug ? `/guide/${slug}${anchor ? '?h=' + encodeURIComponent(anchor) : ''}` : `${REPO_URL}/blob/${BRANCH}/${full}`;
   }
-  if (file === 'deadlines.md') return '#/deadlines';
-  if (file === 'README.md' || file === '') return '#/';
-  if (file.startsWith('student-perks/')) return '#/perks';
+  if (file === 'deadlines.md') return '/deadlines';
+  if (file === 'README.md' || file === '') return '/';
+  if (file.startsWith('student-perks/')) return '/perks';
   if (file.startsWith('events/')) {
     const kind = { 'tech-global.md': 'tech', 'research-conferences.md': 'research', 'india.md': 'india', 'arts-culture.md': 'arts' }[name];
-    if (anchor && db.evById.has(`${file}#${anchor}`)) return `#/e/${encodeURIComponent(`${file}#${anchor}`)}`;
-    return kind ? `#/events?kind=${kind}` : '#/events';
+    if (anchor && db.evById.has(`${file}#${anchor}`)) return `/e/${db.evById.get(`${file}#${anchor}`).anchor}`;
+    return kind ? `/events?kind=${kind}` : '/events';
   }
   const cat = db.meta && db.meta.categories.find((c) => c.file === file);
   if (cat) {
-    if (anchor && db.byId.has(`${file}#${anchor}`)) return `#/o/${encodeURIComponent(`${file}#${anchor}`)}`;
-    return `#/browse?cat=${cat.id}`;
+    if (anchor && db.byId.has(`${file}#${anchor}`)) return `/o/${db.byId.get(`${file}#${anchor}`).anchor}`;
+    return `/browse?cat=${cat.id}`;
   }
   return `${REPO_URL}/blob/${BRANCH}/${full}`;
 }
@@ -69,7 +69,7 @@ export function renderMarkdown(container, md, fromFile) {
 export async function fetchGuide(slug) {
   const file = Object.entries(GUIDE_SLUGS).find(([, s]) => s === slug);
   if (!file) throw new Error('unknown guide');
-  const r = await fetch(`data/guides/${file[0]}`, { cache: 'no-cache' });
+  const r = await fetch(`/data/guides/${file[0]}`, { cache: 'no-cache' });
   if (!r.ok) throw new Error('guide missing');
   return { md: await r.text(), file: file[0] === 'CONTRIBUTING.md' ? 'CONTRIBUTING.md' : `guides/${file[0]}` };
 }

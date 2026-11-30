@@ -1,7 +1,7 @@
 // Saved: what you've kept. No accounts, so it lives in this browser, and a link carries it anywhere else.
 import { db } from './data.js';
 import { esc, icon, oppRow, stateHtml, toast, copyText } from './ui.js';
-import { getSaved, addSaved, clearSaved, onSavedChange, storageOk, hashFor, replaceHash } from './state.js';
+import { getSaved, addSaved, clearSaved, onSavedChange, storageOk, urlFor, replaceUrl } from './state.js';
 import { icsForDeadlines, download } from './ics.js';
 import { sortItems, DEFAULT } from './filters.js';
 
@@ -9,7 +9,7 @@ let unsub = null;
 let shared = null; // ids from a shared link, when you open one
 
 const byDeadline = (ids) => sortItems([...new Set(ids.map((id) => db.byId.get(id)).filter(Boolean))], { ...DEFAULT, closed: true });
-const linkFor = (ids) => `${location.origin}${location.pathname}${hashFor('saved', { ids: ids.join(',') })}`;
+const linkFor = (ids) => `${location.origin}${urlFor('saved', { ids: ids.join(',') })}`;
 
 function sharedHtml() {
   const items = byDeadline(shared);
@@ -21,7 +21,7 @@ function sharedHtml() {
     <p>Someone sent you ${items.length === 1 ? 'one program' : `${items.length} programs`}. Have a look, and keep whichever you like.</p></div>
   <div class="saved-tools">
     ${fresh ? `<button class="btn btn-primary btn-s" type="button" data-act="keep">${icon('i-mark-on')} Save ${fresh === items.length ? 'all of them' : `the ${fresh} you don’t have`}</button>` : '<p class="muted-note">You already have all of these saved.</p>'}
-    <a class="btn btn-s btn-quiet" href="#/saved">Go to your own list</a>
+    <a class="btn btn-s btn-quiet" href="/saved">Go to your own list</a>
   </div>
   ${items.length ? `<ul class="list">${items.map((o) => oppRow(o, { from: 'saved', ids: shared.join(',') })).join('')}</ul>` : stateHtml('This link is empty.', 'The programs in it may have been removed after a check.')}
 </section>`;
@@ -45,7 +45,7 @@ function mineHtml() {
     <button class="btn btn-s btn-quiet" type="button" data-act="clear">Clear all</button>
   </div>
   <ul class="list">${items.map((o) => oppRow(o, { from: 'saved' })).join('')}</ul>`
-    : stateHtml('Nothing saved yet.', 'Tap the bookmark next to anything that catches your eye, and it’ll wait here for you.', '<a class="btn" href="#/browse">Browse opportunities</a>')}
+    : stateHtml('Nothing saved yet.', 'Tap the bookmark next to anything that catches your eye, and it’ll wait here for you.', '<a class="btn" href="/browse">Browse opportunities</a>')}
   ${missing > 0 ? `<p class="nodate">${missing === 1 ? 'One saved program is' : `${missing} saved programs are`} no longer in the list. Usually that means it ended or changed name after a check.</p>` : ''}
 </section>`;
 }
@@ -68,7 +68,7 @@ export const savedPage = {
       if (act === 'keep') {
         const n = addSaved(shared.filter((id) => db.byId.has(id)));
         toast(n === 1 ? 'Saved one program to your list.' : `Saved ${n} programs to your list.`);
-        replaceHash('#/saved');
+        replaceUrl('/saved');
       } else if (act === 'link') {
         try { await copyText(linkFor(items.map((o) => o.id))); toast('Link copied. Open it on any device to get this list there.'); } catch { toast('Couldn’t copy that. Try again?'); }
       } else if (act === 'ics') {

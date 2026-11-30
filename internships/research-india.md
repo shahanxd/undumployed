@@ -10,6 +10,7 @@
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
+| [NGSF Internship Program](#ngsf-internship-program-next-gen-scientists-foundation) | Opens **Dec 1, 2026** · closes **Mar 30, 2027** | ✅ ₹6,000/mo + train fare | UG / PG life-science, Indian institutes, PI-accepted | UG / PG |
 | [HRI Prayagraj: Visiting Students Programme (Physics)](#hri-prayagraj-visiting-students-programme-physics) | **Oct 31, 2026** (Jan–Apr visit) · **Feb 28, 2027** (May–Aug visit) | ✅ Stipend + 3AC fare + hostel | Final-yr BSc / last 2 yrs BTech / MSc | UG / PG |
 | [IAS–INSA–NASI Summer Research Fellowship](#iasinsanasi-summer-research-fellowship-srfp) | **Nov 30, 2026** | ✅ Stipend + train fare | UG/PG in any science/eng, 65%+ | UG / PG |
 | [NCBS / inStem Bengaluru: summer research](#ncbs--instem-bengaluru-summer-research) | **Nov 30, 2026** (via IAS SRFP) + faculty-first | ✅ Via SRFP / lab funds | UG/PG life sciences | UG / PG |
@@ -512,6 +513,26 @@
 **Reality check:** Go faculty-first. A targeted email with relevant code/projects to a CVIT or LTRC professor works far better than any form. Dual-degree culture means interns are treated as junior researchers.
 
 **Apply:** [iiit.ac.in/research-centres](https://www.iiit.ac.in/research-centres/) · [iiit.ac.in/careers](https://www.iiit.ac.in/careers/) · [ihub-data.iiit.ac.in/careers](https://ihub-data.iiit.ac.in/careers)
+
+---
+
+### NGSF Internship Program (Next Gen Scientists Foundation)
+<!-- tags: stage=ug,pg; field=bio,chem,any; region=india; funding=stipend; citizenship=indian-only; gates=faculty-first,enrolled-only; format=in-person -->
+> **Type:** Funded life-science research internship (at another Indian institute) | **Location:** Any Indian institute (remote computational biology allowed) | **Funded:** ✅ ₹6,000/month on-site (₹3,000 remote) for up to 3 months + train fare
+
+| Field | Details |
+|-------|---------|
+| Deadline | Opens **Dec 1, 2026** · closes **Mar 30, 2027** (midnight), reviewed on a rolling basis · interviews in Apr · results before Apr 30, 2027 |
+| Duration | 2 months (56 days minimum) or 3 months (84 days minimum) |
+| Who | Indian-institute students in a 3-year UG (year 2), 4-year UG (years 2 to 3), 2-year master's (year 1) or 5-year integrated programme (years 2 to 4). You need a PI at a different Indian institute who has accepted you. |
+| Stipend | ₹6,000/month on-site, ₹3,000/month remote, up to 3 months; round-trip III-class AC train fare for on-site interns |
+| Stage | UG / PG |
+
+**What it is:** A foundation that pays the stipend while you do a life-science research internship with a PI you find yourself. Remote computational biology interns make up at most 20% of the cohort. Interns write a blog article, send monthly reports and present at a webinar, and get mentoring on higher studies abroad.
+
+**Reality check:** NGSF does not place you. You must already have a PI who accepts you, and the PI needs at least 3 years as faculty and 3 corresponding-author papers. If KVPY, INSA, JNCASR, IIT or IISER already fund you, you cannot take this too. The money is small, so it works best as a top-up for a placement you would take anyway. The page still shows an old internship window, so confirm dates with the programme.
+
+**Apply:** [ngsf.in/ngs-internship-program](https://ngsf.in/ngs-internship-program/)
 
 ---
 

@@ -12,7 +12,7 @@
 |---------|-------------------|--------|-----|-------|
 | [Microsoft Explore India](#microsoft-explore-india) | ⚠️ Unverified: `~Oct–Nov 2026` (not posted yet) | ✅ Paid | 2nd-year UG | UG |
 | [Qualcomm India Interim Engineering Intern](#qualcomm-india-interim-engineering-intern) | `~Aug–Oct 2026` + rolling | ✅ Paid | UG/PG ECE/CS | UG / PG |
-| [Texas Instruments India](#texas-instruments-india) | `~Aug–Oct 2026` (campus) | ✅ Paid | Pre-final UG/PG EE/ECE/CS | UG / PG |
+| [Texas Instruments India](#texas-instruments-india) | Next: ~Oct 2027 | ✅ Paid | Pre-final UG/PG EE/ECE/CS | UG / PG |
 | [Amazon Future Engineer Scholarship (→ internship)](#amazon-future-engineer-scholarship--internship) | ~Nov 2026 (for 2026-27 first-years) | ✅ ₹50k/yr + laptop + internship interview | 1st-year CS/IT women, income <₹4L | UG |
 | [Google SWE Intern India (Summer 2027)](#google-swe-intern-india-summer-2027) | ⚠️ Unverified: `~Nov–Dec 2026` (BS/MS listing not up yet; PhD roles are) | ✅ Paid | Pre-final year UG / 1st-yr PG | UG / PG |
 | [Salesforce, Oracle, Cisco, LinkedIn, Sprinklr: campus-cycle MNCs](#salesforce-oracle-cisco-linkedin-sprinklr-campus-cycle-mncs) | `~Aug–Nov 2026` | ✅ Paid | Pre-final UG/PG | UG / PG |

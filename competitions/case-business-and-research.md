@@ -8,7 +8,9 @@
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
-| [Gemma 4 Developer Agent Competition (Kaggle)](#gemma-4-developer-agent-competition-kaggle) | **Nov 25, 2026** (join) · final submissions Dec 2 | ✅ $110k prizes | 18+, teams of up to 5, online | UG / PG / PhD |
+| [Google Agent Harness on Physical-Engineering's Last Exam (Kaggle)](#google-agent-harness-on-physical-engineerings-last-exam-kaggle) | **Jan 5, 2027** (final submission) | ✅ $400k prizes | Kaggle account, online, see rules | UG / PG / PhD |
+| [NFL Big Data Bowl 2027 (Kaggle)](#nfl-big-data-bowl-2027-kaggle) | **Jan 6, 2027** (final submission) | ✅ $100k pool, $45k student track + Combine trip for finalists | students (own track), online | UG / PG |
+| [Gemma 4 Developer Agent Competition (Kaggle)](#gemma-4-developer-agent-competition-kaggle) | **Dec 2, 2026** (final submissions; joining closed Nov 25) | ✅ $110k prizes | 18+, teams of up to 5, online | UG / PG / PhD |
 | [Vidyarthi Vigyan Manthan](#vidyarthi-vigyan-manthan-vvm) | Next: registration `~Apr–Sep 2027` (2026 closed Sep 30; exams Nov 16–21) | ✅ Cash + camps | classes 6–11, India | HS |
 | [ML Reproducibility Challenge](#ml-reproducibility-challenge) | Next: TMLR-acceptance cutoff `~Sep 2027` (2026 closed Sep 30) | ❌ Publication | ML students | UG / PG / PhD |
 | [IRIS National Fair 2026](#iris-national-fair-india) | Next: registration `~Aug–Oct 2027` (2026 closed Oct 3) | ✅ Fair travel; ISEF trip for winners | classes 5–12, India | HS |
@@ -16,11 +18,11 @@
 | [INSPIRE Awards MANAK](#inspire-awards-manak) | Next: `~Jun–Sep 2027` (2026 closed Oct 10) | ✅ ₹10,000 per selected idea | classes 6–12, India, via school | HS |
 | [Formula Bharat 2027](#formula-bharat) | Next: FB2028 registration `~mid-2027` (FB2027 event Jan 19–24, 2027) | ✅ Prizes | Formula Student teams | UG |
 | [Conrad Challenge](#conrad-challenge) | **Oct 29, 2026** (Activation, free) · **Jan 7, 2027** (Innovation Stage, US$499/team) | ✅ Prizes/scholarships; aid for the stage fee | ages 13–18, global | HS |
-| [University Rover Challenge 2027](#university-rover-challenge-urc) | **Oct 30, 2026** (registration) · finals Jun 2–5, 2027 | ✅ Prize | university teams | UG / PG |
-| [Panini Linguistics Olympiad → IOL](#panini-linguistics-olympiad-plo--iol) | **Oct 31, 2026** (Round 1 registration; exam Nov 29) | ✅ IOL trip funded | grades 6–12, India | HS |
+| [University Rover Challenge 2027](#university-rover-challenge-urc) | Next: ~Oct 2027 | ✅ Prize | university teams | UG / PG |
+| [Panini Linguistics Olympiad → IOL](#panini-linguistics-olympiad-plo--iol) | Next: ~Oct 2027 | ✅ IOL trip funded | grades 6–12, India | HS |
 | [SAEINDIA Aerothon & Supra](#saeindia-aerothon--supra) | Supra 2027 registration closes **Oct 31, 2026** (event Aug 2027) · AeroTHON 2027 `~Feb–Apr 2027` | ✅ Prizes | engineering UG teams | UG |
-| [Solar Decathlon India](#solar-decathlon-india) | **Nov 13, 2026** (or until slots fill) | ❌ Team fee ₹5,000–7,500; finalists get grants + career fair | UG/PG teams, Indian institutions | UG / PG |
-| [Jessup Moot](#jessup-international-law-moot-court) | **Nov 20, 2026** (team registration) · India rounds Jan–Mar 2027 | ✅ Travel for India winners to DC | law students | UG / PG |
+| [Solar Decathlon India](#solar-decathlon-india) | Next: ~Nov 2027 | ❌ Team fee ₹5,000–7,500; finalists get grants + career fair | UG/PG teams, Indian institutions | UG / PG |
+| [Jessup Moot](#jessup-international-law-moot-court) | Next: ~Nov 2027 | ✅ Travel for India winners to DC | law students | UG / PG |
 | [Shell Eco-marathon](#shell-eco-marathon) | APME 2027 (Qatar) cancelled · APME teams may request a US slot (registration closes **Dec 8, 2026**; event Apr 6–10, 2027), Poland (Jun 8–12) or Brazil (Sep 2027) | ✅ Prizes | university teams | UG |
 | [DD Robocon India 2027](#dd-abu-robocon-india) | **Dec 31, 2026** (pre-registration) · finals Jul 1–4, 2027 | ✅ Travel to ABU Robocon (Solo, Indonesia) for winner | engineering college teams | UG |
 | [FIRST Tech Challenge India](#first-tech-challenge-india) | Registration open (2026-27) · regional qualifiers from **Jan 8, 2027** · nationals Feb 2027, Pune | ❌ ₹46,020 per qualifier + kit | ages 12–18 teams | HS |
@@ -44,8 +46,8 @@
 | [Enactus](#enactus) | `Rolling` via campus team | ❌ Free to join (project funding via competitions) | Students on a member campus, mostly UG | UG / PG |
 | [Kaggle competitions](#kaggle-competitions) | `Rolling` | ✅ $ prizes (featured) | anyone | HS / UG / PG / PhD |
 | [Citadel Datathon (Correlation One)](#citadel-datathon-correlation-one) | `Rolling` (several per year) | ✅ up to $100k pool + interviews | UG/PG/PhD, 18+ | UG / PG / PhD |
-| [Indian Rover Challenge](#indian-rover-challenge-irc) | Next: `~Oct 2026` registration (2027 edition not yet announced) · finals `~Jan–Feb 2027` | ✅ Prize; USD 195 + USD 329 fees | university teams | UG |
-| [HUL LIME](#hul-lime) | `⚠️ Unverified: ~Aug–Oct 2026` (Season 18 window not confirmed) | ✅ ₹10 lakh + PPI | 1st-year MBA, India | PG |
+| [Indian Rover Challenge](#indian-rover-challenge-irc) | Next: ~Oct 2027 | ✅ Prize; USD 195 + USD 329 fees | university teams | UG |
+| [HUL LIME](#hul-lime) | Next: ~Oct 2027 | ✅ ₹10 lakh + PPI | 1st-year MBA, India | PG |
 | [BAJA SAEINDIA 2027](#baja-saeindia) | Registration closed Apr 8, 2026 · physical rounds `~Dec 2026–Jan 2027` (mBAJA/eBAJA), `~Jun 2027` (hBAJA/aBAJA) · Next: `~Mar 2027` | ✅ Prizes | engineering UG teams | UG |
 | [GSEA (Global Student Entrepreneur Awards)](#gsea-global-student-entrepreneur-awards) | **Oct 15, 2026** to **Jan 15, 2027**, by India city | ✅ Cash + global final trip | student business owners, 18–30 | UG / PG |
 | [Map the System](#map-the-system) | `⚠️ Unverified: 2027 edition not announced; campus rounds ~Jan–Apr 2027 if it runs` | ✅ £ prizes; travel to Oxford final | students at registered institutions | UG / PG |
@@ -581,6 +583,25 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 ---
 
+### Google Agent Harness on Physical-Engineering's Last Exam (Kaggle)
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs,mech,civil,ee; region=remote; funding=prize; citizenship=any; gates=team; format=remote; edition=one-off; expires=2027-01-26 -->
+> **Type:** Kaggle featured hackathon (Google) | **Location:** Online | **Funded:** ✅ $400,000 prize pool
+
+| Field | Details |
+|-------|---------|
+| Deadline | Final submission **Jan 5, 2027** (11:59 PM UTC) · Stage 1 judging done Jan 19 · winners announced **Jan 26, 2027** |
+| Who | Kaggle account holders; see the Rules tab for age, team size and country conditions before you join |
+| Prize | $400,000 in total; the Kaggle page lists the split by place |
+| Stage | UG / PG / PhD |
+
+**What it is:** Build an open-source autonomous agent harness, pair it with one of 11 Google-sponsored models, and attempt Physical-Engineering's Last Exam: 85 long-horizon structural, civil, electrical and mechanical engineering tasks. A written submission (up to 2,000 words with set figures) and a public GitHub repo are required. The top 100 go to a hidden-test round.
+
+**Reality check:** This is agent engineering with a reproducibility check, not a quick notebook. Entries that hard-code outputs are disqualified, and prizes need a minimum test score. Only about 125 teams had submitted when we read the page, so it is less crowded than most Kaggle prizes. Engineering students with some LLM tooling skill have an edge.
+
+**Apply:** [kaggle.com/competitions/physical-engineerings-last-exam](https://www.kaggle.com/competitions/physical-engineerings-last-exam)
+
+---
+
 ## Data science & quant
 
 ### Kaggle competitions
@@ -646,6 +667,25 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 **Reality check:** Undergraduate entries are judged in their own category and may be team projects, so a solid course or summer research project is a realistic entry. The track pays no travel, and Gary Marsden Travel Award deadlines can fall before the SRC deadline, so apply for that early.
 
 **Apply:** [chi2027.acm.org/authors/student-research-competition](https://chi2027.acm.org/authors/student-research-competition/) · [src.acm.org](https://src.acm.org/)
+
+---
+
+### NFL Big Data Bowl 2027 (Kaggle)
+<!-- tags: stage=ug,pg,grad; field=cs,ai,math; region=remote; funding=prize; citizenship=any; gates=team,enrolled-only; format=remote -->
+> **Type:** Sports analytics competition (NFL, on Kaggle) | **Location:** Online; finalists present at the NFL Scouting Combine | **Funded:** ✅ $100,000 pool ($45,000 for the student track) + Combine invitation
+
+| Field | Details |
+|-------|---------|
+| Deadline | Final submission **Jan 6, 2027** (11:59 PM UTC) · judging Jan 7 to Jan 25 · results ~Jan 26, 2027 |
+| Who | University track: individuals or groups made up entirely of students (the NFL announcement says undergraduate or graduate; the Kaggle page says undergraduate), with verification possible. Open track: anyone outside college. Check the Rules tab for country and age conditions. |
+| Prize | University track: 3 finalists at $10,000, 3 runners-up at $5,000. Open track has the same split. $10,000 grand prize for one finalist team at the Combine. |
+| Stage | UG / PG |
+
+**What it is:** Analyse 10 Hz Combine sensor tracking data against later regular-season NFL game data to find signals that help scouts and coaches. The submission is a written analysis, not a leaderboard score. There is also an NFL mentorship programme.
+
+**Reality check:** Football domain knowledge counts, and a clear written report matters more than model complexity. Finalists present in person at the Combine, and the page does not say whether travel from India is covered. Check the rules on student eligibility and travel before you commit weeks to it.
+
+**Apply:** [kaggle.com/competitions/nfl-big-data-bowl-2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027)
 
 ---
 

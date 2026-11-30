@@ -1,7 +1,7 @@
 // The detail panel for one opportunity or event.
 import { db, fmtDays, fmtDate } from './data.js';
 import { esc, icon, inline, block, plain, CAT_SHORT, toast, copyText } from './ui.js';
-import { isSaved, parseHash, hashFor, replaceHash, reducedMotion } from './state.js';
+import { isSaved, parseUrl, urlFor, replaceUrl, reducedMotion } from './state.js';
 import { icsForDeadlines, download } from './ics.js';
 import { REPO_URL } from './config.js';
 
@@ -130,18 +130,18 @@ export function closeDrawer() {
 
 /** Close from inside the panel: step back in history if we came from a click, otherwise rewrite the URL. */
 export function requestClose() {
-  const { route, params } = parseHash();
+  const { route, params } = parseUrl();
   if (route !== 'o' && route !== 'e') { closeDrawer(); return; }
   if (pushed) { history.back(); return; }
   const base = params.get('from') || (route === 'e' ? 'events' : 'browse');
   params.delete('from');
-  replaceHash(hashFor(base, params));
+  replaceUrl(urlFor(base, params));
 }
 
 /** A clean link to what's open: no page state, just the entry. */
 function shareLink() {
-  const { route, id } = parseHash();
-  return `${location.origin}${location.pathname}${hashFor(route, null, id)}`;
+  const { route, id } = parseUrl();
+  return `${location.origin}${urlFor(route, null, id)}`;
 }
 
 drawer.addEventListener('click', async (e) => {

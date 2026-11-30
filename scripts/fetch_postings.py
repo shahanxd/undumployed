@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Collect open internship and new-grad roles from the job boards in internships/hiring-now.md.
+
+Usage:  python scripts/fetch_postings.py          # writes site/data/postings.json
+
+A GitHub Action runs this every few hours. It only reads the public job lists companies publish for
+their own careers pages (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday, Amazon,
+Eightfold), keeps roles that are internships or for new graduates, notes whether each is in India,
+remote or abroad, and remembers the day it was first seen. A role that's gone from its board is dropped. The file
+is only rewritten when the set of roles changes, so a quiet run makes no commit.
+
+No third-party dependencies.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LIST = ROOT / "internships" / "hiring-now.md"
+OUT = ROOT / "site" / "data" / "postings.json"
+HEADERS = {"User-Agent": "undumployed-hiring-now/1.0 (+https://github.com/shahanxd/undumployed)", "Accept": "application/json"}
+TODAY = dt.date.today()
+
+INTERN = re.compile(r"\b(interns?|internships?|co-?op|apprentice(ship)?|trainee|summer (analyst|associate|engineer|student))\b", re.I)
+GRAD = re.compile(r"\b(new grad(uate)?s?|graduate (engineer|program(me)?|analyst|trainee|software|developer|scheme)|university grad(uate)?s?|"
+                  r"campus (hire|hiring)|fresher|early[- ]career|entry[- ]level|class of 202\d|202\d grad(uate)?s?|recent grad(uate)?s?)\b", re.I)
+SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|director|head of|vp|vice president|architect)\b", re.I)
+INDIA = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|new delhi|gurgaon|gurugram|noida|chennai|kolkata|ahmedabad|"
+                   r"jaipur|kochi|chandigarh|indore|coimbatore|thiruvananthapuram|trivandrum|mysuru|mysore|vadodara|bhubaneswar|goa)\b", re.I)
+REMOTE_OK = re.compile(r"\b(anywhere|worldwide|global|apac|asia)\b", re.I)
+AREAS = [
+    ("data", re.compile(r"\b(data|machine learning|ml|ai|research|scientist|analytics|quant(itative)?|statistic)", re.I)),
+    ("software", re.compile(r"\b(software|swe|sde|developer|engineer(ing)?|backend|back-end|frontend|front-end|full[- ]?stack|mobile|android|ios|devops|sre|infrastructure|security|platform|systems|firmware|hardware|silicon|design verification|vlsi)", re.I)),
+    ("product", re.compile(r"\b(product|design|ux|ui|creative)", re.I)),
+    ("business", re.compile(r"\b(business|finance|financial|analyst|marketing|sales|operations|ops|hr|people|legal|strategy|consult|account|growth|content|trading)", re.I)),
+]
+
+
+def get(url: str, body: dict | None = None):
+    data = json.dumps(body).encode() if body is not None else None
+    headers = {**HEADERS, **({"Content-Type": "application/json"} if body is not None else {})}
+    with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as r:
+        return json.loads(r.read().decode("utf-8", "replace"))
+
+
+def day(value) -> str | None:
+    """A posting date from any board's format, as YYYY-MM-DD."""
+    if not value:
+        return None
+    if isinstance(value, (int, float)):
+        return dt.datetime.fromtimestamp(value / (1000 if value > 1e11 else 1), dt.timezone.utc).date().isoformat()
+    s = str(value)
+    m = re.match(r"\d{4}-\d{2}-\d{2}", s)
+    if m:
+        return m.group(0)
+    m = re.search(r"Posted (Today|Yesterday|(\d+)\+? Days? Ago)", s, re.I)  # Workday
+    if m:
+        n = 0 if m.group(1).lower() == "today" else 1 if m.group(1).lower() == "yesterday" else int(m.group(2))
+        return (TODAY - dt.timedelta(days=n)).isoformat()
+    try:
+        return dt.datetime.strptime(s.strip(), "%B %d, %Y").date().isoformat()  # Amazon
+    except ValueError:
+        return None
+
+
+# ---------------------------------------------------------------- one reader per kind of job board
+def greenhouse(ref):
+    for j in get(f"https://boards-api.greenhouse.io/v1/boards/{ref}/jobs")["jobs"]:
+        yield j["title"], (j.get("location") or {}).get("name", ""), j["absolute_url"], j.get("first_published") or j.get("updated_at")
+
+
+def lever(ref):
+    for j in get(f"https://api.lever.co/v0/postings/{ref}?mode=json"):
+        c = j.get("categories") or {}
+        place = " / ".join(c.get("allLocations") or [c.get("location", "")])
+        yield j["text"], place + (" (remote)" if j.get("workplaceType") == "remote" else ""), j["hostedUrl"], j.get("createdAt")
+
+
+def ashby(ref):
+    for j in get(f"https://api.ashbyhq.com/posting-api/job-board/{ref}")["jobs"]:
+        if j.get("isListed") is False:
+            continue
+        places = [j.get("location", "")] + [s.get("location", "") for s in j.get("secondaryLocations") or []]
+        yield j["title"], " / ".join(p for p in places if p) + (" (remote)" if j.get("isRemote") else ""), j["jobUrl"], j.get("publishedAt")
+
+
+def workable(ref):
+    for j in get(f"https://apply.workable.com/api/v1/widget/accounts/{ref}")["jobs"]:
+        place = ", ".join(x for x in [j.get("city"), j.get("country")] if x) + (" (remote)" if j.get("telecommuting") else "")
+        yield j["title"], place, j["url"], j.get("published_on")
+
+
+def smartrecruiters(ref):
+    for country in ("in", None):  # India first, then everything else for remote roles
+        offset = 0
+        while offset < 1000:
+            q = f"https://api.smartrecruiters.com/v1/companies/{ref}/postings?limit=100&offset={offset}" + (f"&country={country}" if country else "&q=remote")
+            page = get(q)
+            for j in page.get("content", []):
+                loc = j.get("location") or {}
+                place = ", ".join(x for x in [loc.get("city"), loc.get("country", "").upper()] if x) + (" (remote)" if loc.get("remote") else "")
+                place = place.replace(", IN", ", India")
+                yield j["name"], place, f"https://jobs.smartrecruiters.com/{ref}/{j['id']}", j.get("releasedDate")
+            offset += 100
+            if offset >= page.get("totalFound", 0):
+                break
+
+
+def workday(ref):
+    m = re.match(r"([a-z0-9-]+)\.(wd\d+)/(.+)", ref)
+    host, tenant, site = (f"{m[1]}.{m[2]}.myworkdayjobs.com", m[1], m[3]) if m else ref.split("/", 2)
+    for text in ("intern", "graduate"):
+        for offset in (0, 20, 40):
+            page = get(f"https://{host}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text})
+            for j in page.get("jobPostings", []):
+                yield j["title"], j.get("locationsText", ""), f"https://{host}/en-US/{site}{j['externalPath']}", j.get("postedOn")
+            time.sleep(2)  # Workday asks for a gentle pace
+            if offset + 20 >= page.get("total", 0):
+                break
+
+
+def amazon(_ref):
+    for text in ("intern", "graduate"):
+        page = get(f"https://www.amazon.jobs/en/search.json?base_query={text}&loc_query=India&result_limit=100&offset=0")
+        for j in page.get("jobs", []):
+            place = j.get("normalized_location") or ", ".join(x for x in [j.get("city"), j.get("country_code")] if x)
+            yield j["title"], place.replace("IND", "India"), "https://www.amazon.jobs" + j["job_path"], j.get("posted_date")
+
+
+def eightfold(ref):
+    host, domain = ref.split("/", 1)
+    for text in ("intern", "graduate"):
+        page = get(f"https://{host}/api/apply/v2/jobs?domain={domain}&start=0&num=100&query={text}")
+        for j in page.get("positions", []):
+            place = " / ".join(j.get("locations") or [j.get("location", "")])
+            yield j["name"], place, j.get("canonicalPositionUrl") or f"https://{host}/careers/job/{j['id']}", j.get("t_create")
+
+
+READERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workable": workable, "smartrecruiters": smartrecruiters,
+           "workday": workday, "amazon": amazon, "eightfold": eightfold}
+
+
+def companies():
+    rows = []
+    for line in LIST.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*`([a-z]+):([^`]*)`\s*\|", line)
+        if m:
+            rows.append({"company": m[1], "tier": m[2], "kind": m[3], "ref": m[4]})
+    return rows
+
+
+def keep(title: str, place: str):
+    """(kind, area, where) if the role belongs on the page, else None. where is india, remote or abroad."""
+    kind = "intern" if INTERN.search(title) else "grad" if GRAD.search(title) else None
+    # "Sr. Executive, Trainee Engagement" is not for students; "Senior Analyst Intern" still is
+    if not kind or (SENIOR.search(title) and not re.search(r"\bintern(ship)?s?\b", title, re.I)):
+        return None
+    remote = re.search(r"\bremote\b", f"{title} {place}", re.I)
+    if INDIA.search(place) or INDIA.search(title):
+        where = "india"
+    elif remote and (REMOTE_OK.search(place) or not re.sub(r"(?i)[\s()]|remote", "", place)):
+        where = "remote"
+    else:
+        where = "abroad"
+    area = next((a for a, rx in AREAS if rx.search(title)), "other")
+    return kind, area, where
+
+
+def collect(c):
+    try:
+        found = []
+        for title, place, url, posted in READERS[c["kind"]](c["ref"]):
+            hit = keep(title, place)
+            if hit:
+                found.append({"company": c["company"], "tier": c["tier"], "title": re.sub(r"\s+", " ", title).strip(),
+                              "location": re.sub(r"\s+", " ", place or "").strip(" /,") or "Remote",
+                              "url": url, "type": hit[0], "area": hit[1], "where": hit[2], "posted": day(posted)})
+        return c, found, None
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError) as e:
+        return c, [], f"{type(e).__name__}: {e}"[:120]
+
+
+def main():
+    watched = companies()
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"postings": []}
+    first_seen = {p["id"]: p["firstSeen"] for p in old.get("postings", [])}
+    postings, failed = [], []
+    # Workday boards one at a time (they rate-limit); everything else in parallel
+    slow = [c for c in watched if c["kind"] == "workday"]
+    fast = [c for c in watched if c["kind"] != "workday"]
+    with ThreadPoolExecutor(8) as ex:
+        results = list(ex.map(collect, fast))
+    results += [collect(c) for c in slow]
+    for c, found, err in results:
+        if err:
+            failed.append(c["company"])
+            # keep a board's last known roles through one bad fetch rather than flicker them away
+            postings += [p for p in old.get("postings", []) if p["company"] == c["company"]]
+            print(f"  skipped {c['company']}: {err}", file=sys.stderr)
+            continue
+        for p in found:
+            p["id"] = hashlib.sha1(p["url"].encode()).hexdigest()[:12]
+            p["firstSeen"] = first_seen.get(p["id"]) or min(p["posted"] or TODAY.isoformat(), TODAY.isoformat())
+            postings.append(p)
+    seen, unique = set(), []
+    for p in sorted(postings, key=lambda p: (p["firstSeen"], p["company"], p["title"]), reverse=True):
+        if p["id"] not in seen:
+            seen.add(p["id"])
+            unique.append(p)
+    data = {"updated": old.get("updated"), "companies": len(watched), "postings": unique}
+    if [p["id"] for p in unique] != [p["id"] for p in old.get("postings", [])] or data["companies"] != old.get("companies"):
+        data["updated"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+        OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8", newline="\n")
+        here = sum(1 for p in unique if p["where"] != "abroad")
+        print(f"wrote {OUT.relative_to(ROOT)}: {len(unique)} roles ({here} in India or remote) at {len({p['company'] for p in unique})} of {len(watched)} companies")
+    else:
+        print(f"no change: {len(unique)} roles")
+    if failed:
+        print(f"{len(failed)} boards failed this run: {', '.join(failed)}")
+
+
+if __name__ == "__main__":
+    main()

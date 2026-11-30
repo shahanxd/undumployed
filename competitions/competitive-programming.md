@@ -13,7 +13,7 @@
 | [Topcoder](#topcoder) | Marathon Matches **Oct 7–Oct 14, 2026** · **Nov 25–Dec 2, 2026** (SRMs ended 2023) | ✅ Tournament cash prizes | Topcoder members | any |
 | [Advent of Code](#advent-of-code) | **Dec 1, 2026** (daily puzzles until mid-Dec) | ❌ Free | anyone | HS / UG / PG |
 | [Putnam](#putnam-competition) | **Dec 5, 2026** (first Sat of Dec) | ✅ Cash prizes | UG at US/Canadian universities | UG |
-| [IEEEXtreme 20.0](#ieeextreme) | **Oct 28, 2026** (registration, extended) · contest Oct 31 | ✅ Prize (trip to IEEE conf / cash) | IEEE student members, teams of 3 | UG / PG |
+| [IEEEXtreme 20.0](#ieeextreme) | Next: ~Oct 2027 | ✅ Prize (trip to IEEE conf / cash) | IEEE student members, teams of 3 | UG / PG |
 | [Meta Hacker Cup 2026](#meta-hacker-cup) | ⚠️ No 2026 season announced yet (2025: registration Oct 3, Round 1 Oct 18) | ✅ Cash (1st $20,000; top 25 paid) | anyone | HS / UG / PG / PhD |
 | [ZCO / INOI (Indian Computing Olympiad)](#indian-computing-olympiad-zco--zio--inoi) | ZIO **Nov 21, 2026** · ZCO Dec 12 · INOI ~Feb 2027 (register now) | ✅ Fully funded IOI trip | school students up to class 12 | HS |
 | [TCS CodeVita Season 14](#tcs-codevita) | Registration open, closes `~Nov 13, 2026` · pre-qualifier ~Dec 11–12 | ✅ $20,000 top-3 + finale travel | students graduating 2027–2030 | UG / PG |
