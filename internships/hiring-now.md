@@ -6,9 +6,9 @@ These are collected automatically, not hand-checked like the rest of the list. E
 
 **Add a company:** add a row with its job board. The board is where its careers page sends you: `greenhouse:<id>` for `boards.greenhouse.io/<id>`, `lever:<id>` for `jobs.lever.co/<id>`, `ashby:<id>` for `jobs.ashbyhq.com/<id>`, `smartrecruiters:<id>` for `jobs.smartrecruiters.com/<id>`, `workable:<id>` for `apply.workable.com/<id>`, `workday:<tenant>.wd<n>/<site>` for `<tenant>.wd<n>.myworkdayjobs.com/<site>`. Tiers: Big tech, Quant & trading, Banks, payments & fintech, Product & software, AI labs & AI startups, Indian product & startups, Chips & hardware.
 
-Google, Apple, Microsoft, JPMorgan Chase and Goldman Sachs have their own careers search instead of a common job board; the fetcher has a reader for each (`google:`, `apple:`, `microsoft:`, `jpmorgan:`, `goldman:`). Not watched yet: Meta, Citadel, D. E. Shaw, Flipkart, PhonePe and Zoho, whose careers sites either block automated reading or load roles in a way that can't be read reliably. Their programs are in the hand-checked list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
+Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search instead of a common job board; the fetcher has a reader for each (`google:`, `apple:`, `jpmorgan:`, `goldman:`). Not watched yet: Microsoft, Meta, Citadel, D. E. Shaw, Flipkart, PhonePe and Zoho, whose careers sites either block automated reading or load roles in a way that can't be read reliably. Their programs are in the hand-checked list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
 
-**243 companies**
+**242 companies**
 
 | Company | Tier | Job board |
 |---------|------|-----------|
@@ -18,7 +18,6 @@ Google, Apple, Microsoft, JPMorgan Chase and Goldman Sachs have their own career
 | Apple | Big tech | `apple:` |
 | ByteDance | Big tech | `smartrecruiters:ByteDance` |
 | Google | Big tech | `google:` |
-| Microsoft | Big tech | `microsoft:` |
 | Netflix | Big tech | `eightfold:explore.jobs.netflix.net/netflix.com` |
 | NVIDIA | Big tech | `workday:nvidia.wd5/NVIDIAExternalCareerSite` |
 | Salesforce | Big tech | `workday:salesforce.wd12/External_Career_Site` |
