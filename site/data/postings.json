@@ -1,20 +1,7 @@
 {
-"updated": "2026-11-30T19:13Z",
-"companies": 243,
+"updated": "2026-11-30T19:19Z",
+"companies": 242,
 "postings": [
-{
-"company": "Zscaler",
-"tier": "Product & software",
-"title": "Professional Services Consultant",
-"location": "Bangalore, IND",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5307240007",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-11-30",
-"id": "528355568378",
-"firstSeen": "2026-11-30"
-},
 {
 "company": "Zscaler",
 "tier": "Product & software",
@@ -26,6 +13,19 @@
 "where": "india",
 "posted": "2026-11-30",
 "id": "f9a6612a7692",
+"firstSeen": "2026-11-30"
+},
+{
+"company": "Zscaler",
+"tier": "Product & software",
+"title": "Professional Services Consultant",
+"location": "Bangalore, IND",
+"url": "https://job-boards.greenhouse.io/zscaler/jobs/5307240007",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-11-30",
+"id": "528355568378",
 "firstSeen": "2026-11-30"
 },
 {
@@ -1799,19 +1799,6 @@
 {
 "company": "Amazon",
 "tier": "Big tech",
-"title": "System Dev Engineer, WWRR Tech - F Fixed",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.amazon.jobs/en/jobs/10616709/system-dev-engineer-wwrr-tech-f-fixed",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-11-30",
-"id": "61d99ec24038",
-"firstSeen": "2026-11-30"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
 "title": "Solutions Architect Intern",
 "location": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS",
 "url": "https://www.amazon.jobs/en/jobs/10616249/solutions-architect-intern",
@@ -3048,19 +3035,6 @@
 "company": "Amazon",
 "tier": "Big tech",
 "title": "Account Mgr Intern 2027",
-"location": "Providencia, Santiago Metropolitan Region, CHL",
-"url": "https://www.amazon.jobs/en/jobs/10615568/account-mgr-intern-2027",
-"type": "intern",
-"area": "business",
-"where": "abroad",
-"posted": "2026-11-26",
-"id": "eec400ee920f",
-"firstSeen": "2026-11-26"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Account Mgr Intern 2027",
 "location": "Buenos Aires City, Buenos Aires Autonomous City, ARG",
 "url": "https://www.amazon.jobs/en/jobs/10615564/account-mgr-intern-2027",
 "type": "intern",
@@ -3068,6 +3042,19 @@
 "where": "abroad",
 "posted": "2026-11-26",
 "id": "3274ee62807d",
+"firstSeen": "2026-11-26"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Account Mgr Intern 2027",
+"location": "Providencia, Santiago Metropolitan Region, CHL",
+"url": "https://www.amazon.jobs/en/jobs/10615568/account-mgr-intern-2027",
+"type": "intern",
+"area": "business",
+"where": "abroad",
+"posted": "2026-11-26",
+"id": "eec400ee920f",
 "firstSeen": "2026-11-26"
 },
 {
@@ -4153,19 +4140,6 @@
 "company": "Lightmatter",
 "tier": "AI labs & AI startups",
 "title": "Design Verification, Intern Summer 2027",
-"location": "Mountain View, CA",
-"url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-11-24",
-"id": "fa42fdda0403",
-"firstSeen": "2026-11-24"
-},
-{
-"company": "Lightmatter",
-"tier": "AI labs & AI startups",
-"title": "Design Verification, Intern Summer 2027",
 "location": "Boston, MA",
 "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
 "type": "intern",
@@ -4173,6 +4147,19 @@
 "where": "abroad",
 "posted": "2026-11-24",
 "id": "e4db54a6464c",
+"firstSeen": "2026-11-24"
+},
+{
+"company": "Lightmatter",
+"tier": "AI labs & AI startups",
+"title": "Design Verification, Intern Summer 2027",
+"location": "Mountain View, CA",
+"url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
+"type": "intern",
+"area": "software",
+"where": "abroad",
+"posted": "2026-11-24",
+"id": "fa42fdda0403",
 "firstSeen": "2026-11-24"
 },
 {
@@ -6870,19 +6857,6 @@
 "company": "Lucid Software",
 "tier": "Product & software",
 "title": "Product Management Internship - Summer 2027",
-"location": "Salt Lake City, UT",
-"url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239814004",
-"type": "intern",
-"area": "product",
-"where": "abroad",
-"posted": "2026-11-18",
-"id": "d884d27cf253",
-"firstSeen": "2026-11-18"
-},
-{
-"company": "Lucid Software",
-"tier": "Product & software",
-"title": "Product Management Internship - Summer 2027",
 "location": "Raleigh, NC",
 "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239818004",
 "type": "intern",
@@ -6890,6 +6864,19 @@
 "where": "abroad",
 "posted": "2026-11-18",
 "id": "162a19a497db",
+"firstSeen": "2026-11-18"
+},
+{
+"company": "Lucid Software",
+"tier": "Product & software",
+"title": "Product Management Internship - Summer 2027",
+"location": "Salt Lake City, UT",
+"url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239814004",
+"type": "intern",
+"area": "product",
+"where": "abroad",
+"posted": "2026-11-18",
+"id": "d884d27cf253",
 "firstSeen": "2026-11-18"
 },
 {
@@ -8391,19 +8378,6 @@
 "company": "Schonfeld",
 "tier": "Quant & trading",
 "title": "2027 Software Engineering Intern",
-"location": "Singapore, Central, Singapore",
-"url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-11-11",
-"id": "1a8ebdeb275f",
-"firstSeen": "2026-11-11"
-},
-{
-"company": "Schonfeld",
-"tier": "Quant & trading",
-"title": "2027 Software Engineering Intern",
 "location": "Hong Kong, Hong Kong",
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
 "type": "intern",
@@ -8411,6 +8385,19 @@
 "where": "abroad",
 "posted": "2026-11-11",
 "id": "b71741e52cb5",
+"firstSeen": "2026-11-11"
+},
+{
+"company": "Schonfeld",
+"tier": "Quant & trading",
+"title": "2027 Software Engineering Intern",
+"location": "Singapore, Central, Singapore",
+"url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+"type": "intern",
+"area": "software",
+"where": "abroad",
+"posted": "2026-11-11",
+"id": "1a8ebdeb275f",
 "firstSeen": "2026-11-11"
 },
 {
@@ -8704,6 +8691,19 @@
 "tier": "AI labs & AI startups",
 "title": "Analog Engineering Intern - Summer 2027",
 "location": "Mountain View, CA",
+"url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
+"type": "intern",
+"area": "software",
+"where": "abroad",
+"posted": "2026-11-11",
+"id": "392978183f10",
+"firstSeen": "2026-11-11"
+},
+{
+"company": "Lightmatter",
+"tier": "AI labs & AI startups",
+"title": "Analog Engineering Intern - Summer 2027",
+"location": "Mountain View, CA",
 "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
 "type": "intern",
 "area": "software",
@@ -8723,19 +8723,6 @@
 "where": "abroad",
 "posted": "2026-11-11",
 "id": "358dfa4126d1",
-"firstSeen": "2026-11-11"
-},
-{
-"company": "Lightmatter",
-"tier": "AI labs & AI startups",
-"title": "Analog Engineering Intern - Summer 2027",
-"location": "Mountain View, CA",
-"url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-11-11",
-"id": "392978183f10",
 "firstSeen": "2026-11-11"
 },
 {
@@ -11563,19 +11550,6 @@
 "company": "Celonis",
 "tier": "Product & software",
 "title": "Intern Strategic Program Management",
-"location": "Madrid, Spain",
-"url": "https://job-boards.greenhouse.io/celonis/jobs/8156996003?gh_jid=8156996003",
-"type": "intern",
-"area": "other",
-"where": "abroad",
-"posted": "2026-11-03",
-"id": "3c46f919268f",
-"firstSeen": "2026-11-03"
-},
-{
-"company": "Celonis",
-"tier": "Product & software",
-"title": "Intern Strategic Program Management",
 "location": "Munich, Germany",
 "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003",
 "type": "intern",
@@ -11583,6 +11557,19 @@
 "where": "abroad",
 "posted": "2026-11-03",
 "id": "a1ed5c3c2d16",
+"firstSeen": "2026-11-03"
+},
+{
+"company": "Celonis",
+"tier": "Product & software",
+"title": "Intern Strategic Program Management",
+"location": "Madrid, Spain",
+"url": "https://job-boards.greenhouse.io/celonis/jobs/8156996003?gh_jid=8156996003",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": "2026-11-03",
+"id": "3c46f919268f",
 "firstSeen": "2026-11-03"
 },
 {
@@ -13188,19 +13175,6 @@
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
 "title": "Master's Machine Learning Engineer, Intern",
-"location": "San Francisco, New York City, Seattle",
-"url": "https://stripe.com/jobs/search?gh_jid=8333074",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-10-30",
-"id": "7c2d1c6811f9",
-"firstSeen": "2026-10-30"
-},
-{
-"company": "Stripe",
-"tier": "Banks, payments & fintech",
-"title": "Master's Machine Learning Engineer, Intern",
 "location": "Toronto",
 "url": "https://stripe.com/jobs/search?gh_jid=8333122",
 "type": "intern",
@@ -13208,6 +13182,19 @@
 "where": "abroad",
 "posted": "2026-10-30",
 "id": "a9d7c6e21d4a",
+"firstSeen": "2026-10-30"
+},
+{
+"company": "Stripe",
+"tier": "Banks, payments & fintech",
+"title": "Master's Machine Learning Engineer, Intern",
+"location": "San Francisco, New York City, Seattle",
+"url": "https://stripe.com/jobs/search?gh_jid=8333074",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-10-30",
+"id": "7c2d1c6811f9",
 "firstSeen": "2026-10-30"
 },
 {
@@ -13722,12 +13709,12 @@
 "tier": "Product & software",
 "title": "Account Development Representative Intern - Phoenix",
 "location": "Phoenix, Arizona, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325056?gh_jid=8325056",
+"url": "https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371",
 "type": "intern",
 "area": "business",
 "where": "abroad",
 "posted": "2026-10-26",
-"id": "cb42a8d29160",
+"id": "d17bf0d037a0",
 "firstSeen": "2026-10-26"
 },
 {
@@ -13735,12 +13722,12 @@
 "tier": "Product & software",
 "title": "Account Development Representative Intern - Phoenix",
 "location": "Phoenix, Arizona, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371",
+"url": "https://www.samsara.com/company/careers/roles/8325056?gh_jid=8325056",
 "type": "intern",
 "area": "business",
 "where": "abroad",
 "posted": "2026-10-26",
-"id": "d17bf0d037a0",
+"id": "cb42a8d29160",
 "firstSeen": "2026-10-26"
 },
 {
@@ -13774,19 +13761,6 @@
 "tier": "Product & software",
 "title": "(New Grad) Account Development Representative II - Phoenix",
 "location": "Phoenix, Arizona, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054",
-"type": "grad",
-"area": "business",
-"where": "abroad",
-"posted": "2026-10-26",
-"id": "71c3d41ac249",
-"firstSeen": "2026-10-26"
-},
-{
-"company": "Samsara",
-"tier": "Product & software",
-"title": "(New Grad) Account Development Representative II - Phoenix",
-"location": "Phoenix, Arizona, United States",
 "url": "https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356",
 "type": "grad",
 "area": "business",
@@ -13798,14 +13772,14 @@
 {
 "company": "Samsara",
 "tier": "Product & software",
-"title": "(New Grad) Account Development Representative II - Atlanta",
-"location": "Atlanta, Georgia, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055",
+"title": "(New Grad) Account Development Representative II - Phoenix",
+"location": "Phoenix, Arizona, United States",
+"url": "https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054",
 "type": "grad",
 "area": "business",
 "where": "abroad",
 "posted": "2026-10-26",
-"id": "d8e8c46e63c4",
+"id": "71c3d41ac249",
 "firstSeen": "2026-10-26"
 },
 {
@@ -13819,6 +13793,19 @@
 "where": "abroad",
 "posted": "2026-10-26",
 "id": "f5f8e54effab",
+"firstSeen": "2026-10-26"
+},
+{
+"company": "Samsara",
+"tier": "Product & software",
+"title": "(New Grad) Account Development Representative II - Atlanta",
+"location": "Atlanta, Georgia, United States",
+"url": "https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055",
+"type": "grad",
+"area": "business",
+"where": "abroad",
+"posted": "2026-10-26",
+"id": "d8e8c46e63c4",
 "firstSeen": "2026-10-26"
 },
 {
@@ -15541,19 +15528,6 @@
 "company": "Sigma Computing",
 "tier": "Product & software",
 "title": "Technical Writer Intern (Summer 2027)",
-"location": "San Francisco, CA",
-"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
-"type": "intern",
-"area": "other",
-"where": "abroad",
-"posted": "2026-10-14",
-"id": "54c8127648dd",
-"firstSeen": "2026-10-14"
-},
-{
-"company": "Sigma Computing",
-"tier": "Product & software",
-"title": "Technical Writer Intern (Summer 2027)",
 "location": "New York, NY",
 "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
 "type": "intern",
@@ -15561,6 +15535,19 @@
 "where": "abroad",
 "posted": "2026-10-14",
 "id": "5241443fd62d",
+"firstSeen": "2026-10-14"
+},
+{
+"company": "Sigma Computing",
+"tier": "Product & software",
+"title": "Technical Writer Intern (Summer 2027)",
+"location": "San Francisco, CA",
+"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": "2026-10-14",
+"id": "54c8127648dd",
 "firstSeen": "2026-10-14"
 },
 {
@@ -16763,19 +16750,6 @@
 "company": "Sigma Computing",
 "tier": "Product & software",
 "title": "AI/ML PhD Intern (Summer 2027)",
-"location": "New York, New York",
-"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-10-06",
-"id": "debabc0bf970",
-"firstSeen": "2026-10-06"
-},
-{
-"company": "Sigma Computing",
-"tier": "Product & software",
-"title": "AI/ML PhD Intern (Summer 2027)",
 "location": "San Francisco, CA",
 "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
 "type": "intern",
@@ -16783,6 +16757,19 @@
 "where": "abroad",
 "posted": "2026-10-06",
 "id": "604d868a671f",
+"firstSeen": "2026-10-06"
+},
+{
+"company": "Sigma Computing",
+"tier": "Product & software",
+"title": "AI/ML PhD Intern (Summer 2027)",
+"location": "New York, New York",
+"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-10-06",
+"id": "debabc0bf970",
 "firstSeen": "2026-10-06"
 },
 {
@@ -17270,19 +17257,6 @@
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
 "title": "PhD Data Scientist, Intern",
-"location": "New York, Seattle, South San Francisco HQ",
-"url": "https://stripe.com/jobs/search?gh_jid=8194283",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-10-01",
-"id": "63e5c18cdfb3",
-"firstSeen": "2026-10-01"
-},
-{
-"company": "Stripe",
-"tier": "Banks, payments & fintech",
-"title": "PhD Data Scientist, Intern",
 "location": "Toronto",
 "url": "https://stripe.com/jobs/search?gh_jid=8194285",
 "type": "intern",
@@ -17295,14 +17269,14 @@
 {
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
-"title": "Data Analyst, Intern",
+"title": "PhD Data Scientist, Intern",
 "location": "New York, Seattle, South San Francisco HQ",
-"url": "https://stripe.com/jobs/search?gh_jid=8194291",
+"url": "https://stripe.com/jobs/search?gh_jid=8194283",
 "type": "intern",
 "area": "data",
 "where": "abroad",
 "posted": "2026-10-01",
-"id": "2852b4eca2c6",
+"id": "63e5c18cdfb3",
 "firstSeen": "2026-10-01"
 },
 {
@@ -17316,6 +17290,19 @@
 "where": "abroad",
 "posted": "2026-10-01",
 "id": "a9bcb3c56e24",
+"firstSeen": "2026-10-01"
+},
+{
+"company": "Stripe",
+"tier": "Banks, payments & fintech",
+"title": "Data Analyst, Intern",
+"location": "New York, Seattle, South San Francisco HQ",
+"url": "https://stripe.com/jobs/search?gh_jid=8194291",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-10-01",
+"id": "2852b4eca2c6",
 "firstSeen": "2026-10-01"
 },
 {
@@ -17969,6 +17956,19 @@
 "firstSeen": "2026-09-25"
 },
 {
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Business Analyst Intern (6 months) - 2027",
+"location": "Berlin, Berlin, DEU",
+"url": "https://www.amazon.jobs/en/jobs/10560396/business-analyst-intern-6-months-2027",
+"type": "intern",
+"area": "business",
+"where": "abroad",
+"posted": "2026-09-25",
+"id": "a0b342e62041",
+"firstSeen": "2026-09-25"
+},
+{
 "company": "Waymo",
 "tier": "AI labs & AI startups",
 "title": "2027 Summer Intern, PhD, Research Scientist, Foundation Models",
@@ -18362,19 +18362,6 @@
 "company": "Amazon",
 "tier": "Big tech",
 "title": "Account Representative Intern 6 months",
-"location": "Berlin, Berlin, DEU",
-"url": "https://www.amazon.jobs/en/jobs/10557497/account-representative-intern-6-months",
-"type": "intern",
-"area": "business",
-"where": "abroad",
-"posted": "2026-09-23",
-"id": "ea0e5c779ecc",
-"firstSeen": "2026-09-23"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Account Representative Intern 6 months",
 "location": "Madrid, Community of Madrid, ESP",
 "url": "https://www.amazon.jobs/en/jobs/10557432/account-representative-intern-6-months",
 "type": "intern",
@@ -18382,6 +18369,19 @@
 "where": "abroad",
 "posted": "2026-09-23",
 "id": "c7649028da18",
+"firstSeen": "2026-09-23"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Account Representative Intern 6 months",
+"location": "Berlin, Berlin, DEU",
+"url": "https://www.amazon.jobs/en/jobs/10557497/account-representative-intern-6-months",
+"type": "intern",
+"area": "business",
+"where": "abroad",
+"posted": "2026-09-23",
+"id": "ea0e5c779ecc",
 "firstSeen": "2026-09-23"
 },
 {
@@ -18804,19 +18804,6 @@
 "company": "Amazon",
 "tier": "Big tech",
 "title": "Financial Analyst Intern 2027",
-"location": "Munich, Bavaria, DEU",
-"url": "https://www.amazon.jobs/en/jobs/10554485/financial-analyst-intern-2027",
-"type": "intern",
-"area": "business",
-"where": "abroad",
-"posted": "2026-09-21",
-"id": "ca551f241b7b",
-"firstSeen": "2026-09-21"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Financial Analyst Intern 2027",
 "location": "Luxembourg, LUX",
 "url": "https://www.amazon.jobs/en/jobs/10554547/financial-analyst-intern-2027",
 "type": "intern",
@@ -18824,6 +18811,19 @@
 "where": "abroad",
 "posted": "2026-09-21",
 "id": "6380d3fec851",
+"firstSeen": "2026-09-21"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Financial Analyst Intern 2027",
+"location": "Munich, Bavaria, DEU",
+"url": "https://www.amazon.jobs/en/jobs/10554485/financial-analyst-intern-2027",
+"type": "intern",
+"area": "business",
+"where": "abroad",
+"posted": "2026-09-21",
+"id": "ca551f241b7b",
 "firstSeen": "2026-09-21"
 },
 {
@@ -18993,19 +18993,6 @@
 "where": "abroad",
 "posted": "2026-09-18",
 "id": "b1cc1d61416e",
-"firstSeen": "2026-09-18"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Learning Program Manager Intern, AUTA",
-"location": "Mexico City, Mexico City, MEX",
-"url": "https://www.amazon.jobs/en/jobs/10553812/learning-program-manager-intern-auta",
-"type": "intern",
-"area": "other",
-"where": "abroad",
-"posted": "2026-09-18",
-"id": "1e359a1f8edd",
 "firstSeen": "2026-09-18"
 },
 {
@@ -19974,19 +19961,6 @@
 "company": "Lyft",
 "tier": "Product & software",
 "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-"location": "San Francisco, CA",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-09-11",
-"id": "7df7a88d08a1",
-"firstSeen": "2026-09-11"
-},
-{
-"company": "Lyft",
-"tier": "Product & software",
-"title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
 "location": "New York, NY",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
 "type": "intern",
@@ -19994,6 +19968,19 @@
 "where": "abroad",
 "posted": "2026-09-11",
 "id": "51bff33cf9b1",
+"firstSeen": "2026-09-11"
+},
+{
+"company": "Lyft",
+"tier": "Product & software",
+"title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+"location": "San Francisco, CA",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-09-11",
+"id": "7df7a88d08a1",
 "firstSeen": "2026-09-11"
 },
 {
@@ -21274,13 +21261,13 @@
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
 "title": "Software Engineer, New Grad",
-"location": "San Francisco, Seattle, New York",
-"url": "https://stripe.com/jobs/search?gh_jid=8128744",
+"location": "Dublin",
+"url": "https://stripe.com/jobs/search?gh_jid=8130881",
 "type": "grad",
 "area": "software",
 "where": "abroad",
 "posted": "2026-08-31",
-"id": "c16e246f2d31",
+"id": "66a614c9afa4",
 "firstSeen": "2026-08-31"
 },
 {
@@ -21300,26 +21287,13 @@
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
 "title": "Software Engineer, New Grad",
-"location": "Dublin",
-"url": "https://stripe.com/jobs/search?gh_jid=8130881",
+"location": "San Francisco, Seattle, New York",
+"url": "https://stripe.com/jobs/search?gh_jid=8128744",
 "type": "grad",
 "area": "software",
 "where": "abroad",
 "posted": "2026-08-31",
-"id": "66a614c9afa4",
-"firstSeen": "2026-08-31"
-},
-{
-"company": "Stripe",
-"tier": "Banks, payments & fintech",
-"title": "Software Engineer, New Grad",
-"location": "Bucharest",
-"url": "https://stripe.com/jobs/search?gh_jid=8130922",
-"type": "grad",
-"area": "software",
-"where": "abroad",
-"posted": "2026-08-31",
-"id": "dcc0c07c0ca0",
+"id": "c16e246f2d31",
 "firstSeen": "2026-08-31"
 },
 {
@@ -21338,14 +21312,14 @@
 {
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
-"title": "Software Engineer, Intern (Summer)",
-"location": "Toronto",
-"url": "https://stripe.com/jobs/search?gh_jid=8130805",
-"type": "intern",
+"title": "Software Engineer, New Grad",
+"location": "Bucharest",
+"url": "https://stripe.com/jobs/search?gh_jid=8130922",
+"type": "grad",
 "area": "software",
 "where": "abroad",
 "posted": "2026-08-31",
-"id": "fbca5d740624",
+"id": "dcc0c07c0ca0",
 "firstSeen": "2026-08-31"
 },
 {
@@ -21359,6 +21333,19 @@
 "where": "abroad",
 "posted": "2026-08-31",
 "id": "bb368df55346",
+"firstSeen": "2026-08-31"
+},
+{
+"company": "Stripe",
+"tier": "Banks, payments & fintech",
+"title": "Software Engineer, Intern (Summer)",
+"location": "Toronto",
+"url": "https://stripe.com/jobs/search?gh_jid=8130805",
+"type": "intern",
+"area": "software",
+"where": "abroad",
+"posted": "2026-08-31",
+"id": "fbca5d740624",
 "firstSeen": "2026-08-31"
 },
 {
@@ -22548,19 +22535,6 @@
 "company": "SpaceX",
 "tier": "Chips & hardware",
 "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-"location": "Redmond, WA",
-"url": "https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002",
-"type": "grad",
-"area": "software",
-"where": "abroad",
-"posted": "2026-08-14",
-"id": "b9d4162c8a01",
-"firstSeen": "2026-08-14"
-},
-{
-"company": "SpaceX",
-"tier": "Chips & hardware",
-"title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
 "location": "Palo Alto, CA",
 "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
 "type": "grad",
@@ -22568,6 +22542,19 @@
 "where": "abroad",
 "posted": "2026-08-14",
 "id": "d4b5ef85105e",
+"firstSeen": "2026-08-14"
+},
+{
+"company": "SpaceX",
+"tier": "Chips & hardware",
+"title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+"location": "Redmond, WA",
+"url": "https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002",
+"type": "grad",
+"area": "software",
+"where": "abroad",
+"posted": "2026-08-14",
+"id": "b9d4162c8a01",
 "firstSeen": "2026-08-14"
 },
 {
@@ -24056,19 +24043,6 @@
 "company": "DRW",
 "tier": "Quant & trading",
 "title": "Software Developer Intern",
-"location": "London",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-07-13",
-"id": "1fcb08a276df",
-"firstSeen": "2026-07-13"
-},
-{
-"company": "DRW",
-"tier": "Quant & trading",
-"title": "Software Developer Intern",
 "location": "Amsterdam",
 "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
 "type": "intern",
@@ -24081,14 +24055,14 @@
 {
 "company": "DRW",
 "tier": "Quant & trading",
-"title": "Quantitative Trading Analyst Intern",
+"title": "Software Developer Intern",
 "location": "London",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/7957243",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
 "type": "intern",
-"area": "data",
+"area": "software",
 "where": "abroad",
 "posted": "2026-07-13",
-"id": "bdafcb7ea55f",
+"id": "1fcb08a276df",
 "firstSeen": "2026-07-13"
 },
 {
@@ -24107,14 +24081,14 @@
 {
 "company": "DRW",
 "tier": "Quant & trading",
-"title": "Quantitative Research Intern",
-"location": "Chicago, New York City",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
+"title": "Quantitative Trading Analyst Intern",
+"location": "London",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7957243",
 "type": "intern",
 "area": "data",
 "where": "abroad",
 "posted": "2026-07-13",
-"id": "3ef50f095941",
+"id": "bdafcb7ea55f",
 "firstSeen": "2026-07-13"
 },
 {
@@ -24128,6 +24102,19 @@
 "where": "abroad",
 "posted": "2026-07-13",
 "id": "88c104bd7042",
+"firstSeen": "2026-07-13"
+},
+{
+"company": "DRW",
+"tier": "Quant & trading",
+"title": "Quantitative Research Intern",
+"location": "Chicago, New York City",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-07-13",
+"id": "3ef50f095941",
 "firstSeen": "2026-07-13"
 },
 {
