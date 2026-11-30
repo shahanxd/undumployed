@@ -219,21 +219,7 @@ def goldman(_ref):
                 break
 
 
-def microsoft(_ref):
-    """apply.careers.microsoft.com (Eightfold)."""
-    for query in ("location=India", "query=intern"):
-        for start in range(0, 200, 10):
-            data = get(f"https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&{query}&start={start}").get("data") or {}
-            jobs = data.get("positions") or []
-            for j in jobs:
-                place = " / ".join(j.get("locations") or [j.get("location", "")])
-                yield j["name"], place, f"https://apply.careers.microsoft.com/careers/job/{j['id']}", j.get("postedTs")
-            if len(jobs) < 10:
-                break
-            time.sleep(1)
-
-
-READERS = {"google": google, "apple": apple, "jpmorgan": jpmorgan, "goldman": goldman, "microsoft": microsoft,"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workable": workable, "smartrecruiters": smartrecruiters,
+READERS = {"google": google, "apple": apple, "jpmorgan": jpmorgan, "goldman": goldman,"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workable": workable, "smartrecruiters": smartrecruiters,
            "workday": workday, "amazon": amazon, "eightfold": eightfold}
 
 
