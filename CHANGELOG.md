@@ -4,7 +4,7 @@ All notable changes to this collection. Dates are when the sweep was done.
 
 ## 2026-11-30: Hiring now, and real addresses
 
-- **Hiring now**, a new page: internship and new-grad roles open right now at 143 companies across big tech, quant and trading, banks and fintech, product companies, AI labs, Indian startups and chips and hardware. A GitHub Action reads each company's own job board every six hours, so a role appears within hours of being posted and leaves when it's taken down. It shows roles in India and remote by default, with roles abroad one click away. The newest five also show on the home page. The companies are listed in [internships/hiring-now.md](internships/hiring-now.md).
+- **Hiring now**, a new page: internships, new-grad roles and jobs open right now at 238 companies across big tech, quant and trading, banks and fintech, product companies, AI labs, Indian startups and chips and hardware. A GitHub Action reads each company's own job board every six hours, so a role appears within hours of being posted and leaves when it's taken down. Internships and new-grad roles are kept from anywhere; other jobs only in India or remote, without senior roles, and at most 40 per company. A filter separates internships, new grad and jobs. It shows India and remote by default, with roles abroad one click away. The newest five also show on the home page. The companies are listed in [internships/hiring-now.md](internships/hiring-now.md).
 - Every entry now has its own address, like `/o/iit-kanpur-surge`, that search engines can find and link previews can read. The site looks and works the same: an entry still opens in the side panel over the list. Old `#/` links keep working.
 
 ## 2026-11-30: November sweep

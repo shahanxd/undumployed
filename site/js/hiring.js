@@ -1,11 +1,12 @@
-// Hiring now: internship and new-grad roles open right now, read from companies' own job boards every few hours.
+// Hiring now: internships, new-grad roles and jobs open right now, read from companies' own job boards every few hours.
 import { loadPostings, parseISO, fmtDay, TODAY, DAY } from './data.js';
 import { esc, icon, stateHtml, loadingHtml } from './ui.js';
 import { urlFor, replaceUrl } from './state.js';
 
 const LIST_URL = 'https://github.com/shahanxd/undumployed/blob/master/internships/hiring-now.md';
 const WHERE = [['', 'India and remote'], ['india', 'India'], ['abroad', 'Abroad'], ['all', 'Anywhere']];
-const TYPES = [['', 'Internships and new grad'], ['intern', 'Internships'], ['grad', 'New grad']];
+const TYPES = [['', 'All roles'], ['intern', 'Internships'], ['grad', 'New grad'], ['job', 'Jobs']];
+const TAG = { intern: 'Intern', grad: 'New grad', job: 'Job' };
 const AREAS = [['', 'Any role'], ['software', 'Software and hardware'], ['data', 'Data, ML and research'], ['product', 'Product and design'], ['business', 'Business and finance']];
 const PAGE = 60;
 
@@ -30,12 +31,15 @@ export function postingRow(p) {
   return `<li class="row${sub ? ' is-new' : ''}">
   <div class="row-when"><span class="when-main">${esc(main)}</span><span class="when-sub">${esc(sub)}</span></div>
   <div class="row-body"><a class="row-title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a><p class="row-meta">${esc(p.company)} · ${esc(p.location)}</p></div>
-  <div class="row-end"><span class="row-tag hn-tag">${p.type === 'grad' ? 'New grad' : 'Intern'}</span>${icon('i-out', 'ico hn-out')}</div>
+  <div class="row-end"><span class="row-tag hn-tag hn-${esc(p.type)}">${TAG[p.type] || 'Job'}</span>${icon('i-out', 'ico hn-out')}</div>
 </li>`;
 }
 
-/** Roles a student here can take up: in India or remote. Newest first. */
-export const localRoles = (d) => d.postings.filter((p) => p.where !== 'abroad');
+/** For the home page: the newest roles in India or remote, internships and new-grad roles first. */
+export const localRoles = (d) => {
+  const here = d.postings.filter((p) => p.where !== 'abroad');
+  return [...here.filter((p) => p.type !== 'job'), ...here.filter((p) => p.type === 'job')];
+};
 
 function ago(iso) {
   if (!iso) return '';
@@ -67,7 +71,7 @@ function refresh() {
   const companies = new Set(all.map((p) => p.company)).size;
   root.querySelector('#hn-count').innerHTML = `<span><strong>${all.length}</strong> ${all.length === 1 ? 'role' : 'roles'}${all.length ? ` at ${companies} ${companies === 1 ? 'company' : 'companies'}` : ''}</span><span>Updated ${esc(ago(data.updated))}</span>`;
   const note = [];
-  if (st.where === '' && all.length < 15 && !st.q) note.push('Few internships in India are posted publicly right now: most summer hiring here runs through campuses from August to October. Try <a href="/hiring?where=abroad">roles abroad</a>, or see <a href="/browse?cat=tech">company programs in the list</a> with their usual windows.');
+  if (st.type === 'intern' && st.where === '' && all.length < 15 && !st.q) note.push('Few internships in India are posted publicly right now: most summer hiring here runs through campuses from August to October. Try <a href="/hiring?where=abroad">roles abroad</a>, or see <a href="/browse?cat=tech">company programs in the list</a> with their usual windows.');
   if (st.where === 'abroad' || st.where === 'all') note.push('Roles abroad usually need permission to work in that country. Check the posting before you apply.');
   root.querySelector('#hn-note').innerHTML = note.map((n) => `<p>${n}</p>`).join('');
   root.querySelector('#hn-list').innerHTML = all.length
@@ -91,7 +95,7 @@ export const hiringPage = {
     const tiers = [...new Set(data.postings.map((p) => p.tier))].sort();
     main.innerHTML = `
 <section class="page container">
-  <div class="page-head"><h1>Hiring now</h1><p>Internship and new-grad roles open right now at ${data.companies} companies, from big tech and quant firms to fintech, product companies and startups. Read from each company’s own job board every few hours, so you apply on their site.</p></div>
+  <div class="page-head"><h1>Hiring now</h1><p>Internships, new-grad roles and jobs open right now at ${data.companies} companies, from big tech and quant firms to fintech, product companies and startups. Read from each company’s own job board every few hours, so you apply on their site. Senior roles are left out.</p></div>
   <div class="toolbar hn-bar">
     <div class="search-field hn-search">${icon('i-search')}<input id="hn-q" type="search" placeholder="Search roles or companies" aria-label="Search roles or companies" autocomplete="off" value="${esc(st.q)}"></div>
     ${select('hn-where', 'Where', WHERE, st.where)}
