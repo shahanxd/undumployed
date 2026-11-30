@@ -3,7 +3,7 @@ import { db } from './data.js';
 import * as F from './filters.js';
 import { esc, icon, oppRow, stateHtml, CAT_SHORT } from './ui.js';
 import { bindMenu } from './menus.js';
-import { hashFor, replaceHash } from './state.js';
+import { urlFor, replaceUrl } from './state.js';
 
 const PAGE = 50;
 let f = { ...F.DEFAULT };
@@ -24,7 +24,7 @@ function readFrom(params) {
   if (f.sort === 'relevance' && !f.q) f.sort = 'deadline';
   shown = PAGE;
 }
-const sync = () => replaceHash(hashFor('browse', F.toParams(f)));
+const sync = () => replaceUrl(urlFor('browse', F.toParams(f)));
 
 // ------------------------------------------------------------------ menus
 const opt = (name, value, label, type = 'checkbox') =>

@@ -2,6 +2,18 @@
 
 All notable changes to this collection. Dates are when the sweep was done.
 
+## 2026-11-30: Hiring now, and real addresses
+
+- **Hiring now**, a new page: internship and new-grad roles open right now at 143 companies across big tech, quant and trading, banks and fintech, product companies, AI labs, Indian startups and chips and hardware. A GitHub Action reads each company's own job board every six hours, so a role appears within hours of being posted and leaves when it's taken down. It shows roles in India and remote by default, with roles abroad one click away. The newest five also show on the home page. The companies are listed in [internships/hiring-now.md](internships/hiring-now.md).
+- Every entry now has its own address, like `/o/iit-kanpur-surge`, that search engines can find and link previews can read. The site looks and works the same: an entry still opens in the side panel over the list. Old `#/` links keep working.
+
+## 2026-11-30: November sweep
+
+- 32 deadlines that had passed were rolled to their next cycle (`Next: ~Mon 2027`). Ones still open got their current dates instead: US Regular Decision (Jan 1), Erasmus Mundus (per programme, Dec–Feb), Jane Street FOCUS and Bridge, IUSSTF, and NITI Aayog's monthly window. Expired drops stay listed under "Recently ended".
+- India fellowships re-checked: Young India Fellowship (rounds to Mar 21, 2027), LAMP (opened Nov 29), NSP schemes, PM YASASVI, Amazon Future Engineer (now Nov 30, fresh applications), INSPIRE SHE, UGC-NET and CSIR-NET December exam dates, Aditya Birla and Jagriti Yatra moved to their next cycles.
+- New: MPIA Summer Internship (Heidelberg), Purdue SURF, Rockefeller University SURF, Tsinghua Global Research Program, NGSF Internship Program, NL Scholarship, Lund University Global Scholarship, NFL Big Data Bowl 2027, and two drops: Google's Physical-Engineering's Last Exam on Kaggle and the Open Agentic Web Challenge.
+- The README's dated list now shows December's deadlines.
+
 ## 2026-11-03: A new home page
 
 - The bay is now a rendered scene instead of hand-drawn SVG. It appears at once, and the water, clouds, surf, smoke and the lighthouse's beam are live. The beam turns on its own and swings toward your cursor or the search box. Theme and scroll fade between dusk, night and the storm.

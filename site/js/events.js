@@ -1,7 +1,7 @@
 // Events: conferences, expos, fests and festivals, month by month.
 import { db, fmtMonth, monthKey } from './data.js';
 import { esc, icon, eventRow, stateHtml } from './ui.js';
-import { hashFor, replaceHash } from './state.js';
+import { urlFor, replaceUrl } from './state.js';
 import { REGIONS } from './filters.js';
 
 let root = null;
@@ -19,7 +19,7 @@ function params() {
   if (s.q) p.set('q', s.q);
   return p;
 }
-const sync = () => replaceHash(hashFor('events', params()));
+const sync = () => replaceUrl(urlFor('events', params()));
 
 function refresh() {
   const words = s.q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -59,7 +59,7 @@ export const eventsPage = {
     const kinds = db.meta.eventKinds;
     main.innerHTML = `
 <section class="page container">
-  <div class="page-head"><h1>Events</h1><p>Conferences, expos, college fests and festivals through 2027. Where there’s a free ticket, a volunteer pass, a travel grant or a free online option, it’s mentioned. Travelling abroad? Read the <a href="#/guide/visas-for-indian-passport">visa guide</a> first.</p></div>
+  <div class="page-head"><h1>Events</h1><p>Conferences, expos, college fests and festivals through 2027. Where there’s a free ticket, a volunteer pass, a travel grant or a free online option, it’s mentioned. Travelling abroad? Read the <a href="/guide/visas-for-indian-passport">visa guide</a> first.</p></div>
   <div class="ev-bar">
     <div class="tabs" role="group" aria-label="Kind of event">
       <button class="tab" type="button" data-kind="">All</button>

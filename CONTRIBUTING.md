@@ -141,7 +141,7 @@ Deadlines cluster in three waves. Before each one, someone sweeps the repo:
 | Winter | early Dec | IIT/IISc summer programs, CERN/ETH/EPFL, Erasmus, Inlaks/JN Tata, spring hackathons |
 | Spring | early Mar | GSoC, summer schools, Reliance/Aditya Birla scholarships, YIF/TFI/LAMP, events for the year |
 
-During a sweep: update the At-a-glance tables, remove drops that have expired, run `python scripts/build_deadlines.py`, `python scripts/build_drops.py` and `python scripts/build_site_data.py`, bump the "Last verified" line in each file, and log it in `CHANGELOG.md`. CI fails a PR if the generated files are stale or an internal link is broken; a monthly Action checks external links and opens an issue if anything breaks. The website deploys itself from `master`.
+During a sweep: update the At-a-glance tables, remove drops that have expired, run `python scripts/build_deadlines.py`, `python scripts/build_drops.py` and `python scripts/build_site_data.py`, bump the "Last verified" line in each file, and log it in `CHANGELOG.md`. `build_site_data.py` also writes each entry's page under `site/o/` and the sitemap. To add a company to [Hiring now](internships/hiring-now.md), add a row there; the job runs by itself. CI fails a PR if the generated files are stale or an internal link is broken; a monthly Action checks external links and opens an issue if anything breaks. The website deploys itself from `master`.
 
 ---
 

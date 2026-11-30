@@ -1,7 +1,7 @@
 // Deadlines: the next twelve months, month by month.
 import { db, TODAY, fmtMonth, monthKey, monthShort } from './data.js';
 import { esc, icon, oppRow, stateHtml, toast } from './ui.js';
-import { hashFor, replaceHash } from './state.js';
+import { urlFor, replaceUrl } from './state.js';
 import { icsForDeadlines, download } from './ics.js';
 
 let root = null;
@@ -43,7 +43,7 @@ function render() {
 </section>`).join('');
   const rolling = db.opps.filter((o) => o.kind === 'rolling').length;
   const later = db.opps.filter((o) => o.kind === 'next' || o.kind === 'watch').length;
-  body.insertAdjacentHTML('beforeend', `<p class="nodate">Not on this page: ${rolling} programs you can apply to any time, and ${later} waiting for their next round to be announced. <a href="#/browse?when=rolling">See the any-time ones</a> · <a href="#/browse?when=next">See what’s coming back</a></p>`);
+  body.insertAdjacentHTML('beforeend', `<p class="nodate">Not on this page: ${rolling} programs you can apply to any time, and ${later} waiting for their next round to be announced. <a href="/browse?when=rolling">See the any-time ones</a> · <a href="/browse?when=next">See what’s coming back</a></p>`);
 
   // highlight the month you're reading
   if (io) io.disconnect();
@@ -78,7 +78,7 @@ export const deadlinesPage = {
     render();
     main.querySelector('#exp').addEventListener('change', (e) => {
       showExpected = e.target.checked;
-      replaceHash(hashFor('deadlines', showExpected ? {} : { expected: '0' }));
+      replaceUrl(urlFor('deadlines', showExpected ? {} : { expected: '0' }));
     });
     main.querySelector('#monthbar').addEventListener('click', (e) => {
       const a = e.target.closest('a[data-month]');

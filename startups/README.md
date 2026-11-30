@@ -26,11 +26,11 @@ Cross-refs: hackathon-style competitions live in [hackathons/README.md](../hacka
 |---------|-------------------|--------|-----|-------|
 | [Entrepreneur First (EF) Bangalore](#entrepreneur-first-ef-bangalore) | Later rounds `~Nov–Dec 2026` (early round closed Oct 5; cohort Jan–Feb 2027) | ✅ Stipend + investment | outliers, no idea needed | UG-final / PG / PhD |
 | [EO GSEA (Global Student Entrepreneur Awards)](#eo-gsea-global-student-entrepreneur-awards) | **Oct 15, 2026** to **Jan 15, 2027**, by India city | ✅ $100k prize pool | student business owners, 18–30 | UG / PG |
-| [Y Combinator (YC)](#y-combinator-yc) | **Nov 2, 2026** (W27; Early Decision for students) | ✅ $500k investment | any startup, any country | UG / PG / PhD |
+| [Y Combinator (YC)](#y-combinator-yc) | ⚠️ Unverified: ~Feb 2027 (next batch; W27 closed Nov 2) | ✅ $500k investment | any startup, any country | UG / PG / PhD |
 | [Non-Trivial Fellowship](#non-trivial-fellowship) | **Dec 15, 2026** priority · **Jan 4, 2027** final | ✅ $10k scholarships + project grants | ages 14–20, pre-university | HS / gap year |
 | [Kleiner Perkins Fellows](#kleiner-perkins-fellows) | **Jan 31, 2027** | ✅ Paid summer | students, eng/design/product, in-person SF | UG / PG |
 | [Empresario (IIT Kharagpur)](#empresario-iit-kharagpur) | ⚠️ Unverified: 2026-27 not announced (2025 regular deadline Oct 19) | ✅ Prize pool ₹1.2Cr+ | students to working professionals, worldwide | UG / PG / any |
-| [Speedrun (a16z)](#speedrun-a16z) | **Nov 1, 2026** for SR008 (Feb 1–Apr 16, 2027); later apps roll forward | ✅ Up to $1M | very early startups, SF | UG+ / any |
+| [Speedrun (a16z)](#speedrun-a16z) | Rolling: SR008 closed Nov 1; later applications go to the next cohort | ✅ Up to $1M | very early startups, SF | UG+ / any |
 | [Hult Prize](#hult-prize) | Qualifiers **Sep 2026–Feb 2027** · Nationals Apr–May · Finals Sep 2027 | ✅ $1M investment (for 10% equity) | teams of 2–4 enrolled students, 18+ | UG / PG / PhD |
 | [ACX Grants](#acx-grants) | ~Winter 2026–27 (provisional; 2025 round closed Aug 15) | ✅ Grant | anyone | any |
 | [South Park Commons Founder Fellowship](#south-park-commons-founder-fellowship) | ~Jan 2027 (Spring cohort; Fall closed Aug 2) | ✅ $1M ($400k for 7% + $600k) | technical founders at -1 to 0, SF | PG / any |
@@ -79,7 +79,7 @@ Cross-refs: hackathon-style competitions live in [hackathons/README.md](../hacka
 | [Peak XV Future Founders Fellowship](#peak-xv-future-founders-fellowship) | Next: ~Aug 2027 (Summer 2027 intake closed Aug 2026) | ✅ ₹2L/month | 2nd–4th year at IIT D/B/M/K/KGP, BITS Pilani | UG |
 | [BIRAC E-YUVA](#birac-e-yuva) | Next: not announced (last closed Dec 15, 2025) | ✅ Fellowship + research grant | UG (E-YUVA) and PG+ (Innovation Fellows), biotech | UG / PG / PhD |
 | [Eureka! (IIT Bombay E-Cell)](#eureka-iit-bombay-e-cell) | Next: ~Jul–Aug 2027 (2026 closed Aug 23) | ✅ ₹26 lakh+ in prizes | students and early founders, India | UG / PG |
-| [8VC Fellowship](#8vc-fellowship) | ⚠️ Unverified: ~Oct 2026–Jan 2027 | ✅ Paid summer + housing | undergrads, eng/design, SF | UG |
+| [8VC Fellowship](#8vc-fellowship) | ⚠️ Unverified: ~Jan 2027 | ✅ Paid summer + housing | undergrads, eng/design, SF | UG |
 | [100X.VC](#100xvc) | ⚠️ Unverified: class windows not on site | ✅ iSAFE investment | early-stage India startups | any |
 | [Startup World Cup](#startup-world-cup) | ⚠️ Unverified: India regional dates vary yearly | ✅ $1M investment prize | startups with traction | any |
 | [MeitY Startup Hub: TIDE 2.0, SAMRIDH, GENESIS](#meity-startup-hub-tide-20-samridh-genesis) | Via incubators, no central deadline | ✅ ₹4L–₹1Cr | tech startups via MeitY-approved incubators | any |

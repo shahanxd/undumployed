@@ -1,9 +1,10 @@
 // Home: the bay, one sentence to find what fits, what's closing soon, the whole index, and the bay again to end on.
 import { wireSparks, lightDedication } from './sparks.js';
-import { db, loadAll } from './data.js';
+import { db, loadAll, loadPostings } from './data.js';
 import { esc, icon, oppRow, stateHtml, loadingHtml } from './ui.js';
-import { hashFor, go } from './state.js';
+import { urlFor, go } from './state.js';
 import { mountHero } from './hero.js';
+import { postingRow, localRoles } from './hiring.js';
 
 const STAGE_WORDS = [['hs', 'in school'], ['ug', 'an undergrad'], ['pg', 'doing a master’s'], ['phd', 'doing a PhD'], ['grad', 'out of college']];
 const FIELD_WORDS = [
@@ -84,25 +85,27 @@ function restHtml() {
 </section>
 
 ${drops.length ? `<section class="section container" aria-labelledby="drops-h">
-  <div class="section-head"><h2 id="drops-h">Drops</h2><a class="more-link" href="#/browse?drops=1">All drops ${icon('i-arrow')}</a></div>
+  <div class="section-head"><h2 id="drops-h">Drops</h2><a class="more-link" href="/browse?drops=1">All drops ${icon('i-arrow')}</a></div>
   <p class="section-note">One-off hackathons and programs from people worth knowing. Here for a few weeks, then gone.</p>
   <ul class="list">${drops.slice(0, 5).map((o) => oppRow(o, from)).join('')}</ul>
 </section>` : ''}
 
+<section class="section container" id="hn-home" aria-labelledby="hn-h" hidden></section>
+
 <section class="section container" aria-labelledby="soon-h">
-  <div class="section-head"><h2 id="soon-h">Closing soon</h2><a class="more-link" href="#/deadlines">All deadlines ${icon('i-arrow')}</a></div>
+  <div class="section-head"><h2 id="soon-h">Closing soon</h2><a class="more-link" href="/deadlines">All deadlines ${icon('i-arrow')}</a></div>
   <ul class="list">${closingSoon().map((o) => oppRow(o, from)).join('')}</ul>
 </section>
 
 <section class="section container" aria-labelledby="idx-h">
   <div class="section-head"><h2 id="idx-h">Everything in the list</h2></div>
   <div class="index">
-    ${INDEX.map(([title, cats]) => `<div><h3>${esc(title)}</h3><ul>${cats.map(([id, label]) => link(`#/browse?cat=${id}`, label, byCat[id] || 0)).join('')}</ul></div>`).join('')}
+    ${INDEX.map(([title, cats]) => `<div><h3>${esc(title)}</h3><ul>${cats.map(([id, label]) => link(`/browse?cat=${id}`, label, byCat[id] || 0)).join('')}</ul></div>`).join('')}
     <div><h3>Also here</h3><ul>
-      ${link('#/browse?drops=1', 'One-off drops', drops.length)}
-      ${link('#/events', 'Events, conferences and fests', db.events.length)}
-      ${link('#/perks', 'Free tools and discounts', db.perks.length)}
-      ${link('#/guides', 'Guides for applying', guides)}
+      ${link('/browse?drops=1', 'One-off drops', drops.length)}
+      ${link('/events', 'Events, conferences and fests', db.events.length)}
+      ${link('/perks', 'Free tools and discounts', db.perks.length)}
+      ${link('/guides', 'Guides for applying', guides)}
     </ul></div>
   </div>
 </section>`;
@@ -115,7 +118,7 @@ function codaHtml() {
     <div class="section-head"><h2 id="about-h">What’s undumployed</h2></div>
     <p>An <a href="https://github.com/shahanxd/undumployed" rel="noopener">open-source</a> list of opportunities for all em friends who’re ready to get out there for something better.<br>
       Checked and verified in ${esc(db.meta.lastVerified)}.<br>
-      Something off? <a href="https://github.com/shahanxd/undumployed/issues/new/choose" rel="noopener">Open an issue</a> or <a href="#/guide/contributing">fix the file</a>.</p>
+      Something off? <a href="https://github.com/shahanxd/undumployed/issues/new/choose" rel="noopener">Open an issue</a> or <a href="/guide/contributing">fix the file</a>.</p>
   </div>
   ${dedicationHtml()}
 </div>`;
@@ -166,7 +169,7 @@ export const landingPage = {
     main.querySelector('#hero-search').addEventListener('submit', (e) => {
       e.preventDefault();
       const q = input.value.trim();
-      go(hashFor('browse', q ? { q, sort: 'relevance' } : {}));
+      go(urlFor('browse', q ? { q, sort: 'relevance' } : {}));
     });
 
     try {
@@ -179,6 +182,16 @@ export const landingPage = {
     rest.innerHTML = restHtml();
     coda.innerHTML = codaHtml();
     coda.hidden = false;
+    // the newest open roles, once they arrive; the section stays hidden if there are none
+    loadPostings().then((d) => {
+      const box = rest.querySelector('#hn-home');
+      const roles = localRoles(d).slice(0, 5);
+      if (!box || !roles.length) return;
+      box.innerHTML = `<div class="section-head"><h2 id="hn-h">Hiring now</h2><a class="more-link" href="/hiring">All open roles ${icon('i-arrow')}</a></div>
+  <p class="section-note">Internship and new-grad roles open right now in India or remote, straight from company job boards.</p>
+  <ul class="list">${roles.map(postingRow).join('')}</ul>`;
+      box.hidden = false;
+    }).catch(() => {});
     wireSparks(coda);
     teardown.push(lightDedication(coda));
     const form = rest.querySelector('#fit');
@@ -193,7 +206,7 @@ export const landingPage = {
       e.preventDefault();
       const p = { stage: form.stage.value };
       if (form.field.value) p.field = form.field.value;
-      go(hashFor('browse', p));
+      go(urlFor('browse', p));
     });
   },
   update() {},

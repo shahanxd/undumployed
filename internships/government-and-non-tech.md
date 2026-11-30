@@ -11,7 +11,7 @@
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
 | [MEA Internship Programme](#mea-internship-programme) | Next: Term I call `~Jan–Feb 2027` (Apr–Sep; Term II closed Oct 5) | ✅ ₹10,000/month + airfare | Indian graduates ≤ 25; each term open to half the states/UTs | UG (final) / PG |
-| [NITI Aayog Internship](#niti-aayog-internship) | **Nov 10, 2026** (window Nov 1–10; reopens 1st–10th every month) | ❌ Unpaid | UG (2+ yrs done), PG, research scholars | UG / PG / PhD |
+| [NITI Aayog Internship](#niti-aayog-internship) | Rolling: applications open 1st–10th of every month | ❌ Unpaid | UG (2+ yrs done), PG, research scholars | UG / PG / PhD |
 | [IMF Fund Internship Program](#imf-fund-internship-program) | **Dec 5, 2026** | ✅ Paid + travel | PhD (econ) / Master's | PG / PhD |
 | [RBI Summer Internship & Research Internship](#rbi-summer-internship--research-internship) | Research: **Jul–Nov 2026** (Jan 2027 batch), then Jan–May 2027; Summer: `~Oct–Dec 2026` ⚠️ | ✅ Stipend (Research ₹45,000/month) | Penultimate-yr PG or law students; graduates heading for a PhD | UG (law) / PG / PhD |
 | [Wire services & foreign bureaus: Reuters, AP, AFP, BBC India](#wire-services--foreign-bureaus-reuters-ap-afp-bbc-india) | Reuters `~Nov–Dec 2026`; AP plans due early 2027; BBC India trainees closed Aug 2026 | ✅ Paid (Reuters/AP/BBC); AFP varies | Journalism students, final yr/PG | UG / PG |

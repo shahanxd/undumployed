@@ -13,7 +13,7 @@ export const guidesPage = {
     main.innerHTML = `
 <section class="page container">
   <div class="page-head"><h1>Guides</h1><p>The parts of applying nobody explains: what to apply for each year, how to write to a professor, what interviews actually ask, and how visas work on an Indian passport.</p></div>
-  <ul class="guide-list">${guides.map((g) => `<li><a href="#/guide/${esc(g.slug)}"><div class="t">${esc(g.title)}</div>${g.description ? `<div class="d">${esc(g.description)}</div>` : ''}</a></li>`).join('')}</ul>
+  <ul class="guide-list">${guides.map((g) => `<li><a href="/guide/${esc(g.slug)}"><div class="t">${esc(g.title)}</div>${g.description ? `<div class="d">${esc(g.description)}</div>` : ''}</a></li>`).join('')}</ul>
 </section>`;
   },
   update() {},
@@ -23,10 +23,10 @@ let io = null;
 export const guidePage = {
   route: 'guide',
   async mount(main, params, slug) {
-    main.innerHTML = `<section class="page container"><a class="back-link" href="#/guides">${icon('i-arrow')} All guides</a><div class="reader"><article class="prose" id="g-body">${loadingHtml('Loading the guide…')}</article><nav class="toc" id="g-toc" aria-label="On this page"></nav></div></section>`;
+    main.innerHTML = `<section class="page container"><a class="back-link" href="/guides">${icon('i-arrow')} All guides</a><div class="reader"><article class="prose" id="g-body">${loadingHtml('Loading the guide…')}</article><nav class="toc" id="g-toc" aria-label="On this page"></nav></div></section>`;
     let doc;
     try { doc = await fetchGuide(slug); } catch {
-      main.querySelector('#g-body').innerHTML = stateHtml('That guide isn’t here.', 'It may have been renamed.', '<a class="btn" href="#/guides">See all guides</a>');
+      main.querySelector('#g-body').innerHTML = stateHtml('That guide isn’t here.', 'It may have been renamed.', '<a class="btn" href="/guides">See all guides</a>');
       return;
     }
     const body = main.querySelector('#g-body');
@@ -38,7 +38,7 @@ export const guidePage = {
 
     // a small link beside each section heading, for sending someone straight to the part they need
     body.querySelectorAll('h2[id], h3[id]').forEach((h) => {
-      h.insertAdjacentHTML('beforeend', `<a class="h-anchor" href="#/guide/${esc(slug)}?h=${encodeURIComponent(h.id)}" data-anchor="${esc(h.id)}" aria-label="Copy a link to this section">#</a>`);
+      h.insertAdjacentHTML('beforeend', `<a class="h-anchor" href="/guide/${esc(slug)}?h=${encodeURIComponent(h.id)}" data-anchor="${esc(h.id)}" aria-label="Copy a link to this section">#</a>`);
     });
     body.addEventListener('click', async (e) => {
       const a = e.target.closest('[data-anchor]');

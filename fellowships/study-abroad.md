@@ -8,11 +8,13 @@
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
+| [NL Scholarship (Netherlands)](#nl-scholarship-netherlands) | ~Feb 2027 (set by each university) | ✅ €5,000, first year | Non-EEA, bachelor's / master's | UG / PG |
+| [Lund University Global Scholarship](#lund-university-global-scholarship) | ~Feb 2027 (opens early Feb) | ✅ Part or full tuition | Non-EU master's applicants | PG |
 | [Chevening](#chevening-scholarship) | Next: `~Aug–Oct 2027` (2027-28 closed Oct 6) | ✅ Full | 2+ yrs work exp, Indian citizen | PG |
 | [Knight-Hennessy Scholars](#knight-hennessy-scholars) | Next: `~Oct 2027` (2027 KHS closed Oct 6; Stanford degree apps by Dec 1) | ✅ Full | Any Stanford grad degree, ≤7 yrs post-UG | PG / PhD |
-| [Lester B. Pearson (UofT)](#lester-b-pearson-international-scholarship-university-of-toronto) | **Oct 9, 2026** (school nom.) → **Oct 16, 2026** (UofT application) → **Nov 6, 2026** | ✅ Full | Class 12, school-nominated | HS |
+| [Lester B. Pearson (UofT)](#lester-b-pearson-international-scholarship-university-of-toronto) | Next: ~Nov 2027 | ✅ Full | Class 12, school-nominated | HS |
 | [Commonwealth Master's](#commonwealth-masters--phd-scholarships) | MoE/SAKSHAT nomination `~late Nov 2026` (only if you applied on CSC, which closed Oct 20) | ✅ Full | Indian citizen, 2:1, can't self-fund | PG |
-| [US need-blind full-need UG](#us-need-blind-full-need-universities) | **Nov 1, 2026** (EA/ED) / **Jan 1–5, 2027** (RD) | ✅ Full need | Class 12, financial need | HS |
+| [US need-blind full-need UG](#us-need-blind-full-need-universities) | **Jan 1, 2027** (Regular Decision; varies by college, some Jan 5) · EA/ED closed | ✅ Full need | Class 12, financial need | HS |
 | [NYU Abu Dhabi UG](#nyu-abu-dhabi-undergraduate) | **Nov 1, 2026** (ED1) / `~Jan 5, 2027` (RD) | ✅ Full need | Class 12 | HS |
 | [Tata Scholarship at Cornell](#tata-scholarship-at-cornell) | **Nov 1, 2026** (ED) / **Jan 2, 2027** (RD) | ✅ Full need | Indian UG applicants, need-based | HS |
 | [Imperial President's PhD](#imperial-college-presidents-phd-scholarships) | **Nov 2, 2026** · **Jan 11, 2027** · **Mar 1, 2027** | ✅ Full | PhD, any dept, first-class (top 5–10%) | PhD |
@@ -28,12 +30,12 @@
 | [Weidenfeld-Hoffmann (Oxford)](#weidenfeld-hoffmann-scholarships-oxford) | **Jan 8, 2027** (most eligible courses; some Dec 2026) | ✅ Full | Master's, leadership, developing countries | PG |
 | [Reach Oxford](#reach-oxford-scholarship) | **Jan 26, 2027** (needs an Oxford offer; UCAS by Oct 15, 2026) | ✅ Full | UG, OECD-DAC aid countries incl. India | HS |
 | [Heinrich Böll Foundation](#heinrich-böll-foundation-scholarship) | **Jan 15–Mar 1, 2027** (spring) · **Jul 15–Sep 1, 2027** (fall) | ✅ €992–1,300/mo | Master's / PhD in Germany, DAC countries | PG / PhD |
-| [GKS: Undergraduate track](#gks-global-korea-scholarship) | `~Sep–Oct 2026` (embassy, UG; check the notice now) | ✅ Full | Class 12, under 25 | HS |
+| [GKS: Undergraduate track](#gks-global-korea-scholarship) | Next: ~Oct 2027 | ✅ Full | Class 12, under 25 | HS |
 | [DAAD EPOS](#daad-epos-development-related-postgraduate-courses) | `~Sep–Dec 2026` (per course; some already closed) | ✅ €992–1,300/mo | 2 yrs work exp, degree ≤6 yrs old | PG / PhD |
-| [Melbourne Graduate Research Scholarships](#university-of-melbourne-graduate-research-scholarships) | `~Oct 31, 2026` (intl, for Feb–Jul 2027 start) | ✅ Full | Research master's / PhD | PG / PhD |
+| [Melbourne Graduate Research Scholarships](#university-of-melbourne-graduate-research-scholarships) | Next: ~Oct 2027 | ✅ Full | Research master's / PhD | PG / PhD |
 | [Swiss Government Excellence](#swiss-government-excellence-scholarships) | `~Nov 10, 2026` (India, per listings; confirm on the embassy page) | ✅ CHF 2,450/mo | PhD / postdoc / research, ≤35 | PhD |
 | [DAAD Research Grants (Doctoral)](#daad-research-grants-doctoral-programmes-in-germany) | `~Oct–Nov 2026` (per country/portal) | ✅ €1,300/mo | PhD in Germany | PhD |
-| [Erasmus Mundus Joint Masters](#erasmus-mundus-joint-masters) | `~Oct 2026–Feb 2027` (per programme) | ✅ €1,400/mo + tuition | Any bachelor's graduate | PG |
+| [Erasmus Mundus Joint Masters](#erasmus-mundus-joint-masters) | `~Dec 2026–Feb 2027` (per programme; many still open) | ✅ €1,400/mo + tuition | Any bachelor's graduate | PG |
 | [Hong Kong UG entrance scholarships](#hong-kong-undergraduate-entrance-scholarships) | `~Nov 2026–Jan 2027` (with admission) | ✅ Full–partial | Class 12, top scores | HS |
 | [SINGA (A*STAR)](#singa-singapore-international-graduate-award) | `~Dec 1, 2026` (Aug 2027 intake) / `~Jun 1, 2027` (Jan 2028) | ✅ S$2,700–3,200/mo | PhD, STEM | PhD |
 | [Yale World Fellows](#yale-world-fellows) | `~Dec 2026` (2027 program; window not yet open) | ✅ Full + stipend | Mid-career, 5–25 yrs exp | PG |
@@ -870,6 +872,46 @@
 **Reality check:** Search "MSCA Doctoral Network" on EURAXESS. Competition is stiff but the number of posts (~1,500/yr) is large.
 
 **Apply:** [euraxess.ec.europa.eu → Jobs (filter MSCA)](https://euraxess.ec.europa.eu/jobs/search) · [MSCA DN info](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks)
+
+---
+
+### NL Scholarship (Netherlands)
+<!-- tags: stage=ug,pg; field=any; region=europe; funding=stipend; citizenship=any; gates=; format=in-person -->
+> **Type:** Scholarship for a full-time bachelor's or master's in the Netherlands | **Location:** Netherlands | **Funded:** ✅ €5,000 in the first year (not full tuition)
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Feb 2027 for most universities (each participating institution sets its own 2027/28 date; some close as late as May) |
+| Duration | One-off payment in the first year |
+| Who | Non-EEA nationals (India qualifies) applying to a full-time bachelor's or master's at a participating Dutch institution, with no earlier Dutch degree. Extra rules vary by institution. |
+| Stipend | €5,000, paid in the first year |
+| Stage | UG / PG |
+
+**What it is:** The Dutch government's co-funded scholarship, formerly the Holland Scholarship. Study in NL lists the 2027/28 participants: 10 research universities (including Utrecht, Groningen, Twente, Eindhoven, Wageningen, Radboud, Maastricht, VU Amsterdam) and many universities of applied sciences.
+
+**Reality check:** It is a top-up, not a way to afford the Netherlands. You apply through each university, usually after or alongside your admission application, so there is no single deadline to watch. Check the exact programme and date on your university's own scholarship page.
+
+**Apply:** [studyinnl.org/finances/nl-scholarship](https://www.studyinnl.org/finances/nl-scholarship)
+
+---
+
+### Lund University Global Scholarship
+<!-- tags: stage=pg; field=any; region=europe; funding=stipend; citizenship=any; gates=; format=in-person -->
+> **Type:** Tuition-fee scholarship for a master's at Lund University | **Location:** Lund, Sweden | **Funded:** ✅ Part or all of tuition (living costs not covered)
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Feb 2027 (opens early Feb each year; the 2026 round closed Feb 16, 2026) |
+| Duration | Covers tuition for the programme |
+| Who | Citizens of countries outside the EU/EEA and Switzerland who must pay tuition, applying in a regular round to a Lund master's programme with Lund ranked first on universityadmissions.se. You must meet admission requirements and show you can fund your living costs. |
+| Stipend | Partial or full tuition waiver; share depends on the programme's budget, not on need |
+| Stage | PG |
+
+**What it is:** An academic-excellence tuition award. Lund gives about SEK 26 million a year across many students. You apply after the master's admissions window closes, once your admission application is complete.
+
+**Reality check:** The award does not pay living costs, and Sweden requires proof you can cover them for the visa, so it helps only if you already have that money. The percentage varies by programme. Apply to the programme first and keep Lund as your first choice. The Swedish Institute scholarship is not open to Indian citizens, so this is one of the few Swedish routes.
+
+**Apply:** [lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship](https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship)
 
 ---
 

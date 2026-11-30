@@ -64,6 +64,16 @@ function prepEvent(e) {
 
 let loading = null;
 /** Loads the four JSON files once. Every caller shares the same promise. */
+let postings = null;
+/** Open roles from company job boards (postings.json, refreshed every few hours by a GitHub Action). */
+export function loadPostings() {
+  if (!postings) {
+    postings = fetch(`${DATA_BASE}postings.json`, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`postings.json: ${r.status}`); return r.json(); });
+    postings.catch(() => { postings = null; });
+  }
+  return postings;
+}
+
 export function loadAll() {
   if (loading) return loading;
   loading = (async () => {
@@ -79,6 +89,9 @@ export function loadAll() {
     db.perks = perks;
     db.byId = new Map(db.opps.map((o) => [o.id, o]));
     db.evById = new Map(db.events.map((e) => [e.id, e]));
+    // addresses use the short anchor: /o/cern-summer-student
+    for (const o of db.opps) db.byId.set(o.anchor, o);
+    for (const e of db.events) db.evById.set(e.anchor, e);
     // A cross-reference that was folded into its full entry still opens that entry.
     for (const [from, to] of Object.entries(meta.aliases || {})) {
       if (db.byId.has(to) && !db.byId.has(from)) db.byId.set(from, db.byId.get(to));

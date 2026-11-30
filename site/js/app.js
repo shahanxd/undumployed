@@ -1,6 +1,6 @@
 // Router and app shell. The URL hash holds all state, so every view can be linked, bookmarked and shared.
 import { loadAll, db } from './data.js';
-import { parseHash, hashFor, replaceHash, toggleTheme, getTheme, getSaved, onSavedChange, toggleSaved, reducedMotion } from './state.js';
+import { parseUrl, urlFor, replaceUrl, go, toggleTheme, getTheme, getSaved, onSavedChange, toggleSaved, reducedMotion } from './state.js';
 import { landingPage } from './landing.js';
 import { browsePage } from './browse.js';
 import { deadlinesPage } from './deadlines.js';
@@ -8,15 +8,16 @@ import { eventsPage } from './events.js';
 import { perksPage } from './perks.js';
 import { guidesPage, guidePage } from './guides.js';
 import { savedPage } from './saved.js';
+import { hiringPage } from './hiring.js';
 import { openOpportunity, openEvent, closeDrawer, isOpen } from './drawer.js';
 import { esc, toast, syncSaveButtons, stateHtml, loadingHtml } from './ui.js';
 
-const PAGES = { home: landingPage, browse: browsePage, deadlines: deadlinesPage, events: eventsPage, perks: perksPage, guides: guidesPage, guide: guidePage, saved: savedPage };
-const UPDATES_IN_PLACE = new Set(['browse', 'deadlines', 'events', 'perks', 'saved']);
+const PAGES = { home: landingPage, browse: browsePage, deadlines: deadlinesPage, events: eventsPage, perks: perksPage, guides: guidesPage, guide: guidePage, saved: savedPage, hiring: hiringPage };
+const UPDATES_IN_PLACE = new Set(['browse', 'deadlines', 'events', 'perks', 'saved', 'hiring']);
 const TITLES = {
   home: 'undumployed · internships, fellowships and scholarships for students',
   browse: 'Opportunities · undumployed', deadlines: 'Deadlines · undumployed', events: 'Events · undumployed',
-  perks: 'Perks · undumployed', guides: 'Guides · undumployed', saved: 'Saved · undumployed',
+  perks: 'Perks · undumployed', hiring: 'Hiring now · undumployed', guides: 'Guides · undumployed', saved: 'Saved · undumployed',
 };
 const ISSUES = 'https://github.com/shahanxd/undumployed/issues/new/choose';
 
@@ -53,7 +54,7 @@ async function render(base, params, id) {
   const page = PAGES[base];
   current.page = page || null;
   if (!page) {
-    main.innerHTML = `<section class="page container">${stateHtml('This page isn’t here.', 'Maybe it exists in another timeline. More likely the link is old or has a typo.', '<a class="btn" href="#/">Back to the start</a>')}</section>`;
+    main.innerHTML = `<section class="page container">${stateHtml('This page isn’t here.', 'Maybe it exists in another timeline. More likely the link is old or has a typo.', '<a class="btn" href="/">Back to the start</a>')}</section>`;
     document.title = 'Not found · undumployed';
     return;
   }
@@ -72,9 +73,9 @@ async function render(base, params, id) {
 }
 
 async function route() {
-  const { route: r, id, params } = parseHash();
-  if (r === 'plan') { replaceHash('#/guide/timeline-by-year'); return; }
-  if (r === 'calendar') { replaceHash(hashFor('deadlines', params)); return; }
+  const { route: r, id, params } = parseUrl();
+  if (r === 'plan') { replaceUrl('/guide/timeline-by-year'); return; }
+  if (r === 'calendar') { replaceUrl(urlFor('deadlines', params)); return; }
   const isDrawer = r === 'o' || r === 'e';
   const base = baseOf(r, params);
   const baseParams = new URLSearchParams(params);
@@ -93,7 +94,10 @@ async function route() {
     try { await loadAll(); } catch { return; }
     const cameFromPage = lastBase === base;
     const ok = r === 'o' ? openOpportunity(id, cameFromPage) : openEvent(id, cameFromPage);
-    if (!ok) { toast('That one isn’t in the list any more.'); replaceHash(hashFor(base, baseParams)); }
+    // an old link carries the full id; show the short address instead
+    const entry = ok && (r === 'o' ? db.byId : db.evById).get(id);
+    if (entry && entry.anchor !== id) history.replaceState(history.state, '', urlFor(r, params, entry.anchor));
+    if (!ok) { toast('That one isn’t in the list any more.'); replaceUrl(urlFor(base, baseParams)); }
   } else {
     lastBase = base;
   }
@@ -169,12 +173,26 @@ function boot() {
     e.preventDefault();
     if (current.base === 'home') { document.getElementById('hero-q')?.focus(); return; }
     if (current.base === 'browse') { browsePage.focusSearch(); return; }
-    location.hash = '#/browse';
+    go('/browse');
     const wait = () => (current.base === 'browse' ? browsePage.focusSearch() : requestAnimationFrame(wait));
     requestAnimationFrame(wait);
   });
 
-  window.addEventListener('hashchange', route);
+  // Links inside the site change the address without reloading the page.
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="/"]');
+    if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.hasAttribute('download')) return;
+    const url = new URL(a.href);
+    if (url.origin !== location.origin || /\.[a-z0-9]+$/i.test(url.pathname)) return;
+    e.preventDefault();
+    go(url.pathname + url.search);
+  });
+  // Links from before the site had real addresses (/#/browse) still work.
+  const fromOldLink = () => { if (location.hash.startsWith('#/')) { history.replaceState(null, '', location.hash.slice(1)); return true; } return false; };
+  fromOldLink();
+  window.addEventListener('hashchange', () => { if (fromOldLink()) route(); });
+  window.addEventListener('popstate', route);
+  window.addEventListener('routechange', route);
   route();
 
   loadAll().then(() => {

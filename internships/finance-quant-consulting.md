@@ -11,7 +11,7 @@
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
 | [Citi, Barclays, Deutsche Bank, BofA India](#citi-barclays-deutsche-bank-bofa-india) | ⚠️ Campus `~Aug–Nov 2026` (Citi, Barclays, DB); BofA Mumbai IB closed Sep 30 | ✅ Paid | Penultimate year | UG / PG / MBA |
-| [Jane Street INSIGHT, WiSE, FOCUS, Bridge](#jane-street-insight-wise-focus-bridge) | INSIGHT: Hong Kong **Nov 8, 2026**, New York **Oct 25, 2026**; FOCUS, Bridge, FTTP close Nov 2026–Jan 2027 | ✅ Fully covered | Women/gender-expansive, 1st–2nd years, HS grads | HS / UG / PG |
+| [Jane Street INSIGHT, WiSE, FOCUS, Bridge](#jane-street-insight-wise-focus-bridge) | FOCUS, Bridge, FTTP: `~Dec 2026–Jan 2027` · INSIGHT closed (next ~Oct 2027) | ✅ Fully covered | Women/gender-expansive, 1st–2nd years, HS grads | HS / UG / PG |
 | [Squarepoint, Millennium, Point72: India tech offices](#squarepoint-millennium-point72-india-tech-offices) | Rolling (global reqs); India: no Bengaluru intern reqs posted · Point72 Academy next `~Jan–Jun 2027` | ✅ Paid | Pre-final CS; Point72 Academy = penultimate | UG / PG |
 | [Jane Street Internships (NY / London / HK)](#jane-street-internships-ny--london--hk) | `~Nov 2026`, rolling; summer 2027 open | ✅ Paid (~$20k+/month) | Any year; 2028 grads for summer | UG / PG / PhD |
 | [Goldman Sachs Summer Analyst India](#goldman-sachs-summer-analyst-india) | `~Oct–Nov 2026` · rolling since Jul 1; apply now | ✅ Paid | Penultimate year (2028 grads) | UG / PG / MBA |

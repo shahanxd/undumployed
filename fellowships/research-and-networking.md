@@ -9,16 +9,16 @@
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
 | [ACM India Winter Schools 2026](#acm-india-summer--winter-schools) | Next: Summer Schools `~Mar–Apr 2027` (Winter 2026 closed Oct 5) | ❌ ₹177 to apply; ≤₹3,540 if selected (stay + meals); no travel support | Senior UG, master's, PhD in India | UG / PG / PhD |
-| [Lindau Nobel Laureate Meeting 2027 (Physiology/Medicine)](#lindau-nobel-laureate-meetings) | **Oct 6, 2026** (open application) · **Oct 27, 2026** (partner nomination) | ✅ Stay + meals; travel usually via partner/DST | Life-science students/postdocs under 35 | UG / PG / PhD |
+| [Lindau Nobel Laureate Meeting 2027 (Physiology/Medicine)](#lindau-nobel-laureate-meetings) | Next: ~Oct 2027 | ✅ Stay + meals; travel usually via partner/DST | Life-science students/postdocs under 35 | UG / PG / PhD |
 | [NeurIPS 2026 Financial Assistance](#neurips-financial-assistance) | Next: `~Sep–Oct 2027` (2026 closed Oct 6) | ✅ Registration + hotel | Students / junior postdocs, authors first | UG / PG / PhD |
 | [ACM-W Scholarships](#acm-w-scholarships-for-conference-attendance) | **Oct 15, 2026** · **Dec 15, 2026** · **Feb 15, 2027**, then the 15th of every even month | ✅ up to $1,200 | Women students in computing | UG / PG / PhD |
-| [Jane Street Graduate Research Fellowship](#jane-street-graduate-research-fellowship) | **Nov 13, 2026** (AoE); letters Dec 1 | ✅ Tuition + $50k | PhD in CS/EE/math/physics/stats at a US/Canada/UK/Europe/Aus/NZ/Singapore university, ≥1 yr left | PhD |
-| [Humboldt Research Fellowship](#humboldt-research-fellowship-postdoc) | **Nov 15, 2026** (call opens; closes at 800 applications) | ✅ €3,000/mo | Postdoc ≤4 yrs after PhD | Postdoc |
+| [Jane Street Graduate Research Fellowship](#jane-street-graduate-research-fellowship) | Next: ~Nov 2027 | ✅ Tuition + $50k | PhD in CS/EE/math/physics/stats at a US/Canada/UK/Europe/Aus/NZ/Singapore university, ≥1 yr left | PhD |
+| [Humboldt Research Fellowship](#humboldt-research-fellowship-postdoc) | Rolling: opened Nov 15, 2026, closes once 800 applications are in | ✅ €3,000/mo | Postdoc ≤4 yrs after PhD | Postdoc |
 | [EMBO Postdoctoral Fellowship](#embo-postdoctoral-fellowships) | **Jan 22, 2027** (14:00 CET); rolling | ✅ Salary + relocation | PhD within 2 yrs, life sciences, must move country | Postdoc |
 | [Heidelberg Laureate Forum 2027](#heidelberg-laureate-forum) | **Feb 11, 2027** (opens Nov 11, 2026) | ✅ Stay + meals; travel grant as fallback | UG / master's / PhD / postdoc in maths or CS | UG / PG / PhD |
 | [Cooperative AI PhD Fellowship](#cooperative-ai-phd-fellowship) | `~Nov 2026` (2027 call not posted yet; 2026 round closed Nov 16, 2025) | ✅ Research budgets; top ~1% get up to $40k/yr | Current or incoming PhD students, any country | UG / PG / PhD |
 | [Raman-Charpak Fellowship](#raman-charpak-fellowship-india--france-phd-exchange) | `~Oct–Dec 2026` (annual call) | ✅ €1,710/mo + airfare | 2nd/3rd-year PhD students at Indian institutions, ≤30 | PhD |
-| [IUSSTF programmes (Khorana / Viterbi)](#iusstf-programmes) | `~Oct 2026–Jan 2027` (summer 2027) | ✅ Full | UG/PG at Indian institutions | UG / PG |
+| [IUSSTF programmes (Khorana / Viterbi)](#iusstf-programmes) | `~Jan 2027` (summer 2027; window opened Oct) | ✅ Full | UG/PG at Indian institutions | UG / PG |
 | [SPAR (AI safety, remote)](#spar-supervised-program-for-alignment-research) | `~Dec 2026–Jan 2027` (Spring 2027 round) | ❌ Unpaid (expenses covered) | HS 13+ to professionals, worldwide | HS / UG / PG / PhD |
 | [ICLR 2027 Financial Assistance](#icml--iclr-financial-assistance) | `~Jan–Feb 2027` | ✅ Registration ± travel | Students, authors first | UG / PG / PhD |
 | [SIGGRAPH 2027 Student Volunteers](#siggraph-student-volunteer-program) | `~Jan–Feb 2027` | ✅ Registration + some travel | Students (any level) | UG / PG / PhD |
@@ -57,7 +57,7 @@
 | [Fulbright-Nehru Doctoral Research](#fulbright-nehru-doctoral-research-fellowships-cross-ref) | Next: `~Jul 1, 2027` (for 2028-29) | ✅ Full | Registered PhD in India | PhD |
 | [Apple Scholars in AI/ML](#apple-scholars-in-aiml) | Next: `~Jul 2027` (internal university deadlines; invited institutions only) | ✅ Tuition + stipend + internship | PhD at invited (non-Indian) universities | PhD |
 | [ERA:AI Fellowship (Cambridge)](#era-fellowship-cambridge) | Next: not announced (Winter 2027 closed) | ✅ Stipend + meals + travel + visa | Any stage, AI safety/governance | UG / PG / PhD |
-| [NVIDIA Graduate Fellowship](#nvidia-graduate-fellowship) | **Oct 30, 2026** (2027-28 round) | ✅ Up to $60k + paid internship | PhD after 1st year, CS/EE/robotics/AI | PhD |
+| [NVIDIA Graduate Fellowship](#nvidia-graduate-fellowship) | Next: ~Oct 2027 | ✅ Up to $60k + paid internship | PhD after 1st year, CS/EE/robotics/AI | PhD |
 | [FLI PhD Fellowship (AI existential safety)](#fli-phd-fellowship-ai-existential-safety) | Paused; no fall 2026 round | ✅ Tuition + $40k (when running) | Incoming/current PhD | PhD |
 
 ---
