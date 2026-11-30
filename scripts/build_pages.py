@@ -31,7 +31,7 @@ URL = "https://undumployed.vercel.app"
 
 SECTIONS = {
     "browse": ("Opportunities", "Search every internship, fellowship, scholarship, competition and startup program in the list, with filters for your stage, field, funding and deadline."),
-    "hiring": ("Hiring now", "Internship and new-grad roles open right now at big tech, quant firms, fintech, product companies and startups, pulled from their own job boards every few hours."),
+    "hiring": ("Hiring now", "Internships, new-grad roles and jobs open right now at big tech, quant firms, fintech, product companies and startups, pulled from their own job boards every few hours."),
     "deadlines": ("Deadlines", "Every dated deadline in the list, month by month."),
     "events": ("Events", "Conferences, expos, college fests and festivals, with free tickets, volunteer passes and travel grants for students."),
     "perks": ("Perks", "Free and discounted tools, credits and subscriptions for students."),

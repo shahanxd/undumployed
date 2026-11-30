@@ -6,6 +6,13 @@ on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
+  # and straight away when the company list or the fetcher changes
+  push:
+    branches: [master]
+    paths:
+      - internships/hiring-now.md
+      - scripts/fetch_postings.py
+      - .github/workflows/hiring.yml
 
 permissions:
   contents: write
@@ -17,7 +24,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

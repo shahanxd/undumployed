@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Collect open internship and new-grad roles from the job boards in internships/hiring-now.md.
+"""Collect open internships, new-grad roles and jobs from the job boards in internships/hiring-now.md.
 
 Usage:  python scripts/fetch_postings.py          # writes site/data/postings.json
 
 A GitHub Action runs this every few hours. It only reads the public job lists companies publish for
 their own careers pages (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday, Amazon,
-Eightfold), keeps roles that are internships or for new graduates, notes whether each is in India,
-remote or abroad, and remembers the day it was first seen. A role that's gone from its board is dropped. The file
+Eightfold), keeps internships and new-grad roles anywhere, and other jobs in India or remote that
+aren't senior, notes where each is, and remembers the day it was first seen. A role that's gone from its board is dropped. The file
 is only rewritten when the set of roles changes, so a quiet run makes no commit.
 
 No third-party dependencies.
@@ -29,11 +29,13 @@ LIST = ROOT / "internships" / "hiring-now.md"
 OUT = ROOT / "site" / "data" / "postings.json"
 HEADERS = {"User-Agent": "undumployed-hiring-now/1.0 (+https://github.com/shahanxd/undumployed)", "Accept": "application/json"}
 TODAY = dt.date.today()
+JOBS_PER_COMPANY = 40
 
 INTERN = re.compile(r"\b(interns?|internships?|co-?op|apprentice(ship)?|trainee|summer (analyst|associate|engineer|student))\b", re.I)
 GRAD = re.compile(r"\b(new grad(uate)?s?|graduate (engineer|program(me)?|analyst|trainee|software|developer|scheme)|university grad(uate)?s?|"
                   r"campus (hire|hiring)|fresher|early[- ]career|entry[- ]level|class of 202\d|202\d grad(uate)?s?|recent grad(uate)?s?)\b", re.I)
-SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|director|head of|vp|vice president|architect)\b", re.I)
+LEVELLED = re.compile(r"\b(ii|iii|iv|l[4-9]|sde[- ]?[23]|swe[- ]?[23]|[5-9]\+? ?(years|yrs))\b", re.I)  # mid-career jobs
+SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|director|head of|vp|team lead(er)?|expert|specialist ii|vice president|architect)\b", re.I)
 INDIA = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|new delhi|gurgaon|gurugram|noida|chennai|kolkata|ahmedabad|"
                    r"jaipur|kochi|chandigarh|indore|coimbatore|thiruvananthapuram|trivandrum|mysuru|mysore|vadodara|bhubaneswar|goa)\b", re.I)
 REMOTE_OK = re.compile(r"\b(anywhere|worldwide|global|apac|asia)\b", re.I)
@@ -48,8 +50,16 @@ AREAS = [
 def get(url: str, body: dict | None = None):
     data = json.dumps(body).encode() if body is not None else None
     headers = {**HEADERS, **({"Content-Type": "application/json"} if body is not None else {})}
-    with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as r:
-        return json.loads(r.read().decode("utf-8", "replace"))
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as r:
+                return json.loads(r.read().decode("utf-8", "replace"))
+        except urllib.error.HTTPError as e:
+            # Asked to slow down: wait as long as the board says (or a while), then try again. Give up after two waits.
+            if e.code != 429 or attempt == 2:
+                raise
+            wait = e.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 120) if wait.isdigit() else 30 * (attempt + 1))
 
 
 def day(value) -> str | None:
@@ -118,7 +128,7 @@ def smartrecruiters(ref):
 def workday(ref):
     m = re.match(r"([a-z0-9-]+)\.(wd\d+)/(.+)", ref)
     host, tenant, site = (f"{m[1]}.{m[2]}.myworkdayjobs.com", m[1], m[3]) if m else ref.split("/", 2)
-    for text in ("intern", "graduate"):
+    for text in ("intern", "graduate", "India"):
         for offset in (0, 20, 40):
             page = get(f"https://{host}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text})
             for j in page.get("jobPostings", []):
@@ -129,7 +139,7 @@ def workday(ref):
 
 
 def amazon(_ref):
-    for text in ("intern", "graduate"):
+    for text in ("intern", "graduate", ""):
         page = get(f"https://www.amazon.jobs/en/search.json?base_query={text}&loc_query=India&result_limit=100&offset=0")
         for j in page.get("jobs", []):
             place = j.get("normalized_location") or ", ".join(x for x in [j.get("city"), j.get("country_code")] if x)
@@ -160,9 +170,12 @@ def companies():
 
 def keep(title: str, place: str):
     """(kind, area, where) if the role belongs on the page, else None. where is india, remote or abroad."""
-    kind = "intern" if INTERN.search(title) else "grad" if GRAD.search(title) else None
+    title = title.replace("_", " ")  # "IN_RBAI_Senior Engineer"
+    kind = "intern" if INTERN.search(title) else "grad" if GRAD.search(title) else "job"
     # "Sr. Executive, Trainee Engagement" is not for students; "Senior Analyst Intern" still is
-    if not kind or (SENIOR.search(title) and not re.search(r"\bintern(ship)?s?\b", title, re.I)):
+    if SENIOR.search(title) and not re.search(r"\bintern(ship)?s?\b|associate product manager|\bapm\b", title, re.I):
+        return None
+    if kind == "job" and LEVELLED.search(title):
         return None
     remote = re.search(r"\bremote\b", f"{title} {place}", re.I)
     if INDIA.search(place) or INDIA.search(title):
@@ -171,6 +184,8 @@ def keep(title: str, place: str):
         where = "remote"
     else:
         where = "abroad"
+    if kind == "job" and where == "abroad":
+        return None  # jobs abroad would bury everything else, and mostly need a work visa
     area = next((a for a, rx in AREAS if rx.search(title)), "other")
     return kind, area, where
 
@@ -211,6 +226,16 @@ def main():
             p["id"] = hashlib.sha1(p["url"].encode()).hexdigest()[:12]
             p["firstSeen"] = first_seen.get(p["id"]) or min(p["posted"] or TODAY.isoformat(), TODAY.isoformat())
             postings.append(p)
+    # Jobs: at most JOBS_PER_COMPANY of each company's newest, so a few big hirers don't bury the rest.
+    # Internships and new-grad roles are never capped.
+    count, capped = {}, []
+    for p in sorted(postings, key=lambda p: p["firstSeen"], reverse=True):
+        if p["type"] == "job":
+            count[p["company"]] = count.get(p["company"], 0) + 1
+            if count[p["company"]] > JOBS_PER_COMPANY:
+                continue
+        capped.append(p)
+    postings = capped
     seen, unique = set(), []
     for p in sorted(postings, key=lambda p: (p["firstSeen"], p["company"], p["title"]), reverse=True):
         if p["id"] not in seen:

@@ -85,6 +85,7 @@
 .hn-note p { margin: -2px 0 12px; max-width: 46rem; font-size: 15px; color: var(--ink-2); }
 .row.is-new .when-main { color: var(--accent); }
 .hn-tag { color: var(--ink-2); font-weight: 600; }
+.hn-intern, .hn-grad { color: var(--ok); }
 .hn-out { width: 16px; height: 16px; color: var(--ink-3); }
 .hn-foot { margin-top: 26px; }
 

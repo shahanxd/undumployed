@@ -188,7 +188,7 @@ export const landingPage = {
       const roles = localRoles(d).slice(0, 5);
       if (!box || !roles.length) return;
       box.innerHTML = `<div class="section-head"><h2 id="hn-h">Hiring now</h2><a class="more-link" href="/hiring">All open roles ${icon('i-arrow')}</a></div>
-  <p class="section-note">Internship and new-grad roles open right now in India or remote, straight from company job boards.</p>
+  <p class="section-note">Internships, new-grad roles and jobs open right now in India or remote, straight from company job boards.</p>
   <ul class="list">${roles.map(postingRow).join('')}</ul>`;
       box.hidden = false;
     }).catch(() => {});
