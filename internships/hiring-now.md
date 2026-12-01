@@ -8,7 +8,7 @@ These are collected automatically, not hand-checked like the rest of the list. E
 
 Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search instead of a common job board; the fetcher has a reader for each (`google:`, `apple:`, `jpmorgan:`, `goldman:`). Not watched yet: Microsoft, Meta, Citadel, D. E. Shaw, Flipkart, PhonePe and Zoho, whose careers sites either block automated reading or load roles in a way that can't be read reliably. Their programs are in the hand-checked list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
 
-**279 companies**
+**264 companies**
 
 | Company | Tier | Job board |
 |---------|------|-----------|
@@ -47,7 +47,6 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | BlackRock | Banks, payments & fintech | `workday:blackrock.wd1/BlackRock_Professional` |
 | Block | Banks, payments & fintech | `greenhouse:block` |
 | Brex | Banks, payments & fintech | `greenhouse:brex` |
-| Capital One | Banks, payments & fintech | `workday:capitalone.wd1/Capital_One` |
 | Chime | Banks, payments & fintech | `greenhouse:chime` |
 | Circle | Banks, payments & fintech | `ashby:circle` |
 | Citi | Banks, payments & fintech | `workday:citi.wd5/2` |
@@ -179,7 +178,6 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | Udemy | Product & software | `greenhouse:udemy` |
 | Vercel | Product & software | `greenhouse:vercel` |
 | Verkada | Product & software | `greenhouse:verkada` |
-| Walmart Global Tech | Product & software | `workday:walmart.wd5/WalmartExternal` |
 | Webflow | Product & software | `ashby:webflow` |
 | Zapier | Product & software | `ashby:zapier` |
 | Zscaler | Product & software | `greenhouse:zscaler` |
@@ -259,37 +257,24 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | Bosch | Core engineering & manufacturing | `smartrecruiters:BoschGroup` |
 | Caterpillar | Core engineering & manufacturing | `workday:cat.wd5/CaterpillarCareers` |
 | Continental | Core engineering & manufacturing | `smartrecruiters:Continental` |
-| Eaton | Core engineering & manufacturing | `workday:eaton.wd1/Eaton_Careers` |
-| Emerson | Core engineering & manufacturing | `workday:emerson.wd5/Emerson` |
 | GE Aerospace | Core engineering & manufacturing | `workday:geaerospace.wd5/GE_ExternalSite` |
 | GE Vernova | Core engineering & manufacturing | `workday:gevernova.wd5/Vernova_ExternalSite` |
-| Honeywell | Core engineering & manufacturing | `workday:honeywell.wd5/Honeywell` |
-| John Deere | Core engineering & manufacturing | `workday:johndeere.wd5/johndeere` |
 | Philips | Core engineering & manufacturing | `workday:philips.wd3/jobs-and-careers` |
 | Rockwell Automation | Core engineering & manufacturing | `workday:rockwellautomation.wd1/External_Rockwell_Automation` |
 | Saint-Gobain | Core engineering & manufacturing | `smartrecruiters:SaintGobain` |
-| Schneider Electric | Core engineering & manufacturing | `workday:schneiderelectric.wd3/External` |
 | Shell | Core engineering & manufacturing | `workday:shell.wd3/ShellCareers` |
-| TE Connectivity | Core engineering & manufacturing | `workday:te.wd5/TEC_External` |
-| Volvo Group | Core engineering & manufacturing | `workday:volvogroup.wd3/volvogroup` |
 | Wabtec | Core engineering & manufacturing | `smartrecruiters:Wabtec` |
-| AMD | Chips & hardware | `workday:amd.wd1/External` |
 | Analog Devices | Chips & hardware | `workday:analogdevices.wd1/External` |
 | Applied Materials | Chips & hardware | `workday:amat.wd1/External` |
 | Broadcom | Chips & hardware | `workday:broadcom.wd1/External_Career` |
 | Cadence | Chips & hardware | `workday:cadence.wd1/External_Careers` |
-| Dell | Chips & hardware | `workday:dell.wd1/External` |
 | HP | Chips & hardware | `greenhouse:hp` |
 | Intel | Chips & hardware | `workday:intel.wd1/External` |
 | KLA | Chips & hardware | `workday:kla.wd1/Search` |
-| Lam Research | Chips & hardware | `workday:lamresearch.wd1/LAM` |
 | Lucid | Chips & hardware | `greenhouse:lucidmotors` |
 | Marvell | Chips & hardware | `workday:marvell.wd1/MarvellCareers` |
 | Micron | Chips & hardware | `workday:micron.wd1/External` |
-| NXP | Chips & hardware | `workday:nxp.wd3/careers` |
-| Qualcomm | Chips & hardware | `workday:qualcomm.wd5/External` |
 | SpaceX | Chips & hardware | `greenhouse:spacex` |
-| Synopsys | Chips & hardware | `workday:synopsys.wd1/careers` |
 | Western Digital | Chips & hardware | `smartrecruiters:WesternDigital` |
 
 ---
