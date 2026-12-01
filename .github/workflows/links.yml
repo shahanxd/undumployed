@@ -6,6 +6,11 @@ on:
     - cron: "0 3 1 * *" # monthly, 1st at 03:00 UTC
   workflow_dispatch:
 
+# reading the repo, and opening an issue when the monthly run finds broken links
+permissions:
+  contents: read
+  issues: write
+
 jobs:
   lychee:
     runs-on: ubuntu-latest

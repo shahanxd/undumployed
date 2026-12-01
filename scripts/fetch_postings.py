@@ -29,7 +29,8 @@ LIST = ROOT / "internships" / "hiring-now.md"
 OUT = ROOT / "site" / "data" / "postings.json"
 HEADERS = {"User-Agent": "undumployed-hiring-now/1.0 (+https://github.com/shahanxd/undumployed)", "Accept": "application/json"}
 TODAY = dt.date.today()
-JOBS_PER_COMPANY = 40
+JOBS_PER_COMPANY = 40     # jobs (India or remote) kept per company, newest first
+ABROAD_PER_COMPANY = 10   # internships and new-grad roles abroad kept per company: the page is mainly for students in India
 
 INTERN = re.compile(r"\b(interns?|internships?|co-?op|apprentice(ship)?|trainee|summer (analyst|associate|engineer|student))\b", re.I)
 GRAD = re.compile(r"\b(new grad(uate)?s?|graduate (engineer|program(me)?|analyst|trainee|software|developer|scheme)|university grad(uate)?s?|"
@@ -41,7 +42,9 @@ INDIA = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|ne
 REMOTE_OK = re.compile(r"\b(anywhere|worldwide|global|apac|asia)\b", re.I)
 AREAS = [
     ("data", re.compile(r"\b(data|machine learning|ml|ai|research|scientist|analytics|quant(itative)?|statistic)", re.I)),
-    ("software", re.compile(r"\b(software|swe|sde|developer|engineer(ing)?|backend|back-end|frontend|front-end|full[- ]?stack|mobile|android|ios|devops|sre|infrastructure|security|platform|systems|firmware|hardware|silicon|design verification|vlsi)", re.I)),
+    ("hardware", re.compile(r"\b(hardware|electronics?|embedded|firmware|silicon|vlsi|asic|fpga|soc|rtl|analog|rf|design verification|dft|physical design|semiconductor|circuit|pcb)", re.I)),
+    ("core", re.compile(r"\b(mechanical|electrical|civil|chemical|manufactur|production|quality|maintenance|automotive|vehicle|powertrain|aerospace|propulsion|avionics|cae|cad|process engineer|instrumentation|power|thermal|hvac|structural|materials|metallurg|plant|robotics|mechatronics|industrial|battery|energy)", re.I)),
+    ("software", re.compile(r"\b(software|swe|sde|developer|engineer(ing)?|backend|back-end|frontend|front-end|full[- ]?stack|mobile|android|ios|devops|sre|infrastructure|security|platform|systems)", re.I)),
     ("product", re.compile(r"\b(product|design|ux|ui|creative)", re.I)),
     ("business", re.compile(r"\b(business|finance|financial|analyst|marketing|sales|operations|ops|hr|people|legal|strategy|consult|account|growth|content|trading)", re.I)),
 ]
@@ -290,13 +293,15 @@ def main():
             p["id"] = hashlib.sha1(p["url"].encode()).hexdigest()[:12]
             p["firstSeen"] = first_seen.get(p["id"]) or min(p["posted"] or TODAY.isoformat(), TODAY.isoformat())
             postings.append(p)
-    # Jobs: at most JOBS_PER_COMPANY of each company's newest, so a few big hirers don't bury the rest.
-    # Internships and new-grad roles are never capped.
+    # Per company, keep the newest JOBS_PER_COMPANY jobs and ABROAD_PER_COMPANY roles abroad, so a few big hirers
+    # don't bury the rest and the page stays about India. Internships and new-grad roles in India are never capped.
     count, capped = {}, []
     for p in sorted(postings, key=lambda p: p["firstSeen"], reverse=True):
-        if p["type"] == "job":
-            count[p["company"]] = count.get(p["company"], 0) + 1
-            if count[p["company"]] > JOBS_PER_COMPANY:
+        bucket = "job" if p["type"] == "job" else "abroad" if p["where"] == "abroad" else None
+        if bucket:
+            key = (p["company"], bucket)
+            count[key] = count.get(key, 0) + 1
+            if count[key] > (JOBS_PER_COMPANY if bucket == "job" else ABROAD_PER_COMPANY):
                 continue
         capped.append(p)
     postings = capped
@@ -305,8 +310,10 @@ def main():
         if p["id"] not in seen:
             seen.add(p["id"])
             unique.append(p)
-    data = {"updated": old.get("updated"), "companies": len(watched), "postings": unique}
-    if [p["id"] for p in unique] != [p["id"] for p in old.get("postings", [])] or data["companies"] != old.get("companies"):
+    # failed: boards that couldn't be read this run, so a wrong or retired board is easy to spot and fix
+    data = {"updated": old.get("updated"), "companies": len(watched), "failed": sorted(failed), "postings": unique}
+    if ([p["id"] for p in unique] != [p["id"] for p in old.get("postings", [])] or data["companies"] != old.get("companies")
+            or data["failed"] != old.get("failed")):
         data["updated"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
         OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8", newline="\n")
         here = sum(1 for p in unique if p["where"] != "abroad")
