@@ -1,14 +1,14 @@
 # Hiring now: the companies we watch
 
-The [Hiring now](https://undumployed.vercel.app/hiring) page lists internships, new-grad roles and jobs that are open right now: internships and new-grad roles anywhere, and other jobs in India or remote, leaving out senior ones. Every few hours `scripts/fetch_postings.py` reads the public job board of each company below and keeps the roles that fit. A role shows up within hours of being posted and disappears once the company takes it down.
+The [Hiring now](https://undumployed.vercel.app/hiring) page lists internships, new-grad roles and jobs that are open right now: internships and new-grad roles anywhere, and other jobs in India or remote, leaving out senior ones. It's built for students in India: India and remote roles are shown first, and each company's roles abroad are capped at ten. Boards that couldn't be read in the last run are listed under `failed` in `site/data/postings.json`. Every few hours `scripts/fetch_postings.py` reads the public job board of each company below and keeps the roles that fit. A role shows up within hours of being posted and disappears once the company takes it down.
 
 These are collected automatically, not hand-checked like the rest of the list. Each one links to the company's own application page.
 
-**Add a company:** add a row with its job board. The board is where its careers page sends you: `greenhouse:<id>` for `boards.greenhouse.io/<id>`, `lever:<id>` for `jobs.lever.co/<id>`, `ashby:<id>` for `jobs.ashbyhq.com/<id>`, `smartrecruiters:<id>` for `jobs.smartrecruiters.com/<id>`, `workable:<id>` for `apply.workable.com/<id>`, `workday:<tenant>.wd<n>/<site>` for `<tenant>.wd<n>.myworkdayjobs.com/<site>`. Tiers: Big tech, Quant & trading, Banks, payments & fintech, Product & software, AI labs & AI startups, Indian product & startups, Chips & hardware.
+**Add a company:** add a row with its job board. The board is where its careers page sends you: `greenhouse:<id>` for `boards.greenhouse.io/<id>`, `lever:<id>` for `jobs.lever.co/<id>`, `ashby:<id>` for `jobs.ashbyhq.com/<id>`, `smartrecruiters:<id>` for `jobs.smartrecruiters.com/<id>`, `workable:<id>` for `apply.workable.com/<id>`, `workday:<tenant>.wd<n>/<site>` for `<tenant>.wd<n>.myworkdayjobs.com/<site>`. Tiers: Big tech, Quant & trading, Banks, payments & fintech, Product & software, AI labs & AI startups, Indian product & startups, Core engineering & manufacturing, Chips & hardware.
 
 Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search instead of a common job board; the fetcher has a reader for each (`google:`, `apple:`, `jpmorgan:`, `goldman:`). Not watched yet: Microsoft, Meta, Citadel, D. E. Shaw, Flipkart, PhonePe and Zoho, whose careers sites either block automated reading or load roles in a way that can't be read reliably. Their programs are in the hand-checked list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
 
-**242 companies**
+**279 companies**
 
 | Company | Tier | Job board |
 |---------|------|-----------|
@@ -43,18 +43,23 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | Affirm | Banks, payments & fintech | `greenhouse:affirm` |
 | Airwallex | Banks, payments & fintech | `ashby:airwallex` |
 | Bank of America | Banks, payments & fintech | `workday:ghr.wd1/Lateral-US` |
+| Barclays | Banks, payments & fintech | `workday:barclays.wd3/External_Career_Site_Barclays` |
 | BlackRock | Banks, payments & fintech | `workday:blackrock.wd1/BlackRock_Professional` |
 | Block | Banks, payments & fintech | `greenhouse:block` |
 | Brex | Banks, payments & fintech | `greenhouse:brex` |
+| Capital One | Banks, payments & fintech | `workday:capitalone.wd1/Capital_One` |
 | Chime | Banks, payments & fintech | `greenhouse:chime` |
 | Circle | Banks, payments & fintech | `ashby:circle` |
+| Citi | Banks, payments & fintech | `workday:citi.wd5/2` |
 | Coinbase | Banks, payments & fintech | `greenhouse:coinbase` |
+| Deutsche Bank | Banks, payments & fintech | `workday:db.wd3/DBWebsite` |
 | Fireblocks | Banks, payments & fintech | `greenhouse:fireblocks` |
 | Gemini | Banks, payments & fintech | `greenhouse:gemini` |
 | Goldman Sachs | Banks, payments & fintech | `goldman:` |
 | JPMorgan Chase | Banks, payments & fintech | `jpmorgan:` |
 | Mastercard | Banks, payments & fintech | `workday:mastercard.wd1/CorporateCareers` |
 | Monzo | Banks, payments & fintech | `greenhouse:monzo` |
+| Morgan Stanley | Banks, payments & fintech | `workday:ms.wd5/External` |
 | N26 | Banks, payments & fintech | `greenhouse:n26` |
 | Nium | Banks, payments & fintech | `lever:nium` |
 | Nubank | Banks, payments & fintech | `ashby:nubank` |
@@ -160,6 +165,7 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | Sumo Logic | Product & software | `greenhouse:sumologic` |
 | Supabase | Product & software | `ashby:supabase` |
 | Tanium | Product & software | `greenhouse:tanium` |
+| Target | Product & software | `workday:target.wd5/targetcareers` |
 | Tekion | Product & software | `ashby:tekion` |
 | Temporal | Product & software | `ashby:temporal` |
 | Thomson Reuters | Product & software | `workday:thomsonreuters.wd5/External_Career_Site` |
@@ -173,6 +179,7 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | Udemy | Product & software | `greenhouse:udemy` |
 | Vercel | Product & software | `greenhouse:vercel` |
 | Verkada | Product & software | `greenhouse:verkada` |
+| Walmart Global Tech | Product & software | `workday:walmart.wd5/WalmartExternal` |
 | Webflow | Product & software | `ashby:webflow` |
 | Zapier | Product & software | `ashby:zapier` |
 | Zscaler | Product & software | `greenhouse:zscaler` |
@@ -247,12 +254,42 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | Whatfix | Indian product & startups | `smartrecruiters:Whatfix` |
 | Zeta | Indian product & startups | `lever:zeta` |
 | Zomato | Indian product & startups | `lever:eternal` |
-| Bosch | Chips & hardware | `smartrecruiters:BoschGroup` |
+| Airbus | Core engineering & manufacturing | `workday:ag.wd3/Airbus` |
+| Boeing | Core engineering & manufacturing | `workday:boeing.wd1/EXTERNAL_CAREERS` |
+| Bosch | Core engineering & manufacturing | `smartrecruiters:BoschGroup` |
+| Caterpillar | Core engineering & manufacturing | `workday:cat.wd5/CaterpillarCareers` |
+| Continental | Core engineering & manufacturing | `smartrecruiters:Continental` |
+| Eaton | Core engineering & manufacturing | `workday:eaton.wd1/Eaton_Careers` |
+| Emerson | Core engineering & manufacturing | `workday:emerson.wd5/Emerson` |
+| GE Aerospace | Core engineering & manufacturing | `workday:geaerospace.wd5/GE_ExternalSite` |
+| GE Vernova | Core engineering & manufacturing | `workday:gevernova.wd5/Vernova_ExternalSite` |
+| Honeywell | Core engineering & manufacturing | `workday:honeywell.wd5/Honeywell` |
+| John Deere | Core engineering & manufacturing | `workday:johndeere.wd5/johndeere` |
+| Philips | Core engineering & manufacturing | `workday:philips.wd3/jobs-and-careers` |
+| Rockwell Automation | Core engineering & manufacturing | `workday:rockwellautomation.wd1/External_Rockwell_Automation` |
+| Saint-Gobain | Core engineering & manufacturing | `smartrecruiters:SaintGobain` |
+| Schneider Electric | Core engineering & manufacturing | `workday:schneiderelectric.wd3/External` |
+| Shell | Core engineering & manufacturing | `workday:shell.wd3/ShellCareers` |
+| TE Connectivity | Core engineering & manufacturing | `workday:te.wd5/TEC_External` |
+| Volvo Group | Core engineering & manufacturing | `workday:volvogroup.wd3/volvogroup` |
+| Wabtec | Core engineering & manufacturing | `smartrecruiters:Wabtec` |
+| AMD | Chips & hardware | `workday:amd.wd1/External` |
+| Analog Devices | Chips & hardware | `workday:analogdevices.wd1/External` |
+| Applied Materials | Chips & hardware | `workday:amat.wd1/External` |
+| Broadcom | Chips & hardware | `workday:broadcom.wd1/External_Career` |
+| Cadence | Chips & hardware | `workday:cadence.wd1/External_Careers` |
+| Dell | Chips & hardware | `workday:dell.wd1/External` |
 | HP | Chips & hardware | `greenhouse:hp` |
 | Intel | Chips & hardware | `workday:intel.wd1/External` |
+| KLA | Chips & hardware | `workday:kla.wd1/Search` |
+| Lam Research | Chips & hardware | `workday:lamresearch.wd1/LAM` |
 | Lucid | Chips & hardware | `greenhouse:lucidmotors` |
+| Marvell | Chips & hardware | `workday:marvell.wd1/MarvellCareers` |
 | Micron | Chips & hardware | `workday:micron.wd1/External` |
+| NXP | Chips & hardware | `workday:nxp.wd3/careers` |
+| Qualcomm | Chips & hardware | `workday:qualcomm.wd5/External` |
 | SpaceX | Chips & hardware | `greenhouse:spacex` |
+| Synopsys | Chips & hardware | `workday:synopsys.wd1/careers` |
 | Western Digital | Chips & hardware | `smartrecruiters:WesternDigital` |
 
 ---

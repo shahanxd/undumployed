@@ -7,7 +7,9 @@ const LIST_URL = 'https://github.com/shahanxd/undumployed/blob/master/internship
 const WHERE = [['', 'India and remote'], ['india', 'India'], ['abroad', 'Abroad'], ['all', 'Anywhere']];
 const TYPES = [['', 'All roles'], ['intern', 'Internships'], ['grad', 'New grad'], ['job', 'Jobs']];
 const TAG = { intern: 'Intern', grad: 'New grad', job: 'Job' };
-const AREAS = [['', 'Any role'], ['software', 'Software and hardware'], ['data', 'Data, ML and research'], ['product', 'Product and design'], ['business', 'Business and finance']];
+const AREAS = [['', 'Any field'], ['software', 'Software'], ['data', 'Data, ML and research'], ['hardware', 'Electronics and hardware'],
+  ['core', 'Mechanical, electrical and core'], ['product', 'Product and design'], ['business', 'Business and finance']];
+const NEAR = { india: 0, remote: 1, abroad: 2 };
 const PAGE = 60;
 
 let root = null;
@@ -67,7 +69,8 @@ function sync() {
 }
 
 function refresh() {
-  const all = data.postings.filter(matches);
+  // newest first, but when looking everywhere, roles in India come before remote ones, then abroad
+  const all = data.postings.filter(matches).sort((a, b) => NEAR[a.where] - NEAR[b.where]);
   const companies = new Set(all.map((p) => p.company)).size;
   root.querySelector('#hn-count').innerHTML = `<span><strong>${all.length}</strong> ${all.length === 1 ? 'role' : 'roles'}${all.length ? ` at ${companies} ${companies === 1 ? 'company' : 'companies'}` : ''}</span><span>Updated ${esc(ago(data.updated))}</span>`;
   const note = [];
