@@ -1,24 +1,10 @@
 {
-"updated": "2026-12-01T20:53Z",
-"companies": 279,
+"updated": "2026-12-01T21:04Z",
+"companies": 264,
 "failed": [
-"AMD",
-"Capital One",
+"Cadence",
 "Cursor",
-"Dell",
-"Eaton",
-"Emerson",
-"Honeywell",
-"John Deere",
-"Lam Research",
-"NXP",
-"Qualcomm",
-"Schneider Electric",
-"Synopsys",
-"TE Connectivity",
-"Udemy",
-"Volvo Group",
-"Walmart Global Tech"
+"Udemy"
 ],
 "postings": [
 {
@@ -500,6 +486,19 @@
 "where": "abroad",
 "posted": "2026-12-01",
 "id": "3ee6647b4265",
+"firstSeen": "2026-12-01"
+},
+{
+"company": "Philips",
+"tier": "Core engineering & manufacturing",
+"title": "NAR Integrated Supply Chain Intern - Monitoring",
+"location": "Ciudad de Panama",
+"url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Ciudad-de-Panama/NAR-Integrated-Supply-Chain-Intern---Monitoring_593274",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": "2026-12-01",
+"id": "317d09f6f5bf",
 "firstSeen": "2026-12-01"
 },
 {
@@ -1579,6 +1578,19 @@
 "where": "abroad",
 "posted": "2026-12-01",
 "id": "2626bad04905",
+"firstSeen": "2026-12-01"
+},
+{
+"company": "GE Aerospace",
+"tier": "Core engineering & manufacturing",
+"title": "Supplier Fulfillment Leader",
+"location": "Remote",
+"url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Remote/Supplier-Fulfillment-Leader_R5043673-1",
+"type": "job",
+"area": "other",
+"where": "remote",
+"posted": "2026-12-01",
+"id": "34b2528e784b",
 "firstSeen": "2026-12-01"
 },
 {
@@ -2970,19 +2982,6 @@
 "where": "abroad",
 "posted": "2026-11-30",
 "id": "02835325b1d1",
-"firstSeen": "2026-11-30"
-},
-{
-"company": "Philips",
-"tier": "Core engineering & manufacturing",
-"title": "Co-op - Advanced Manufacturing Engineer - Plymouth, MN - Summer 2027",
-"location": "Plymouth, Minnesota, United States",
-"url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Advanced-Manufacturing-Engineer---Plymouth--MN---Summer-2027_596341",
-"type": "intern",
-"area": "core",
-"where": "abroad",
-"posted": "2026-11-30",
-"id": "ebc980d6bf6d",
 "firstSeen": "2026-11-30"
 },
 {
@@ -13620,6 +13619,19 @@
 "firstSeen": "2026-11-02"
 },
 {
+"company": "Wells Fargo",
+"tier": "Banks, payments & fintech",
+"title": "2027 Investment Banking Summer Associate Program - Early Careers",
+"location": "5 Locations",
+"url": "https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2027-Investment-Banking-Summer-Associate-Program---Early-Careers_R-568617",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": "2026-11-01",
+"id": "a1502b5c5a84",
+"firstSeen": "2026-11-01"
+},
+{
 "company": "Target",
 "tier": "Product & software",
 "title": "MBA Intern, Finance Leadership Development Program (FLDP) Internship - (Summer 2027)",
@@ -14579,19 +14591,6 @@
 "where": "abroad",
 "posted": "2026-11-01",
 "id": "89b6c5336781",
-"firstSeen": "2026-10-31"
-},
-{
-"company": "Wells Fargo",
-"tier": "Banks, payments & fintech",
-"title": "2027 Investment Banking Summer Associate Program (CA) - Early Careers",
-"location": "2 Locations",
-"url": "https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2027-Investment-Banking-Summer-Associate-Program--CA----Early-Careers_R-568620",
-"type": "intern",
-"area": "other",
-"where": "abroad",
-"posted": "2026-11-01",
-"id": "b16e57a5ff11",
 "firstSeen": "2026-10-31"
 },
 {
