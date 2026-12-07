@@ -1,10 +1,10 @@
 # undumployed
 
-**Every funded opportunity a student can actually apply to (internships, fellowships, scholarships, startup money, hackathons, competitions, open-source programs, events, communities, free perks), verified against official sources, with a reality check on each one.**
+every funded opportunity a student can actually apply to: internships, fellowships, scholarships, startup money, hackathons, competitions, open-source programs, events, communities and free perks. each one checked against the official source, with a reality check on who actually gets in.
 
-Built from Delhi, for students in India at any stage (Class 9 → PhD) in any field, but most of it is open to anyone. 700+ entries. No aggregators, no affiliate links, no paid "internships".
+made in delhi, mostly with students in india in mind (class 9 to phd, any field), but most of it is open to anyone. 700+ entries. no aggregators, no affiliate links, no paid "internships".
 
-**🌐 Website with filters:** **[undumployed.vercel.app](https://undumployed.vercel.app/)**, where you can search and filter by stage, field, money, place and deadline, save what you like, and add deadlines to your calendar. It is built from these markdown files.
+**🌐 the site:** **[undumployed.vercel.app](https://undumployed.vercel.app/)**. filter by stage, field, money, place and deadline, save what you like, and add deadlines to your calendar. it's built straight from these markdown files.
 
 ---
 
