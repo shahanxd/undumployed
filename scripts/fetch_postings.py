@@ -33,6 +33,7 @@ TODAY = dt.date.today()
 JOBS_PER_COMPANY = 40     # jobs (India or remote) kept per company, newest first
 BOARD_SECONDS = 120       # one board's limit
 RUN_SECONDS = 8 * 60      # the whole run's limit, well inside the workflow's
+WORKDAY_TURNS = 4         # Workday boards are split into this many groups, one group per run
 ABROAD_PER_COMPANY = 10  # internships and new-grad roles abroad kept per company: the page is mainly for students in India
 
 INTERN = re.compile(r"\b(interns?|internships?|co-?op|apprentice(ship)?|trainee|summer (analyst|associate|engineer|student))\b", re.I)
@@ -138,13 +139,13 @@ def smartrecruiters(ref):
 def workday(ref):
     m = re.match(r"([a-z0-9-]+)\.(wd\d+)/(.+)", ref)
     host, tenant, site = (f"{m[1]}.{m[2]}.myworkdayjobs.com", m[1], m[3]) if m else ref.split("/", 2)
-    for text in ("intern", "graduate", "India"):
-        for offset in (0, 20, 40):
-            # no waiting on Workday: when it says slow down, skip the board this run rather than queue behind it
-            page = get(f"https://{host}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text}, retry=False)
+    # A few requests per board, a few seconds apart: Workday throttles shared machines like GitHub's quickly.
+    for text in ("intern", "India"):
+        for offset in (0, 20):
+            page = get(f"https://{host}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text})
             for j in page.get("jobPostings", []):
                 yield j["title"], j.get("locationsText", ""), f"https://{host}/en-US/{site}{j['externalPath']}", j.get("postedOn")
-            time.sleep(2)  # Workday asks for a gentle pace
+            time.sleep(4)
             if offset + 20 >= page.get("total", 0):
                 break
 
@@ -286,15 +287,22 @@ def main():
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"postings": []}
     first_seen = {p["id"]: p["firstSeen"] for p in old.get("postings", [])}
     postings, failed = [], []
-    # Workday boards one at a time (they rate-limit); everything else in parallel
-    # Workday boards three at a time (they rate-limit), everything else eight at a time, all within RUN_SECONDS.
-    # A board still going when time's up counts as failed for this run: its last known roles are kept.
-    pools = [ThreadPoolExecutor(8), ThreadPoolExecutor(3)]
-    futures = {pools[c["kind"] == "workday"].submit(collect, c): c for c in watched}
+    # Workday boards take turns: each run reads a quarter of them, one at a time, so each is read once a day
+    # (the job runs every six hours). The rest keep their last known roles until their turn.
+    # Everything else is read every run, eight at a time. All of it within RUN_SECONDS: a board still going
+    # when time's up counts as failed for this run, and its last known roles are kept too.
+    turn = dt.datetime.now(dt.timezone.utc).hour // 6 % WORKDAY_TURNS
+    workdays = sorted((c for c in watched if c["kind"] == "workday"), key=lambda c: c["company"])
+    resting = [c for i, c in enumerate(workdays) if i % WORKDAY_TURNS != turn]
+    reading = [c for c in watched if c not in resting]
+    pools = [ThreadPoolExecutor(8), ThreadPoolExecutor(1)]
+    futures = {pools[c["kind"] == "workday"].submit(collect, c): c for c in reading}
     done, late = wait(futures, timeout=RUN_SECONDS)
     results = [f.result() for f in done] + [(futures[f], [], f"still running after {RUN_SECONDS}s") for f in late]
     for pool in pools:
         pool.shutdown(wait=False, cancel_futures=True)
+    rest = {c["company"] for c in resting}
+    postings += [p for p in old.get("postings", []) if p["company"] in rest]
     for c, found, err in results:
         if err:
             failed.append(c["company"])
