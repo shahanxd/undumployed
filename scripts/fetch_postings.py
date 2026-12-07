@@ -32,7 +32,8 @@ HEADERS = {"User-Agent": "undumployed-hiring-now/1.0 (+https://github.com/shahan
 TODAY = dt.date.today()
 JOBS_PER_COMPANY = 40     # jobs (India or remote) kept per company, newest first
 BOARD_SECONDS = 120       # one board's limit
-RUN_SECONDS = 8 * 60      # the whole run's limit, well inside the workflow's
+RUN_SECONDS = 10 * 60     # the whole run's limit, well inside the workflow's
+KEEP_DAYS = 7             # a board's roles are kept this long after it was last read
 WORKDAY_TURNS = 4         # Workday boards are split into this many groups, one group per run
 ABROAD_PER_COMPANY = 10  # internships and new-grad roles abroad kept per company: the page is mainly for students in India
 
@@ -266,7 +267,13 @@ def keep(title: str, place: str):
     return kind, area, where
 
 
+WORKDAY_REFUSED = False  # set once Workday turns this run away; its other boards then wait for the next run
+
+
 def collect(c):
+    global WORKDAY_REFUSED
+    if c["kind"] == "workday" and WORKDAY_REFUSED:
+        return c, [], "skipped: Workday asked this run to slow down"
     try:
         found, started = [], time.monotonic()
         for title, place, url, posted in READERS[c["kind"]](c["ref"]):
@@ -279,6 +286,8 @@ def collect(c):
                               "url": url, "type": hit[0], "area": hit[1], "where": hit[2], "posted": day(posted)})
         return c, found, None
     except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError, TooSlow, OSError) as e:
+        if c["kind"] == "workday" and getattr(e, "code", None) == 429:
+            WORKDAY_REFUSED = True
         return c, [], f"{type(e).__name__}: {e}"[:120]
 
 
@@ -303,13 +312,20 @@ def main():
         pool.shutdown(wait=False, cancel_futures=True)
     rest = {c["company"] for c in resting}
     postings += [p for p in old.get("postings", []) if p["company"] in rest]
+    # read: the last day each board was read in full. A board that hasn't been for KEEP_DAYS loses its kept roles,
+    # so nothing stale lingers while a board keeps failing.
+    read = dict(old.get("read") or {p["company"]: (old.get("updated") or TODAY.isoformat())[:10] for p in old.get("postings", [])})
+    fresh = lambda name: (TODAY - dt.date.fromisoformat(read.get(name, "2000-01-01"))).days <= KEEP_DAYS
+    postings = [p for p in postings if fresh(p["company"])]
     for c, found, err in results:
         if err:
             failed.append(c["company"])
-            # keep a board's last known roles through one bad fetch rather than flicker them away
-            postings += [p for p in old.get("postings", []) if p["company"] == c["company"]]
+            # keep a board's last known roles through a bad fetch rather than flicker them away
+            if fresh(c["company"]):
+                postings += [p for p in old.get("postings", []) if p["company"] == c["company"]]
             print(f"  skipped {c['company']}: {err}", file=sys.stderr)
             continue
+        read[c["company"]] = TODAY.isoformat()
         for p in found:
             p["id"] = hashlib.sha1(p["url"].encode()).hexdigest()[:12]
             p["firstSeen"] = first_seen.get(p["id"]) or min(p["posted"] or TODAY.isoformat(), TODAY.isoformat())
@@ -332,9 +348,11 @@ def main():
             seen.add(p["id"])
             unique.append(p)
     # failed: boards that couldn't be read this run, so a wrong or retired board is easy to spot and fix
-    data = {"updated": old.get("updated"), "companies": len(watched), "failed": sorted(failed), "postings": unique}
+    watching = {c["company"] for c in watched}
+    read = {k: v for k, v in sorted(read.items()) if k in watching}
+    data = {"updated": old.get("updated"), "companies": len(watched), "failed": sorted(failed), "read": read, "postings": unique}
     if ([p["id"] for p in unique] != [p["id"] for p in old.get("postings", [])] or data["companies"] != old.get("companies")
-            or data["failed"] != old.get("failed")):
+            or data["failed"] != old.get("failed") or data["read"] != old.get("read")):
         data["updated"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
         OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8", newline="\n")
         here = sum(1 for p in unique if p["where"] != "abroad")
