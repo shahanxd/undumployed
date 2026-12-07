@@ -8,7 +8,7 @@ These are collected automatically, not hand-checked like the rest of the list. E
 
 Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search instead of a common job board; the fetcher has a reader for each (`google:`, `apple:`, `jpmorgan:`, `goldman:`). Not watched yet: Microsoft, Meta, Citadel, D. E. Shaw, Flipkart, PhonePe and Zoho, whose careers sites either block automated reading or load roles in a way that can't be read reliably. Their programs are in the hand-checked list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
 
-**264 companies**
+**262 companies**
 
 | Company | Tier | Job board |
 |---------|------|-----------|
@@ -175,7 +175,6 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | Turing | Product & software | `greenhouse:turing` |
 | Twilio | Product & software | `greenhouse:twilio` |
 | Twitch | Product & software | `greenhouse:twitch` |
-| Udemy | Product & software | `greenhouse:udemy` |
 | Vercel | Product & software | `greenhouse:vercel` |
 | Verkada | Product & software | `greenhouse:verkada` |
 | Webflow | Product & software | `ashby:webflow` |
@@ -189,7 +188,6 @@ Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search in
 | Character.AI | AI labs & AI startups | `ashby:character` |
 | Cohere | AI labs & AI startups | `ashby:cohere` |
 | CoreWeave | AI labs & AI startups | `greenhouse:coreweave` |
-| Cursor | AI labs & AI startups | `ashby:cursor` |
 | Decagon | AI labs & AI startups | `ashby:decagon` |
 | ElevenLabs | AI labs & AI startups | `ashby:elevenlabs` |
 | Etched | AI labs & AI startups | `ashby:etched` |

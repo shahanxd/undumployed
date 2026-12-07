@@ -16,12 +16,13 @@ from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
+import os
 import re
 import sys
 import time
 import urllib.error
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, wait
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -30,7 +31,9 @@ OUT = ROOT / "site" / "data" / "postings.json"
 HEADERS = {"User-Agent": "undumployed-hiring-now/1.0 (+https://github.com/shahanxd/undumployed)", "Accept": "application/json"}
 TODAY = dt.date.today()
 JOBS_PER_COMPANY = 40     # jobs (India or remote) kept per company, newest first
-ABROAD_PER_COMPANY = 10   # internships and new-grad roles abroad kept per company: the page is mainly for students in India
+BOARD_SECONDS = 120       # one board's limit
+RUN_SECONDS = 8 * 60      # the whole run's limit, well inside the workflow's
+ABROAD_PER_COMPANY = 10  # internships and new-grad roles abroad kept per company: the page is mainly for students in India
 
 INTERN = re.compile(r"\b(interns?|internships?|co-?op|apprentice(ship)?|trainee|summer (analyst|associate|engineer|student))\b", re.I)
 GRAD = re.compile(r"\b(new grad(uate)?s?|graduate (engineer|program(me)?|analyst|trainee|software|developer|scheme)|university grad(uate)?s?|"
@@ -50,19 +53,23 @@ AREAS = [
 ]
 
 
-def get(url: str, body: dict | None = None):
+def get(url: str, body: dict | None = None, retry: bool = True):
     data = json.dumps(body).encode() if body is not None else None
     headers = {**HEADERS, **({"Content-Type": "application/json"} if body is not None else {})}
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=20) as r:
                 return json.loads(r.read().decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
-            # Asked to slow down: wait as long as the board says (or a while), then try again. Give up after two waits.
-            if e.code != 429 or attempt == 2:
+            # Asked to slow down: wait once, briefly, then give up on this board for the run (its last roles are kept).
+            if e.code != 429 or attempt == 1 or not retry:
                 raise
             wait = e.headers.get("Retry-After", "")
-            time.sleep(min(int(wait), 120) if wait.isdigit() else 30 * (attempt + 1))
+            time.sleep(min(int(wait), 15) if wait.isdigit() else 10)
+
+
+class TooSlow(Exception):
+    """A board that took longer than BOARD_SECONDS; its last known roles are kept."""
 
 
 def day(value) -> str | None:
@@ -133,7 +140,8 @@ def workday(ref):
     host, tenant, site = (f"{m[1]}.{m[2]}.myworkdayjobs.com", m[1], m[3]) if m else ref.split("/", 2)
     for text in ("intern", "graduate", "India"):
         for offset in (0, 20, 40):
-            page = get(f"https://{host}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text})
+            # no waiting on Workday: when it says slow down, skip the board this run rather than queue behind it
+            page = get(f"https://{host}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text}, retry=False)
             for j in page.get("jobPostings", []):
                 yield j["title"], j.get("locationsText", ""), f"https://{host}/en-US/{site}{j['externalPath']}", j.get("postedOn")
             time.sleep(2)  # Workday asks for a gentle pace
@@ -259,15 +267,17 @@ def keep(title: str, place: str):
 
 def collect(c):
     try:
-        found = []
+        found, started = [], time.monotonic()
         for title, place, url, posted in READERS[c["kind"]](c["ref"]):
+            if time.monotonic() - started > BOARD_SECONDS:
+                raise TooSlow(f"over {BOARD_SECONDS}s")
             hit = keep(title, place)
             if hit:
                 found.append({"company": c["company"], "tier": c["tier"], "title": re.sub(r"\s+", " ", title).strip(),
                               "location": re.sub(r"\s+", " ", place or "").strip(" /,") or "Remote",
                               "url": url, "type": hit[0], "area": hit[1], "where": hit[2], "posted": day(posted)})
         return c, found, None
-    except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError) as e:
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError, TooSlow, OSError) as e:
         return c, [], f"{type(e).__name__}: {e}"[:120]
 
 
@@ -277,11 +287,14 @@ def main():
     first_seen = {p["id"]: p["firstSeen"] for p in old.get("postings", [])}
     postings, failed = [], []
     # Workday boards one at a time (they rate-limit); everything else in parallel
-    slow = [c for c in watched if c["kind"] == "workday"]
-    fast = [c for c in watched if c["kind"] != "workday"]
-    with ThreadPoolExecutor(8) as ex:
-        results = list(ex.map(collect, fast))
-    results += [collect(c) for c in slow]
+    # Workday boards three at a time (they rate-limit), everything else eight at a time, all within RUN_SECONDS.
+    # A board still going when time's up counts as failed for this run: its last known roles are kept.
+    pools = [ThreadPoolExecutor(8), ThreadPoolExecutor(3)]
+    futures = {pools[c["kind"] == "workday"].submit(collect, c): c for c in watched}
+    done, late = wait(futures, timeout=RUN_SECONDS)
+    results = [f.result() for f in done] + [(futures[f], [], f"still running after {RUN_SECONDS}s") for f in late]
+    for pool in pools:
+        pool.shutdown(wait=False, cancel_futures=True)
     for c, found, err in results:
         if err:
             failed.append(c["company"])
@@ -322,6 +335,8 @@ def main():
         print(f"no change: {len(unique)} roles")
     if failed:
         print(f"{len(failed)} boards failed this run: {', '.join(failed)}")
+    sys.stdout.flush()
+    os._exit(0)  # don't wait for a board that's still hanging; everything is written
 
 
 if __name__ == "__main__":
