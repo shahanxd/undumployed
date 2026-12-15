@@ -4,20 +4,20 @@
 
 **Jump to:** [Investment banks](#investment-banks) · [Quant & HFT](#quant--hft) · [Consulting](#consulting) · [Indian finance & VC](#indian-finance--vc) · [How to break in](#how-to-break-in-off-campus-routes-women-in-x-programs-early-insight) · [Removed this cycle](#removed-this-cycle)
 
-**Where we are in the cycle (as of Sep 29, 2026):** Goldman Sachs India's 2027 summer-analyst applications have been open since Jul 1 and close as seats fill (usually Oct–Nov), so apply now. BofA's Mumbai investment-banking summer analyst closes Sep 30. JPMorgan, Morgan Stanley, Citi, Barclays, Deutsche Bank and HSBC have no India 2027 internship posted yet. Jane Street SEE India closed Sep 27; INSIGHT Hong Kong (women and gender-expansive students enrolled in APAC) closes Nov 8. Global quant firms' summer-2027 reqs (Optiver, Tower, Jane Street, HRT, Citadel, Two Sigma) are open and rolling. Consulting summer internships in India are campus-driven and run Sep–Dec.
+**Where we are in the cycle (as of Sep 29, 2026):** Goldman Sachs India's 2027 summer-analyst applications have been open since Jul 1 and close as seats fill (usually Oct–Nov), so apply now. BofA's Mumbai investment-banking summer analyst closes Sep 30. JPMorgan, Morgan Stanley, Barclays, Deutsche Bank and HSBC had no India 2027 internship posted then; Citi has since posted Mumbai summer analyst roles (Commercial, Corporate and Investment Banking from Nov 12, HR from Nov 25, 2026; rolling). Jane Street SEE India closed Sep 27; INSIGHT Hong Kong (women and gender-expansive students enrolled in APAC) closes Nov 8. Global quant firms' summer-2027 reqs (Optiver, Tower, Jane Street, HRT, Citadel, Two Sigma) are open and rolling. Consulting summer internships in India are campus-driven and run Sep–Dec.
 
 ## At a glance
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
-| [Citi, Barclays, Deutsche Bank, BofA India](#citi-barclays-deutsche-bank-bofa-india) | ⚠️ Campus `~Aug–Nov 2026` (Citi, Barclays, DB); BofA Mumbai IB closed Sep 30 | ✅ Paid | Penultimate year | UG / PG / MBA |
+| [Citi, Barclays, Deutsche Bank, BofA India](#citi-barclays-deutsche-bank-bofa-india) | Citi: rolling (Mumbai summer analyst roles posted Nov 12, 2026) · BofA next `~Aug–Sep 2027` | ✅ Paid | Penultimate year | UG / PG / MBA |
 | [Jane Street INSIGHT, WiSE, FOCUS, Bridge](#jane-street-insight-wise-focus-bridge) | FOCUS, Bridge, FTTP: `~Dec 2026–Jan 2027` · INSIGHT closed (next ~Oct 2027) | ✅ Fully covered | Women/gender-expansive, 1st–2nd years, HS grads | HS / UG / PG |
 | [Squarepoint, Millennium, Point72: India tech offices](#squarepoint-millennium-point72-india-tech-offices) | Rolling (global reqs); India: no Bengaluru intern reqs posted · Point72 Academy next `~Jan–Jun 2027` | ✅ Paid | Pre-final CS; Point72 Academy = penultimate | UG / PG |
 | [Jane Street Internships (NY / London / HK)](#jane-street-internships-ny--london--hk) | `~Nov 2026`, rolling; summer 2027 open | ✅ Paid (~$20k+/month) | Any year; 2028 grads for summer | UG / PG / PhD |
 | [Goldman Sachs Summer Analyst India](#goldman-sachs-summer-analyst-india) | `~Oct–Nov 2026` · rolling since Jul 1; apply now | ✅ Paid | Penultimate year (2028 grads) | UG / PG / MBA |
-| [UBS, Nomura, HSBC, Wells Fargo India](#ubs-nomura-hsbc-wells-fargo-india) | ⚠️ Unverified: `~Aug–Nov 2026` | ✅ Paid | Penultimate year; MBA | UG / PG / MBA |
+| [UBS, Nomura, HSBC, Wells Fargo India](#ubs-nomura-hsbc-wells-fargo-india) | Next: ~Nov 2027 | ✅ Paid | Penultimate year; MBA | UG / PG / MBA |
 | [Tower Research Capital India](#tower-research-capital-india) | `~Aug–Nov 2026` campus + rolling | ✅ Paid | Pre-final year, IITs/top CS; PhD for research | UG / PG / PhD |
-| [D. E. Shaw India + Ascend Educare](#d-e-shaw-india--ascend-educare) | `~Aug–Nov 2026` campus; Ascend next `~Jul 2027` | ✅ Paid | Pre-final year; Ascend = women | UG / PG |
+| [D. E. Shaw India + Ascend Educare](#d-e-shaw-india--ascend-educare) | Ascend `~Jul 2027` · campus `~Aug–Nov 2027` | ✅ Paid | Pre-final year; Ascend = women | UG / PG |
 | [HRT, Citadel, Jump, Two Sigma: global (no India intern program)](#hrt-citadel-jump-two-sigma-global-no-india-intern-program) | `~Nov–Dec 2026`; rolling, open now | ✅ Paid + housing | 2028 grads; visa sponsored | UG / PG / PhD |
 | [McKinsey Business Analyst Intern](#mckinsey-business-analyst-intern) | `~Sep–Dec 2026` campus; off-campus rolling | ✅ Paid | Penultimate UG / MBA-1 | UG / PG / MBA |
 | [BCG Summer Associate / BCG X](#bcg-summer-associate--bcg-x) | ⚠️ Unverified: `~Sep–Dec 2026` campus; no BCG X tech intern reqs in India | ✅ Paid | Penultimate UG / MBA-1; BCG X any CS | UG / PG / MBA |
@@ -102,9 +102,9 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **BofA** Global Investment Banking Summer Analyst 2027, Mumbai (penultimate-year UG/Master's): closed Sep 30, 2026; next `~Aug–Sep 2027`. Citi, Barclays and Deutsche Bank have no India 2027 internship posted on their portals in late Sep 2026; their India interns come through campus drives `~Aug–Nov 2026` (⚠️ campus timing unverified) |
+| Deadline | **Citi** Summer Analyst India–APAC 2027 (Mumbai: Commercial Banking, Corporate Banking, Investment Banking posted Nov 12, 2026; Human Resources posted Nov 25): rolling, "apply early"; max 3 programs per applicant. **BofA** Global Investment Banking Summer Analyst 2027, Mumbai: closed Sep 30, 2026; next `~Aug–Sep 2027`. Barclays and Deutsche Bank had no India 2027 internship posted in late Sep 2026; their India interns come through campus drives `~Aug–Nov 2026` (⚠️ campus timing unverified) |
 | Duration | 8–10 weeks summer 2027; 6-month final-year variants |
-| Who | Penultimate year UG/PG; Technology tracks want CS/IT/ECE; Ops/Finance any discipline; MBA-1 for markets/banking |
+| Who | Penultimate year UG/PG (Citi's banking roles take any discipline at a top institution, graduating Dec 2026–Jun 2027 per the posting; 8–10 week program); Technology tracks want CS/IT/ECE; Ops/Finance any discipline; MBA-1 for markets/banking |
 | Stipend | Paid (₹50k–1L/month typical) |
 | Stage | UG / PG / MBA |
 
@@ -488,4 +488,4 @@ RBI and SEBI internships are in [government-and-non-tech.md](government-and-non-
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Tech Companies](tech-companies.md) | [Government & Non-Tech](government-and-non-tech.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). ⚠️ marks what could not be confirmed on the official site. Deadlines shift, so always confirm there before applying.*
+*Last verified: December 2026 (partial sweep: rows with an official 2027 date were updated; the rest still carry last cycle's pattern; every entry fully re-checked in September 2026). ⚠️ marks what could not be confirmed on the official site. Deadlines shift, so always confirm there before applying.*

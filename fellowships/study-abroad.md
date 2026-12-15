@@ -8,60 +8,61 @@
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
-| [NL Scholarship (Netherlands)](#nl-scholarship-netherlands) | ~Feb 2027 (set by each university) | ✅ €5,000, first year | Non-EEA, bachelor's / master's | UG / PG |
+| [NL Scholarship (Netherlands)](#nl-scholarship-netherlands) | `~Jan 31–Feb 1, 2027` at several research universities (each institution sets its own date; some close Apr–May) | ✅ €5,000, first year | Non-EEA, bachelor's / master's | UG / PG |
 | [Lund University Global Scholarship](#lund-university-global-scholarship) | ~Feb 2027 (opens early Feb) | ✅ Part or full tuition | Non-EU master's applicants | PG |
 | [Chevening](#chevening-scholarship) | Next: `~Aug–Oct 2027` (2027-28 closed Oct 6) | ✅ Full | 2+ yrs work exp, Indian citizen | PG |
 | [Knight-Hennessy Scholars](#knight-hennessy-scholars) | Next: `~Oct 2027` (2027 KHS closed Oct 6; Stanford degree apps by Dec 1) | ✅ Full | Any Stanford grad degree, ≤7 yrs post-UG | PG / PhD |
 | [Lester B. Pearson (UofT)](#lester-b-pearson-international-scholarship-university-of-toronto) | Next: ~Nov 2027 | ✅ Full | Class 12, school-nominated | HS |
-| [Commonwealth Master's](#commonwealth-masters--phd-scholarships) | MoE/SAKSHAT nomination `~late Nov 2026` (only if you applied on CSC, which closed Oct 20) | ✅ Full | Indian citizen, 2:1, can't self-fund | PG |
+| [Commonwealth Master's](#commonwealth-masters--phd-scholarships) | Next: ~Nov 2027 | ✅ Full | Indian citizen, 2:1, can't self-fund | PG |
 | [US need-blind full-need UG](#us-need-blind-full-need-universities) | **Jan 1, 2027** (Regular Decision; varies by college, some Jan 5) · EA/ED closed | ✅ Full need | Class 12, financial need | HS |
-| [NYU Abu Dhabi UG](#nyu-abu-dhabi-undergraduate) | **Nov 1, 2026** (ED1) / `~Jan 5, 2027` (RD) | ✅ Full need | Class 12 | HS |
+| [NYU Abu Dhabi UG](#nyu-abu-dhabi-undergraduate) | **Jan 5, 2027** (Regular) · **Jan 1, 2027** (ED2); ED1 closed Nov 1 | ✅ Full need | Class 12 | HS |
 | [Tata Scholarship at Cornell](#tata-scholarship-at-cornell) | **Nov 1, 2026** (ED) / **Jan 2, 2027** (RD) | ✅ Full need | Indian UG applicants, need-based | HS |
-| [Imperial President's PhD](#imperial-college-presidents-phd-scholarships) | **Nov 2, 2026** · **Jan 11, 2027** · **Mar 1, 2027** | ✅ Full | PhD, any dept, first-class (top 5–10%) | PhD |
-| [ETH Excellence (ESOP)](#eth-excellence-scholarship--opportunity-programme-esop) | **Nov 30, 2026** (window opens Nov 1) | ✅ CHF 13,500/sem + tuition | Master's, top 10% of bachelor's | PG |
-| [Yenching Academy](#yenching-academy-peking-university) | **Nov 30, 2026** (9 AM Beijing) | ✅ Full | Bachelor's, non-Chinese | PG |
+| [Imperial President's PhD](#imperial-college-presidents-phd-scholarships) | **Jan 11, 2027** · **Mar 1, 2027** (the Nov 2, 2026 round has closed) | ✅ Full | PhD, any dept, first-class (top 5–10%) | PhD |
+| [ETH Excellence (ESOP)](#eth-excellence-scholarship--opportunity-programme-esop) | Next: ~Nov 2027 | ✅ CHF 13,500/sem + tuition | Master's, top 10% of bachelor's | PG |
+| [Yenching Academy](#yenching-academy-peking-university) | Next: ~Nov 2027 | ✅ Full | Bachelor's, non-Chinese | PG |
 | [Friedrich-Ebert-Stiftung](#friedrich-ebert-stiftung-fes-scholarship) | **Nov 30, 2026** (master's starting winter 2026-27) · **May 31, 2027** (summer 2027 start) · PhD rolling | ✅ €992/mo (master's) / €1,500 (PhD) | Studying in Germany (master's / PhD), German B2 | PG / PhD |
-| [HKPFS: Hong Kong PhD Fellowship](#hong-kong-phd-fellowship-scheme-hkpfs) | **Dec 1, 2026** (12:00 HKT initial) | ✅ HK$344k/yr | PhD, any field, 8 HK univs | PhD |
-| [Gates Cambridge](#gates-cambridge-scholarship) | **Dec 8, 2026** or **Jan 6, 2027** (course-specific) | ✅ Full | PhD / master's, any country | PG / PhD |
-| [Harding Distinguished Scholars (Cambridge)](#harding-distinguished-postgraduate-scholars-cambridge) | **Dec 8, 2026** or **Jan 6, 2027** (PhD course funding deadline) | ✅ Full | PhD, any field | PhD |
-| [Cambridge Trust / Nehru Trust](#cambridge-trust--jawaharlal-nehru-memorial-scholarships) | **Dec 8, 2026** or **Jan 6, 2027** (course funding deadline) | ✅ Full / partial | Master's & PhD; Nehru = Indian PhD | PG / PhD |
+| [HKPFS: Hong Kong PhD Fellowship](#hong-kong-phd-fellowship-scheme-hkpfs) | Next: ~Dec 2027 | ✅ HK$344k/yr | PhD, any field, 8 HK univs | PhD |
+| [Gates Cambridge](#gates-cambridge-scholarship) | **Jan 6, 2027** (courses with the later funding deadline; the **Dec 8, 2026** round has closed) | ✅ Full | PhD / master's, any country | PG / PhD |
+| [Harding Distinguished Scholars (Cambridge)](#harding-distinguished-postgraduate-scholars-cambridge) | **Jan 6, 2027** (PhD courses with the later funding deadline; the **Dec 8, 2026** round has closed) | ✅ Full | PhD, any field | PhD |
+| [Cambridge Trust / Nehru Trust](#cambridge-trust--jawaharlal-nehru-memorial-scholarships) | **Jan 6, 2027** (courses with the later funding deadline; the **Dec 8, 2026** round has closed) | ✅ Full / partial | Master's & PhD; Nehru = Indian PhD | PG / PhD |
 | [EPFL Excellence Fellowship](#epfl-masters-excellence-fellowships) | **Dec 15, 2026** | ✅ CHF 10k/sem | Master's, top results | PG |
-| [MBZUAI](#mbzuai-full-scholarship-abu-dhabi) | **Dec 15, 2026** (5 PM GST, Fall 2027 intake) | ✅ PhD funded; MSc only with an assistantship / merit award | MSc / PhD in AI | PG / PhD |
-| [Weidenfeld-Hoffmann (Oxford)](#weidenfeld-hoffmann-scholarships-oxford) | **Jan 8, 2027** (most eligible courses; some Dec 2026) | ✅ Full | Master's, leadership, developing countries | PG |
+| [MBZUAI](#mbzuai-full-scholarship-abu-dhabi) | **Dec 15, 2026** (5 PM GST, most programmes) · **Jan 22, 2027** (Computational Biology) | ✅ PhD funded; MSc only with an assistantship / merit award | MSc / PhD in AI | PG / PhD |
+| [Weidenfeld-Hoffmann (Oxford)](#weidenfeld-hoffmann-scholarships-oxford) | Your course's Dec or Jan deadline (e.g. **Jan 6, 2027** for the Saïd MBA/MFE; some courses closed Dec 1-2) | ✅ Full | Master's, leadership, developing countries | PG |
 | [Reach Oxford](#reach-oxford-scholarship) | **Jan 26, 2027** (needs an Oxford offer; UCAS by Oct 15, 2026) | ✅ Full | UG, OECD-DAC aid countries incl. India | HS |
 | [Heinrich Böll Foundation](#heinrich-böll-foundation-scholarship) | **Jan 15–Mar 1, 2027** (spring) · **Jul 15–Sep 1, 2027** (fall) | ✅ €992–1,300/mo | Master's / PhD in Germany, DAC countries | PG / PhD |
 | [GKS: Undergraduate track](#gks-global-korea-scholarship) | Next: ~Oct 2027 | ✅ Full | Class 12, under 25 | HS |
 | [DAAD EPOS](#daad-epos-development-related-postgraduate-courses) | `~Sep–Dec 2026` (per course; some already closed) | ✅ €992–1,300/mo | 2 yrs work exp, degree ≤6 yrs old | PG / PhD |
 | [Melbourne Graduate Research Scholarships](#university-of-melbourne-graduate-research-scholarships) | Next: ~Oct 2027 | ✅ Full | Research master's / PhD | PG / PhD |
-| [Swiss Government Excellence](#swiss-government-excellence-scholarships) | `~Nov 10, 2026` (India, per listings; confirm on the embassy page) | ✅ CHF 2,450/mo | PhD / postdoc / research, ≤35 | PhD |
-| [DAAD Research Grants (Doctoral)](#daad-research-grants-doctoral-programmes-in-germany) | `~Oct–Nov 2026` (per country/portal) | ✅ €1,300/mo | PhD in Germany | PhD |
+| [Swiss Government Excellence](#swiss-government-excellence-scholarships) | Next: ~Nov 2027 | ✅ CHF 2,450/mo | PhD / postdoc / research, ≤35 | PhD |
+| [DAAD Research Grants (Doctoral)](#daad-research-grants-doctoral-programmes-in-germany) | Next: ~Nov 2027 | ✅ €1,300/mo | PhD in Germany | PhD |
 | [Erasmus Mundus Joint Masters](#erasmus-mundus-joint-masters) | `~Dec 2026–Feb 2027` (per programme; many still open) | ✅ €1,400/mo + tuition | Any bachelor's graduate | PG |
-| [Hong Kong UG entrance scholarships](#hong-kong-undergraduate-entrance-scholarships) | `~Nov 2026–Jan 2027` (with admission) | ✅ Full–partial | Class 12, top scores | HS |
+| [Hong Kong UG entrance scholarships](#hong-kong-undergraduate-entrance-scholarships) | `~Jan 2027` (with admission; most rounds close Dec–Jan) | ✅ Full–partial | Class 12, top scores | HS |
 | [SINGA (A*STAR)](#singa-singapore-international-graduate-award) | `~Dec 1, 2026` (Aug 2027 intake) / `~Jun 1, 2027` (Jan 2028) | ✅ S$2,700–3,200/mo | PhD, STEM | PhD |
-| [Yale World Fellows](#yale-world-fellows) | `~Dec 2026` (2027 program; window not yet open) | ✅ Full + stipend | Mid-career, 5–25 yrs exp | PG |
-| [NUS / NTU Research Scholarships](#nus--ntu-research-scholarships) | `~Dec 2026–Jan 15, 2027` (Aug 2027 intake, with the PhD application) / `~May–Jun 2027` (Jan 2028) | ✅ S$2,200–3,000/mo + tuition | PhD, STEM & others | PhD |
-| [Clarendon (Oxford)](#clarendon-fund-oxford) | `~Dec 2026–Jan 2027` (your course's Dec or Jan deadline) | ✅ Full | Any Oxford master's / DPhil | PG / PhD |
-| [Felix Scholarship](#felix-scholarship-oxford--reading--soas) | `~Dec 2026–Jan 2027` (Oxford course deadline) / `~Jan–Mar 2027` (SOAS, Reading) | ✅ Full | Indian citizen, financial need, under 30 | PG / PhD |
+| [Yale World Fellows](#yale-world-fellows) | Next: `~Dec 2027` (2027 program closed **Dec 2, 2026**) | ✅ Full + stipend | Mid-career, 5–25 yrs exp | PG |
+| [NUS / NTU Research Scholarships](#nus--ntu-research-scholarships) | NTU **Jan 31, 2027** (most schools; Dec 31 for RSIS and LKCMedicine, Nov 15 for arts, humanities, social sciences, communication) · NUS by faculty, many closed Nov-Dec 2026 · `~May–Jun 2027` (Jan 2028) | ✅ S$2,200–3,000/mo + tuition | PhD, STEM & others | PhD |
+| [Clarendon (Oxford)](#clarendon-fund-oxford) | `~Dec 2026–Jan 2027` (your course's Dec or Jan deadline: many close Jan 6-27, 2027; some Dec 1-2 courses have closed) | ✅ Full | Any Oxford master's / DPhil | PG / PhD |
+| [Felix Scholarship](#felix-scholarship-oxford--reading--soas) | Oxford: your course's Dec/Jan deadline · Reading `~Jan 28, 2027` · SOAS `~Feb 26, 2027` | ✅ Full | Indian citizen, financial need, under 30 | PG / PhD |
 | [Oxford-Pershing Square (1+1 MBA)](#oxford-pershing-square-graduate-scholarships) | `~Dec 2026–Jan 2027` (master's course deadline) | ✅ Full | 1+1 MBA, social impact | PG |
-| [Commonwealth Shared](#commonwealth-shared-scholarships) | `~Dec 2026–Mar 2027` (via UK univ) | ✅ Full | Indian citizen, dev-related master's | PG |
-| [Eiffel Excellence (France)](#eiffel-excellence-scholarship-france) | `~Jan 8, 2027` (institutions submit; ask your French school by ~Nov) | ✅ €1,181–1,400/mo | Master's ≤25 / PhD ≤30 | PG / PhD |
-| [KAUST Fellowship](#kaust-fellowship-saudi-arabia) | `~Jan 2027` (Fall 2027; check timeline page) | ✅ Full + $20–30k/yr | MS / PhD, STEM | PG / PhD |
+| [Commonwealth Shared](#commonwealth-shared-scholarships) | Next: `~Oct–Dec 2027` (2027-28 round closed **Dec 10, 2026**) | ✅ Full | Indian citizen, dev-related master's | PG |
+| [Eiffel Excellence (France)](#eiffel-excellence-scholarship-france) | **Jan 6, 2027** (institutions submit to Campus France; ask your French school for its internal date) | ✅ €1,181–1,400/mo | Master's ≤29 / PhD ≤35 | PG / PhD |
+| [KAUST Fellowship](#kaust-fellowship-saudi-arabia) | `~Jan 3, 2027` (Fall 2027 Round 2; KAUST says dates are tentative) | ✅ Full + $20–30k/yr | MS / PhD, STEM | PG / PhD |
 | [Danish & Finnish government scholarships](#danish--finnish-government-scholarships) | `~Jan 2027` (with university application) | ✅ Tuition waiver ± stipend | Non-EU master's | PG |
-| [KAIST UG international scholarship](#kaist-undergraduate-international-scholarship) | `~Jan 2027` (regular round; early round was ~Sep 2026) | ✅ Tuition + KRW 350k/mo | Class 12 | HS |
+| [Stipendium Hungaricum (Hungary)](#stipendium-hungaricum-hungary) | **Jan 15, 2027** (2 PM CET, Tempus portal; India's UGC nomination runs alongside) | ✅ Tuition-free + HUF 43,700/mo + housing | Bachelor's / master's / PhD, nominated via UGC | HS / PG / PhD |
+| [KAIST UG international scholarship](#kaist-undergraduate-international-scholarship) | **Jan 14, 2027** (Regular round, 6 PM KST; Early round closed Oct 22, 2026) | ✅ Tuition + KRW 350k/mo | Class 12 | HS |
 | [Türkiye Bursları](#türkiye-bursları-turkey) | `~Jan–Feb 2027` | ✅ Full | UG ≤21, MA ≤30, PhD ≤35 | HS / PG / PhD |
-| [Charpak Master's (France, India)](#charpak-masters-scholarship-france) | `~Jan–Mar 2027` | ✅ €860/mo + waivers | Indian / OCI, ≤30, master's | PG |
-| [Inlaks Scholarship](#inlaks-shivdasani-scholarship) | `~Jan–Mar 2027` (2026 closed Mar 31) | ✅ up to US$120k | Indian citizen resident in India, ≤30 | PG |
+| [Charpak Master's (France, India)](#charpak-masters-scholarship-france) | `~Jan–Mar 2027` (2027 call not posted yet, Dec 2026) | ✅ €860/mo + waivers | Indian / OCI, ≤30, master's | PG |
+| [Inlaks Scholarship](#inlaks-shivdasani-scholarship) | **Mar 31, 2027**, 12:00 noon (Inlaks site; opens `~mid-Feb`) | ✅ up to US$120k | Indian citizen resident in India, ≤30 | PG |
 | [JN Tata Endowment](#jn-tata-endowment-loan-scholarship) | `~Mar 29, 2027` (window opens ~Jan 5) | ✅ Loan ₹1–10L (partial gift) | Indian, master's/PhD abroad | PG / PhD |
-| [Narotam Sekhsaria](#narotam-sekhsaria-foundation-scholarship) | `~Jan–Mar 2027` | ✅ Loan up to ₹20L | Indian, ≤30, PG in India or abroad | PG |
+| [Narotam Sekhsaria](#narotam-sekhsaria-foundation-scholarship) | **Jan 4–Mar 15, 2027** (₹500 registration fee) | ✅ Loan up to ₹20L | Indian, ≤30, PG in India or abroad | PG |
 | [Ontario Trillium](#ontario-trillium-scholarship) | `~Jan–Mar 2027` (internal univ deadlines) | ✅ CAD 40k/yr × 4 | PhD, nominated by Ontario univ | PhD |
 | [Aga Khan Foundation ISP](#aga-khan-foundation-international-scholarship-programme) | `~Jan–Mar 2027` (opens early 2027; 2026-27 closed) | ✅ 50% grant + 50% loan | Master's (PhD considered), under-30s preferred, need-based | PG |
 | [CSC: Chinese Government](#csc-chinese-government-scholarship) | `~Jan–Apr 2027` | ✅ Full | UG ≤25 / MA ≤35 / PhD ≤40 | HS / PG / PhD |
 | [British Council Women in STEM](#british-council-women-in-stem-scholarships) | `~Jan–Apr 2027` (2027-28 country list out Jan 2027) | ✅ Full (≥£40k) | Women, STEM master's; India eligible in 2026-27 | PG |
-| [JJ/WBGSP (World Bank)](#joint-japanworld-bank-graduate-scholarship-jjwbgsp) | `~Feb 2027` (Window 1) / `~May 2027` (Window 2) | ✅ Full | 3 yrs development work exp | PG |
+| [JJ/WBGSP (World Bank)](#joint-japanworld-bank-graduate-scholarship-jjwbgsp) | **Feb 26, 2027** (Window 1; opens Jan 18) · **May 21, 2027** (Window 2; opens Mar 29) | ✅ Full | 3 yrs development work exp | PG |
 | [Taiwan MOE Scholarship](#taiwan-moe-scholarship) | `~Feb–Mar 2027` (via TECC New Delhi) | ✅ Tuition + NT$15–20k/mo | UG / MA / PhD | HS / PG / PhD |
 | [GKS: Graduate track](#gks-global-korea-scholarship) | `~Feb–Mar 2027` (embassy / univ track) | ✅ Full | MA / PhD, under 40 | PG / PhD |
 | [KC Mahindra](#kc-mahindra-scholarships-for-post-graduate-studies-abroad) | `~Feb–Apr 2027` (2026 closed Apr 30) | ✅ Loan up to ₹5L (₹10L for top 3) | Indian, first class, PG abroad | PG |
-| [GOI-IES (Ireland)](#government-of-ireland-international-education-scholarship-goi-ies) | `~Mar 2027` | ✅ €10k + fee waiver | Non-EU master's / PhD / final-yr UG | PG / PhD |
+| [GOI-IES (Ireland)](#government-of-ireland-international-education-scholarship-goi-ies) | `~Mar 2027` (the 2027/28 call is reported open; check hea.ie for the closing date) | ✅ €10k + fee waiver | Non-EU master's / PhD / final-yr UG | PG / PhD |
 | [Invest Your Talent in Italy](#invest-your-talent-in-italy) | `~Apr–May 2027` | ✅ €900/mo + tuition | Master's in eng/design/econ/mgmt | PG |
 | [MEXT (Japan)](#mext-scholarship-japan) | `~Apr–May 2027` (Embassy of Japan, India) | ✅ ¥117–145k/mo + tuition + airfare | UG ≤24 / research ≤34 | HS / PG / PhD |
 | [GREAT Scholarships India](#great-scholarships-india) | `~Apr–Jun 2027` (per university) | ✅ £10k | Indian, 1-yr UK master's | PG |
@@ -106,7 +107,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 8, 2026** or **Jan 6, 2027** at 11:59 PM UK, whichever is your course's funding deadline (check the Course Directory) |
+| Deadline | The Dec 8, 2026 round has now passed. Courses with the later funding deadline close **Jan 6, 2027** at 11:59 PM UK (check the "Course Funding Deadline" in the Course Directory). Applicants are told the outcome by **Mar 8, 2027**, panels meet Mar 22-23 and offers go out by early April |
 | Duration | Full course length |
 | Who | Citizens of any country except the UK; applying for a full-time Cambridge postgraduate course; outstanding academics + leadership + commitment to improving lives of others |
 | Stipend | University fees + £21,000+/yr maintenance + one return flight + visa + immigration health surcharge; discretionary academic development, family and hardship funding |
@@ -226,7 +227,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~early Dec 2026` for the 2027 program; the application isn't open yet. Past rounds opened in Sep–Oct and closed **Dec 4, 2024** and **Dec 3, 2025** (1 PM ET); decisions by end of April |
+| Deadline | Next: `~Dec 2027` for the 2028 program. The 2027 round closed **Dec 2, 2026**, 2 PM ET (past rounds opened Sep-Oct; decisions come by end of April) |
 | Duration | Mid-Aug to mid-Dec |
 | Who | Non-US citizen; 5–25 years into career (average age 39); significant regional/national impact |
 | Stipend | Furnished housing, taxable living stipend, medical insurance, round-trip travel; no tuition |
@@ -308,7 +309,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 2026–Mar 2027` (apply to the university's approved course; universities nominate to CSC in March; 2026-27 round closed, 2027-28 dates TBA) |
+| Deadline | The 2027-28 round closed **Dec 10, 2026**, 16:00 GMT on CSC Central; universities nominate to the CSC in March 2027. Next: `~Oct–Dec 2027` |
 | Duration | 1 year, Sep/Oct 2027 |
 | Who | Citizen + permanent resident of eligible country (**India is listed**); 2:1 or above; not more than one academic year of study/work in a high-income country; can't afford UK study |
 | Stipend | Tuition (shared between university and CSC) + £1,712/month stipend + flights + arrival allowance |
@@ -328,7 +329,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 2026–Jan 2027`, your course's December or January admissions deadline (no separate form) |
+| Deadline | Your course's December or January admissions deadline, 12:00 noon UK (no separate form). Several courses closed Dec 1-2, 2026, and many close `~Jan 6-27, 2027`. A course application held over to the March round is too late for Clarendon |
 | Duration | Full course |
 | Who | Any nationality, any subject, new graduate applicants; selected on academic excellence (usually top 1–2% of applicants) |
 | Stipend | Full course fees + ~£19,237/yr living grant (2025-26 rate) |
@@ -348,7 +349,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Jan 8, 2027** course deadline for most eligible courses (some close in Dec 2026); tick the WHT box in the Oxford scholarships section + separate WHT statement |
+| Deadline | Your course's December or January admissions deadline (no separate scholarship deadline): **Jan 6, 2027** for the Saïd MBA/MFE and `~Jan 6, 2027` for MSc Advanced Computer Science, while some courses closed Dec 1-2, 2026. Tick the WHT box in the Oxford scholarships section and upload the WHT statement; decisions by the end of May 2027, and a course application held over to the March round drops out |
 | Duration | 1-year taught master's (eligible course list on site: public policy, economics, development, environment, law, etc.) |
 | Who | Nationals of developing/transition countries incl. India; intend to return home; leadership potential |
 | Stipend | Full course fees + living grant (≈£19k) |
@@ -408,7 +409,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | Oxford: `~Dec 2026–Jan 2027` course deadline (automatic consideration, tick Felix). SOAS & Reading: `~Jan–Mar 2027` separate Felix form after an offer; check each site from Oct 2026 |
+| Deadline | Oxford: your course's December or January admissions deadline (automatic consideration; applications held to the March round are not eligible). Reading: `~Jan 28, 2027` (scholarship form after an offer). SOAS: `~Feb 26, 2027`, 11:59 AM UK (separate Felix application) |
 | Duration | Master's 1 year or DPhil/PhD up to 3 years |
 | Who | Indian citizen; first-class bachelor's from an Indian university; **under 30** on Jan 31; no prior UK study; demonstrable financial need |
 | Stipend | 100% fees + living grant (~£19,000/yr) + one return flight |
@@ -428,7 +429,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 8, 2026** or **Jan 6, 2027**, the funding deadline of your course in the Graduate Application Portal (Cambridge Trust application is embedded; opens Sep 2026) |
+| Deadline | The Dec 8, 2026 round has now passed. Courses with the later funding deadline close **Jan 6, 2027**, 23:59 UK. Tick the funding box in the Applicant Portal (no separate Trust form for most awards); applying after your course's funding deadline means no Trust funding |
 | Duration | Full course |
 | Who | International applicants to Cambridge; the **Jawaharlal Nehru Memorial Cambridge Scholarship** is specifically for PhD applicants from India (any subject); many other India-tagged Trust awards (e.g., Cambridge-India Ramanujan, college awards) |
 | Stipend | Ranges from partial fee awards to full fees + maintenance |
@@ -448,7 +449,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 8, 2026** or **Jan 6, 2027** (your PhD course's funding deadline; applications for 2027-28 opened Sep 2026) |
+| Deadline | The Dec 8, 2026 round has now passed. PhD courses with the later funding deadline close **Jan 6, 2027** (applications for 2027-28 opened Sep 2026) |
 | Duration | Full PhD |
 | Who | PhD applicants of any nationality and subject; exceptional academic record + potential for research impact |
 | Stipend | Full fees + maintenance (UKRI+ rate) + research/travel support |
@@ -468,7 +469,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | Three rounds, 23:59 UK: **Nov 2, 2026** (decisions by Jan 31) · **Jan 11, 2027** (by Apr 15) · **Mar 1, 2027** (by May 31) |
+| Deadline | Three rounds, 23:59 UK: **Nov 2, 2026** (closed; decisions by Jan 31) · **Jan 11, 2027** (by Apr 15) · **Mar 1, 2027** (by May 31) |
 | Duration | 3.5 years |
 | Who | Any nationality; first-class degree (top 5–10% of cohort); must apply for a PhD place at Imperial and be supported by a supervisor |
 | Stipend | Full tuition + **£27,036/yr** stipend (2027-28) + £2,000/yr research consumables for 3 years |
@@ -657,7 +658,7 @@
 
 **What it is:** Green-party-affiliated foundation; ~1,500 scholars total. Priority for applicants from developing countries who haven't yet started in Germany.
 
-**Reality check:** Priorities: environment, sustainability, democracy, gender, migration. STEM applicants with a societal angle do get selected.
+**Reality check:** Priorities: environment, sustainability, democracy, gender, migration. STEM applicants with a societal angle do get selected. Böll's page also notes that from the Mar 1, 2027 round it takes master's applications for first-cycle programmes only, so read its FAQ before you apply.
 
 **Apply:** [boell.de/en/scholarships](https://www.boell.de/en/scholarships)
 
@@ -687,9 +688,9 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 8, 2027`, but **only French institutions can submit** (2026 campaign ran Oct 1, 2025 to Jan 8, 2026; 2027 campaign not yet posted). Ask the French school you're applying to about its internal Eiffel deadline (usually Nov–Dec 2026) |
+| Deadline | **Jan 6, 2027** is the last day for the French institution to submit to Campus France (2027 call opened Oct 2026; results from Apr 12, 2027). **Only French institutions can submit.** Ask the French school you are applying to about its internal Eiffel deadline now; several set theirs in Nov or early Dec |
 | Duration | Master's 12–36 months; PhD 12 months |
-| Who | Non-French nationals; master's ≤25 years, PhD ≤30 at selection; fields: science & technology, engineering, economics/management, law/political science, French language/literature |
+| Who | Non-French nationals; master's up to 29 years, PhD up to 35 (Campus France 2027 call); fields: science & technology, engineering, economics/management, law/political science, French language/literature |
 | Stage | PG / PhD |
 
 **What it is:** France's most prestigious foreign-student award; ~400 master's + 100 PhD/year. India is consistently a top-3 source country (École Polytechnique, Sciences Po, HEC, ENS, INSA, Centrale).
@@ -856,6 +857,26 @@
 
 ---
 
+### Stipendium Hungaricum (Hungary)
+<!-- tags: stage=ug,pg,phd; field=any; region=europe; funding=full; citizenship=any; gates=nomination; format=in-person -->
+> **Type:** Government scholarship (bachelor's, master's, PhD) | **Location:** Hungary | **Funded:** ✅ Tuition-free + HUF 43,700/month (bachelor's/master's) + dorm place or housing contribution + health insurance
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 15, 2027**, 2 PM CET (6:30 PM IST) on the Tempus Public Foundation portal, for the 2027/28 year. India's nominating body, the UGC, runs its own application alongside it and sets its own date (not announced yet; check ugc.gov.in). Sending partners pass nominations to Tempus by the end of Feb 2027 |
+| Duration | Full programme length; study starts Sep 2027 |
+| Who | Indian citizens applying to bachelor's, master's, one-tier master's or doctoral programmes taught in English at Hungarian universities (final-years can apply for the master's); India is a listed sending partner. Not for applicants already self-financed in Hungary at the same level |
+| Stipend | Tuition waiver; HUF 43,700/month for bachelor's and master's (about €120); a higher PhD stipend (see the call); free dormitory place or HUF 40,000/month towards housing; health insurance |
+| Stage | UG / PG / PhD |
+
+**What it is:** Hungary's government scholarship, run by the Tempus Public Foundation, for full degrees at Hungarian universities. The call for 2027/28 went up in December 2026. You rank programmes on the Tempus portal, then universities run their own admission step between March and May, with results from late June 2027.
+
+**Reality check:** There are two applications, and the trap is doing only one: the Tempus upload and the UGC nomination both count, and only nominated applicants are considered. The stipend covers little more than food, so budget for flights and the first month. Fields open to India are set by the sending partner, so check them before you choose a programme. Applying is free; don't pay an agent.
+
+**Apply:** [stipendiumhungaricum.hu/apply](https://stipendiumhungaricum.hu/apply/)
+
+---
+
 ### Marie Skłodowska-Curie Doctoral Networks (PhD jobs)
 <!-- tags: stage=phd,grad; field=any; region=europe; funding=full; citizenship=any; gates=; format=in-person -->
 > **Type:** Paid PhD position (employment contract) | **Location:** EU + associated countries | **Funded:** ✅ ~€3,400/month gross living allowance + mobility + family allowance
@@ -881,7 +902,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ~Feb 2027 for most universities (each participating institution sets its own 2027/28 date; some close as late as May) |
+| Deadline | `~Jan 31–Feb 1, 2027` at several research universities (Radboud Jan 31; Groningen, Utrecht, VU Amsterdam and Maastricht Feb 1); each participating institution sets its own 2027/28 date and some universities of applied sciences close Apr–May. Study in NL says the 2027-28 round is open now |
 | Duration | One-off payment in the first year |
 | Who | Non-EEA nationals (India qualifies) applying to a full-time bachelor's or master's at a participating Dutch institution, with no earlier Dutch degree. Extra rules vary by institution. |
 | Stipend | €5,000, paid in the first year |
@@ -980,7 +1001,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan–Feb 2027` (Window 1) · `~Mar–May 2027` (Window 2): two 2027 application windows for developing-country nationals; exact dates on the site |
+| Deadline | Window 1: **Jan 18–Feb 26, 2027**. Window 2: **Mar 29–May 21, 2027** (12:00 noon ET). The application link goes only to candidates already admitted unconditionally (except funding) to one of the 44 participating master's programmes and shortlisted by that university |
 | Duration | 1–2 years |
 | Who | National of an eligible developing country (**India is on the list**); bachelor's ≥3 years old; **≥3 years paid development-related work experience**; no dual citizenship of a developed country; unconditional admission to a participating programme |
 | Stipend | Tuition, monthly living stipend, round-trip airfare, health insurance |
@@ -1000,7 +1021,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Graduate (2027 intake):** `~Feb–Mar 2027` via Embassy of Korea, New Delhi or University track. **Undergraduate (2027 intake):** `~Sep–Oct 2026` via embassy (may be open now; check the embassy notice) |
+| Deadline | **Graduate (2027 intake):** `~Feb–Mar 2027` via Embassy of Korea, New Delhi or University track. **Undergraduate (2027 intake):** closed Sep 30, 2026 on the embassy track (university-track deadlines ran Sep-Nov 2026); next `~Sep 2027` |
 | Duration | UG 4 yrs + 1 yr Korean; master's 2 + 1; PhD 3 + 1 |
 | Who | Indian citizen; UG under 25 with Class 12; graduate under 40 with bachelor's/master's; GPA ≥80% |
 | Stipend | Tuition + KRW 900,000 (UG) / 1,000,000 (grad) per month + airfare + settlement + insurance + language training |
@@ -1079,7 +1100,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 2026–Jan 15, 2027` (Aug 2027 intake; some faculties Nov) · `~May–Jun 2027` (Jan 2028) |
+| Deadline | NTU (Aug 2027 intake, scholarship considered with the PhD application): **Jan 31, 2027** for most schools; Dec 31, 2026 for RSIS and LKCMedicine; Nov 15, 2026 for ADM, Humanities, Social Sciences and Communication. NUS: each faculty sets its own date (FASS closed Nov 1 for most departments and Dec 1 for Economics). January 2028 intake: `~May–Jun 2027` |
 | Who | Strong bachelor's/master's; GRE often required for engineering/computing; automatic consideration with the PhD application |
 | Stage | PhD |
 
@@ -1116,7 +1137,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 2027` (Fall 2027 intake; Spring intake `~Jul–Aug`), with rolling review; check "Admission Timelines" |
+| Deadline | `~Jan 3, 2027` for Round 2, Fall 2027 intake (KAUST's admission-timelines page lists Round 2 results for Feb 25, 2027 and says the dates are tentative; the Spring round is PhD only) |
 | Duration | MS 1.5 yrs; PhD 3–4 yrs |
 | Who | Bachelor's/master's in STEM with strong GPA (≥3.5/4 typical); TOEFL 79 / IELTS 6.5; GRE optional |
 | Stage | PG / PhD |
@@ -1135,7 +1156,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 15, 2026** (5 PM GST) for Fall 2027 MSc / PhD; portal open since Sep 7, 2026 (Computational Biology from Oct 7). Decisions by Mar 31, 2027; accept by Apr 15, 2027 |
+| Deadline | **Dec 15, 2026** (5 PM GST) for Fall 2027 MSc / PhD; portal open since Sep 7, 2026 (Computational Biology from Sep 30; its deadline is **Jan 22, 2027**, and the fee-paying Master in Applied AI closes **Feb 28, 2027**). Decisions by Mar 31, 2027; accept by Apr 15, 2027 |
 | Duration | MSc 2 yrs; PhD 4 yrs |
 | Who | STEM degree (CS, EE, maths, physics…): MSc needs a bachelor's with CGPA 3.0–3.5/4 by programme; PhD a bachelor's (3.5+) or master's (3.0+). GRE optional; IELTS 6.5 / TOEFL 90, or a university letter confirming an English-taught degree; online screening exam (maths, programming), then AED 200 fee |
 | Stipend | Funded international students: AED 15,500/month (MSc) · AED 17,500/month (PhD); an external scholarship normally replaces it |
@@ -1176,7 +1197,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan–Mar 2027` (2026 round closed Mar 31; applications typically open mid-Jan) |
+| Deadline | **Mar 31, 2027** at 12:00 noon (Inlaks' application page; one sitting, cannot be saved). King's College London says the call opens in mid-February 2027, and you need a King's offer before you apply there |
 | Duration | Course length (up to 2 years) |
 | Who | Indian passport holder **resident in India**; born on/after Jan 1, 1997 for 2027 (≈under 30); Indian bachelor's with ≥65% (humanities) / ≥70% (sciences); **admission letter in hand**; not previously studied abroad |
 | Stage | PG |
@@ -1232,7 +1253,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan–Mar 2027` (applications invited each January; 2026-27 round closed) |
+| Deadline | **Jan 4–Mar 15, 2027** for 2027-28 (NSF's page; ₹500 non-refundable fee; interviews Apr-Jun; orientation in Mumbai in July). Age limit: under 30 on Jan 31, 2027 |
 | Who | Indian citizen; ≤30; ≥70% or top grades in bachelor's from an Indian institution; PG at listed universities in pure/applied sciences, engineering, architecture, management, humanities, law, medicine, arts |
 | Stage | PG |
 
@@ -1325,7 +1346,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Nov 1, 2026** (Early Decision I) · `~Jan 5, 2027` (Regular); Candidate Weekend invitations follow |
+| Deadline | **Jan 5, 2027** (Regular Decision; financial-aid form due **Feb 1, 2027**) · **Jan 1, 2027** (Early Decision II; aid form Jan 10) · Early Decision I closed Nov 1, 2026. Candidate Weekend invitations follow |
 | Who | Class 12 students worldwide; holistic admission; ~4% admit rate |
 | Stage | HS |
 
@@ -1361,7 +1382,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 2027` (Regular round; the Early round was `~Sep 2026`) for Spring/Fall 2027 entry. Check the admissions calendar |
+| Deadline | **Jan 14, 2027**, 6:00 PM KST for the Regular round (Fall 2027 entry only; recommendation letters by Jan 21; interviews if needed Mar 3; results Mar 25). The Early round, the only route to a Spring 2027 start, closed Oct 22, 2026 |
 | Who | International high-school graduates (Class 12 + SAT/AP/IB recommended); English-medium |
 | Stage | HS |
 
@@ -1389,4 +1410,4 @@
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Research fellowships, forums & travel grants →](research-and-networking.md) | [India Fellowships →](india.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (deadline sweep of the Dec–Mar scholarships and fellowships; other entries as of October 2026). Deadlines shift, so always confirm on the official site before applying.*

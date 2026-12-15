@@ -10,19 +10,6 @@
 
 | Event | Dates | Location | Access | Student angle |
 |-------|-------|----------|--------|---------------|
-| [Grace Hopper Celebration 2026](#grace-hopper-celebration-2026) | **Oct 27–30, 2026** | Anaheim, USA | Ticketed (women & non-binary technologists) | GHC scholarships (closed for 2026); student pricing |
-| [GitHub Universe 2026](#github-universe-2026) | **Oct 28–29, 2026** | San Francisco, USA | Ticketed + **free virtual** | Free virtual track |
-| [Devcon 8 (Ethereum) 2026](#devcon-8-ethereum-2026) | **Nov 3–6, 2026** | Mumbai, India | Ticketed | $25 Indian students; $149 India residents |
-| [Hackaday Supercon 2026](#hackaday-supercon-2026) | **Nov 6–8, 2026** | Pasadena, USA | Ticketed | none |
-| [KubeCon + CloudNativeCon NA 2026](#kubecon--cloudnativecon-na-2026) | **Nov 9–12, 2026** | Salt Lake City, USA | Ticketed | Dan Kohn scholarship by Oct 4; academic $275 |
-| [Web Summit 2026](#web-summit-2026) | **Nov 9–12, 2026** | Lisbon, Portugal | Ticketed | Volunteer-for-pass program |
-| [Adobe MAX 2026](#adobe-max-2026) | **Nov 10–12, 2026** | Miami Beach, USA + online | Ticketed + online | Student rate |
-| [Microsoft Ignite 2026](#microsoft-ignite-2026) | **Nov 17–20, 2026** | San Francisco, USA | Ticketed + **free online** | Free online |
-| [Slush 2026](#slush-2026) | **Nov 18–19, 2026** | Helsinki, Finland | Ticketed | Volunteer program (free access) |
-| [AWS re:Invent 2026](#aws-reinvent-2026) | **Nov 30–Dec 4, 2026** | Las Vegas, USA | Ticketed + **free virtual** | Free virtual |
-| [NeurIPS 2026](#neurips-2026) | **Dec 6–12, 2026** | Sydney (+ Atlanta, Paris satellites) | Registration | Financial aid + volunteering: apply by Oct 6 |
-| [GITEX Global 2026](#gitex-global-2026) | **Dec 7–11, 2026** | Dubai, UAE | Trade/ticketed | Student passes historically via universities |
-| [Open Source Summit Japan 2026](#open-source-summit-japan-2026) | **Dec 7–9, 2026** | Tokyo, Japan | Ticketed | LF travel fund by Oct 19; free pass by Nov 2 |
 | [40C3: Chaos Communication Congress](#40c3-chaos-communication-congress) | **Dec 27–30, 2026** | Hamburg, Germany | Ticketed (€190 standard in 2025) | Need-based "Friends" tickets; free streams |
 | [CES 2027](#ces-2027) | **Jan 6–9, 2027** | Las Vegas, USA | Industry only | $149 standard pass if booked by Nov 30 |
 | [FOSDEM 2027](#fosdem-2027) | **Jan 30–31, 2027** | Brussels, Belgium | **Free, no registration** | Free |
@@ -63,202 +50,22 @@
 | [TOKEN2049 Singapore 2027](#token2049-singapore-2027) | `~Oct 2027 (TBA)` | Singapore | Ticketed (expensive) | Side events are free; volunteer program |
 | [TechCrunch Disrupt 2027](#techcrunch-disrupt-2027) | `~Oct 2027 (TBA)` | San Francisco, USA | Ticketed | Student pass tier |
 | [PyTorch Conference 2027](#pytorch-conference-2027) | `~Oct 2027 (TBA)` | USA (TBA) | Ticketed | Student rate; scholarships ~spring |
+| [Adobe MAX 2027](#adobe-max-2027) | **Oct 4–6, 2027** | Los Angeles, USA + online | Ticketed + online | Student rate; online free |
+| [GitHub Universe 2027](#github-universe-2027) | `~Oct 2027 (TBA)` | San Francisco, USA | Ticketed + **free virtual** | Free virtual track |
+| [Devcon 9 (Ethereum) 2027](#devcon-9-ethereum-2027) | **Oct 12–14, 2027** | Lisbon, Portugal | Ticketed (waitlist) | Side events free; student pricing TBA |
+| [Hackaday Supercon 2027](#hackaday-supercon-2027) | `~Nov 2027 (TBA)` | Pasadena, USA | Ticketed | none |
+| [Web Summit 2027](#web-summit-2027) | `~Nov 8–11, 2027` | Lisbon, Portugal | Ticketed | Volunteer-for-pass program |
+| [Microsoft Ignite 2027](#microsoft-ignite-2027) | **Nov 16–19, 2027** | San Francisco, USA + online | Ticketed + **free online** | Free online |
+| [AWS re:Invent 2027](#aws-reinvent-2027) | `~late Nov–early Dec 2027 (TBA)` | Las Vegas, USA | Ticketed + **free virtual** | Free virtual |
+| [Slush 2027](#slush-2027) | `~Dec 1–2, 2027` | Helsinki, Finland | Ticketed | Volunteer program (free access) |
+| [NeurIPS 2027](#neurips-2027) | `~Dec 2027 (TBA)` | Europe (city TBA) | Registration | Financial aid + volunteering (opens ~summer) |
+| [GITEX Global 2027](#gitex-global-2027) | **Dec 6–9, 2027** | Dubai, UAE | Trade/ticketed | Student passes historically via universities |
+| [Open Source Summit Japan 2027](#open-source-summit-japan-2027) | **Dec 6–8, 2027** | Tokyo, Japan | Ticketed | LF travel fund + scholarship (announced ~summer) |
 ---
 
 ## Oct–Dec 2026
 
-> Starting a visa now? US events need a B1/B2 you already hold (first-time waits run 7–12 months). Schengen takes 8–10 weeks, so Prague is out and Lisbon and Helsinki are a stretch. Still reachable: Devcon (Mumbai), NeurIPS in Sydney (Australian visa, about a month), GITEX (UAE e-visa), Open Source Summit Japan (~5-day visa), 40C3 (Schengen, apply now), and every free virtual track.
-
-### Grace Hopper Celebration 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=unpaid; citizenship=any; gates=women-only; format=in-person -->
-> **Dates:** Oct 27–30, 2026 | **Location:** Anaheim Convention Center, USA | **Access:** Ticketed (women and non-binary technologists; allies limited)
-
-| Field | Details |
-|-------|---------|
-| Cost | Student/academic tickets are a fraction of the industry rate (historically ~$400–600 vs $1,500+) |
-| Student angle | **GHC Scholarships** (registration + travel + hotel + meals): 2026 round closed; interest form open for 2027. Kamala Scholars (Black/Latine students) closed Sep 8, 2026. Employers (Citadel, etc.) also run GHC travel grants. |
-| Visa | US B1/B2 |
-| Register | Open |
-
-**What it is:** The largest gathering of women in computing (~30,000). The Expo/career fair is the draw: 700+ companies interviewing on-site for internships and new-grad roles. Bring résumés.
-**Apply:** [ghc.anitab.org](https://ghc.anitab.org/) · scholarships: [ghc.anitab.org/awards-programs/scholarships](https://ghc.anitab.org/awards-programs/scholarships)
-
----
-
-### GitHub Universe 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=free; citizenship=any; gates=; format=hybrid -->
-> **Dates:** Oct 28–29, 2026 | **Location:** Fort Mason Center, San Francisco, USA | **Access:** Ticketed + **free virtual**
-
-| Field | Details |
-|-------|---------|
-| Cost | In-person ~$1,000+; **virtual track free** |
-| Student angle | Free virtual; GitHub Campus Experts sometimes get in-person passes |
-| Visa | US B1/B2 |
-
-**What it is:** GitHub's flagship event: Copilot/agents, open-source, security. The virtual track is full-featured.
-**Apply:** [githubuniverse.com](https://githubuniverse.com/)
-
----
-
-### Devcon 8 (Ethereum) 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 3–6, 2026 | **Location:** Jio World Centre, BKC, Mumbai, India | **Access:** Ticketed
-
-| Field | Details |
-|-------|---------|
-| Cost | General admission $499 (ETH) / $999 (card); **Indian students $25** (application); India residents $149 (Aadhaar check). Prices include 18% GST. |
-| Student angle | $25 Indian-student ticket; free side events and hackathons all through Devcon week |
-| Visa | None for Indians |
-| Register | On sale now at [devcon.org/tickets](https://devcon.org/en/tickets/). Student applications are reviewed on a rolling basis, so apply early. |
-
-**What it is:** The Ethereum Foundation's annual global gathering, in India for the first time. Core devs, cryptography, L2s, zero-knowledge, plus a week of community events. If you're anywhere near Mumbai in November and remotely interested in Web3, this is the year.
-**Apply:** [devcon.org](https://devcon.org/en/)
-
----
-
-### Hackaday Supercon 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=ee,cs; region=north-america; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 6–8, 2026 | **Location:** Pasadena, California, USA | **Access:** Ticketed (small, sells out)
-
-| Field | Details |
-|-------|---------|
-| Cost | $296 + fees (2026 regular price) |
-| Student angle | none formal |
-| Visa | US B1/B2 |
-
-**What it is:** Hackaday's hardware-hacker conference: badge hacking, talks on electronics, reverse engineering. Tiny and beloved. 2026 is the tenth edition: Friday badge-hacking at Supplyframe HQ, then Sat–Sun talks at the larger ArtCenter South Campus. Every past Supercon sold out.
-**Apply:** [hackaday.com/tag/supercon](https://hackaday.com/tag/supercon/)
-
----
-
-### KubeCon + CloudNativeCon NA 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=unpaid; citizenship=any; gates=; format=hybrid -->
-> **Dates:** Nov 9–12, 2026 | **Location:** Salt Lake City, USA | **Access:** Ticketed
-
-| Field | Details |
-|-------|---------|
-| Cost | Academic $275 All-Access / $200 KubeCon-only (full-time students, proof required); individual from $899 |
-| Student angle | **Dan Kohn Scholarship**: free All-Access pass (no travel) for underrepresented or need-based applicants. **Apply by Oct 4, 2026** (11:59 pm MT). The CNCF Travel Fund closed Sep 13. In person only; talks go up on YouTube afterwards. |
-| Visa | US B1/B2 |
-
-**What it is:** The Kubernetes/cloud-native mothership (~10,000 people). Maintainer tracks, project pavilion, huge sponsor floor hiring for infra roles.
-**Apply:** [events.linuxfoundation.org/kubecon-cloudnativecon-north-america](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/)
-
----
-
-### Web Summit 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=business,cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 9–12, 2026 | **Location:** MEO Arena + FIL, Lisbon, Portugal | **Access:** Ticketed
-
-| Field | Details |
-|-------|---------|
-| Cost | €895–2,450 general; startup (ALPHA) packages; **Women in Tech** discounted tickets |
-| Student angle | **Volunteer program**: work shifts, get a pass; apply months ahead |
-| Visa | Schengen |
-| Register | Open |
-
-**What it is:** A 70,000-person startup mega-conference. Networking density is unmatched; content is shallow. If you're a student, volunteer. Do not pay full price.
-**Apply:** [websummit.com](https://websummit.com/)
-
----
-
-### Adobe MAX 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=design,media; region=north-america; funding=unpaid; citizenship=any; gates=; format=hybrid -->
-> **Dates:** Nov 10–12, 2026 (preconference Nov 8–9) | **Location:** Miami Beach, FL, USA + online | **Access:** Ticketed + online
-
-| Field | Details |
-|-------|---------|
-| Cost | Full pass ~$1,895; **student/educator rate** much lower; online option |
-| Student angle | Student pricing; online keynotes/sessions |
-| Visa | US B1/B2 |
-
-**What it is:** The creativity conference, with Photoshop/Premiere/Firefly launches, hands-on labs and "Sneaks". For design, film and creative-tech students.
-**Apply:** [max.adobe.com](https://max.adobe.com/)
-
----
-
-### Microsoft Ignite 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=free; citizenship=any; gates=; format=hybrid -->
-> **Dates:** Nov 17–20, 2026 | **Location:** Moscone Center, San Francisco, USA | **Access:** Ticketed + **free online**
-
-| Field | Details |
-|-------|---------|
-| Cost | In-person ~$2,000+; **online free** (keynotes, selected sessions) |
-| Student angle | Free online |
-| Visa | US B1/B2 |
-
-**What it is:** Microsoft's IT/cloud/AI conference for practitioners, covering Azure, Copilot and security. Watch online; don't fly for it as a student.
-**Apply:** [ignite.microsoft.com](https://ignite.microsoft.com/)
-
----
-
-### Slush 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=business; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 18–19, 2026 (Investor/Founders Day Nov 17) | **Location:** Messukeskus, Helsinki, Finland | **Access:** Ticketed
-
-| Field | Details |
-|-------|---------|
-| Cost | Attendee tickets ~€500+; founder tickets application-based |
-| Student angle | **Slush Volunteer program** (~2,000 volunteers, mostly students, get access); Slush is itself student-run |
-| Visa | Schengen |
-
-**What it is:** Europe's founder-focused conference, run by students. Highest signal-to-noise of the big startup events; dark, loud, Nordic.
-**Apply:** [slush.org](https://slush.org/)
-
----
-
-### AWS re:Invent 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=free; citizenship=any; gates=; format=hybrid -->
-> **Dates:** Nov 30–Dec 4, 2026 | **Location:** The Venetian + strip venues, Las Vegas, USA | **Access:** Ticketed + **free virtual**
-
-| Field | Details |
-|-------|---------|
-| Cost | Full pass ~$2,099; **virtual free** (keynotes + Innovation Talks live; most sessions on-demand within 48 h) |
-| Student angle | Free virtual; AWS Educate/Community Builders occasionally sponsor |
-| Visa | US B1/B2 |
-| Register | Open (AWS Builder ID required) |
-
-**What it is:** The biggest cloud conference (50,000+). Certification exams on-site, hundreds of hands-on labs. As a student, attend virtually.
-**Apply:** [reinvent.awsevents.com](https://reinvent.awsevents.com/)
-
----
-
-### NeurIPS 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=ai,cs,math; region=australia; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 6–12, 2026 | **Location:** ICC Sydney, Australia (official satellites: Atlanta Dec 9–13, Paris Dec 9–13) | **Access:** Registration
-
-The largest machine-learning research conference, with a big industry expo; from India, Sydney is the easiest venue to get a visa for in time. Financial Assistance (free registration and hotel) and volunteer places both close **Oct 6, 2026 (AoE)**. Full entry: [research-conferences.md](research-conferences.md#neurips-2026).
-
----
-
-### GITEX Global 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,business; region=middle-east; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 7–11, 2026 (Scale Summit Dec 7 at DWTC; expo Dec 8–11) | **Location:** Dubai Exhibition Centre, Expo City Dubai, UAE | **Access:** Trade/ticketed
-
-| Field | Details |
-|-------|---------|
-| Cost | Visitor passes historically AED 100–500; conference passes more |
-| Student angle | Universities often get group/student passes; Expand North Star is the startup side |
-| Visa | UAE e-visa (2–5 working days, via airline, hotel or sponsor). Don't count on visa-on-arrival unless you hold a US Green Card or UK/EU residence permit |
-
-**What it is:** MENA's biggest tech expo (200,000 attendees, 6,800 exhibitors), held at Expo City for the first time. Close to India, easy visa, lots of Indian companies exhibiting.
-**Apply:** [gitex.com](https://www.gitex.com/)
-
----
-
-### Open Source Summit Japan 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=east-asia; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 7–9, 2026 | **Location:** Tokyo, Japan | **Access:** Ticketed
-
-| Field | Details |
-|-------|---------|
-| Student angle | **LF Travel Fund** (economy flights, hotel, airport transfers; reimbursed after the event): apply by **Oct 19, 2026**. **Registration scholarship** (free pass): apply by **Nov 2, 2026**. Both are for underrepresented groups or open-source contributors without employer funding. |
-| Visa | Japan visa via VFS (~5 working days) |
-
-**What it is:** The Linux Foundation's Asia-Pacific open-source summit (with Open Compute and AI tracks).
-**Apply:** [events.linuxfoundation.org](https://events.linuxfoundation.org/open-source-summit-japan/)
-
----
+> Only 40C3 (Dec 27–30, Hamburg) is left this year, and Schengen takes 8–10 weeks, so it is a stretch from India. The free virtual tracks of the big vendor shows are the reliable route; the rest of this file is 2027.
 
 ### 40C3: Chaos Communication Congress
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=europe; funding=free; citizenship=any; gates=; format=hybrid -->
@@ -838,6 +645,163 @@ The largest machine-learning research conference, with a big industry expo; from
 
 ---
 
+### Adobe MAX 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=design,media; region=north-america; funding=unpaid; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Oct 4–6, 2027** (preconference Oct 2–3); online Oct 4–5 | **Location:** Los Angeles Convention Center, USA + online | **Access:** Ticketed + online
+
+| Field | Details |
+|-------|---------|
+| Cost | Not announced; 2026 full pass was ~$1,895 with a much lower student/educator rate; online sessions free for registered attendees, on demand for a year |
+| Student angle | Student rate and the online track; registration opens later (sign up on the site to be notified) |
+| Visa | US B1/B2 |
+
+**What it is:** Adobe's creativity conference: Photoshop, Premiere and Firefly launches, hands-on labs and Sneaks. Moves from Miami Beach to Los Angeles in 2027.
+**Apply:** [max.adobe.com](https://max.adobe.com/)
+
+---
+
+### GitHub Universe 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=free; citizenship=any; gates=; format=hybrid -->
+> **Dates:** `~Oct 2027 (TBA)`; the 2026 edition was Oct 28–29 at Fort Mason, San Francisco | **Location:** San Francisco, USA (likely) | **Access:** Ticketed + **free virtual**
+
+| Field | Details |
+|-------|---------|
+| Cost | In-person ~$1,000+ (2026 sold out); **virtual track free** |
+| Student angle | Free virtual; Universe on the Road local events are free with an application; Campus Experts sometimes get in-person passes |
+| Visa | US B1/B2 |
+
+**What it is:** GitHub's flagship event: Copilot and agents, open source, security. The virtual track is full-featured, so you do not need to fly.
+**Apply:** [githubuniverse.com](https://githubuniverse.com/)
+
+---
+
+### Hackaday Supercon 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=ee,cs; region=north-america; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Nov 2027 (TBA)`; the 2026 edition was Nov 6–8 in Pasadena | **Location:** Pasadena, USA (likely) | **Access:** Ticketed (small, sells out)
+
+| Field | Details |
+|-------|---------|
+| Cost | $296 + fees in 2026 |
+| Student angle | none formal |
+| Visa | US B1/B2 |
+
+**What it is:** Hackaday's hardware-hacker conference: badge hacking, talks on electronics and reverse engineering. Tiny and beloved; past editions all sold out. Dates not announced yet.
+**Apply:** [hackaday.com/tag/supercon](https://hackaday.com/tag/supercon/)
+
+---
+
+### Devcon 9 (Ethereum) 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Oct 12–14, 2027** | **Location:** CCL Lisbon Congress Centre, Portugal | **Access:** Ticketed (waitlist open)
+
+| Field | Details |
+|-------|---------|
+| Cost | Not announced. The $25 Indian-student ticket belonged to Devcon 8 in Mumbai; do not assume Lisbon repeats it |
+| Student angle | Join the waitlist and the Devcon newsletter; volunteer and scholarship routes, if any, are announced with the ticket sale |
+| Visa | Schengen (apply 8–10 weeks ahead) |
+
+**What it is:** The Ethereum Foundation's annual gathering, back in Europe after Mumbai in 2026. Core devs, cryptography, L2s and a week of side events; side events and hackathons are often free.
+**Apply:** [devcon.org/lisbon](https://devcon.org/lisbon)
+
+---
+
+### Web Summit 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=business,cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Nov 8–11, 2027` | **Location:** Lisbon, Portugal | **Access:** Ticketed
+
+| Field | Details |
+|-------|---------|
+| Cost | 2026 was €895–2,450 general; 2027 prices not announced |
+| Student angle | **Volunteer program** (work shifts, get a pass); apply months ahead |
+| Visa | Schengen |
+
+**What it is:** A 70,000-person startup mega-conference. Networking density is unmatched; content is shallow. As a student, volunteer rather than pay full price. Dates come from a listing that cites the organiser; confirm on websummit.com.
+**Apply:** [websummit.com](https://websummit.com/)
+
+---
+
+### Microsoft Ignite 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=free; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Nov 16–19, 2027** | **Location:** San Francisco, USA | **Access:** Ticketed + **free online**
+
+| Field | Details |
+|-------|---------|
+| Cost | In-person ~$2,000+; **online free** (keynotes, selected sessions) |
+| Student angle | Free online; on-demand sessions after the event |
+| Visa | US B1/B2 |
+
+**What it is:** Microsoft's IT, cloud and AI conference for practitioners (Azure, Copilot, security). Watch online; do not fly for it as a student.
+**Apply:** [ignite.microsoft.com](https://ignite.microsoft.com/)
+
+---
+
+### AWS re:Invent 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=free; citizenship=any; gates=; format=hybrid -->
+> **Dates:** `~late Nov–early Dec 2027 (TBA)`; the 2026 edition was Nov 30–Dec 4 | **Location:** Las Vegas, USA (likely) | **Access:** Ticketed + **free virtual**
+
+| Field | Details |
+|-------|---------|
+| Cost | 2026 full pass ~$2,099; **virtual free** (keynotes live, most sessions on demand) |
+| Student angle | Free virtual (AWS Builder ID required); AWS Educate and Community Builders occasionally sponsor |
+| Visa | US B1/B2 |
+
+**What it is:** The biggest cloud conference (50,000+): hundreds of hands-on labs and on-site certification exams. As a student, attend virtually. Dates not announced yet.
+**Apply:** [reinvent.awsevents.com](https://reinvent.awsevents.com/)
+
+---
+
+### Slush 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=business; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 1–2, 2027` | **Location:** Messukeskus, Helsinki, Finland | **Access:** Ticketed
+
+| Field | Details |
+|-------|---------|
+| Cost | 2026 attendee tickets ~€500+; founder tickets application-based |
+| Student angle | **Slush Volunteer program** (~2,000 volunteers, mostly students, get access); Slush is itself student-run |
+| Visa | Schengen |
+
+**What it is:** Europe's founder-focused conference, run by students. Highest signal-to-noise of the big startup events; dark, loud, Nordic. Dates come from a listing that cites the organiser; confirm on slush.org.
+**Apply:** [slush.org](https://slush.org/)
+
+---
+
+### GITEX Global 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,business; region=middle-east; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Dec 6–9, 2027** (as shown on gitex.com) | **Location:** Dubai, UAE | **Access:** Trade/ticketed
+
+| Field | Details |
+|-------|---------|
+| Cost | Visitor passes historically AED 100–500; conference passes more |
+| Student angle | Universities often get group or student passes; Expand North Star is the startup side |
+| Visa | UAE e-visa (2–5 working days, via airline, hotel or sponsor); visa-on-arrival only with a US Green Card or UK/EU residence permit |
+
+**What it is:** MENA's biggest tech expo (hundreds of thousands of visitors), close to India with an easy visa and many Indian companies exhibiting. The 2026 edition ran Dec 7–11.
+**Apply:** [gitex.com](https://www.gitex.com/)
+
+---
+
+### Open Source Summit Japan 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=east-asia; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Dec 6–8, 2027** | **Location:** Tokyo, Japan | **Access:** Ticketed
+
+| Field | Details |
+|-------|---------|
+| Student angle | Linux Foundation travel fund (flights, hotel; reimbursed) and registration scholarship ran for 2026 with deadlines about 7 and 5 weeks before the event; expect the same pattern, announced ~summer 2027 (CFP details still coming) |
+| Visa | Japan visa via VFS (~5 working days) |
+
+**What it is:** The Linux Foundation's Asia-Pacific open-source summit, with Open Compute and AI tracks; co-located with Embedded Open Source Summit and AGNTSummit Tokyo (Dec 9–10).
+**Apply:** [events.linuxfoundation.org/open-source-summit-japan-2027](https://events.linuxfoundation.org/open-source-summit-japan-2027/)
+
+---
+
+### NeurIPS 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=ai,cs,math; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 2027 (TBA)` | **Location:** Europe (host city not announced) | **Access:** Registration
+
+The largest machine-learning research conference moves to Europe in December 2027 (Schengen visa, apply 8–10 weeks ahead); NeurIPS 2026 ran in Sydney with Atlanta and Paris satellites. Financial Assistance and volunteer applications typically close in early October. Full entry: [research-conferences.md](research-conferences.md#neurips-2027).
+
+---
+
 ## Ended / replaced
 
 | Event | Status |
@@ -851,4 +815,4 @@ The largest machine-learning research conference, with a big industry expo; from
 
 *[← Back to Events](README.md) | [Research conferences →](research-conferences.md) | [India events →](india.md) | [Arts & culture →](arts-culture.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (past events rolled to 2027 editions; before that October 2026, deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

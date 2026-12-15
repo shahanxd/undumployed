@@ -9,16 +9,15 @@
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
 | [Hacktoberfest](#hacktoberfest) | Next: ~Oct 2027 | ❌ Free to join | anyone, online or at a local Fest | HS / UG / PG / PhD |
-| [Winter of Code programs (India)](#winter-of-code-programs-india) | SWoC: **Aug 20–Dec 31, 2026** (open now) · KWoC: `~late Nov 2026` | ❌ Certificates | beginners, India | HS / UG |
-| [MLH Fellowship](#mlh-fellowship) | Spring 2027: `~Oct–Dec 2026`, rolling (Fall 2026 closed) | ✅ "educational stipend" (historically up to $5,000) | 18+, any country | UG / PG |
-| [Season of KDE](#season-of-kde) | `~mid-Jan 2027` (apps open ~Dec) | ❌ Swag + certificate | anyone, code + non-code | HS / UG / PG |
+| [Winter of Code programs (India)](#winter-of-code-programs-india) | SWoC: **Aug 20–Dec 31, 2026** (projects announced Dec 15; coding Jan 1–Mar 30) · KWoC: not announced | ❌ Certificates | beginners, India | HS / UG |
+| [MLH Fellowship](#mlh-fellowship) | Spring 2027: runs `~Jan 25–Apr 16, 2027`; apply rolling until pods fill (confirm on the site) | ✅ "educational stipend" (historically up to $5,000) | 18+, any country | UG / PG |
+| [Season of KDE](#season-of-kde) | `~Jan 14, 2027` (work Jan 23–Mar 20) | ❌ Swag + certificate | anyone, code + non-code | HS / UG / PG |
 | [Outreachy](#outreachy) | May 2027 cohort: `~early Feb 2027` (Dec 2026 closed) | ✅ $7,000 / 13 wks | underrepresented in tech, 18+ | UG / PG / PhD / non-students |
 | [GirlScript Summer of Code](#girlscript-summer-of-code-gssoc) | `~Feb 2027` registration | ❌ Certificates, swag | beginners, any branch | HS / UG |
-| [LFX Mentorship](#lfx-mentorship) | Spring 2027: `~late Jan–Feb 2027` (Fall 2026 closed) | ✅ $3,000–6,600 by country | anyone 18+, intermediate coder | UG / PG / PhD |
+| [LFX Mentorship](#lfx-mentorship) | Spring 2027: CNCF apps `~Feb 3–16`, term Mar 8–May 28 · OpenSSF: **Dec 4–17, 2026** | ✅ $3,000–6,600 by country | anyone 18+, intermediate coder | UG / PG / PhD |
 | [Linux Kernel Mentorship](#linux-kernel-mentorship-program) | `~Jan–Feb 2027` (Spring term, via LFX) | ✅ LFX stipend | C programmers, 18+ | UG / PG / PhD |
-| [Processing Foundation Fellowship](#processing-foundation-fellowship) | `~Jan–Feb 2027` open call | ✅ $3,000 / 100 hrs | artists, designers, educators, coders | UG / PG / PhD / non-students |
 | [Summer of Bitcoin](#summer-of-bitcoin) | `~Jan–Feb 2027` (2026 closed Feb 15) | ✅ up to ~$6,600 in BTC, location-adjusted | university students | UG / PG |
-| [Google Summer of Code](#google-summer-of-code-gsoc) | Contributor apps `~Mar 16–31, 2027` (org list ~Feb 19) | ✅ $750 / $1,500 / $3,000 (India, PPP) | 18+, student or open-source beginner | UG / PG / PhD / non-students |
+| [Google Summer of Code](#google-summer-of-code-gsoc) | Contributor apps **Mar 15–30, 2027** (orgs announced Feb 18) | ✅ $750 / $1,500 / $3,000 (India, PPP) | 18+, student or open-source beginner | UG / PG / PhD / non-students |
 | [Igalia Coding Experience](#igalia-coding-experience) | `~late Feb–Apr 2027` (2026 closed Apr 3) | ✅ Paid | students / early-career, browsers & graphics | UG / PG |
 | [Open Mainframe Project Mentorship](#open-mainframe-project-mentorship) | `~Mar–Apr 2027` (summer, via LFX) | ✅ LFX stipend | students, systems-curious | UG / PG |
 | [C4GT Dedicated Mentoring Program](#code-for-govtech-c4gt-dedicated-mentoring-program) | `~Apr–May 2027` (2026 closed May 8) | ✅ ₹1,00,000 / 3 months | students + professionals, India | UG / PG |
@@ -37,7 +36,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | Contributor apps **~Mar 16–31, 2027** (2026 cycle: Mar 16–31). Org apps ~Jan 19–Feb 3; accepted orgs announced ~Feb 19. 2027 dates not yet published, so these are pattern-based. |
+| Deadline | Contributor apps **Mar 15–30, 2027**, 18:00 UTC. Org apps Jan 18–Feb 2; accepted orgs announced **Feb 18**; results **Apr 29**; coding starts **May 24** |
 | Duration | 12 weeks standard (late May–late Aug), extendable to ~22 weeks (through early Nov) |
 | Who | 18+ at registration; a student, or an open-source beginner if you are not a student. Any nationality, but residents of US-embargoed countries are excluded. |
 | Stipend | PPP-adjusted by country of residence. India sits at the floor: $750 / $1,500 / $3,000. Paid 45% after midterm, 55% at end. |
@@ -119,7 +118,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | Three 12-week terms a year. **Fall 2026 (Term 3):** apps were Aug 3–18, 2026, now closed; term runs Sep 7–Nov 27, 2026. **Spring 2027 (Term 1):** apps `~late Jan–early Feb 2027`, term ~Mar–May. **Summer 2027 (Term 2):** apps `~May 2027`. |
+| Deadline | Three 12-week terms a year. **Fall 2026 (Term 3):** apps were Aug 3–18, 2026, now closed; term runs Sep 7–Nov 27, 2026. **Spring 2027 (Term 1):** CNCF's planning page lists mentee apps `~Feb 3–16, 2027` and the term Mar 8–May 28 (status: planning). **OpenSSF Winter–Spring 2027** (9 security projects, 12 weeks, Jan 18–Apr 9) takes mentee apps **Dec 4–17, 2026** on LFX. **Summer 2027 (Term 2):** apps `~May 2027`. |
 | Duration | 12 weeks |
 | Who | 18+, any country. Each project sets its own bar; CNCF projects (Kubernetes, Prometheus, Envoy…) want Go and prior issues/PRs. |
 | Stipend | Tiered by country; most Indian mentees report ~$3,000 for a full-time term |
@@ -238,7 +237,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Kharagpur Winter of Code (KWoC, IIT KGP KOSS):** `~late Nov 2026` sign-ups, coding `~Dec 2026–Jan 2027` (2025 edition: student registration opened Nov 30, coding began Dec 5, final evaluations Jan 15, 2026; 2026 edition not yet announced). **Social Winter of Code Season 7:** registration **Aug 20–Dec 31, 2026** (open now); coding Jan 1–Mar 30, 2027. **JGEC WoC (JWoC):** `~Jan–Feb 2027` (2025: registration Jan 21–Feb 11, coding Feb 10–Mar 10). Delta WoC (last seen as DWoC'24) and NJACK WoC (renamed CodePeak) have no live program site; their old domains now show unrelated pages. IIIT-Kalyani WoC and DevScript WoC: ⚠️ Unverified. |
+| Deadline | **Kharagpur Winter of Code (KWoC, IIT KGP KOSS):** no 2026 dates posted on its site as of mid-Dec 2026 (2025 edition: student registration opened Nov 30, coding began Dec 5, final evaluations Jan 15, 2026). **Social Winter of Code Season 7:** registration **Aug 20–Dec 31, 2026** (open now); projects announced **Dec 15**; coding **Jan 1–Mar 30, 2027**; two merged PRs earn the certificate. **JGEC WoC (JWoC):** `~Jan–Feb 2027` (2025: registration Jan 21–Feb 11, coding Feb 10–Mar 10). Delta WoC (last seen as DWoC'24) and NJACK WoC (renamed CodePeak) have no live program site; their old domains now show unrelated pages. IIIT-Kalyani WoC and DevScript WoC: ⚠️ Unverified. |
 | Duration | 4–13 weeks. KWoC runs over the December break; SWoC (Jan 1–Mar 30, 2027) and JWoC (~Feb–Mar) run alongside classes. |
 | Who | Mostly first- and second-years in India |
 | Stage | HS / UG |
@@ -271,25 +270,6 @@
 ---
 
 ## Smaller / niche paid
-
-### Processing Foundation Fellowship
-<!-- tags: stage=ug,pg,phd,grad; field=cs,design,humanities,edu; region=remote; funding=stipend; citizenship=any; gates=; format=remote -->
-> **Type:** Paid creative-coding fellowship | **Location:** Remote | **Funded:** ✅ $3,000 (100 hours at $30/hr)
-
-| Field | Details |
-|-------|---------|
-| Deadline | 2026 fellows worked Mar 1–May 31, 2026; open call was `~Jan–Feb`. Next: `~Jan–Feb 2027`. A pilot **OSS Microgrants** track also launched in 2026. |
-| Duration | 100 hours over ~3 months, flexible |
-| Who | Artists, designers, educators, researchers, coders and collectives, worldwide. Projects around p5.js, Processing, p5.js Web Editor, education and community. |
-| Stage | UG / PG / PhD / non-students |
-
-**What it is:** Self-proposed projects (code, curriculum, community, accessibility, translations) with a mentor. One of the few paid open-source doors for design/arts students.
-
-**Reality check:** Proposals with an equity or accessibility angle and a concrete deliverable win. Pure "I'll add a feature" pitches lose to those.
-
-**Apply:** [processingfoundation.org/fellowships](https://processingfoundation.org/fellowships)
-
----
 
 ### Open Source Promotion Plan (OSPP)
 <!-- tags: stage=ug,pg,phd; field=cs; region=remote; funding=stipend; citizenship=any; gates=age-limit,enrolled-only; format=remote -->
@@ -356,7 +336,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | 2026: contributor apps closed **Jan 14, 2026**; work Jan 23–Mar 20, 2026. Next: apps open `~Dec 2026`, close `~mid-Jan 2027`. |
+| Deadline | 2026: contributor apps closed **Jan 14, 2026**; work Jan 23–Mar 20, 2026. Next: apps close `~Jan 14, 2027`, work `~Jan 23–Mar 20, 2027` (KDE's timeline as relayed; confirm on mentorship.kde.org/sok). |
 | Duration | ~8 weeks, Jan–Mar |
 | Who | Anyone; code (Qt/C++/QML, Python), documentation, translation, promo, design |
 | Stage | HS / UG / PG |
@@ -414,6 +394,7 @@ These do **not** run their own paid student program; apply to them *through* GSo
 | Program | Status |
 |---------|--------|
 | **Google Season of Docs** | **Discontinued in 2025** after six seasons. |
+| **Processing Foundation Fellowship** | Removed Dec 2026: the 2027 fellowship ($10,000 stipend, 8 months) accepts U.S.-based nominees only, and nominations closed Nov 1, 2026. |
 | **FOSSASIA Codeheat** | Removed Oct 2026: no edition since Dec 2023–Mar 2024, and no dates posted for another. If codeheat.org announces one, it usually starts Dec 1. |
 | **X.Org Endless Vacation of Code (EVoC)** | **Sunset**: the X.Org wiki says do not apply. |
 | **Rails Girls Summer of Code** | Ended in 2020. |
@@ -434,11 +415,11 @@ These do **not** run their own paid student program; apply to them *through* GSo
 
 **Jan 2027: become known.** Aim for 3–5 merged PRs, at least one non-trivial (a bug in core logic, not a typo). Review someone else's PR. Ask mentors what they want next summer; several orgs pin "GSoC 2027 ideas" threads in January.
 
-**~Feb 19, 2027: org list drops.** Confirm your org made it. If not, your PRs still count at a sister org (same umbrella, same ecosystem). Draft your proposal in the org's template now, not in March.
+**Feb 18, 2027: org list drops.** Confirm your org made it. If not, your PRs still count at a sister org (same umbrella, same ecosystem). Draft your proposal in the org's template now, not in March.
 
 **Mar 1–15, 2027: draft review.** Share your draft with the mentor on the org channel. Iterate twice. A proposal with a mentor's fingerprints on it is what gets selected.
 
-**~Mar 16–31, 2027: submit.** Max 3 proposals; realistically one strong one per org. Include links to every merged PR. Then keep contributing until results come out (~Apr 30). Mentors watch.
+**Mar 15–30, 2027: submit.** Max 3 proposals; realistically one strong one per org. Include links to every merged PR. Then keep contributing until results come out (Apr 29). Mentors watch.
 
 Fallbacks if you miss: [LFX Summer term](#lfx-mentorship) (May), [OSPP](#open-source-promotion-plan-ospp) (May–Jun), [C4GT DMP](#code-for-govtech-c4gt-dedicated-mentoring-program) (Apr–May), [Outreachy Dec cohort](#outreachy) (Aug; mainly for non-students, since students need 42 consecutive free days between Dec and Mar).
 
@@ -455,4 +436,4 @@ Fallbacks if you miss: [LFX Summer term](#lfx-mentorship) (May), [OSPP](#open-so
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Hackathons](../hackathons/README.md) | [Competitive Programming](../competitions/competitive-programming.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (partial sweep: rows with an official 2027 date were updated; the rest still carry last cycle's pattern; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

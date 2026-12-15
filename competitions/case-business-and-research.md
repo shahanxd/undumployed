@@ -10,6 +10,7 @@
 |---------|-------------------|--------|-----|-------|
 | [Google Agent Harness on Physical-Engineering's Last Exam (Kaggle)](#google-agent-harness-on-physical-engineerings-last-exam-kaggle) | **Jan 5, 2027** (final submission) | ✅ $400k prizes | Kaggle account, online, see rules | UG / PG / PhD |
 | [NFL Big Data Bowl 2027 (Kaggle)](#nfl-big-data-bowl-2027-kaggle) | **Jan 6, 2027** (final submission) | ✅ $100k pool, $45k student track + Combine trip for finalists | students (own track), online | UG / PG |
+| [Google Quantum AI: Verifiable Quantum Circuit Compilation (Kaggle)](#google-quantum-ai-verifiable-quantum-circuit-compilation-kaggle) | **Jan 13, 2027** (entry and team merger) · final submission **Jan 20, 2027** | ✅ $150k prizes | Kaggle account, online, see rules | UG / PG / PhD |
 | [Gemma 4 Developer Agent Competition (Kaggle)](#gemma-4-developer-agent-competition-kaggle) | **Dec 2, 2026** (final submissions; joining closed Nov 25) | ✅ $110k prizes | 18+, teams of up to 5, online | UG / PG / PhD |
 | [Vidyarthi Vigyan Manthan](#vidyarthi-vigyan-manthan-vvm) | Next: registration `~Apr–Sep 2027` (2026 closed Sep 30; exams Nov 16–21) | ✅ Cash + camps | classes 6–11, India | HS |
 | [ML Reproducibility Challenge](#ml-reproducibility-challenge) | Next: TMLR-acceptance cutoff `~Sep 2027` (2026 closed Sep 30) | ❌ Publication | ML students | UG / PG / PhD |
@@ -17,31 +18,31 @@
 | [Regeneron ISEF 2027](#regeneron-isef) | Next: via IRIS `~Aug–Oct 2027` for ISEF 2028 (ISEF 2027 is May 8–14, 2027, LA) | ✅ $9M+ awards; trip funded by IRIS | HS finalists | HS |
 | [INSPIRE Awards MANAK](#inspire-awards-manak) | Next: `~Jun–Sep 2027` (2026 closed Oct 10) | ✅ ₹10,000 per selected idea | classes 6–12, India, via school | HS |
 | [Formula Bharat 2027](#formula-bharat) | Next: FB2028 registration `~mid-2027` (FB2027 event Jan 19–24, 2027) | ✅ Prizes | Formula Student teams | UG |
-| [Conrad Challenge](#conrad-challenge) | **Oct 29, 2026** (Activation, free) · **Jan 7, 2027** (Innovation Stage, US$499/team) | ✅ Prizes/scholarships; aid for the stage fee | ages 13–18, global | HS |
+| [Conrad Challenge](#conrad-challenge) | **Jan 7, 2027** (Innovation Stage, US$499/team; the free Activation Stage closed Oct 30, 2026) · finalists Feb 26 | ✅ Prizes/scholarships; aid for the stage fee | ages 13–18, global | HS |
 | [University Rover Challenge 2027](#university-rover-challenge-urc) | Next: ~Oct 2027 | ✅ Prize | university teams | UG / PG |
 | [Panini Linguistics Olympiad → IOL](#panini-linguistics-olympiad-plo--iol) | Next: ~Oct 2027 | ✅ IOL trip funded | grades 6–12, India | HS |
 | [SAEINDIA Aerothon & Supra](#saeindia-aerothon--supra) | Supra 2027 registration closes **Oct 31, 2026** (event Aug 2027) · AeroTHON 2027 `~Feb–Apr 2027` | ✅ Prizes | engineering UG teams | UG |
 | [Solar Decathlon India](#solar-decathlon-india) | Next: ~Nov 2027 | ❌ Team fee ₹5,000–7,500; finalists get grants + career fair | UG/PG teams, Indian institutions | UG / PG |
 | [Jessup Moot](#jessup-international-law-moot-court) | Next: ~Nov 2027 | ✅ Travel for India winners to DC | law students | UG / PG |
-| [Shell Eco-marathon](#shell-eco-marathon) | APME 2027 (Qatar) cancelled · APME teams may request a US slot (registration closes **Dec 8, 2026**; event Apr 6–10, 2027), Poland (Jun 8–12) or Brazil (Sep 2027) | ✅ Prizes | university teams | UG |
+| [Shell Eco-marathon](#shell-eco-marathon) | 2027 season registration open · APME 2027 (Qatar) cancelled · events: US **Apr 6–10, 2027**, Poland **Jun 8–12**, Brazil Sep 2027 (US technical-registration phase closed Dec 8, 2026) | ✅ Prizes | university teams | UG |
 | [DD Robocon India 2027](#dd-abu-robocon-india) | **Dec 31, 2026** (pre-registration) · finals Jul 1–4, 2027 | ✅ Travel to ABU Robocon (Solo, Indonesia) for winner | engineering college teams | UG |
-| [FIRST Tech Challenge India](#first-tech-challenge-india) | Registration open (2026-27) · regional qualifiers from **Jan 8, 2027** · nationals Feb 2027, Pune | ❌ ₹46,020 per qualifier + kit | ages 12–18 teams | HS |
+| [FIRST Tech Challenge India](#first-tech-challenge-india) | Registration open (2026-27) · regional qualifiers from **Jan 8, 2027** · nationals Feb 2027, Pune | ❌ ~₹50,622 per qualifier + kit | ages 12–18 teams | HS |
 | [Diamond Challenge](#diamond-challenge) | **Jan 14, 2027** (5 pm EST) | ✅ $100k pool | HS, global | HS |
 | [ACM CHI Student Research Competition](#acm-chi-student-competitions) | **Jan 21, 2027** (CHI 2027, Pittsburgh, May 10–14) | ❌ No travel funding; winners get US$500/300/200 | students, HCI | UG / PG / PhD |
 | [St. Gallen Global Essay Competition](#st-gallen-symposium-global-essay-competition) | **Feb 1, 2027** (23:59 UTC-12) | ✅ Trip to Switzerland + CHF prizes | master's/PhD students born 1997 or later | PG / PhD |
-| [NSS Space Settlement Contest](#nss-gerard-k-oneill-space-settlement-contest) | **Feb 15, 2027** (portal opens Dec 2026) | ✅ Certificates; $5k scholarship at ISDC; $15 entry fee | K-12, global | HS |
+| [NSS Space Settlement Contest](#nss-gerard-k-oneill-space-settlement-contest) | **Feb 15, 2027** (portal opened Dec 1, 2026) | ✅ Certificates; $5k scholarship at ISDC; $15 entry fee | K-12, global | HS |
 | [Blue Ocean Student Entrepreneur Competition](#blue-ocean-student-entrepreneur-competition) | **Feb 21, 2027** | ✅ Cash ($1,000 top prize) | HS, global | HS |
 | [CFA Research Challenge](#cfa-institute-research-challenge) | India local rounds `~Jan–Feb 2027` · regionals Apr 6–9, 2027 · global **May 14, 2027** | ✅ Travel for advancing teams | teams of 3–5, via university | UG / PG |
-| [EY Techathon](#ey-techathon) | ⚠️ Unverified: 7.0 not announced (6.0 launched Sep 2025) | ✅ ₹3 lakh grand prize + PPI | students, India | UG / PG |
+| [EY Techathon](#ey-techathon) | **Jan 15, 2027** (registration and idea submission; Round 2 to ~Feb 28; finale `~Mar 15`) | ✅ ₹3 lakh grand prize + PPI | students, India | UG / PG |
 | [WUDC 2027 (Ottawa)](#world-universities-debating-championship-wudc) | Next: via society `~Aug–Oct 2027` (WUDC 2027: Dec 27, 2026–Jan 4, 2027) | ❌ Self-funded via society | university debaters | UG / PG |
 | [Harvard WorldMUN / HMUN India](#model-un-worldmun--hmun-india) | WorldMUN applications `~Feb 2027` (conference ~Mar 2027) · HMUN India `~Apr–Jun 2027` | ❌ Self-funded (some scholarships) | UG / HS | HS / UG |
-| [IESO (Earth Science Olympiad)](#indian-earth-science-olympiad--ieso) | Entrance test `~Jan 2027` (2026: exam Jan 24, registration closed Jan 12) | ✅ IESO trip | classes 9–12, India | HS |
+| [IESO (Earth Science Olympiad)](#indian-earth-science-olympiad--ieso) | Entrance test **Feb 6, 2027**, 10:30 am–12:00 noon (registration dates not posted yet; 2026 registration closed Jan 12) | ✅ IESO trip | classes 9–12, India | HS |
 | [iGEM 2027](#igem) | Registration opens `~mid-Jan 2027`; fee deadlines `~Feb / ~Apr / ~Jun 2027` | ❌ Team fees up to ~€8.7k (2026 rates) + Jamboree passes; medals | UG/HS teams via institution | HS / UG / PG |
-| [Hult Prize 2027](#hult-prize) | Qualifiers **Sep 2026–Feb 2027** · Nationals Apr–May · Finals Sep 2027 | ✅ $1M investment (for 10% equity) | teams of 2–4 enrolled students, 18+ | UG / PG / PhD |
-| [L'Oréal Brandstorm 2027](#loréal-brandstorm) | Pre-registration open · registration closes `~Feb–Mar 2027` (varies by country) | ✅ Paris trip; winners get HQ mission + job offer | ages 18–30, teams of 3 | UG / PG |
+| [Hult Prize 2027](#hult-prize) | Qualifier submissions **Feb 28, 2027** (11:59 pm GMT) · campus rounds earlier · Nationals Apr–May · Finals Sep 2027 | ✅ $1M investment (for 10% equity) | teams of 2–4 enrolled students, 18+ | UG / PG / PhD |
+| [L'Oréal Brandstorm 2027](#loréal-brandstorm) | 2027 mission live (skin health and beauty, with NVIDIA) · deadline set per country, shown after sign-up (`~Feb–Mar 2027`) | ✅ Paris trip; winners get HQ mission + job offer | ages 18–30, teams of 3 | UG / PG |
 | [RoboCup / RoboCupJunior](#robocup) | League qualification `~Jan–Mar 2027` · RoboCup 2027 Jun 17–21, Nuremberg | ❌ Medals only; teams self-fund | teams via national leagues | HS / UG / PG |
 | [Tata Crucible Campus Quiz](#tata-crucible-campus-quiz) | `~Feb–Mar 2027` | ✅ ₹ lakhs | college students, India | UG / PG |
-| [John Locke Essay Competition](#john-locke-institute-essay-competition) | `~Mar 31, 2027` register · essays `~May 31, 2027` | ✅ Scholarships to summer schools | ages ≤18 | HS |
+| [John Locke Essay Competition](#john-locke-institute-essay-competition) | `~Mar 31, 2027` register · essays `~May 31, 2027` (2027 dates not yet published) | ✅ Scholarships to summer schools | ages ≤18 | HS |
 | [Global Undergraduate Awards](#global-undergraduate-awards) | `~Jun 2027` | ✅ Trip to Dublin summit | UG / recent grads | UG |
 | [Enactus](#enactus) | `Rolling` via campus team | ❌ Free to join (project funding via competitions) | Students on a member campus, mostly UG | UG / PG |
 | [Kaggle competitions](#kaggle-competitions) | `Rolling` | ✅ $ prizes (featured) | anyone | HS / UG / PG / PhD |
@@ -84,6 +85,25 @@ One-off competitions that clear the [quality bar](../CONTRIBUTING.md#drops-one-o
 
 ---
 
+### Google Quantum AI: Verifiable Quantum Circuit Compilation (Kaggle)
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai,physics; region=remote; funding=prize; citizenship=any; gates=team; format=remote; edition=one-off; expires=2027-01-20 -->
+> **Type:** Kaggle featured prediction competition (Google Quantum AI) | **Location:** Online | **Funded:** ✅ $150,000 prize pool
+
+| Field | Details |
+|-------|---------|
+| Deadline | Entry deadline and team-merger deadline **Jan 13, 2027** · final submission **Jan 20, 2027** (all 11:59 PM UTC); started Oct 22, 2026 |
+| Who | Kaggle account holders; see the Rules tab for age, team size and country conditions before you join. No quantum physics background or hardware is needed, according to the page |
+| Prize | 1st $50,000, 2nd $25,000, 3rd $10,000, 4th to 6th $5,000 each, plus $50,000 in extra prizes (a mid-competition milestone, a longest-leader prize and $10,000 for the best score on each of the three tasks) |
+| Stage | UG / PG / PhD |
+
+**What it is:** Use AI coding agents, classical optimisation and algorithmic insight to find smaller, faster quantum circuit compilations for three benchmark problems (fusion energy, combinatorial optimisation and quantum chemistry), checked by a verification loop. It awards Kaggle points and medals.
+
+**Reality check:** It has been running since October and about 4,700 teams have joined, so a late entrant starts well behind the public leaderboard. The most realistic prize for a newcomer is a single-task prize, and winning notebooks must be made public. Treat it mainly as a way to learn agent-driven optimisation and earn a Kaggle medal.
+
+**Apply:** [kaggle.com/competitions/google-verifiable-quantum-circuit-compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation)
+
+---
+
 ## Business & entrepreneurship
 
 ### Hult Prize
@@ -92,7 +112,7 @@ One-off competitions that clear the [quality bar](../CONTRIBUTING.md#drops-one-o
 
 | Field | Details |
 |-------|---------|
-| Deadline | **2027 cycle:** Stage 1 Qualifiers **Sep 2026–Feb 2027** (on-campus event run by a student Campus Director, *or* open application if your campus has none); Stage 2 Nationals Apr–May 2027; Stage 3 Digital Incubator Jun–Jul; Stage 4 Global Accelerator Aug 2027 (London); Stage 5 Finals Sep 2027 |
+| Deadline | **2027 cycle:** Stage 1 Qualifiers: open application (team video, pitch video and deck) due **Feb 28, 2027**, 11:59 pm GMT, or an on-campus event run by a student Campus Director with its own earlier date; Stage 2 Nationals Apr–May 2027; Stage 3 Digital Incubator Jun–Jul; Stage 4 Global Accelerator Aug 2027 (London); Stage 5 Finals Sep 2027 |
 | Duration | 12 months |
 | Who | Teams of 2–4 students enrolled in a degree program of at least two years (undergraduate, master's or PhD, any country); every member must be 18 or older by Feb 28, 2027. One founder must remain a student through the cycle |
 | Stage | UG / PG / PhD |
@@ -153,7 +173,7 @@ The competition is the payoff of a year-long social-enterprise project: your cam
 
 | Field | Details |
 |-------|---------|
-| Deadline | 2026-27 season open. Activation Stage (register + Lean Canvas) **Oct 29, 2026** · Innovation Stage submissions **Jan 7, 2027** · finalists announced Feb 26, 2027 · Innovation Summit Apr 21–24, 2027 |
+| Deadline | 2026-27 season open. Activation Stage (register + Lean Canvas) closed Oct 30, 2026 · Innovation Stage (started Oct 29) submissions and payment **Jan 7, 2027**, 11:59 pm CST (financial-aid applications closed Dec 3) · finalists announced Feb 26, 2027 · Innovation Summit Apr 21–24, 2027 |
 | Who | Ages 13–18, teams of 2–5 plus an adult coach; open internationally; categories in aerospace, energy, health, cyber-tech, etc. |
 | Stage | HS |
 
@@ -205,7 +225,7 @@ Almost all run on **Unstop**; prizes are ₹ lakhs plus pre-placement interviews
 
 | Field | Details |
 |-------|---------|
-| Deadline | Pre-registration open; the 2027 mission will be released in fall 2026. Deadlines are set per country (the 2026 edition closed Mar 31, 2026 in Chile); expect registration to close `~Feb–Mar 2027`, national finals ~Mar–Apr, international final ~Jun 2027. |
+| Deadline | Registration open; the 2027 mission is "Skin health and beauty", with L'Oréal Dermatological Beauty and NVIDIA (an NVIDIA AI certification track is promised for spring 2027). Deadlines are set per country (the 2026 edition closed Mar 31, 2026 in Chile); expect registration to close `~Feb–Mar 2027`, national finals ~Mar–Apr, international final ~Jun 2027. |
 | Who | Ages 18–30, any discipline, no prior experience required; teams of 3; India is one of the largest participant countries |
 | Stage | UG / PG |
 
@@ -237,13 +257,13 @@ Almost all run on **Unstop**; prizes are ₹ lakhs plus pre-placement interviews
 
 | Field | Details |
 |-------|---------|
-| Deadline | `⚠️ Unverified: Techathon 7.0 not announced` as of Oct 26, 2026 (6.0 launched Sep 15, 2025, ran to Feb 2026, and named its winner in Mar 2026). If it runs, expect a late-2026 launch. |
+| Deadline | Techathon 7.0 ("AI for a Billion Voices", voice-first AI for Indian languages) launched Dec 9, 2026: register with team details and a problem statement by **Jan 15, 2027** (EY India). About 150 teams are shortlisted across three categories (AI for Every Citizen, Worker, Business) for solution development; the in-person grand finale is `~Mar 15, 2027` (date per the Unstop listing). 6.0 ran Sep 2025 to Feb 2026. |
 | Who | Indian citizens 18+ enrolled in any degree/diploma course (any discipline) at an Indian college; solo or teams of up to 5 (max 2 non-students) |
 | Stage | UG / PG |
 
 **Reality check:** Up to two of the five teammates can be non-students, so a recent graduate with the right skills can join your team.
 
-**Apply:** [ey.com/en_in/techathon-6](https://www.ey.com/en_in/techathon-6) (6.0 page; watch for 7.0) / [unstop.com](https://unstop.com/competitions) (search "EY Techathon")
+**Apply:** [ey.com/en_in/techathon-7](https://www.ey.com/en_in/techathon-7)
 
 ---
 
@@ -573,7 +593,7 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 | Field | Details |
 |-------|---------|
-| Deadline | NSEESO entrance test `~Jan 2027`; 2027 cycle not yet announced (2026: exam **Jan 24, 2026**, student registration closed Jan 12, centre registration Jan 10) |
+| Deadline | All-India entrance test for IESO 2027 on **Feb 6, 2027**, 10:30 am–12:00 noon (Geological Society of India); registration dates not yet posted (2026: exam Jan 24, student registration closed Jan 12, centre registration Jan 10) |
 | Who | Students in classes 9–12 (as of August of the olympiad year) at Indian schools; 2026 age cut-off was born after Jul 1, 2007 |
 | Stage | HS |
 
@@ -761,7 +781,7 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 | Field | Details |
 |-------|---------|
-| Deadline | Pre-registration **Dec 31, 2026**; concept note Jan 31, 2027; Stage 1 shortlist Feb 15; video May 15; national finals Jul 1–4, 2027 |
+| Deadline | Pre-registration **Dec 31, 2026** (Google form on the official site); free robotics workshop at IIT Delhi **Jan 8–10, 2027**; concept note Jan 31, 2027; Stage 1 shortlist Feb 15; video May 15; national finals Jul 1–4, 2027 |
 | Who | Engineering college teams, India |
 | Stage | UG |
 
@@ -789,15 +809,15 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 ### FIRST Tech Challenge India
 <!-- tags: stage=hs; field=mech,ee,cs; region=india; funding=unpaid; citizenship=indian-only; gates=team,age-limit; format=in-person -->
-> **Type:** Robotics (FTC): six India regional qualifiers → India National Championship → FIRST Championship | **Location:** Qualifiers in Ahmedabad, Hyderabad, Delhi NCR, Bengaluru, Pune, Mumbai; nationals in Pune | **Funded:** ❌ ₹46,020 per team per regional qualifier (₹39,000 + GST) + ₹49,000 nationals registration + robot kit (FIRST estimates ~$1,500); ✅ awards/advancement
+> **Type:** Robotics (FTC): six India regional qualifiers → India National Championship → FIRST Championship | **Location:** Qualifiers in Ahmedabad, Hyderabad, Delhi NCR, Bengaluru, Pune, Mumbai; nationals in Pune | **Funded:** ❌ ~₹50,622 per team per regional qualifier (₹42,900 + GST, per third-party listings; confirm on the FTC India portal) + ₹49,000 nationals registration + robot kit (FIRST estimates ~$1,500); ✅ awards/advancement
 
 | Field | Details |
 |-------|---------|
-| Deadline | Registration open with no published cut-off; slots are limited, so register before the January qualifiers. The 2026-27 (BIOBUZZ) season kicked off **Sep 12, 2026**. Regional qualifiers **Jan 8–31, 2027** (Ahmedabad and Hyderabad Jan 8–10; Delhi NCR Jan 22–24; Bengaluru and Pune Jan 29–31; Mumbai Jan 30–31). India National Championship **Feb 2027**, Pune; FIRST Championship Apr 2027. |
+| Deadline | Registration open with no published cut-off; slots are limited, so register before the January qualifiers. The 2026-27 (BIOBUZZ) season kicked off **Sep 12, 2026**. Regional qualifiers **Jan 8–31, 2027** (Ahmedabad and Hyderabad Jan 8–10; Pune `~Jan 15–17`; Delhi NCR Jan 22–24; Bengaluru Jan 29–31; Mumbai Jan 30–31). India National Championship **Feb 2027**, Pune (`~Feb 11–14`); FIRST Championship Apr 2027. |
 | Who | Ages 12–18 (grades 7–12); school or community teams (FIRST India suggests 15–20 students) with at least 2 coaches; get a FIRST team number on firstinspires.org first, then pay the FTC India qualifier fee |
 | Stage | HS |
 
-**Reality check:** Budget ₹46,020 per qualifier plus a ~$1,500 robot kit before you form a team, and find a school or sponsor to cover it.
+**Reality check:** Budget about ₹50,622 per qualifier plus a ~$1,500 robot kit before you form a team, and find a school or sponsor to cover it.
 
 **Apply:** [firstrobotics.co.in/first-tech-challenge](https://www.firstrobotics.co.in/first-tech-challenge/) (FIRST India: registration, fees) · [firstinspires.org/programs/ftc](https://www.firstinspires.org/programs/ftc) (team number, game) · [ftc-events.firstinspires.org/2026/events](https://ftc-events.firstinspires.org/2026/events) (India event dates)
 
@@ -893,7 +913,7 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Feb 15, 2027**, 02:00 PST (fixed annual date; entry portal opens Dec 2026; results ~end Mar 2027). 2026 contest: 29,000+ students, 4,900+ entries, 31 countries. |
+| Deadline | **Feb 15, 2027**, 02:00 PST (fixed annual date; the 2027 contest opened for submissions on Dec 1, 2026; results ~end Mar 2027). 2026 contest: 29,000+ students, 4,900+ entries, 31 countries. |
 | Who | Students up to grade 12, worldwide; individuals, small teams (2–5) or large teams (6–12), judged by grade band; large Indian participation |
 | Stage | HS |
 
@@ -937,4 +957,4 @@ Sources, not entries:
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Competitive Programming](competitive-programming.md) | [Hackathons](../hackathons/README.md) | [Open Source](../open-source/README.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

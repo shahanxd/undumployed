@@ -2,6 +2,14 @@
 
 All notable changes to this collection. Dates are when the sweep was done.
 
+## 2026-12-14: December sweep
+
+- 32 deadlines that had passed were rolled to their next cycle (`Next: ~Mon 2027`). Recurring programs stay listed.
+- About 120 entries were checked against official pages and updated: CERN (Jan 21), ETH SSRF (Dec 16), Caltech SURF (Feb 22, earlier than listed), UTRIP (Dec 25, funding corrected), JNCASR SRFP (Jan 15, stipend now ₹12,500), RBI summer placement (₹25,000/mo), GSoC 2027 dates, Y Combinator's 2027 deadlines, Imagine Cup, START Hack, INOI, Swift Student Challenge, Gates Cambridge, Eiffel, LAMP, Young India Fellowship, Teach For India, Gandhi Fellowship and more. Citi India's 2027 summer analyst roles are open.
+- New: JNCASR North-East Summer Research Fellowship, MoSPI statistics internship, Stipendium Hungaricum, FFE Scholarship, AICTE Pragati and Saksham, Azim Premji Scholarship, Hack-Nation Global AI Hackathon, DeveloperWeek 2027 Hackathon, Lee Kuan Yew Global Business Plan Competition, Entrepreneurship World Cup, a Google Quantum AI Kaggle drop, and four conferences with student travel support (ICSE, EGU, The Web Conference, SIGCSE).
+- Events rolled to their 2027 editions. Student perks rechecked: GitHub Copilot for students is now limited, and JetBrains AI is a trial.
+- Moved to defunct: Processing Foundation Fellowship (US-only now). React India moved to dormant after its final edition.
+
 ## 2026-11-30: Hiring now, and real addresses
 
 - **Hiring now**, a new page: internships, new-grad roles and jobs open right now at 238 companies across big tech, quant and trading, banks and fintech, product companies, AI labs, Indian startups and chips and hardware. A GitHub Action reads each company's own job board every six hours, so a role appears within hours of being posted and leaves when it's taken down. Internships and new-grad roles are kept from anywhere; other jobs only in India or remote, without senior roles, and at most 40 per company. A filter separates internships, new grad and jobs. It shows India and remote by default, with roles abroad one click away. The newest five also show on the home page. The companies are listed in [internships/hiring-now.md](internships/hiring-now.md).

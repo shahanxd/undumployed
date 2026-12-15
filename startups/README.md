@@ -9,7 +9,7 @@
 | You are... | Start with | Then |
 |------------|-----------|------|
 | **Student with an idea + a prototype** | [NIDHI-PRAYAS 2.0](#nidhi-prayas-20) (₹20L prototype grant), your state scheme ([KSUM](#kerala-startup-mission-ksum-grants) / [SSIP](#gujarat-ssip-20) / [TANSEED](#tamil-nadu-tanseed)), [NSRCEL Campus Founders](#nsrcel-campus-founders-iim-bangalore) | [Y Combinator](#y-combinator-yc) Early Decision, [Accel Atoms](#accel-atoms), [Peak XV Surge](#peak-xv-surge) |
-| **Smart, no idea, want co-founders** | [Entrepreneur First Bangalore](#entrepreneur-first-ef-bangalore) (Oct 5), [Antler India](#antler-india-residency), [SPC India](#south-park-commons-india) | [Afore Founders-in-Residence](#afore-founders-in-residence), YC [Startup School + co-founder matching](#yc-startup-school-and-co-founder-matching) |
+| **Smart, no idea, want co-founders** | [Entrepreneur First Bangalore](#entrepreneur-first-ef-bangalore) (Jan 4), [Antler India](#antler-india-residency), [SPC India](#south-park-commons-india) | [Afore Founders-in-Residence](#afore-founders-in-residence), YC [Startup School + co-founder matching](#yc-startup-school-and-co-founder-matching) |
 | **Need small money to build a side project** | [Emergent Ventures](#emergent-ventures) (incl. EV India), [Z Fellows](#z-fellows), [Magnificent Grants](#magnificent-grants) | [Manifund](#manifund), [Rainmatter](#rainmatter-zerodha) |
 | **Just graduated, want a salary to try a startup** | [NIDHI-EIR](#nidhi-eir) (₹30k/month), [Social Alpha EiR](#social-alpha-eir-fellowship) (₹60k/month) | [BIRAC BIG](#birac-big-biotechnology-ignition-grant) if biotech |
 | **High schooler / under 20** | [Non-Trivial](#non-trivial-fellowship) (Dec 15), [Emergent Ventures](#emergent-ventures) (funds 13-year-olds), [Masason Foundation](#masason-foundation) | [Thiel Fellowship](#thiel-fellowship) once you have proof of work |
@@ -24,20 +24,22 @@ Cross-refs: hackathon-style competitions live in [hackathons/README.md](../hacka
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
-| [Entrepreneur First (EF) Bangalore](#entrepreneur-first-ef-bangalore) | Later rounds `~Nov–Dec 2026` (early round closed Oct 5; cohort Jan–Feb 2027) | ✅ Stipend + investment | outliers, no idea needed | UG-final / PG / PhD |
+| [Entrepreneur First (EF) Bangalore](#entrepreneur-first-ef-bangalore) | **Jan 4, 2027** (Winter round 3 of 4) · AI Infra track: **Dec 14, 2026** (round 1 of 2) · cohort starts Feb 2027 | ✅ Stipend + investment | outliers, no idea needed | UG-final / PG / PhD |
 | [EO GSEA (Global Student Entrepreneur Awards)](#eo-gsea-global-student-entrepreneur-awards) | **Oct 15, 2026** to **Jan 15, 2027**, by India city | ✅ $100k prize pool | student business owners, 18–30 | UG / PG |
-| [Y Combinator (YC)](#y-combinator-yc) | ⚠️ Unverified: ~Feb 2027 (next batch; W27 closed Nov 2) | ✅ $500k investment | any startup, any country | UG / PG / PhD |
+| [Y Combinator (YC)](#y-combinator-yc) | **Feb 15, 2027**, 8pm PT (Spring 2027; next **Apr 26**, **Jul 26**, **Nov 8**) | ✅ $500k investment | any startup, any country | UG / PG / PhD |
 | [Non-Trivial Fellowship](#non-trivial-fellowship) | **Dec 15, 2026** priority · **Jan 4, 2027** final | ✅ $10k scholarships + project grants | ages 14–20, pre-university | HS / gap year |
 | [Kleiner Perkins Fellows](#kleiner-perkins-fellows) | **Jan 31, 2027** | ✅ Paid summer | students, eng/design/product, in-person SF | UG / PG |
-| [Empresario (IIT Kharagpur)](#empresario-iit-kharagpur) | ⚠️ Unverified: 2026-27 not announced (2025 regular deadline Oct 19) | ✅ Prize pool ₹1.2Cr+ | students to working professionals, worldwide | UG / PG / any |
+| [Empresario (IIT Kharagpur)](#empresario-iit-kharagpur) | Pitch deck **Dec 15, 2026** (initial screening closed Dec 7; Unstop lists later dates) · finale `~Mar 13, 2027` | ✅ Prizes (₹50L listed), mentoring, incubation | students to working professionals, worldwide | UG / PG / any |
 | [Speedrun (a16z)](#speedrun-a16z) | Rolling: SR008 closed Nov 1; later applications go to the next cohort | ✅ Up to $1M | very early startups, SF | UG+ / any |
-| [Hult Prize](#hult-prize) | Qualifiers **Sep 2026–Feb 2027** · Nationals Apr–May · Finals Sep 2027 | ✅ $1M investment (for 10% equity) | teams of 2–4 enrolled students, 18+ | UG / PG / PhD |
+| [Hult Prize](#hult-prize) | Qualifier submissions **Feb 28, 2027** (11:59 pm GMT) · local rounds earlier · Nationals Apr–May · Finals Sep 2027 | ✅ $1M investment (for 10% equity) | teams of 2–4 enrolled students, 18+ | UG / PG / PhD |
+| [Lee Kuan Yew Global Business Plan Competition](#lee-kuan-yew-global-business-plan-competition) | **Mar 31, 2027** (early bird **Jan 31, 2027**) | ✅ S$2.5M+ prize pool, finalists flown to Singapore | deep-tech urban/sustainability startups, one founder a student or recent grad | UG / PG / PhD |
+| [Entrepreneurship World Cup 2027](#entrepreneurship-world-cup-2027) | **May 31, 2027** | ✅ $1M equity-free prizes (Idea track $30k top prize) | founders at idea, early or growth stage, any country | any |
 | [ACX Grants](#acx-grants) | ~Winter 2026–27 (provisional; 2025 round closed Aug 15) | ✅ Grant | anyone | any |
 | [South Park Commons Founder Fellowship](#south-park-commons-founder-fellowship) | ~Jan 2027 (Spring cohort; Fall closed Aug 2) | ✅ $1M ($400k for 7% + $600k) | technical founders at -1 to 0, SF | PG / any |
 | [BIRAC BIG (Biotechnology Ignition Grant)](#birac-big-biotechnology-ignition-grant) | ~Jan 2027 and ~Jul 2027 calls (45-day windows) | ✅ ₹50L grant | biotech ideas, individuals or startups | PG / PhD / any |
 | [Interact Fellowship](#interact-fellowship) | ~Jan–Feb 2027 (not yet announced; 2026 closed Feb 9) | ❌ Free to join | young technologists, ages 18–23 | UG |
 | [Masason Foundation](#masason-foundation) | ~Jan–Mar 2027 (11th generation; the 10th closed Mar 3, 2026) | ✅ Grant + facilities | 25 or under, exceptional talent, any nationality | HS / UG / PG |
-| [Google for Startups Accelerator: India](#google-for-startups-accelerator-india) | ~Feb–Mar 2027 (cohort Jun–Sep) | ✅ Credits + support (no equity) | seed–Series A startups, India | any |
+| [Google for Startups Accelerator: India](#google-for-startups-accelerator-india) | ~Mar–Apr 2027 (cohort Jun–Sep) | ✅ Credits + support (no equity) | seed–Series A startups, India | any |
 | [NSRCEL Launchpad (IIM Bangalore)](#nsrcel-launchpad-iim-bangalore) | ~Mar–Apr 2027 (results ~May) | ✅ ₹5L grant to top 2 | idea/prototype/MVP founders | UG / PG / any |
 | [Antler India Residency](#antler-india-residency) | Rolling (cohorts several times a year, Bengaluru) | ✅ ₹2L grant + ₹4Cr for 11% | solo or teams, idea optional | UG-final+ / any |
 | [South Park Commons India](#south-park-commons-india) | Rolling | ✅ $1M–$10M once ready; residency free | technical builders, Bengaluru | PG / any |
@@ -68,22 +70,22 @@ Cross-refs: hackathon-style competitions live in [hackathons/README.md](../hacka
 | [Villgro](#villgro) | Rolling | ✅ Incubation + grants/loans | social enterprises: agri, health, climate | any |
 | [Global Shapers](#global-shapers) | `Rolling` via local hub | ❌ Free to join | ages 18–27, near a hub city | UG / PG |
 | [Manifund](#manifund) | Rolling | ✅ Grant (crowd/regrantor) | anyone with a project page | any |
-| [Tamil Nadu TANSEED](#tamil-nadu-tanseed) | Next: ~late 2026 (8.0 closed Dec 20, 2025) | ✅ ₹10L–₹15L for 3% stake | TN-registered, DPIIT-recognised startups | any |
+| [Tamil Nadu TANSEED](#tamil-nadu-tanseed) | Next: ~early 2027 (not announced; 8.0 closed Dec 20, 2025) | ✅ ₹10L–₹15L for 3% stake | TN-registered, DPIIT-recognised startups | any |
 | [O'Shaughnessy Fellowships](#oshaughnessy-fellowships) | Next: ~Mar–Apr 2027 (2026 closed Apr 30) | ✅ $100k grant, 1 year | researchers, builders, creatives | any |
 | [Conquest (BITS Pilani)](#conquest-bits-pilani) | Next: ~Mar–May 2027 (2026 edition closed) | ✅ Equity-free grants + investor access | early-stage startups, India | UG / PG / any |
 | [Polaris Fellowship](#polaris-fellowship) | `Next: ~May–Jun 2027` (2026 closed Jun 28) | ✅ ₹1L/mo × 6 + ₹4L credits | 10 students at Indian universities, proof of work | UG / PG / PhD |
 | [Neo Scholars](#neo-scholars) | Next: ~Jun 2027 (2026 closed Jun 14) | ✅ $40k grant | CS undergrads at US universities | UG |
-| [Karnataka Elevate](#karnataka-elevate) | Next: ~mid-2027 (2026 closed Jul 15) | ✅ Up to ₹50L grant | Karnataka-registered startups | any |
+| [Karnataka Elevate](#karnataka-elevate) | **Jan 4, 2027**, 5 pm IST (Unnati, SC/ST-led) · NxT and Minorities closed Dec 14, 2026 | ✅ Up to ₹50L grant | Karnataka-registered startups | any |
 | [Tata Social Enterprise Challenge](#tata-social-enterprise-challenge) | Next: ~mid-2027 (2026 closed Sep 10) | ✅ Prize + incubation | early social enterprises, India | UG / PG / any |
 | [Founders, Inc.](#founders-inc) | Next: ~mid-2027 (Blueprint II closed Sep 14, 2026) | ✅ First check + SF campus | frontier hardware/deep-tech founders | any |
 | [Peak XV Future Founders Fellowship](#peak-xv-future-founders-fellowship) | Next: ~Aug 2027 (Summer 2027 intake closed Aug 2026) | ✅ ₹2L/month | 2nd–4th year at IIT D/B/M/K/KGP, BITS Pilani | UG |
-| [BIRAC E-YUVA](#birac-e-yuva) | Next: not announced (last closed Dec 15, 2025) | ✅ Fellowship + research grant | UG (E-YUVA) and PG+ (Innovation Fellows), biotech | UG / PG / PhD |
+| [BIRAC E-YUVA](#birac-e-yuva) | Next: not announced (4th call closed Oct 31, 2026) | ✅ Fellowship + research grant | UG (E-YUVA) and PG+ (Innovation Fellows), biotech | UG / PG / PhD |
 | [Eureka! (IIT Bombay E-Cell)](#eureka-iit-bombay-e-cell) | Next: ~Jul–Aug 2027 (2026 closed Aug 23) | ✅ ₹26 lakh+ in prizes | students and early founders, India | UG / PG |
-| [8VC Fellowship](#8vc-fellowship) | ⚠️ Unverified: ~Jan 2027 | ✅ Paid summer + housing | undergrads, eng/design, SF | UG |
+| [8VC Fellowship](#8vc-fellowship) | ⚠️ Unverified: official page shows applications open (Dec 2026), no deadline posted; historically closes ~Jan | ✅ Paid summer + housing | undergrads, eng/design, SF | UG |
 | [100X.VC](#100xvc) | ⚠️ Unverified: class windows not on site | ✅ iSAFE investment | early-stage India startups | any |
 | [Startup World Cup](#startup-world-cup) | ⚠️ Unverified: India regional dates vary yearly | ✅ $1M investment prize | startups with traction | any |
 | [MeitY Startup Hub: TIDE 2.0, SAMRIDH, GENESIS](#meity-startup-hub-tide-20-samridh-genesis) | Via incubators, no central deadline | ✅ ₹4L–₹1Cr | tech startups via MeitY-approved incubators | any |
-| [IN-SPACe Seed Fund](#in-space-seed-fund) | Per call; 2025 round closed, next not announced | ✅ Up to ₹1Cr grant | DPIIT startups / MSEs in space tech | any |
+| [IN-SPACe Seed Fund](#in-space-seed-fund) | Per call; last call closed Mar 20, 2026, next not announced | ✅ Up to ₹1Cr grant | DPIIT startups / MSEs in space tech | any |
 
 ---
 
@@ -95,8 +97,8 @@ Cross-refs: hackathon-style competitions live in [hackathons/README.md](../hacka
 
 | Field | Details |
 |-------|---------|
-| Deadline | The early deadline (Oct 5, 2026) for the first selection round has passed; two more rounds follow, `~Nov–Dec 2026`, for the cohort starting Jan–Feb 2027 (round dates are on apply.joinef.com). EF pays an INR 3,60,000 talent investment on joining (10% TDS), not equity-linked. |
-| Duration | Winter 27 cohort starts Jan–Feb 2027; full-time, in person; ~3-month FORM then LAUNCH |
+| Deadline | **Jan 4, 2027** to be considered for the third of four selection rounds of the Winter 2027 Bangalore program (earlier rounds have passed; apply early, since later rounds fill). A separate **AI Infra** Bangalore track had its first of two rounds on **Dec 14, 2026**. EF pays an INR 3,60,000 talent investment on joining (10% TDS), not equity-linked. |
+| Duration | Winter 27 cohort starts Feb 2027; full-time, in person; 14 weeks in Bangalore, then the last 3 months in San Francisco |
 | Who | Exceptional individuals: strong researchers, engineers, ex-founders, top competitive programmers. No idea, no co-founder, no company required. Final-year students who can go full-time at start are fine. |
 | Stipend | Monthly grant during FORM (previously ~₹3.6L over the phase, but confirm the current figure on the portal); investment up to ~$250k on company formation |
 | Stage | UG-final / PG / PhD / working |
@@ -259,9 +261,9 @@ Equity-free money to build full time, for founders 22 or under with no universit
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Nov 2, 2026, 8pm PT** for Winter 2027 (decisions by Dec 11). Late applications still read. Four batches a year (Winter, Spring, Summer, Fall). |
+| Deadline | **Feb 15, 2027, 8pm PT** for Spring 2027 (batch runs Mar–Jun; decision by Mar 5 if you apply on time). Later 2027 deadlines: **Apr 26** (Summer), **Jul 26** (Fall), **Nov 8** (Winter 2028). Late applications still read; YC reviews on a rolling basis, so apply when ready. |
 | Duration | 3 months + Demo Day |
-| Who | Any startup, any stage, any country; solo founders accepted. **Early Decision for students:** apply now, select "a batch after Winter 2027", get funded now and join after graduating. |
+| Who | Any startup, any stage, any country; solo founders accepted. **Early Decision for students:** apply now, select "a batch after Spring 2027", get funded now and join after graduating. |
 | Stage | UG / PG / PhD / any |
 
 **What it is:** The default accelerator. Indian alumni include Razorpay, Meesho, Groww, Zepto. Early Decision is the student-specific hook: an offer in hand while you finish your degree.
@@ -354,7 +356,7 @@ Equity-free money to build full time, for founders 22 or under with no universit
 
 | Field | Details |
 |-------|---------|
-| Deadline | 2026 applications closed; cohort ran Jun–Sep 2026. Next: ~Feb–Mar 2027 (register interest now) |
+| Deadline | 2026 applications closed; cohort ran Jun–Sep 2026. Next: ~late Mar–Apr 2027 (not yet announced; register interest on the program page) |
 | Duration | 3 months; 10–15 startups per cohort |
 | Who | Seed to Series A startups, India-based, with a product; 40–60 shortlisted for interviews |
 | Stage | any |
@@ -467,7 +469,7 @@ Equity-free money to build full time, for founders 22 or under with no universit
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Unverified: both tracks marked closed on the official page (Sep 2026); 2027 dates not posted yet; historically opens ~Oct and closes ~Jan |
+| Deadline | ⚠️ Unverified: the official page (Dec 2026) says applications are open for the Engineering, Design and Bio-IT tracks but posts no deadline; historically closes ~Jan |
 | Duration | Summer, 3 months |
 | Who | Undergraduates in CS/engineering (Engineering track) or design (Design track); 2026 fellows came from US, Canadian (Waterloo, Toronto) and other universities. The separate Bio-IT Fellowship is part-time and remote, for life-sciences PhD students |
 | Stage | UG |
@@ -670,8 +672,8 @@ A paid six-month residency that puts 10 student builders inside Bengaluru startu
 
 | Field | Details |
 |-------|---------|
-| Deadline | Next call not announced; calls are irregular. The 3rd call closed **Dec 15, 2025** (opened Oct 15; UG teams only, at 12 of the 19 E-YUVA Centres); earlier main calls ran Feb–Mar 2022 and Feb–Mar 2024 |
-| Who | Indian UG students in teams of up to 5 with a mentor (E-YUVA Fellows); PG/PhD/post-docs as individuals working full-time at an E-YUVA Centre (Innovation Fellows); any stream that converts ideas into biotech products |
+| Deadline | Next call not announced (the page shows no active calls); calls are irregular. The 4th call opened Oct 1 and closed **Oct 31, 2026** (E-YUVA Fellows and Innovation Fellows, at nine newly set-up E-YUVA Centres); the 3rd closed Dec 15, 2025 |
+| Who | Indian UG students in teams of 3–5 with a mentor (E-YUVA Fellows); PG/PhD/post-docs as individuals working full-time at an E-YUVA Centre (Innovation Fellows); any stream that converts ideas into biotech products |
 | Stage | UG / PG / PhD |
 
 **What it is:** Pre-incubation space, equipment and a stipend to test a biotech idea while still a student.
@@ -778,7 +780,7 @@ A paid six-month residency that puts 10 student builders inside Bengaluru startu
 
 | Field | Details |
 |-------|---------|
-| Deadline | TANSEED 8.0 opened Dec 6 and closed **Dec 20, 2025**; 9.0 not yet announced. Next: ~late 2026 |
+| Deadline | TANSEED 8.0 opened Dec 6 and closed **Dec 20, 2025**; 9.0 not yet announced as of Dec 2026. Next: ~early 2027 (8.0 opened early Dec, so watch startuptn.in) |
 | Who | DPIIT-recognised Pvt Ltd startups registered in Tamil Nadu and with StartupTN, with at least a PoC or MVP (LLPs considered if willing to convert); 25% of funds earmarked for women-led startups |
 | Stage | any |
 
@@ -796,13 +798,13 @@ A paid six-month residency that puts 10 student builders inside Bengaluru startu
 
 | Field | Details |
 |-------|---------|
-| Deadline | Elevate 2026 closed **Jul 15, 2026** (extended), with parallel Unnati (SC/ST-led), Shakti (women-led) and Aspire (beyond Bengaluru) tracks; Elevate 2025 closed Sep 17, 2025. Next: ~mid-2027 |
+| Deadline | The 2026 round opened Oct 13, 2026 with three calls on the official portal: ELEVATE NxT (deep tech, up to ₹1Cr) and ELEVATE Minorities (up to ₹50 lakh) both closed **Dec 14, 2026, 5 pm IST** (extended); ELEVATE Unnati (up to ₹50 lakh; the SC/ST-led track in earlier rounds) closes **Jan 4, 2027, 5 pm IST**. The earlier 2026 round closed Jul 15, 2026 |
 | Who | Karnataka-registered startups (Bengaluru counts) |
 | Stage | any |
 
 **What it is:** The Karnataka government's yearly grant competition for early-stage startups; selected startups receive a one-time grant of up to ₹50 lakh.
 
-**Reality check:** Elevate has run yearly since 2017 with a pitch day; past winners must wait 3 years to reapply. Deep-tech startups from any state can try Elevate NxT (up to ₹1Cr; 2026 call closed Feb 24, 2026) but must move their registered office to Karnataka if they win.
+**Reality check:** Elevate has run yearly since 2017 with a pitch day; past winners must wait 3 years to reapply. Deep-tech startups from any state can try Elevate NxT (up to ₹1Cr; the 2026 NxT call closed Dec 14, 2026) but must move their registered office to Karnataka if they win.
 
 **Apply:** [eitbt.karnataka.gov.in/startup](https://eitbt.karnataka.gov.in/startup/public/en)
 
@@ -907,7 +909,7 @@ A paid six-month residency that puts 10 student builders inside Bengaluru startu
 <!-- tags: stage=ug,pg,phd; field=any; region=global; funding=prize; citizenship=any; gates=team,age-limit,enrolled-only; format=hybrid -->
 > **Type:** Global student startup competition | **Location:** Campus → national → global accelerator (London) → finals | **Funded:** ✅ $1M seed investment to the winner, for a warrant on 10% of the company's equity
 
-Open to student teams of 2–4 building a for-profit startup that serves at least one UN Sustainable Development Goal; the 2027 qualifiers run Sep 2026–Feb 2027. The $1M goes to one team as an investment rather than a grant, so for most teams the payoff is the campus round and the mentoring. Full entry: [case-business-and-research.md](../competitions/case-business-and-research.md#hult-prize).
+Open to student teams of 2–4 building a for-profit startup that serves at least one UN Sustainable Development Goal; the 2027 qualifier submissions (team video, pitch video, deck) are due **Feb 28, 2027**, and campus rounds set their own earlier dates. The $1M goes to one team as an investment rather than a grant, so for most teams the payoff is the campus round and the mentoring. Full entry: [case-business-and-research.md](../competitions/case-business-and-research.md#hult-prize).
 
 ---
 
@@ -973,21 +975,61 @@ Built for students aged 18–30 who already run a business with revenue or inves
 
 ---
 
-### Empresario (IIT Kharagpur)
-<!-- tags: stage=ug,pg,grad; field=any; region=india; funding=prize; citizenship=any; gates=; format=hybrid -->
-> **Type:** Business-model competition (E-Cell IIT KGP) | **Location:** India, online rounds + finals in Kolkata | **Funded:** ✅ Prize pool of ₹1.2Cr+, mentoring, startup credits
+### Lee Kuan Yew Global Business Plan Competition
+<!-- tags: stage=ug,pg,phd,grad; field=any; region=southeast-asia; funding=prize; citizenship=any; gates=team; format=hybrid -->
+> **Type:** Deep-tech startup pitch competition (Singapore Management University) | **Location:** Online application; finals in Singapore | **Funded:** ✅ S$2.5M+ in cash, investment, grants and services; 50 finalists flown to Singapore
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Unverified: the 2026-27 edition isn't announced as of Oct 26, 2026, later than last year (2025-26: launched Jul 21, early-bird Sep 14, regular deadline Oct 19, 2025). Watch ecell-iitkgp.org. |
-| Who | Anyone with an idea, product or operating startup, from students to working professionals, worldwide; teams of 1–5 |
+| Deadline | **Mar 31, 2027** (final; early bird **Jan 31, 2027** for extra perks), applications open since Oct 27, 2026; no fee |
+| Duration | Finalists named Apr–Jun, announced in July; finals Sep 28–Oct 1, 2027 in Singapore |
+| Who | Startups with at least one founder currently enrolled in a university programme anywhere, or graduated in the past five years; urban solutions and sustainability deep tech (12 focus areas such as climate tech, energy, mobility, healthtech, materials) |
+| Stipend | Prizes and in-kind support, not a stipend; finalists can apply to SMU's Urban SustaInnovator accelerator |
+| Stage | UG / PG / PhD / recent grads |
+
+**What it is:** A biennial pitch competition run by SMU's Institute of Innovation & Entrepreneurship since 2002. Finalists get industry mentors before the finals week, investor meetings and a shot at the prize pool. The 2025 edition drew 1,500+ entries from 91 countries.
+
+**Reality check:** This is for startups with a real technology and some evidence behind it, not a class idea; judges compare you against teams from 1,200+ universities. Only about 50 finalists are chosen, and you need a founder who is still a student or graduated within five years. Apply by Jan 31 if you can, since the early-bird perks and earlier review help.
+
+**Apply:** [iie.smu.edu.sg/lkygbpc](https://iie.smu.edu.sg/lkygbpc)
+
+---
+
+### Entrepreneurship World Cup 2027
+<!-- tags: stage=ug,pg,phd,grad; field=any; region=global; funding=prize; citizenship=any; gates=; format=hybrid -->
+> **Type:** Global startup competition (Monsha'at, Saudi Arabia) | **Location:** Online selection and bootcamp; finals in Riyadh, Nov 2027 | **Funded:** ✅ $1M equity-free cash across 12 winners
+
+| Field | Details |
+|-------|---------|
+| Deadline | **May 31, 2027** (extended from an earlier close); applications are saved and can be re-submitted before then |
+| Duration | Top 250 announced Jul 2027, virtual bootcamp Aug, Top 100 in Sep, Global Finals in Riyadh Nov 2027 |
+| Who | Founders at idea, early or growth stage from any country, plus AI sub-tracks; no student status needed |
+| Stipend | Cash prizes only: Idea track $30k and $20k, Early track up to $200k, Growth track up to $160k, four $50k AI sub-tracks |
+| Stage | any |
+
+**What it is:** A government-backed competition that runs a global application, a virtual bootcamp with mentoring and pitch training for the top 250, then a live final in Riyadh for the top 100.
+
+**Reality check:** The Idea track is the realistic one for students, with a concept or prototype and no revenue. Early and Growth tracks expect a product in the market and revenue. Prizes are equity-free, but read the rules on who can receive the money (a registered company is likely needed) and on travel, since the page does not promise to cover flights to Riyadh.
+
+**Apply:** [entrepreneurshipworldcup.com](https://entrepreneurshipworldcup.com/apply-form/)
+
+---
+
+### Empresario (IIT Kharagpur)
+<!-- tags: stage=ug,pg,grad; field=any; region=india; funding=prize; citizenship=any; gates=; format=hybrid -->
+> **Type:** Business-model competition (E-Cell IIT KGP) | **Location:** India, online rounds + finals in Kolkata | **Funded:** ✅ Cash prizes (₹50 lakh listed on the registration page), mentoring, one year of free incubation for selected startups
+
+| Field | Details |
+|-------|---------|
+| Deadline | Empresario 2027 (held with KGP FORGE Demo Day): initial screening questionnaire Dec 1–7, 2026; pitch deck **Dec 8–15, 2026** on the official timeline (Unstop's listing shows the screening to Dec 13 and the deck to Dec 21, so confirm which applies); mentorship to Mar 13; grand finale `~Mar 13, 2027` at IIT Kharagpur Research Park, Kolkata. The page calls its stage dates indicative. |
+| Who | Undergraduate and postgraduate students, aspiring entrepreneurs and early-stage startups from across India, including working professionals; teams of 1–6 |
 | Stage | UG / PG / any |
 
 **What it is:** E-Cell IIT Kharagpur's business-model competition for ideas, products and operating startups: online rounds with mentoring, then a grand finale in Kolkata for the finalists.
 
-**Reality check:** Open to working professionals as well as students, so student teams compete against full-time founders. It runs for months: the last edition opened in July and picked its finalists in January.
+**Reality check:** Open to working professionals as well as students, so student teams compete against full-time founders. It runs for months: the last edition opened in July and picked its finalists in January. This year's screening window is short (two weeks), so the form needs to go in early.
 
-**Apply:** [empresario.ecell-iitkgp.in](https://empresario.ecell-iitkgp.in/)
+**Apply:** [empresario.ecell-iitkgp.co.in](https://www.empresario.ecell-iitkgp.co.in/info.html)
 
 ---
 
@@ -1118,4 +1160,4 @@ Real programs, but gated in a way that excludes most readers here.
 | Rise for the World | Closed to new applicants; its official FAQ said in 2025, "There are no plans for additional cycles." Last cohort 2024 ([risefortheworld.org](https://www.risefortheworld.org/)). |
 | Nirmaan (IIT Madras), IIT Bombay SINE, CIIE.CO (IIM-A), Wadhwani Ignite | Not tracked as separate entries: intake is rolling or campus-run; ask your institute's incubator directly. |
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

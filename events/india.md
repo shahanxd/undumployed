@@ -9,28 +9,26 @@
 | Event | Dates | Location | Access | Student angle |
 |-------|-------|----------|--------|---------------|
 | [BSides Mumbai / Bangalore / Delhi](#bsides-mumbai--bangalore--delhi) | Delhi `2026 (TBA)`; Bangalore `~Jul 2027`; Mumbai `~Oct 2027` | Mumbai / Bengaluru / Delhi | Cheap ticketed | Cheap; CTF |
-| [Comic Con India 2026–27](#comic-con-india-202627) | **Oct 10–Dec 13, 2026** | Multi-city | Ticketed | Volunteer registration |
-| [AWS Community Day India](#aws-community-day-india) | One city at a time through the year (Mumbai was Oct 17, 2026) | Multiple cities | Cheap ticketed | Cheap |
+| [Comic Con India 2026–27](#comic-con-india-202627) | Hyderabad Dec 7–13, 2026 → Kolkata Mar 6–7, 2027 | Multi-city | Ticketed | Volunteer registration |
+| [AWS Community Day India](#aws-community-day-india) | One city at a time through the year (2027 cities TBA) | Multiple cities | Cheap ticketed | Cheap |
 | [MAMI Mumbai Film Festival 2026](#mami-mumbai-film-festival-2026) | ⚠️ Unverified: 2026 dates TBA | Mumbai | Ticketed | Student passes historically |
-| [React India 2026](#react-india-2026) | **Oct 29–31, 2026** | Goa | Ticketed | Student discount |
-| [Oasis 2026 (BITS Pilani)](#oasis-2026-bits-pilani) | **Oct 29–Nov 2, 2026** | Pilani | Open to students | Competitions |
-| [Dharamshala International Film Festival 2026](#dharamshala-international-film-festival-2026) | **Oct 29–Nov 1, 2026** | Dharamshala, HP | Passes | Cheap passes |
-| [DevFest India 2026 (GDG)](#devfest-india-2026-gdg) | `~Oct 2026` (through Dec) | 30+ cities | Free/cheap | Free |
+| [Oasis 2027 (BITS Pilani)](#oasis-2027-bits-pilani) | `~Oct/Nov 2027 (TBA)` | Pilani | Open to students | Competitions |
+| [Dharamshala International Film Festival 2027](#dharamshala-international-film-festival-2027) | `~Oct/Nov 2027 (TBA)` | Dharamshala, HP | Passes | Cheap passes |
+| [DevFest India 2027 (GDG)](#devfest-india-2027-gdg) | `~Oct 2027` (through Dec) | 30+ cities | Free/cheap | Free |
 | [Rann Utsav 2026–27](#rann-utsav-202627) | **Nov 1, 2026–Mar 7, 2027** | Kutch, Gujarat | Packages or day permit | Day visit on a ~₹100 permit |
-| [Devcon 8 (Ethereum) 2026](#devcon-8-ethereum-2026) | **Nov 3–6, 2026** | Jio World Centre, Mumbai | Ticketed | Indian students $25 (apply) |
-| [HasGeek: Rootconf / JSFoo](#hasgeek-rootconf--jsfoo) | **Nov 9–14, 2026** (Rootconf) | Bengaluru + online | Ticketed | Student discount |
-| [Bengaluru Tech Summit 2026](#bengaluru-tech-summit-2026) | **Nov 17–19, 2026** | BIEC, Bengaluru | Delegate/expo | Student delegate rates via colleges |
-| [IFFI Goa 2026](#iffi-goa-2026) | **Nov 20–28, 2026** | Panaji, Goa | Delegate registration | Cheap student delegate pass |
-| [WordCamp Bengaluru 2026](#wordcamp-bengaluru-2026) | **Nov 21–22, 2026** | Bengaluru | Ticketed (~₹1,000) | Cheap; volunteer |
-| [Hornbill Festival 2026](#hornbill-festival-2026) | **Dec 1–10, 2026** | Kisama, Nagaland | Public (small fee) | Cheap entry; needs an Inner Line Permit |
-| [TiEcon Mumbai / Delhi 2027](#tiecon-mumbai--delhi-2027) | Delhi-NCR **Dec 2–3, 2026**; Mumbai `~2027 (TBA)` | India Habitat Centre, New Delhi / Mumbai | Ticketed | Delhi student pass ₹1,500 + GST |
-| [Bangalore Literature Festival 2026](#bangalore-literature-festival-2026) | **Dec 11–13, 2026** | Bengaluru | **Free** | Free |
-| [WordCamp Delhi 2026](#wordcamp-delhi-2026) | **Dec 12–13, 2026** | Dr Ambedkar Intl Centre, New Delhi | Ticketed (~₹1,000) | Cheap; volunteer |
+| [HasGeek: Rootconf / JSFoo](#hasgeek-rootconf--jsfoo) | **Jun 9–10, 2027** (Rootconf Database edition) | Bengaluru + online | Ticketed | Student discount |
+| [Bengaluru Tech Summit 2027](#bengaluru-tech-summit-2027) | `~Nov 17–19, 2027` | BIEC, Bengaluru | Delegate/expo | Student delegate rates via colleges |
+| [IFFI Goa 2027](#iffi-goa-2027) | `~Nov 2027 (TBA)` | Panaji, Goa | Delegate registration | Cheap student delegate pass |
+| [WordCamp Bengaluru 2027](#wordcamp-bengaluru-2027) | `~Nov 2027 (TBA)` | Bengaluru | Ticketed (~₹1,000) | Cheap; volunteer |
+| [Hornbill Festival 2027](#hornbill-festival-2027) | `~Dec 1–10, 2027` | Kisama, Nagaland | Public (small fee) | Cheap entry; needs an Inner Line Permit |
+| [TiEcon Mumbai / Delhi 2027](#tiecon-mumbai--delhi-2027) | Delhi-NCR `~Dec 2027`; Mumbai `~2027 (TBA)` | India Habitat Centre, New Delhi / Mumbai | Ticketed | Delhi student pass ₹1,500 + GST |
+| [Bangalore Literature Festival 2027](#bangalore-literature-festival-2027) | `~Dec 2027 (TBA)` | Bengaluru | **Free** | Free |
+| [WordCamp Delhi 2027](#wordcamp-delhi-2027) | ⚠️ Unverified: `~Dec 2027` | Dr Ambedkar Intl Centre, New Delhi | Ticketed (~₹1,000) | Cheap; volunteer |
 | [Serendipity Arts Festival 2026](#serendipity-arts-festival-2026) | **Dec 13–20, 2026** | Panaji, Goa | **Free** | Free |
 | [IndoML 2026](#indoml-2026) | **Dec 18–20, 2026** | Kolkata | Regular ₹15,000; students via forums | Student forums closed; results by Oct 30 |
 | [Sunburn Festival 2026](#sunburn-festival-2026) | **Dec 18–19, 2026** | Mumbai | Ticketed | none |
-| [Techfest 2026 (IIT Bombay)](#techfest-2026-iit-bombay) | `~Dec 2026 (TBA)` | Mumbai | Open | Competitions, workshops |
-| [Mood Indigo 2026 (IIT Bombay)](#mood-indigo-2026-iit-bombay) | `~Dec 2026 (TBA)` | Mumbai | Open | Competitions |
+| [Techfest 2026 (IIT Bombay)](#techfest-2026-iit-bombay) | **Dec 16–18, 2026** | Mumbai | Open | Competitions, workshops |
+| [Mood Indigo 2026 (IIT Bombay)](#mood-indigo-2026-iit-bombay) | **Dec 21–24, 2026** | Mumbai | Open | Competitions |
 | [Shaastra / Saarang 2027 (IIT Madras)](#shaastra--saarang-2027-iit-madras) | `~Jan 2027` | Chennai | Open | Competitions |
 | [Vibrant Gujarat Global Summit 2027](#vibrant-gujarat-global-summit-2027) | **Jan 10, 2027** (inauguration) | Gandhinagar | Delegate | none |
 | [Jaipur Literature Festival 2027](#jaipur-literature-festival-2027) | **Jan 14–18, 2027** | Jaipur | **Free** registration (paid delegate optional) | Free |
@@ -70,7 +68,7 @@
 
 ### Comic Con India 2026–27
 <!-- tags: stage=hs,ug,pg,phd,grad; field=any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Vizag Oct 10–11 · Jalandhar Nov 21–22 · Navi Mumbai Nov 28–29 · Delhi Dec 5–6 · Hyderabad Dec 11–13, 2026; Mumbai and Bengaluru `~early 2027 (TBA)` | **Location:** Multi-city | **Access:** Ticketed
+> **Dates:** Hyderabad Dec 7–13 · Indore Dec 19–20, 2026 · Chennai Jan 16–17 · Kochi Jan 30–31 · Pune Feb 6–7 · Bengaluru Feb 13–14 · Kolkata Mar 6–7, 2027 (Vizag, Jalandhar, Navi Mumbai and Delhi are done) | **Location:** Multi-city | **Access:** Ticketed
 
 | Field | Details |
 |-------|---------|
@@ -91,32 +89,6 @@
 
 ---
 
-### React India 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Oct 29–31, 2026 (workshop day Oct 29; conference Oct 30–31) | **Location:** Goa | **Access:** Ticketed
-
-**Student angle:** student discount tier; 1,000+ developers; beach. **Apply:** [reactindia.io](https://www.reactindia.io/)
-
----
-
-### Oasis 2026 (BITS Pilani)
-<!-- tags: stage=ug,pg,phd; field=any; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
-> **Dates:** Oct 29–Nov 2, 2026 ("The Arabian Nights", 56th edition) | **Location:** BITS Pilani | **Access:** Open to college students (register)
-
-**What it is:** BITS Pilani's five-day cultural fest, open to students from other colleges.
-**Apply:** [bits-oasis.org](https://bits-oasis.org/)
-
----
-
-### Dharamshala International Film Festival 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=media; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Oct 29–Nov 1, 2026 | **Location:** Tibetan Children's Village, Upper Dharamshala, HP | **Access:** Passes
-
-**What it is:** Small, serious independent-film festival in the mountains.
-**Apply:** [diff.co.in](https://diff.co.in/)
-
----
-
 ### Rann Utsav 2026–27
 <!-- tags: stage=hs,ug,pg,phd,grad; field=any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
 > **Dates:** Nov 1, 2026–Mar 7, 2027 | **Location:** Tent City, Dhordo, Kutch, Gujarat | **Access:** Packages (₹5,000+/night) or day visit to the White Rann (permit ~₹100)
@@ -126,73 +98,11 @@
 
 ---
 
-### Devcon 8 (Ethereum) 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 3–6, 2026 | **Location:** Jio World Centre, BKC, Mumbai | **Access:** Ticketed (on sale)
-
-The Ethereum Foundation's global conference is in India for the first time, and free side events and hackathons run all week. Indian students can apply for a $25 ticket (applications are reviewed in rolling batches, so apply early); other Indian residents pay $149. Full entry: [tech-global.md](tech-global.md#devcon-8-ethereum-2026).
-
----
-
-### Bengaluru Tech Summit 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,ai; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 17–19, 2026 | **Location:** BIEC, Bengaluru | **Access:** Delegate passes + expo
-
-**Student angle:** Government of Karnataka summit. Student/academic delegate rates go through colleges, and the expo is cheap. Theme: "AI & Beyond".
-**Apply:** [bengalurutechsummit.com](https://www.bengalurutechsummit.com/)
-
----
-
-### IFFI Goa 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=media; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 20–28, 2026 | **Location:** Panaji, Goa | **Access:** Delegate registration
-
-**What it is:** India's national film festival, with the Film Bazaar market alongside.
-**Student angle:** student delegate passes cost a few hundred rupees; registration usually opens in October on iffigoa.org.
-**Apply:** [iffigoa.org](https://www.iffigoa.org/)
-
----
-
-### WordCamp Bengaluru 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 21–22, 2026 | **Location:** St. Joseph's Boys' High School, Bengaluru | **Access:** Ticketed (WordCamps are ~₹1,000)
-
-**What it is:** Volunteer-run WordPress conference. Tickets are cheap, and anyone can sign up to volunteer.
-**Apply:** [bengaluru.wordcamp.org/2026](https://bengaluru.wordcamp.org/2026/)
-
----
-
-### Hornbill Festival 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 1–10, 2026 | **Location:** Kisama Heritage Village, Kohima, Nagaland | **Access:** Public (small entry fee); ILP needed for Nagaland
-
-**What it is:** Nagaland's ten-day festival of Naga tribal culture: dances, music, food and crafts.
-**Apply:** [hornbillfestival.com](https://hornbillfestival.com/)
-
----
-
 ### TiEcon Mumbai / Delhi 2027
 <!-- tags: stage=hs,ug,pg,phd,grad; field=business; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** TiEcon Delhi-NCR **Dec 2–3, 2026** (India Habitat Centre, New Delhi) · TiEcon Mumbai `~2027 (TBA)`, not held every year; last edition Mar 12, 2025 (Jio World Convention Centre) | **Access:** Ticketed
+> **Dates:** TiEcon Delhi-NCR ran Dec 2–3, 2026 (next `~Dec 2027`, TBA) · TiEcon Mumbai `~2027 (TBA)`, not held every year; last edition Mar 12, 2025 (Jio World Convention Centre) | **Access:** Ticketed
 
-**Student angle:** TiEcon Delhi student pass ₹1,500 + GST (valid student ID checked at entry); TiE Young Entrepreneurs (TYE) and university-chapter passes. **Apply:** [TiEcon Delhi 2026](https://delhi.tie.org/tiecon-delhi-2026/) · [mumbai.tie.org](https://mumbai.tie.org/)
-
----
-
-### Bangalore Literature Festival 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,media; region=india; funding=free; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 11–13, 2026 | **Location:** Bengaluru | **Access:** **Free** (register)
-
-**What it is:** Free three-day literature festival: author talks, panels and book launches.
-**Apply:** [bangaloreliteraturefestival.org](https://bangaloreliteraturefestival.org/)
-
----
-
-### WordCamp Delhi 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 12–13, 2026 | **Location:** Dr Ambedkar International Centre, New Delhi | **Access:** Ticketed (~₹1,000)
-
-**Student angle:** cheap; volunteer roles; contributor day for first PRs. **Apply:** [delhi.wordcamp.org/2026](https://delhi.wordcamp.org/2026/)
+**Student angle:** TiEcon Delhi student pass ₹1,500 + GST (valid student ID checked at entry); TiE Young Entrepreneurs (TYE) and university-chapter passes. **Apply:** [delhi.tie.org](https://delhi.tie.org/) · [mumbai.tie.org](https://mumbai.tie.org/)
 
 ---
 
@@ -200,7 +110,7 @@ The Ethereum Foundation's global conference is in India for the first time, and 
 <!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,design; region=india; funding=free; citizenship=any; gates=; format=in-person -->
 > **Dates:** Dec 13–20, 2026 (11th edition, 8 days) | **Location:** Panaji, Goa | **Access:** **Free**
 
-**What it is:** Free multi-disciplinary arts festival across Panaji: theatre, dance, visual arts, food. Student residencies/volunteering available.
+**What it is:** Free multi-disciplinary arts festival across Panaji: theatre, dance, visual arts, food. Student residencies/volunteering available. Serendipity Arts also launches a London festival, Jun 19–27, 2027, in South Kensington (serendipityarts.org).
 **Apply:** [serendipityartsfestival.com](https://www.serendipityartsfestival.com/)
 
 ---
@@ -224,7 +134,7 @@ The Indian Symposium on Machine Learning is a friendly first research event: sel
 
 ### Techfest 2026 (IIT Bombay)
 <!-- tags: stage=ug,pg,phd; field=cs,ai,ee,mech; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
-> **Dates:** `~Dec 2026 (TBA)`, usually 3 days in mid/late Dec | **Location:** IIT Bombay, Powai | **Access:** Open (register; hostel stay available)
+> **Dates:** **Dec 16–18, 2026** (30th edition; per IIT Bombay's competition and accommodation pages) | **Location:** IIT Bombay, Powai | **Access:** Open (register; hostel stay available)
 
 **What it is:** IIT Bombay's science and technology fest, with robotics competitions, hackathons, workshops, exhibitions and lectures.
 **Apply:** [techfest.org](https://techfest.org/)
@@ -233,7 +143,7 @@ The Indian Symposium on Machine Learning is a friendly first research event: sel
 
 ### Mood Indigo 2026 (IIT Bombay)
 <!-- tags: stage=ug,pg,phd; field=any; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
-> **Dates:** `~Dec 2026 (TBA)`, usually late Dec | **Location:** IIT Bombay | **Access:** Open (register)
+> **Dates:** **Dec 21–24, 2026** (56th edition, four days) | **Location:** IIT Bombay | **Access:** Open (register)
 
 **What it is:** IIT Bombay's cultural fest: music, dance, drama, literary and art competitions, workshops and pro-nights.
 **Apply:** [moodi.org](https://moodi.org/)
@@ -538,6 +448,78 @@ The India edition of the Cloud Native Computing Foundation's Kubernetes conferen
 
 ---
 
+### Oasis 2027 (BITS Pilani)
+<!-- tags: stage=ug,pg,phd; field=any; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Dates:** `~late Oct/Nov 2027 (TBA)` (Oasis 2026, the 54th edition, ran in Oct–Nov 2026) | **Location:** BITS Pilani | **Access:** Open to college students (register)
+
+**What it is:** BITS Pilani's five-day cultural fest, open to students from other colleges.
+**Apply:** [bits-oasis.org](https://bits-oasis.org/)
+
+---
+
+### Dharamshala International Film Festival 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=media; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~late Oct–early Nov 2027 (TBA)` (the 15th edition ran Oct 29–Nov 1, 2026) | **Location:** Tibetan Children's Village, Upper Dharamshala, HP | **Access:** Passes
+
+**What it is:** Small, serious independent-film festival in the mountains.
+**Apply:** [diff.co.in](https://diff.co.in/)
+
+---
+
+### Bengaluru Tech Summit 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,ai; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Nov 17–19, 2027` (listed on event directories; not yet confirmed on the official site) | **Location:** BIEC, Bengaluru | **Access:** Delegate passes + expo
+
+**Student angle:** Government of Karnataka summit. Student/academic delegate rates go through colleges, and the expo is cheap. The 2026 edition drew ~72,000 visitors.
+**Apply:** [bengalurutechsummit.com](https://www.bengalurutechsummit.com/)
+
+---
+
+### IFFI Goa 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=media; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Nov 2027 (TBA)` (the 57th edition ran Nov 20–28, 2026) | **Location:** Panaji, Goa | **Access:** Delegate registration
+
+**What it is:** India's national film festival, with the Film Bazaar market alongside.
+**Student angle:** student delegate passes cost a few hundred rupees; registration usually opens ~Sep–Oct on iffigoa.org (2026 delegate registration is closed).
+**Apply:** [iffigoa.org](https://www.iffigoa.org/)
+
+---
+
+### WordCamp Bengaluru 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Nov 2027 (TBA)`; WordPress is also launching a flagship **WordCamp India** in late 2027 (host city not chosen yet) | **Location:** St. Joseph's Boys' High School, Bengaluru | **Access:** Ticketed (WordCamps are ~₹1,000)
+
+**What it is:** Volunteer-run WordPress conference. Tickets are cheap, and anyone can sign up to volunteer.
+**Apply:** [bengaluru.wordcamp.org](https://bengaluru.wordcamp.org/) · [india.wordcamp.org/2027](https://india.wordcamp.org/2027)
+
+---
+
+### Hornbill Festival 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 1–10, 2027` (fixed annual dates; not yet announced for 2027) | **Location:** Kisama Heritage Village, Kohima, Nagaland | **Access:** Public (small entry fee); ILP needed for Nagaland
+
+**What it is:** Nagaland's ten-day festival of Naga tribal culture: dances, music, food and crafts.
+**Apply:** [hornbillfestival.com](https://hornbillfestival.com/)
+
+---
+
+### Bangalore Literature Festival 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,media; region=india; funding=free; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 2027 (TBA)` (the 2026 edition ran Dec 11–13) | **Location:** Bengaluru | **Access:** **Free** (register)
+
+**What it is:** Free three-day literature festival: author talks, panels and book launches.
+**Apply:** [bangaloreliteraturefestival.org](https://bangaloreliteraturefestival.org/)
+
+---
+
+### WordCamp Delhi 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 2027 (TBA)` (WordCamps are scheduled locally; the 2026 edition ran Dec 12–13) ⚠️ not confirmed that Delhi hosts again | **Location:** Dr Ambedkar International Centre, New Delhi | **Access:** Ticketed (~₹1,000)
+
+**Student angle:** cheap; volunteer roles; contributor day for first PRs. **Apply:** [delhi.wordcamp.org](https://delhi.wordcamp.org/)
+
+---
+
 ## Recurring & community
 
 ### BSides Mumbai / Bangalore / Delhi
@@ -549,9 +531,9 @@ The India edition of the Cloud Native Computing Foundation's Kubernetes conferen
 
 ---
 
-### DevFest India 2026 (GDG)
+### DevFest India 2027 (GDG)
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs,ai; region=india; funding=free; citizenship=any; gates=; format=in-person -->
-> **Dates:** Oct 2026 through Dec 2026; each chapter sets its own date | **Location:** 30+ GDG chapters (Delhi, Noida, Gurugram, Bengaluru, Mumbai, Pune, Hyderabad, Kolkata, Jaipur…) | **Access:** Free or ~₹200–500
+> **Dates:** `~Oct–Dec 2027` (the 2026 season is winding down; each chapter sets its own date) | **Location:** 30+ GDG chapters (Delhi, Noida, Gurugram, Bengaluru, Mumbai, Pune, Hyderabad, Kolkata, Jaipur…) | **Access:** Free or ~₹200–500
 
 **What it is:** Developer festivals run by local Google Developer Groups: talks and workshops on Android, web, cloud and AI.
 **Apply:** [developers.google.com/community/devfest](https://developers.google.com/community/devfest)
@@ -560,7 +542,7 @@ The India edition of the Cloud Native Computing Foundation's Kubernetes conferen
 
 ### HasGeek: Rootconf / JSFoo
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Rootconf 2026 Annual Conference, Nov 9–14, 2026 (in Bengaluru and online); JSFoo has no edition scheduled | **Location:** Bengaluru | **Access:** Ticketed (student discount)
+> **Dates:** **Rootconf 2027 Database edition Jun 9–10, 2027** (Bengaluru/Pune); the 2026 Annual Conference ran Nov 13–14; JSFoo has no edition scheduled | **Location:** Bengaluru | **Access:** Ticketed (student discount); Rootconf also runs a paid yearly membership with meet-ups
 
 **What it is:** HasGeek's conference on DevOps, SRE and infrastructure security. JSFoo is its JavaScript conference.
 **Apply:** [hasgeek.com/rootconf](https://hasgeek.com/rootconf) · [hasgeek.com/jsfoo](https://hasgeek.com/jsfoo)
@@ -569,7 +551,7 @@ The India edition of the Cloud Native Computing Foundation's Kubernetes conferen
 
 ### AWS Community Day India
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=free; citizenship=any; gates=; format=in-person -->
-> **Dates:** Community-run, one city at a time. Recent: Vadodara Sep 12 and Mumbai Oct 17, 2026; the next city is announced on AWS's Community Day page. Past hosts include Bengaluru, Pune, Chennai, Kochi, Jaipur and Ahmedabad | **Access:** Cheap ticketed (Mumbai standard pass ₹2,599)
+> **Dates:** Community-run, one city at a time; the 2026 run included Vadodara Sep 12 and Mumbai Oct 17. No 2027 city is announced yet; watch AWS's Community Day page. Past hosts include Bengaluru, Pune, Chennai, Kochi, Jaipur and Ahmedabad | **Access:** Cheap ticketed (Mumbai standard pass ₹2,599)
 
 **What it is:** One-day conferences run by local AWS User Groups: community talks and workshops on AWS.
 **Apply:** [ACD Mumbai 2026](https://acd.awsugmum.in/) · other cities on [AWS's Community Day page](https://aws.amazon.com/events/community-day/)
@@ -580,7 +562,7 @@ The India edition of the Cloud Native Computing Foundation's Kubernetes conferen
 
 Open to students from any college (register online; many offer hostel accommodation). **Why go:** hackathons and robotics/coding competitions with real prize money, hands-on workshops, guest lectures by founders and researchers, industry stalls that recruit interns, and pro-nights.
 
-These have their own entries above: [Thomso](#thomso-2027-iit-roorkee), [Oasis](#oasis-2026-bits-pilani), [Techfest](#techfest-2026-iit-bombay), [Mood Indigo](#mood-indigo-2026-iit-bombay), [Kshitij / Spring Fest](#kshitij--spring-fest-2027-iit-kharagpur), [Shaastra / Saarang](#shaastra--saarang-2027-iit-madras) and [Tryst / Techkriti / Cognizance / Apogee](#tryst--techkriti--cognizance--apogee-2027). A few more:
+These have their own entries above: [Thomso](#thomso-2027-iit-roorkee), [Oasis](#oasis-2027-bits-pilani), [Techfest](#techfest-2026-iit-bombay), [Mood Indigo](#mood-indigo-2026-iit-bombay), [Kshitij / Spring Fest](#kshitij--spring-fest-2027-iit-kharagpur), [Shaastra / Saarang](#shaastra--saarang-2027-iit-madras) and [Tryst / Techkriti / Cognizance / Apogee](#tryst--techkriti--cognizance--apogee-2027). A few more:
 
 | Fest | Institute | Type | When |
 |------|-----------|------|------|
@@ -595,6 +577,7 @@ These have their own entries above: [Thomso](#thomso-2027-iit-roorkee), [Oasis](
 
 | Event | Status |
 |-------|--------|
+| React India | Ended: the Oct 29–31, 2026 edition in Goa was billed as the 7th and final edition; no 2027 event |
 | Maker Fest Vadodara | No 2027 edition announced; site inactive |
 | NH7 Weekender | Active, not discontinued: 2026 edition held Mar 13–15, 2026 (Mahalakshmi Lawns, Pune; organiser NODWIN Gaming); next edition TBA |
 | NVIDIA AI Summit India | Last held Oct 23–25, 2024, Mumbai; no edition announced since |
@@ -609,4 +592,4 @@ These have their own entries above: [Thomso](#thomso-2027-iit-roorkee), [Oasis](
 
 *[← Back to Events](README.md) | [Tech & developer →](tech-global.md) | [Research conferences →](research-conferences.md) | [Arts & culture →](arts-culture.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (past events rolled to 2027 editions; before that October 2026, deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

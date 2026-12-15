@@ -11,18 +11,18 @@
 | [ACM India Winter Schools 2026](#acm-india-summer--winter-schools) | Next: Summer Schools `~Mar–Apr 2027` (Winter 2026 closed Oct 5) | ❌ ₹177 to apply; ≤₹3,540 if selected (stay + meals); no travel support | Senior UG, master's, PhD in India | UG / PG / PhD |
 | [Lindau Nobel Laureate Meeting 2027 (Physiology/Medicine)](#lindau-nobel-laureate-meetings) | Next: ~Oct 2027 | ✅ Stay + meals; travel usually via partner/DST | Life-science students/postdocs under 35 | UG / PG / PhD |
 | [NeurIPS 2026 Financial Assistance](#neurips-financial-assistance) | Next: `~Sep–Oct 2027` (2026 closed Oct 6) | ✅ Registration + hotel | Students / junior postdocs, authors first | UG / PG / PhD |
-| [ACM-W Scholarships](#acm-w-scholarships-for-conference-attendance) | **Oct 15, 2026** · **Dec 15, 2026** · **Feb 15, 2027**, then the 15th of every even month | ✅ up to $1,200 | Women students in computing | UG / PG / PhD |
+| [ACM-W Scholarships](#acm-w-scholarships-for-conference-attendance) | **Dec 15, 2026** (conferences Feb 1–Mar 31) · **Feb 15, 2027** · **Apr 15, 2027**, then the 15th of every even month | ✅ up to $1,200 | Women students in computing | UG / PG / PhD |
 | [Jane Street Graduate Research Fellowship](#jane-street-graduate-research-fellowship) | Next: ~Nov 2027 | ✅ Tuition + $50k | PhD in CS/EE/math/physics/stats at a US/Canada/UK/Europe/Aus/NZ/Singapore university, ≥1 yr left | PhD |
 | [Humboldt Research Fellowship](#humboldt-research-fellowship-postdoc) | Rolling: opened Nov 15, 2026, closes once 800 applications are in | ✅ €3,000/mo | Postdoc ≤4 yrs after PhD | Postdoc |
 | [EMBO Postdoctoral Fellowship](#embo-postdoctoral-fellowships) | **Jan 22, 2027** (14:00 CET); rolling | ✅ Salary + relocation | PhD within 2 yrs, life sciences, must move country | Postdoc |
 | [Heidelberg Laureate Forum 2027](#heidelberg-laureate-forum) | **Feb 11, 2027** (opens Nov 11, 2026) | ✅ Stay + meals; travel grant as fallback | UG / master's / PhD / postdoc in maths or CS | UG / PG / PhD |
-| [Cooperative AI PhD Fellowship](#cooperative-ai-phd-fellowship) | `~Nov 2026` (2027 call not posted yet; 2026 round closed Nov 16, 2025) | ✅ Research budgets; top ~1% get up to $40k/yr | Current or incoming PhD students, any country | UG / PG / PhD |
-| [Raman-Charpak Fellowship](#raman-charpak-fellowship-india--france-phd-exchange) | `~Oct–Dec 2026` (annual call) | ✅ €1,710/mo + airfare | 2nd/3rd-year PhD students at Indian institutions, ≤30 | PhD |
+| [Cooperative AI PhD Fellowship](#cooperative-ai-phd-fellowship) | Next: ~Nov 2027 | ✅ Research budgets; top ~1% get up to $40k/yr | Current or incoming PhD students, any country | UG / PG / PhD |
+| [Raman-Charpak Fellowship](#raman-charpak-fellowship-india--france-phd-exchange) | Next: call not announced (the last call ran Sep 29–Dec 10, 2025) | ✅ €1,710/mo + airfare | 2nd/3rd-year PhD students at Indian institutions, ≤30 | PhD |
 | [IUSSTF programmes (Khorana / Viterbi)](#iusstf-programmes) | `~Jan 2027` (summer 2027; window opened Oct) | ✅ Full | UG/PG at Indian institutions | UG / PG |
-| [SPAR (AI safety, remote)](#spar-supervised-program-for-alignment-research) | `~Dec 2026–Jan 2027` (Spring 2027 round) | ❌ Unpaid (expenses covered) | HS 13+ to professionals, worldwide | HS / UG / PG / PhD |
-| [ICLR 2027 Financial Assistance](#icml--iclr-financial-assistance) | `~Jan–Feb 2027` | ✅ Registration ± travel | Students, authors first | UG / PG / PhD |
-| [SIGGRAPH 2027 Student Volunteers](#siggraph-student-volunteer-program) | `~Jan–Feb 2027` | ✅ Registration + some travel | Students (any level) | UG / PG / PhD |
-| [CHI 2027 Student Travel Grants](#acm-sigchi-student-travel-grants) | `~Jan–Feb 2027` | ✅ Partial | HCI students | UG / PG / PhD |
+| [SPAR (AI safety, remote)](#spar-supervised-program-for-alignment-research) | **Dec 16, 2026–Jan 13, 2027** (Spring 2027 fellow applications) | ❌ Unpaid (expenses covered) | HS 13+ to professionals, worldwide | HS / UG / PG / PhD |
+| [ICLR 2027 Financial Assistance](#icml--iclr-financial-assistance) | `~Feb–Mar 2027` (ICLR 2026: opened Feb 5, closed Mar 1; ICLR 2027 is Apr 26-30, California) | ✅ Registration ± travel | Students, authors first | UG / PG / PhD |
+| [SIGGRAPH 2027 Student Volunteers](#siggraph-student-volunteer-program) | Team leaders **Jan 12, 2027** · volunteers **Feb 9, 2027** | ✅ Registration + some travel | Students (any level) | UG / PG / PhD |
+| [CHI 2027 Student Travel Grants](#acm-sigchi-student-travel-grants) | SV lottery closes **Feb 1, 2027**; SIGCHI travel awards: see entry | ✅ Partial | HCI students | UG / PG / PhD |
 | [Newton International Fellowship](#newton-international-fellowships-royal-society--british-academy) | `~Mar 2027` (2026 round: Jan 15–Mar 11) | ✅ Up to £280k over 2 yrs | Postdoc ≤5 yrs' experience, non-UK | Postdoc |
 | [Google PhD Fellowship (India)](#google-phd-fellowship) | `~Mar–Apr 2027` (university nominates) | ✅ $50k (early-stage) / $10k (late) | PhD at Indian universities, nominated | PhD |
 | [MATS Summer 2027](#mats-ml-alignment--theory-scholars) | `~Mar–Apr 2027` | ✅ $1,600/week + housing + compute | Strong ML/maths/CS (or policy); 18+, any stage | UG / PG / PhD |
@@ -70,7 +70,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Feb 11, 2027** (23:59 CET) for the 14th HLF, Sep 2027; applications open Nov 11, 2026 |
+| Deadline | **Feb 11, 2027** (23:59 CET) for the 14th HLF (Sep 12-17, 2027); applications open Nov 11, 2026; answers by end of April, and accepted researchers can request a travel grant May 3-Jun 23, 2027 |
 | Duration | 6 days, September |
 | Who | Undergraduates (≥2 years in), master's, PhD students, and postdocs (≤5 yrs post-PhD) in **mathematics or computer science**; any nationality. You apply yourself; an optional nomination from a professor/organisation strengthens the file |
 | Stage | UG / PG / PhD |
@@ -281,7 +281,7 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Oct–Dec 2026` (annual CEFIPRA call; the last call, RCF 2025, ran **Sep 29–Dec 10, 2025**; the 2026 call is not yet open) |
+| Deadline | Next: not announced as of Dec 2026. The last call, RCF 2025, ran **Sep 29–Dec 10, 2025**; check cefipra.org for the next one |
 | Duration | 2–5 months |
 | Who | Indian citizens in the 2nd or 3rd year of a PhD at a recognised Indian institution, ≤30 on Apr 1 of the call year; sciences, engineering, maths/computing or agriculture (no social sciences listed). Needs a French host supervisor's letter of agreement, a PhD-supervisor recommendation and institute consent; not for anyone CEFIPRA has funded before |
 | Stage | PhD |
@@ -524,7 +524,7 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 | Field | Details |
 |-------|---------|
-| Deadline | ICLR 2027 (`~Apr–May 2027` conference): applications `~Jan–Feb 2027`. ICML 2027 (`~Jul 2027`): applications `~Apr–May 2027` |
+| Deadline | ICLR 2027 (Apr 26-30, California): `~Feb–Mar 2027` (the 2026 round opened Feb 5 and closed Mar 1; volunteer applications ran Jan 13-Mar 8; nothing posted for 2027 yet). ICML 2027 (`~Jul 2027`): applications `~Apr–May 2027` |
 | Who | Students and early-career researchers; priority to accepted authors and under-represented groups |
 | Stage | UG / PG / PhD |
 
@@ -566,7 +566,7 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan–Feb 2027` (SIGGRAPH 2027); `~Jul–Aug 2027` (SIGGRAPH Asia 2027) |
+| Deadline | SIGGRAPH 2027 (Anaheim, Aug 8-12): Team Leader applications **Jan 12, 2027**, Student Volunteer applications **Feb 9, 2027**. SIGGRAPH Asia 2027: `~Jul–Aug 2027` |
 | Who | Full-time students at any level; ~300 SVs per event |
 | Stage | UG / PG / PhD |
 
@@ -580,7 +580,7 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan–Feb 2027` for CHI 2027; Gary Marsden Travel Awards have rolling quarterly deadlines |
+| Deadline | CHI 2027 (Pittsburgh, May 10-14) student volunteer lottery: **Nov 12, 2026–Feb 1, 2027** (AoE), results Feb 8; volunteers work 20+ hours for a free registration. Gary Marsden Travel Awards have rolling quarterly deadlines (check sigchi.org) |
 | Who | Students (and early-career from developing countries for Gary Marsden) presenting or attending |
 | Stage | UG / PG / PhD |
 
@@ -594,7 +594,7 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 | Field | Details |
 |-------|---------|
-| Deadline | Six deadlines a year, on the 15th of every even month: next **Oct 15, 2026**, then **Dec 15, 2026** and **Feb 15, 2027** (apply ≥3 months before the conference) |
+| Deadline | Six deadlines a year, on the 15th of every even month, each covering conferences held about 2-4 months later: **Dec 15, 2026** (Feb 1-Mar 31 conferences), **Feb 15, 2027** (Apr 1-May 31), **Apr 15, 2027** (Jun 1-Jul 31) |
 | Who | Women students (UG or graduate) in computing, worldwide; conference must be within ~4 months of the deadline |
 | Stage | UG / PG / PhD |
 
@@ -768,7 +768,7 @@ Most IITs, IISc, IISERs, NITs, IIITs, DU, JNU and central universities have a st
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 2026–Jan 2027` for Spring 2027 (applications open around December). The Fall 2026 round runs Sep 14–Dec 14, with Demo Day on Dec 19, 2026 |
+| Deadline | Spring 2027 fellow applications **Dec 16, 2026–Jan 13, 2027** (Anywhere on Earth); decisions Feb 1; projects run Feb 8-May 10 with Demo Day May 15. Spring rounds now also include non-research projects (policy, communications, fieldbuilding) |
 | Duration | 3 months, 5–40 hrs/week, ending in Demo Day |
 | Who | Anyone 13 or older, worldwide: high-school students, undergrads, grads and professionals; no degree or research experience required. Mentors usually look for a technical background (ML, CS, cybersecurity, maths, biology, physics) or policy knowledge. If you live in a sanctioned country or region, check with the organisers first |
 | Stipend | None for mentees; approved project costs such as compute and API/LLM access are covered |
@@ -887,4 +887,4 @@ Most IITs, IISc, IISERs, NITs, IIITs, DU, JNU and central universities have a st
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [← Study-abroad scholarships](study-abroad.md) | [India Fellowships →](india.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (deadline sweep of the Dec–Mar scholarships and fellowships; other entries as of October 2026). Deadlines shift, so always confirm on the official site before applying.*

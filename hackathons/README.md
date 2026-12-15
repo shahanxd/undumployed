@@ -9,8 +9,10 @@
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
 | [Open Agentic Web Challenge (Cognizant AI Lab)](#open-agentic-web-challenge-cognizant-ai-lab) | **Jan 11, 2027** (8 AM PT submission) | ✅ $13k prizes | 18+ or age of majority, solo or team, online | UG / PG / PhD |
-| [hackaTUM (TU Munich)](#hackatum-tu-munich) | Apply now, closes `~mid-Nov 2026` · event Nov 27–29, 2026 | ❌ No travel; prizes | anyone, teams of 2–4 | UG / PG |
-| [START Hack (St. Gallen)](#start-hack-st-gallen) | Apps `~Dec 2026–Mar 2027` · event ~Mar 2027 | ✅ Prizes | students, individually or in teams | UG / PG |
+| [Hack-Nation Global AI Hackathon 8](#hack-nation-global-ai-hackathon-8) | Batch reviews (a Dec 12 batch has passed; later batches not dated) · event **Feb 27–28, 2027** | ✅ $30k+ cash and credits | anyone, teams of up to 4, online or at a hub | UG / PG / PhD |
+| [DeveloperWeek 2027 Hackathon](#developerweek-2027-hackathon) | Online **Jan 25–Feb 11, 2027** (submit by Feb 11, 10 AM PT) | ✅ ~$11k prizes | age of majority, solo or team, online | UG / PG / PhD |
+| [hackaTUM (TU Munich)](#hackatum-tu-munich) | Next: ~Nov 2027 | ❌ No travel; prizes | anyone, teams of 2–4 | UG / PG |
+| [START Hack (St. Gallen)](#start-hack-st-gallen) | Apps open (since Dec 9) · close **Feb 28, 2027** · event **Mar 17–19, 2027** | ✅ CHF 10k winner prize + case prizes | students, individually or in teams | UG / PG |
 | [HackUPC (Barcelona)](#hackupc-barcelona) | Next: apps `~Jan–Mar 2027` · event ~late Apr 2027 | ✅ Partial travel (≤€200 from outside Europe) | students 14+ | HS / UG / PG |
 | [Apart Research sprints (AI safety)](#apart-research-sprints-ai-safety) | Rolling, monthly (next: Nov 6–8, Nov 13–15, Nov 27–29, 2026) | ✅ Cash prizes + fellowship route | anyone, teams of 1–5, online | UG / PG / PhD |
 | [Lexsi AI Safety & Alignment Hackathon](#lexsi-ai-safety--alignment-hackathon) | **Nov 5, 2026** (register) · submit Nov 14 · Demo Day Nov 22 | ✅ Credits + interviews | anyone, teams of 1–3, online | UG / PG / PhD |
@@ -19,19 +21,19 @@
 | [Hacktoberfest](../open-source/README.md#hacktoberfest) | **Oct 1–31, 2026** | ❌ Free | anyone | HS / UG / PG |
 | [HackHarvard](#hackharvard) | Next: event `~Oct 2027` (2026 ran Oct 16–18) | ❌ Financial aid case-by-case | undergrads | UG |
 | [Junction (Helsinki)](#junction-helsinki) | Next: apps `~Sep–Oct 2027` (2026 closed Oct 25; event Nov 13–15) | ✅ Travel grants (2026 round closed Sep 6) | anyone, mostly 18+ | UG / PG |
-| [ETHGlobal](#ethglobal) | ETHGlobal Mumbai **Nov 6–8, 2026** · online hackathons year-round | ✅ Prizes ($100k+ pools) | builders, 18+ | UG / PG / PhD |
-| [NASA Space Apps 2026](#nasa-space-apps-challenge) | **Nov 14–15, 2026** (registration open) | ❌ Free; global award = invitation to NASA | anyone, India local events | HS / UG / PG |
-| [UofTHacks 2027](#uofthacks) | Event **Jan 15–17, 2027** | ❌ No travel | students | UG |
-| [nwHacks 2027](#nwhacks-ubc) | Event **Jan 16–17, 2027** | ❌ No travel | students | UG |
-| [LA Hacks 27](#la-hacks) | Event **Apr 16–18, 2027** | ❌ No travel | students | UG |
+| [ETHGlobal](#ethglobal) | ETHGlobal Cannes **Apr 14–16, 2027** · New York **Jun 14–16** · Tokyo **Aug 23–25** · Lisbon **Oct 14–16** · online hackathons year-round | ✅ Prizes ($100k+ pools) | builders, 18+ | UG / PG / PhD |
+| [NASA Space Apps 2026](#nasa-space-apps-challenge) | Next: `~Oct–Nov 2027` (2026 ran Nov 14–15; Global Winners announced Jan 26, 2027) | ❌ Free; global award = invitation to NASA | anyone, India local events | HS / UG / PG |
+| [UofTHacks 2027](#uofthacks) | Event **Jan 15–17, 2027** (14th edition; applications closed `~Nov 29, 2026`) | ❌ No travel | students | UG |
+| [nwHacks 2027](#nwhacks-ubc) | Event **Jan 16–17, 2027** · apps close `~Dec 19, 2026` | ❌ No travel | students | UG |
+| [LA Hacks 27](#la-hacks) | Event `~Apr 16–18, 2027` (official page says mid-April, Pauley Pavilion; applications not open yet) | ❌ No travel | students | UG |
 | [Smart India Hackathon 2026](#smart-india-hackathon-sih) | Next: `~Aug–Oct 2027` (SIH 2026 ideas closed Oct 9; finale ~Dec 2026) | ✅ ₹1 lakh/PS (typical) | Indian college + school teams via institution | HS / UG / PG |
-| [PennApps XXVII](#pennapps) | Apps `~Nov 2026` · event spring 2027 | ❌ Limited travel | college students | UG / PG |
+| [PennApps XXVII](#pennapps) | Next: ~Nov 2027 | ❌ Limited travel | college students | UG / PG |
 | [Hack This Fall](#hack-this-fall) | ⚠️ Unverified: no 2026 edition announced (2025 ran online Nov 1–Dec 1) | ✅ Prize | anyone; online + India city events | UG |
-| [MIT Reality Hack](#mit-reality-hack) | Apps `~Nov 2026` · event Jan 2027 | ❌ No travel (free entry) | students + professionals, XR | UG / PG |
-| [TreeHacks 2027](#treehacks-stanford) | Apps open now, close `~Dec 2026` · event Feb 12–14, 2027 | ✅ Flights (capped) + food | enrolled college students worldwide | UG / PG |
-| [Microsoft Imagine Cup 2027](#microsoft-imagine-cup) | Registration open now · submissions `~Jan 2027` | ✅ Prize (2025: $100k) | student founders, teams of up to 4, 18+ | UG / PG |
-| [IIT fest hackathons](#iit-fest-hackathons) | Techfest `~Dec 2026` · Shaastra/Kshitij `~Jan 2027` · Tryst/Cognizance `~Mar 2027` | ✅ Prize | school + college students, India | HS / UG / PG |
-| [HackWithInfy](#hackwithinfy-infosys) | `~Jan–Mar 2027` | ✅ Prize + PPI | final/pre-final year, India | UG |
+| [MIT Reality Hack](#mit-reality-hack) | Next: ~Nov 2027 | ❌ No travel (free entry) | students + professionals, XR | UG / PG |
+| [TreeHacks 2027](#treehacks-stanford) | Apps open (closing date not posted; expect `~Dec–Jan`) · event **Feb 12–14, 2027** | ✅ Flights (capped) + food | enrolled college students worldwide | UG / PG |
+| [Microsoft Imagine Cup 2027](#microsoft-imagine-cup) | **Feb 28, 2027** (11:59 pm CST) · expert review Mar 1–12 · World Championship May–Jun | ✅ Champion $250k cash + $1M credits | startups; student-led ones can enter the Student Startup category | UG / PG |
+| [IIT fest hackathons](#iit-fest-hackathons) | Techfest `~Dec 16–18, 2026` · Shaastra **Jan 2–6, 2027** · Kshitij `~Jan 15–17` · Tryst **Jan 29–31, 2027** · Cognizance `~Mar 2027` | ✅ Prize | school + college students, India | HS / UG / PG |
+| [HackWithInfy](#hackwithinfy-infosys) | `~Feb 2027` (opened Feb 6 in 2025 and 2026; not announced) | ✅ Prize + PPI | final/pre-final year, India | UG |
 | [FOSS Hack](../open-source/README.md#foss-united-grants--foss-hack) | `~Feb 2027` | ✅ ₹ prizes | FOSS builders, India | UG / PG |
 | [JPMorgan Code for Good](#jpmorgan-code-for-good-india) | ⚠️ Unverified: India apps `~Feb–Apr 2027` (not open yet) · event ~Jun–Jul | ✅ Travel + PPI | pre-final year, India | UG |
 | [Google Solution Challenge](#google-solution-challenge-gdg-on-campus) | Next: `~Mar–Apr 2027` (2026 India edition closed Apr 28) | ❌ No cash prizes in 2026; mentorship | college students in India, 18+ | UG |
@@ -175,7 +177,7 @@ One-off hackathons that clear the [quality bar](../CONTRIBUTING.md#drops-one-off
 
 | Field | Details |
 |-------|---------|
-| Deadline | Techfest (IIT Bombay) `~Dec 2026`, registrations Sep–Nov · Shaastra (IIT Madras) and Kshitij (IIT Kharagpur) `~Jan 2027` · Tryst (IIT Delhi) and Cognizance (IIT Roorkee) `~Mar 2027` |
+| Deadline | Techfest (IIT Bombay) `~Dec 16–18, 2026` (third-party listing; confirm on techfest.org) · Shaastra (IIT Madras) **Jan 2–6, 2027**, with some events (Verilog Verse, Reverse Engineering Challenge, Analog Circuit Design) running an online round in Dec · Kshitij (IIT Kharagpur) `~Jan 15–17, 2027`, not confirmed on ktj.in · Tryst (IIT Delhi) **Jan 29–31, 2027** (moved earlier than 2026) · Cognizance (IIT Roorkee) `~Mar 2027` |
 | Who | College students from any institute; Techfest also has school categories |
 | Stage | HS / UG / PG |
 
@@ -282,7 +284,7 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan–Mar 2027` registration (annual; runs through spring) |
+| Deadline | `~Feb 2027` registration (it opened Feb 6 in both 2025 and 2026; no 2027 announcement yet, and Infosys's page did not load for a check, so confirm on the careers page in January) |
 | Who | Pre-final/final year engineering students in India (graduating 2027/2028) |
 | Stage | UG |
 
@@ -464,7 +466,7 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 | Field | Details |
 |-------|---------|
-| Deadline | LA Hacks 27: **Apr 16–18, 2027** (MLH 2027 calendar) |
+| Deadline | LA Hacks 27: `~Apr 16–18, 2027` (MLH 2027 calendar; the official page says "mid-April" and asks you to email for updates, with applications not yet open) |
 | Who | Students |
 | Stage | UG |
 
@@ -530,7 +532,7 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 | Field | Details |
 |-------|---------|
-| Deadline | Event **Jan 16–17, 2027** |
+| Deadline | Event **Jan 16–17, 2027** at the UBC Life Sciences Institute (12th edition, 24 hours, in person); the site has a hacker application open, closing `~Dec 19, 2026`. |
 | Who | Students |
 | Stage | UG |
 
@@ -546,7 +548,7 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 | Field | Details |
 |-------|---------|
-| Deadline | Event **Jan 15–17, 2027** (same circuit as DeltaHacks in Hamilton, Jan 9–10, 2027) |
+| Deadline | Event **Jan 15–17, 2027** at the Myhal Centre (14th edition). Applications closed `~Nov 29, 2026` per the organisers' announcement; check portal.uofthacks.com for a waitlist. Same circuit as DeltaHacks in Hamilton, Jan 9–10, 2027. |
 | Who | Students |
 | Stage | UG |
 
@@ -630,13 +632,13 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 ### START Hack (St. Gallen)
 <!-- tags: stage=ug,pg,grad; field=cs,ai,business; region=europe; funding=prize; citizenship=any; gates=; format=in-person -->
-> **Type:** Entrepreneurial hackathon run by the START Global student association | **Location:** St. Gallen, Switzerland | **Funded:** ✅ Sponsor case prizes; free admission
+> **Type:** Entrepreneurial hackathon run by the START Global student association | **Location:** St. Gallen, Switzerland | **Funded:** ✅ CHF 10,000 for the overall winner plus partner case prizes; free admission
 
 | Field | Details |
 |-------|---------|
-| Deadline | Next: START Hack 2027, event `~Mar 2027`, applications `~Dec 2026–Mar 2027` (individual or team). START Hack 2026 ran Mar 18–20, 2026. |
+| Deadline | START Hack 2027: applications opened **Dec 9, 2026** and close **Feb 28, 2027** (acceptances Jan–Mar); event **Mar 17–19, 2027** at the Olma Halls, St. Gallen. Apply solo or as a team of 2–4 on the START Hack League platform. Free to take part. |
 | Duration | 36 hours |
-| Who | Students and young builders; apply individually or as a team |
+| Who | Students, recent graduates and young professionals (business, design and tech); 600 hackers from 80+ nationalities; solo or teams of 2–4 |
 | Stage | UG / PG |
 
 **What it is:** Companies bring business problems as "cases" and teams build and pitch a product for them, so it rewards a pitch and a business model as much as code. It's tied to the START Summit, a big student-run startup conference in the same city.
@@ -649,13 +651,53 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 ## Global online & themed
 
+### Hack-Nation Global AI Hackathon 8
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs; region=remote; funding=prize; citizenship=any; gates=team; format=hybrid -->
+> **Type:** 24-hour global AI hackathon (Hack-Nation with MIT Club of Northern California and MIT Club of Germany) | **Location:** Online, or one of 15+ application-only hubs (Boston, Stanford, Oxford, Zurich and others; none in India) | **Funded:** ✅ $30k+ in cash and API credits; $200k+ in partner credits for builders
+
+| Field | Details |
+|-------|---------|
+| Deadline | Applications are reviewed in batches; the batch deadline listed on the site was Dec 12, 2026, with decisions the next day, and later batches are not dated, so apply as early as you can. Kickoff **Feb 27, 2027**, 12 PM ET; submit by **Feb 28, 9 AM ET**; finalist pitches and awards online **Mar 6, 2027**. |
+| Duration | 24 hours to build; teams of up to 4 (one project, one challenge) |
+| Who | Open to builders worldwide; free; no idea or team needed. Partners and challenges are revealed Jan 10 and at kickoff. |
+| Stipend | Prize per challenge track (first to third, plus one overall winner); partner API credits for every builder; no travel funding |
+| Stage | UG / PG / PhD / any |
+
+**What it is:** A weekend sprint where partners (past ones include OpenAI, Databricks, ElevenLabs and the World Bank) set the challenges, revealed at a livestream kickoff. You submit three 60-second videos, a live demo link and a public GitHub repo. The top teams are invited into a 12-week remote Venture Lab.
+
+**Reality check:** The online route is open to anyone, but hub seats are application-only and none are in India, so expect to join remotely at a 5:00 PM UK-time kickoff, which is late evening in India. Prizes are split across several tracks, so cash per team is modest; the credits and the Venture Lab are the realistic payoff.
+
+**Apply:** [hack-nation.ai](https://hack-nation.ai/) (applications go through the Luma page linked there)
+
+---
+
+### DeveloperWeek 2027 Hackathon
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=age-limit; format=hybrid -->
+> **Type:** Challenge-based hackathon co-located with the DeveloperWeek conference (DevNetwork) | **Location:** Online, with an in-person final at Santa Clara, USA | **Funded:** ✅ About $11k in listed prizes (sponsor cash challenges of $1,000 each); no travel funding
+
+| Field | Details |
+|-------|---------|
+| Deadline | Online **Jan 25–Feb 11, 2027**; final submissions on Devpost by **Feb 11, 2027, 10:00 AM PT**. In-person networking and judging at the Santa Clara Convention Center Feb 10–11 |
+| Duration | About two and a half weeks online |
+| Who | Above the age of majority where you live, solo or in a team, from any country except the standard Devpost exclusions; free. Register on Devpost. |
+| Stipend | Sponsor challenges (Crusoe, Databricks, Spotify, Red Hat, MESCIUS, Descope and others) at $1,000 cash each; overall winner gets devices and conference passes |
+| Stage | UG / PG / PhD / any |
+
+**What it is:** A long-running online hackathon where you build an app from scratch against your choice of sponsor challenges, or none. Judges score progress, whether it solves a real problem, and whether it could become a company.
+
+**Reality check:** Prizes are many small sponsor awards, and the overall grand prize is mostly gear and passes that are of little use from India, so treat it as a portfolio piece with a few chances at $1,000. Sponsor challenge details are only published in January.
+
+**Apply:** [developerweek-2027-hackathon.devpost.com](https://developerweek-2027-hackathon.devpost.com/)
+
+---
+
 ### NASA Space Apps Challenge
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs,ai,physics,mech; region=india; funding=free; citizenship=any; gates=; format=hybrid -->
 > **Type:** Global 48-hour space/earth-data hackathon | **Location:** Local events across India + virtual | **Funded:** ❌ Free; no cash prize, but Global Award winners have historically been invited to a NASA launch/event
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Nov 14–15, 2026** (registration is open now; this year it's in November, not October). Local events: check the 2026 Local Events page for Delhi/NCR, Bengaluru, Hyderabad, Chennai, Pune and Kolkata. ISRO is a 2026 space-agency partner. |
+| Deadline | The 2026 hackathon ran **Nov 14–15, 2026** and is closed; judging is under way (Global Finalists Dec 17, Global Winners **Jan 26, 2027**). The 2027 edition has no dates yet; expect registration to open around Aug–Sep. Local events in India have run in Delhi/NCR, Bengaluru, Hyderabad, Chennai, Pune and Kolkata. |
 | Who | Anyone, any age; teams up to 6 |
 | Stage | HS / UG / PG |
 
@@ -667,15 +709,15 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 ### Microsoft Imagine Cup
 <!-- tags: stage=ug,pg,phd; field=cs,ai,business; region=global; funding=prize; citizenship=any; gates=enrolled-only,age-limit; format=hybrid -->
-> **Type:** Global student startup/tech competition | **Location:** Online → World Championship | **Funded:** ✅ Prizes (2025 champion: $100,000 + Azure credits + mentoring with Satya Nadella); Microsoft for Startups support
+> **Type:** Global student startup/tech competition | **Location:** Online → World Championship | **Funded:** ✅ 2027 winner gets $250,000 cash and $1M in startup credits (per the official site); Microsoft for Startups support
 
 | Field | Details |
 |-------|---------|
-| Deadline | Imagine Cup 2027 registration is **open now** (Launch track for prototypes and MVPs, Scale track for startups with traction). Submissions `~Jan 2027` (some listings say Jan 8; not on the official page yet), semifinals in spring, World Championship `~May 2027`. |
-| Who | Student founders/teams of up to 4, 18+, enrolled at an accredited institution, building on Microsoft AI/Azure. Registrants can unlock up to $5,000 in Azure credits. |
+| Deadline | Applications opened Nov 2, 2026 and close **Feb 28, 2027, 11:59 pm CST** (Award Force). Expert review Mar 1–12, recorded live interviews Mar 16–31, final judging in April, World Championship `~May–Jun 2027`. |
+| Who | A startup applies through an authorised representative, picks one of seven categories (Developer Tools, Retail, Healthcare & Life Sciences, Cybersecurity, Financial Services, Deep Tech + Physical AI, Student Startup) and needs an Azure subscription ID and a Microsoft for Startups account. Student-led startups are encouraged to use the Student Startup category; read the Official Rules for student, age and company-age conditions. |
 | Stage | UG / PG |
 
-**Reality check:** Now explicitly startup-flavoured ("Innovate. Validate. Accelerate."). A working product with users beats a demo.
+**Reality check:** The 2027 format is a startup application, not a class project: you submit a pitch deck, a 2–3 minute demo video, an Azure architecture diagram and traction evidence. A working product with users beats a demo, and Azure has to be part of it.
 
 **Apply:** [imaginecup.microsoft.com](https://imaginecup.microsoft.com/)
 
@@ -703,7 +745,7 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 ## Web3
 
-Devcon 8 (Mumbai, Nov 3–6, 2026) is a conference, not a hackathon: see [`events/tech-global.md`](../events/tech-global.md#devcon-8-ethereum-2026). ETHIndia 2026 is a one-day conference inside it (Nov 4) rather than the usual three-day hackathon; the hackathon that week is ETHGlobal Mumbai.
+Devcon 9 (Lisbon, Oct 12–14, 2027) is a conference, not a hackathon: see [`events/tech-global.md`](../events/tech-global.md#devcon-9-ethereum-2027).
 
 ### ETHGlobal
 <!-- tags: stage=ug,pg,phd,grad; field=cs; region=global; funding=prize; citizenship=any; gates=age-limit; format=hybrid -->
@@ -711,11 +753,11 @@ Devcon 8 (Mumbai, Nov 3–6, 2026) is a conference, not a hackathon: see [`event
 
 | Field | Details |
 |-------|---------|
-| Deadline | **ETHGlobal Mumbai: Nov 6–8, 2026**, in person, right after Devcon 8; apply on the event page. Online hackathons run through the year; 2027 cities `TBA`. |
+| Deadline | 2027 in-person hackathons: **Cannes Apr 14–16**, **New York Jun 14–16**, **Tokyo Aug 23–25**, **Lisbon Oct 14–16**; apply on each event page (Mumbai ran Nov 2026). Online hackathons run through the year (one ran Dec 3–10, 2026). |
 | Who | 18+; apply per event (curated, with ~1 in 3 accepted at popular events) |
 | Stage | UG / PG / PhD |
 
-**Reality check:** Indian hackers regularly win sponsor bounties at online ETHGlobal events without travelling. Mumbai needs no visa and is a train ride from much of India; anywhere else, in person means paying for your own flights.
+**Reality check:** Indian hackers regularly win sponsor bounties at online ETHGlobal events without travelling. All 2027 in-person events are outside India, so they mean a visa and your own flights; the online hackathons are the practical route.
 
 **Apply:** [ethglobal.com/events](https://ethglobal.com/events)
 
@@ -769,4 +811,4 @@ Rule of thumb: apply to TreeHacks, HackMIT and Hack the North every year, and ge
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Open Source](../open-source/README.md) | [Competitions](../competitions/)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

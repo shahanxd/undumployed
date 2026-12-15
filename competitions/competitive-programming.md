@@ -10,13 +10,13 @@
 |---------|-------------------|--------|-----|-------|
 | [Bloomberg Trading Challenge](#bloomberg-trading-challenge) | Next: registration `~Sep 2027` (2026 closed Oct 5) | ✅ Prize | university teams via faculty advisor | UG / PG |
 | [Simon Marais Mathematics Competition](#simon-marais-mathematics-competition) | Next: university sign-up `~Jul 2027` · exam ~Oct 2027 | ✅ Prize (AUD) | UG at participating universities (India incl.) | UG |
-| [Topcoder](#topcoder) | Marathon Matches **Oct 7–Oct 14, 2026** · **Nov 25–Dec 2, 2026** (SRMs ended 2023) | ✅ Tournament cash prizes | Topcoder members | any |
-| [Advent of Code](#advent-of-code) | **Dec 1, 2026** (daily puzzles until mid-Dec) | ❌ Free | anyone | HS / UG / PG |
-| [Putnam](#putnam-competition) | **Dec 5, 2026** (first Sat of Dec) | ✅ Cash prizes | UG at US/Canadian universities | UG |
+| [Topcoder](#topcoder) | Next: ~Dec 2027 | ✅ Tournament cash prizes | Topcoder members | any |
+| [Advent of Code](#advent-of-code) | Next: ~Dec 2027 | ❌ Free | anyone | HS / UG / PG |
+| [Putnam](#putnam-competition) | Next: ~Dec 2027 | ✅ Cash prizes | UG at US/Canadian universities | UG |
 | [IEEEXtreme 20.0](#ieeextreme) | Next: ~Oct 2027 | ✅ Prize (trip to IEEE conf / cash) | IEEE student members, teams of 3 | UG / PG |
 | [Meta Hacker Cup 2026](#meta-hacker-cup) | ⚠️ No 2026 season announced yet (2025: registration Oct 3, Round 1 Oct 18) | ✅ Cash (1st $20,000; top 25 paid) | anyone | HS / UG / PG / PhD |
-| [ZCO / INOI (Indian Computing Olympiad)](#indian-computing-olympiad-zco--zio--inoi) | ZIO **Nov 21, 2026** · ZCO Dec 12 · INOI ~Feb 2027 (register now) | ✅ Fully funded IOI trip | school students up to class 12 | HS |
-| [TCS CodeVita Season 14](#tcs-codevita) | Registration open, closes `~Nov 13, 2026` · pre-qualifier ~Dec 11–12 | ✅ $20,000 top-3 + finale travel | students graduating 2027–2030 | UG / PG |
+| [ZCO / INOI (Indian Computing Olympiad)](#indian-computing-olympiad-zco--zio--inoi) | ZIO Nov 21, 2026 and ZCO Dec 12 held (registration closed Dec 1) · INOI **Feb 6, 2027**, 2–5 pm | ✅ Fully funded IOI trip | school students up to class 12 | HS |
+| [TCS CodeVita Season 14](#tcs-codevita) | Next: ~Nov 2027 | ✅ $20,000 top-3 + finale travel | students graduating 2027–2030 | UG / PG |
 | [HackWithInfy](../hackathons/README.md#hackwithinfy-infosys) | `~Jan–Mar 2027` | ✅ Prize + PPI | pre-final/final year, India | UG |
 | [International Mathematics Competition (IMC)](#international-mathematics-competition-for-university-students) | University registration `~Apr–Jun 2027`; contest `~late Jul–early Aug 2027` | ✅ Medals/prizes | UG teams from universities | UG |
 | [Universal Cup](#universal-cup) | `Rolling` (weekly, seasonal) | ❌ Free | ICPC-style teams | UG / PG |
@@ -36,7 +36,7 @@
 
 ## The India pathway: ZCO → INOI → IOITC → IOI
 
-ZCO (coding) or ZIO (pen-and-paper), `~Nov–Dec 2026` → INOI, `~Jan–Feb 2027` → IOI Training Camp (IOITC, top ~25–30, `~May–Jun 2027`) → India team of 4 at IOI 2027.
+ZCO (coding) or ZIO (pen-and-paper), `~Nov–Dec 2026` → INOI (Feb 6, 2027) → IOI Training Camp (IOITC, top ~25–30, `~May–Jun 2027`) → India team of 4 at IOI 2027.
 
 ### Indian Computing Olympiad (ZCO / ZIO / INOI)
 <!-- tags: stage=hs; field=cs; region=india; funding=prize; citizenship=indian-only; gates=enrolled-only; format=hybrid -->
@@ -44,7 +44,7 @@ ZCO (coding) or ZIO (pen-and-paper), `~Nov–Dec 2026` → INOI, `~Jan–Feb 202
 
 | Field | Details |
 |-------|---------|
-| Deadline | ICO-2027 registration is open on iarcs.org.in. **ZIO-2027 (written): Nov 21, 2026** · **ZCO-2027 (programming): Dec 12, 2026** · INOI-2027 `~Feb 2027` (INOI-2026 was Feb 14). |
+| Deadline | **ZIO-2027 (written): Nov 21, 2026** and **ZCO-2027 (programming): Dec 12, 2026** (registration closed Dec 1; fee Rs 472) have been held; qualifiers from either sit **INOI-2027 on Feb 6, 2027**, 2:00–5:00 pm (C++ only). IOI 2027 is in Germany. |
 | Who | Any student registered in school up to class 12 in 2026-27 (no minimum age; you're ineligible once you've finished class 12). Small registration fee. |
 | Stage | HS |
 
@@ -456,4 +456,4 @@ Not open-entry: **Jane Street ETC (Electronic Trading Challenge)** runs by invit
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Hackathons](../hackathons/README.md) | [Case, Business & Research Competitions](case-business-and-research.md) | [Open Source](../open-source/README.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

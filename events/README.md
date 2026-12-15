@@ -22,62 +22,26 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 <!-- events-calendar:start -->
 | When | Event | Where | Type | Student angle |
 |------|-------|-------|------|---------------|
-| **October 2026** | | | | |
-| `~Oct 2026` (through Dec) | [DevFest India 2026 (GDG)](india.md#devfest-india-2026-gdg) | 30+ cities | India | Free |
-| **Oct 10–Dec 13, 2026** | [Comic Con India 2026–27](india.md#comic-con-india-202627) | Multi-city | India | Volunteer registration |
-| One city at a time through the ye… | [AWS Community Day India](india.md#aws-community-day-india) | Multiple cities | India | Cheap |
-| **Oct 24–29, 2026** | [EMNLP 2026](research-conferences.md#emnlp-2026) | Budapest, Hungary | Research | Volunteer + D&I subsidy calls closed (Sep 1… |
-| **Oct 27–30, 2026** | [Grace Hopper Celebration 2026](tech-global.md#grace-hopper-celebration-2026) | Anaheim, USA | Tech | GHC scholarships (closed for 2026); student… |
-| **Oct 28–29, 2026** | [GitHub Universe 2026](tech-global.md#github-universe-2026) | San Francisco, USA | Tech | Free virtual track |
-| **Oct 29–Nov 1, 2026** | [Dharamshala International Film Festival 2026](india.md#dharamshala-international-film-festival-2026) | Dharamshala, HP | India | Cheap passes |
-| **Oct 29–Nov 2, 2026** | [Oasis 2026 (BITS Pilani)](india.md#oasis-2026-bits-pilani) | Pilani | India | Competitions |
-| **Oct 29–31, 2026** | [React India 2026](india.md#react-india-2026) | Goa | India | Student discount |
-| **Oct 31–Nov 4, 2026** | [MICRO-59 (2026)](research-conferences.md#micro-59-2026) | Athens, Greece | Research | Travel grants closed Sep 16 |
 | **November 2026** | | | | |
 | **Nov 1, 2026–Mar 7, 2027** | [Rann Utsav 2026–27](india.md#rann-utsav-202627) | Kutch, Gujarat | India | Day visit on a ~₹100 permit |
-| **Nov 3–6, 2026** | [Devcon 8 (Ethereum) 2026](tech-global.md#devcon-8-ethereum-2026) | Mumbai, India | Tech | $25 Indian students; $149 India residents |
-| **Nov 3–6, 2026** | [Devcon 8 (Ethereum) 2026](india.md#devcon-8-ethereum-2026) | Jio World Centre, Mumbai | India | Indian students $25 (apply) |
-| **Nov 6–8, 2026** | [Hackaday Supercon 2026](tech-global.md#hackaday-supercon-2026) | Pasadena, USA | Tech | none |
-| **Nov 8–11, 2026** | [FOCS 2026](research-conferences.md#focs-2026) | New York City, USA | Research | Travel awards closed Sep 19 |
-| **Nov 9–14, 2026** (Rootconf) | [HasGeek: Rootconf / JSFoo](india.md#hasgeek-rootconf--jsfoo) | Bengaluru + online | India | Student discount |
-| **Nov 9–12, 2026** | [KubeCon + CloudNativeCon NA 2026](tech-global.md#kubecon--cloudnativecon-na-2026) | Salt Lake City, USA | Tech | Dan Kohn scholarship by Oct 4; academic $275 |
-| **Nov 9–12, 2026** | [Web Summit 2026](tech-global.md#web-summit-2026) | Lisbon, Portugal | Tech | Volunteer-for-pass program |
-| **Nov 10–12, 2026** | [Adobe MAX 2026](tech-global.md#adobe-max-2026) | Miami Beach, USA + online | Tech | Student rate |
-| **Nov 15–19, 2026** | [ACM CCS 2026](research-conferences.md#acm-ccs-2026) | The Hague, Netherlands | Research | Student travel grants |
-| **Nov 17–19, 2026** | [Bengaluru Tech Summit 2026](india.md#bengaluru-tech-summit-2026) | BIEC, Bengaluru | India | Student delegate rates via colleges |
-| **Nov 17–20, 2026** | [Microsoft Ignite 2026](tech-global.md#microsoft-ignite-2026) | San Francisco, USA | Tech | Free online |
-| **Nov 18–19, 2026** | [Slush 2026](tech-global.md#slush-2026) | Helsinki, Finland | Tech | Volunteer program (free access) |
-| **Nov 20–28, 2026** | [IFFI Goa 2026](india.md#iffi-goa-2026) | Panaji, Goa | India | Cheap student delegate pass |
-| **Nov 21–22, 2026** | [WordCamp Bengaluru 2026](india.md#wordcamp-bengaluru-2026) | Bengaluru | India | Cheap; volunteer |
-| **Closes Nov 27, 2026** | [Sony World Photography Awards: Student](arts-culture.md#sony-world-photography-awards-student) | Online | Arts / culture | Photography students 18–30 (college must re… |
-| **Nov 30–Dec 4, 2026** | [AWS re:Invent 2026](tech-global.md#aws-reinvent-2026) | Las Vegas, USA | Tech | Free virtual |
 | **December 2026** | | | | |
-| `~mid-Dec 2026` | [AGU Fall Meeting 2026](research-conferences.md#agu-fall-meeting-2026) | USA | Research | Cheap student rate (travel grants closed) |
-| **Dec 1–10, 2026** | [Hornbill Festival 2026](india.md#hornbill-festival-2026) | Kisama, Nagaland | India | Cheap entry; needs an Inner Line Permit |
-| `~Dec 2026 (TBA)` | [Mood Indigo 2026 (IIT Bombay)](india.md#mood-indigo-2026-iit-bombay) | Mumbai | India | Competitions |
-| `~Dec 2026 (TBA)` | [Techfest 2026 (IIT Bombay)](india.md#techfest-2026-iit-bombay) | Mumbai | India | Competitions, workshops |
-| `~Oct–Dec 2026` entries | [Wildlife Photographer of the Year 63](arts-culture.md#wildlife-photographer-of-the-year-63) | Online | Arts / culture | Free for 17 and under and for 18–26 |
-| `~Dec 2026–Jan 2027` | [World Press Photo Contest 2027](arts-culture.md#world-press-photo-contest-2027) | Online | Arts / culture | Any age (pro-level) |
-| Delhi-NCR **Dec 2–3, 2026**; Mumb… | [TiEcon Mumbai / Delhi 2027](india.md#tiecon-mumbai--delhi-2027) | India Habitat Centre, New D… | India | Delhi student pass ₹1,500 + GST |
-| **Dec 6–12, 2026** | [NeurIPS 2026](tech-global.md#neurips-2026) | Sydney (+ Atlanta, Paris sa… | Tech | Financial aid + volunteering: apply by Oct 6 |
-| **Dec 6–12, 2026** | [NeurIPS 2026](research-conferences.md#neurips-2026) | Sydney (+ Atlanta, Paris) | Research | FA + volunteer applications close **Oct 6** |
-| **Dec 7–11, 2026** | [GITEX Global 2026](tech-global.md#gitex-global-2026) | Dubai, UAE | Tech | Student passes historically via universities |
-| **Dec 7–9, 2026** | [Open Source Summit Japan 2026](tech-global.md#open-source-summit-japan-2026) | Tokyo, Japan | Tech | LF travel fund by Oct 19; free pass by Nov 2 |
-| **Dec 11–13, 2026** | [Bangalore Literature Festival 2026](india.md#bangalore-literature-festival-2026) | Bengaluru | India | Free |
-| **Dec 12–13, 2026** | [WordCamp Delhi 2026](india.md#wordcamp-delhi-2026) | Dr Ambedkar Intl Centre, Ne… | India | Cheap; volunteer |
+| Hyderabad Dec 7–13, 2026 → Kolkat… | [Comic Con India 2026–27](india.md#comic-con-india-202627) | Multi-city | India | Volunteer registration |
 | **Dec 13–16, 2026** | [CODS 2026](research-conferences.md#cods-2026) | DA-IICT, Gandhinagar, India | Research | Student rate; author travel grants by Oct 9 |
 | **Dec 13–20, 2026** | [Serendipity Arts Festival 2026](india.md#serendipity-arts-festival-2026) | Panaji, Goa | India | Free |
+| **Dec 16–18, 2026** | [Techfest 2026 (IIT Bombay)](india.md#techfest-2026-iit-bombay) | Mumbai | India | Competitions, workshops |
 | **Dec 18–20, 2026** | [IndoML 2026](research-conferences.md#indoml-2026) | IIT Kharagpur Kolkata campu… | Research | Student forums closed; results by Oct 30 |
 | **Dec 18–20, 2026** | [IndoML 2026](india.md#indoml-2026) | Kolkata | India | Student forums closed; results by Oct 30 |
 | **Dec 18–19, 2026** | [Sunburn Festival 2026](india.md#sunburn-festival-2026) | Mumbai | India | none |
 | **Dec 20–23, 2026** | [ICON 2026](research-conferences.md#icon-2026) | Guwahati, India | Research | Student rate |
 | **Dec 21–24, 2026** | [ICVGIP 2026](research-conferences.md#icvgip-2026) | IIT Kharagpur Research Park… | Research | Student fee includes accommodation |
+| **Dec 21–24, 2026** | [Mood Indigo 2026 (IIT Bombay)](india.md#mood-indigo-2026-iit-bombay) | Mumbai | India | Competitions |
 | **Dec 27–30, 2026** | [40C3: Chaos Communication Congress](tech-global.md#40c3-chaos-communication-congress) | Hamburg, Germany | Tech | Need-based "Friends" tickets; free streams |
 | **January 2027** | | | | |
 | `~Jan 2027` | [Kshitij / Spring Fest 2027 (IIT Kharagpur)](india.md#kshitij--spring-fest-2027-iit-kharagpur) | Kharagpur | India | Competitions |
 | `~Jan 2027` | [Shaastra / Saarang 2027 (IIT Madras)](india.md#shaastra--saarang-2027-iit-madras) | Chennai | India | Competitions |
 | **Jan 6–9, 2027** | [CES 2027](tech-global.md#ces-2027) | Las Vegas, USA | Tech | $149 standard pass if booked by Nov 30 |
 | **Jan 10, 2027** (inauguration) | [Vibrant Gujarat Global Summit 2027](india.md#vibrant-gujarat-global-summit-2027) | Gandhinagar | India | none |
+| **Closes Jan 13, 2027, 13:00 CET*… | [World Press Photo Contest 2027](arts-culture.md#world-press-photo-contest-2027) | Online | Arts / culture | Any age (pro-level) |
 | **Jan 14–18, 2027** | [Jaipur Literature Festival 2027](india.md#jaipur-literature-festival-2027) | Jaipur | India | Free |
 | **Jan 17, 2027** | [Tata Mumbai Marathon 2027](india.md#tata-mumbai-marathon-2027) | Mumbai | India | Dream Run open to all |
 | `~Jan 21–31, 2027` | [Sundance Film Festival 2027](arts-culture.md#sundance-film-festival-2027) | Boulder, Colorado, USA | Arts / culture | Ignite ticket package (18–25) |
@@ -100,6 +64,7 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 | **Feb 8–12, 2027** | [Aero India 2027](india.md#aero-india-2027) | Yelahanka AFS, Bengaluru | India | Cheap public-day tickets |
 | **Feb 10, 2027** & **Feb 15** | [Microsoft AI Tour India](india.md#microsoft-ai-tour-india) | Mumbai & Bengaluru | India | Free; 18+ |
 | **Feb 16–23, 2027** | [AAAI-27](research-conferences.md#aaai-27) | Montréal, Canada | Research | Student Scholar Volunteer Program |
+| **Feb 17–20, 2027** | [SIGCSE TS 2027](research-conferences.md#sigcse-ts-2027) | Sacramento, USA | Research | Student volunteers; Henry Walker travel gra… |
 | **Feb 24–28, 2027** (conf Feb 27–… | [Nullcon Goa 2027](india.md#nullcon-goa-2027) | Goa | India | Student tickets; CTF |
 | **March 2027** | | | | |
 | `~Mar 2027 deadline` (briefs out… | [D&AD New Blood Awards 2027](arts-culture.md#dad-new-blood-awards-2027) | Online | Arts / culture | Students; non-students with under 6 months'… |
@@ -114,10 +79,12 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 | **Mar 23–25, 2027** | [Convergence India 2027](india.md#convergence-india-2027) | Bharat Mandapam, New Delhi | India | Free |
 | **April 2027** | | | | |
 | `~Apr 2027 (TBA)` | [Google Cloud Next 2027](tech-global.md#google-cloud-next-2027) | Las Vegas, USA (likely) | Tech | Keynote streams free |
+| **Apr 4–9, 2027** | [EGU General Assembly 2027](research-conferences.md#egu-general-assembly-2027) | Vienna + virtual | Research | Abstracts **Jan 12**; EDI support **Feb 5**… |
 | **Apr 11–16, 2027** | [APS Global Physics Summit 2027](research-conferences.md#aps-global-physics-summit-2027) | Atlanta, USA + online | Research | Abstracts due Oct 22, 2026; student travel… |
 | **Apr 13–18, 2027** | [Salone del Mobile / Milan Design Week 2027](arts-culture.md#salone-del-mobile--milan-design-week-2027) | Fiera Milano Rho + Fuorisal… | Arts / culture | Student ticket; SaloneSatellite (under-35 d… |
 | **Apr 13–15, 2027** | [Songkran 2027](arts-culture.md#songkran-2027) | Thailand | Arts / culture | Visa-free for Indians |
 | **Apr 21–22, 2027** | [TOKEN2049 Dubai 2027](tech-global.md#token2049-dubai-2027) | Dubai, UAE | Tech | Volunteer program |
+| **Apr 25–May 1, 2027** | [ICSE 2027](research-conferences.md#icse-2027) | Dublin, Ireland | Research | Student volunteers **Jan 8**; CAPS travel s… |
 | **Apr 26–30, 2027** | [ICLR 2027](research-conferences.md#iclr-2027) | California, USA | Research | Financial assistance + volunteers |
 | **May 2027** | | | | |
 | `~Apr/May 2027 (TBA)` | [AISTATS 2027](research-conferences.md#aistats-2027) | Montréal, Canada | Research | Student rate |
@@ -129,6 +96,7 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 | **May 10–14, 2027** | [CHI 2027](research-conferences.md#chi-2027) | Pittsburgh, USA | Research | Student Volunteers (free reg) |
 | **May 11–13, 2027** | [NSDI 2027](research-conferences.md#nsdi-2027) | Providence, USA | Research | USENIX student grants |
 | **May 12–18, 2027** | [PyCon US 2027](tech-global.md#pycon-us-2027) | Long Beach, USA | Tech | Travel grants + student tickets |
+| **May 12–14, 2027** | [The Web Conference 2027 (WWW)](research-conferences.md#the-web-conference-2027-www) | Dublin, Ireland | Research | PhD Symposium + travel form by **Jan 6** |
 | **May 17–20, 2027** | [IEEE S&P 2027](research-conferences.md#ieee-sp-2027) | Montréal, Canada | Research | Student travel grants |
 | **May 17–19, 2027** | [Open Source Summit NA 2027](tech-global.md#open-source-summit-na-2027) | Vancouver, Canada | Tech | LF scholarships |
 | **May 24–28, 2027** | [ICRA 2027](research-conferences.md#icra-2027) | Seoul, South Korea | Research | RAS travel support; student rate |
@@ -143,6 +111,7 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 | `~Jun 2027 (TBA)` | [SXSW London 2027](tech-global.md#sxsw-london-2027) | London, UK | Tech | Student badge |
 | `~Jun 5–9, 2027` | [ISCA 2027](research-conferences.md#isca-2027) | Atlanta, USA | Research | Student travel grants |
 | **Jun 6–11, 2027** | [STOC 2027](research-conferences.md#stoc-2027) | Atlanta, USA | Research | Student travel awards |
+| **Jun 9–10, 2027** (Rootconf Data… | [HasGeek: Rootconf / JSFoo](india.md#hasgeek-rootconf--jsfoo) | Bengaluru + online | India | Student discount |
 | **Jun 12–Sep 19, 2027** | [Documenta 16](arts-culture.md#documenta-16) | Kassel, Germany | Arts / culture | Student ticket |
 | **Jun 14–20, 2027** | [Paris Air Show 2027](arts-culture.md#paris-air-show-2027) | Le Bourget, France | Arts / culture | Cheap public days |
 | **Jun 16–19, 2027** | [VivaTech 2027](tech-global.md#vivatech-2027) | Paris, France | Tech | €75 student pass (all 4 days) |
@@ -189,6 +158,8 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 | **October 2027** | | | | |
 | `~Oct 2027 (TBA)` | [COLM 2027](research-conferences.md#colm-2027) | TBA | Research | Register early (2026 sold out) |
 | `~Sep–Oct 2027 (TBA)` | [DesignUp 2027](india.md#designup-2027) | Bengaluru | India | Student passes |
+| `~Oct 2027` (through Dec) | [DevFest India 2027 (GDG)](india.md#devfest-india-2027-gdg) | 30+ cities | India | Free |
+| `~Oct 2027 (TBA)` | [GitHub Universe 2027](tech-global.md#github-universe-2027) | San Francisco, USA | Tech | Free virtual track |
 | `~Sep/Oct 2027 (TBA)` | [Grace Hopper Celebration 2027](tech-global.md#grace-hopper-celebration-2027) | USA (TBA) | Tech | GHC scholarships open ~Mar–May |
 | `~Oct 2027 (TBA)` | [India Mobile Congress 2027](india.md#india-mobile-congress-2027) | New Delhi | India | Free expo; student zone |
 | `~Oct 2027 (TBA)` | [OpenAI DevDay 2027](tech-global.md#openai-devday-2027) | San Francisco, USA | Tech | Livestreamed |
@@ -200,14 +171,43 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 | `~Oct 2027 (TBA)` | [Vedanta Delhi Half Marathon 2027](india.md#vedanta-delhi-half-marathon-2027) | New Delhi | India | 5K/10K open to anyone |
 | `~Oct 2027 (TBA)` | [c0c0n 2027](india.md#c0c0n-2027) | Kochi | India | Student pass; CTF |
 | **Oct 2–8, 2027** | [ICCV 2027](research-conferences.md#iccv-2027) | Hong Kong | Research | Student volunteers; travel grants |
+| **Oct 4–6, 2027** | [Adobe MAX 2027](tech-global.md#adobe-max-2027) | Los Angeles, USA + online | Tech | Student rate; online free |
+| **Oct 12–14, 2027** | [Devcon 9 (Ethereum) 2027](tech-global.md#devcon-9-ethereum-2027) | Lisbon, Portugal | Tech | Side events free; student pricing TBA |
 | **November 2027** | | | | |
+| `~Oct/Nov 2027 (TBA)` | [Dharamshala International Film Festival 2027](india.md#dharamshala-international-film-festival-2027) | Dharamshala, HP | India | Cheap passes |
+| `~early Nov 2027 (TBA)` | [EMNLP 2027](research-conferences.md#emnlp-2027) | Mexico / Central America | Research | Volunteer + subsidy calls ~Aug–Sep |
+| `~Oct/Nov 2027 (TBA)` | [FOCS 2027](research-conferences.md#focs-2027) | TBA | Research | Travel awards ~Sep |
+| `~Nov 2027 (TBA)` | [Hackaday Supercon 2027](tech-global.md#hackaday-supercon-2027) | Pasadena, USA | Tech | none |
+| `~Nov 2027 (TBA)` | [IFFI Goa 2027](india.md#iffi-goa-2027) | Panaji, Goa | India | Cheap student delegate pass |
+| `~Oct/Nov 2027 (TBA)` | [MICRO-60 (2027)](research-conferences.md#micro-60-2027) | TBA | Research | Travel grants ~Sep |
+| `~Oct/Nov 2027 (TBA)` | [Oasis 2027 (BITS Pilani)](india.md#oasis-2027-bits-pilani) | Pilani | India | Competitions |
+| Next: `~Nov 2027` (2027 round clo… | [Sony World Photography Awards: Student](arts-culture.md#sony-world-photography-awards-student) | Online | Arts / culture | Photography students 18–30 (college must re… |
+| `~Nov 2027 (TBA)` | [WordCamp Bengaluru 2027](india.md#wordcamp-bengaluru-2027) | Bengaluru | India | Cheap; volunteer |
 | **Nov 8–11, 2027** | [KubeCon + CloudNativeCon NA 2027](tech-global.md#kubecon--cloudnativecon-na-2027) | New Orleans, USA | Tech | Academic pricing + scholarship |
+| `~Nov 8–11, 2027` | [Web Summit 2027](tech-global.md#web-summit-2027) | Lisbon, Portugal | Tech | Volunteer-for-pass program |
+| `~Nov 15–19, 2027` | [ACM CCS 2027](research-conferences.md#acm-ccs-2027) | Atlanta, USA | Research | Student travel grants |
 | **Nov 15–19, 2027** | [Dubai Airshow 2027](arts-culture.md#dubai-airshow-2027) | DWC, Dubai, UAE | Arts / culture | Student/university registration |
+| **Nov 16–19, 2027** | [Microsoft Ignite 2027](tech-global.md#microsoft-ignite-2027) | San Francisco, USA + online | Tech | Free online |
+| `~Nov 17–19, 2027` | [Bengaluru Tech Summit 2027](india.md#bengaluru-tech-summit-2027) | BIEC, Bengaluru | India | Student delegate rates via colleges |
 | **Nov 30–Dec 3, 2027** | [SIGGRAPH Asia 2027](research-conferences.md#siggraph-asia-2027) | Tokyo, Japan | Research | Student Volunteer program |
+| **December 2027** | | | | |
+| `~late Nov–early Dec 2027 (TBA)` | [AWS re:Invent 2027](tech-global.md#aws-reinvent-2027) | Las Vegas, USA | Tech | Free virtual |
+| `~Dec 2027 (TBA)` | [Bangalore Literature Festival 2027](india.md#bangalore-literature-festival-2027) | Bengaluru | India | Free |
+| `~Dec 1–10, 2027` | [Hornbill Festival 2027](india.md#hornbill-festival-2027) | Kisama, Nagaland | India | Cheap entry; needs an Inner Line Permit |
+| `~Dec 2027 (TBA)` | [NeurIPS 2027](tech-global.md#neurips-2027) | Europe (city TBA) | Tech | Financial aid + volunteering (opens ~summer) |
+| `~Dec 2027 (TBA)` | [NeurIPS 2027](research-conferences.md#neurips-2027) | Europe (city TBA) | Research | FA + volunteer calls ~Aug–Oct |
+| `~Dec 1–2, 2027` | [Slush 2027](tech-global.md#slush-2027) | Helsinki, Finland | Tech | Volunteer program (free access) |
+| Delhi-NCR `~Dec 2027`; Mumbai `~2… | [TiEcon Mumbai / Delhi 2027](india.md#tiecon-mumbai--delhi-2027) | India Habitat Centre, New D… | India | Delhi student pass ₹1,500 + GST |
+| Next: `~Oct–Dec 2027` entries (63… | [Wildlife Photographer of the Year 64](arts-culture.md#wildlife-photographer-of-the-year-64) | Online | Arts / culture | Free for 17 and under and for 18–26 |
+| ⚠️ Unverified: `~Dec 2027` | [WordCamp Delhi 2027](india.md#wordcamp-delhi-2027) | Dr Ambedkar Intl Centre, Ne… | India | Cheap; volunteer |
+| **Dec 6–9, 2027** | [GITEX Global 2027](tech-global.md#gitex-global-2027) | Dubai, UAE | Tech | Student passes historically via universities |
+| **Dec 6–8, 2027** | [Open Source Summit Japan 2027](tech-global.md#open-source-summit-japan-2027) | Tokyo, Japan | Tech | LF travel fund + scholarship (announced ~su… |
+| **Dec 13–17, 2027** | [AGU27 Annual Meeting](research-conferences.md#agu27-annual-meeting) | Washington DC + online | Research | Abstracts Jun–Aug 2027; student travel gran… |
 | **July 2028** | | | | |
 | `~Jul 2028` (biennial) | [Farnborough International Airshow 2028](arts-culture.md#farnborough-international-airshow-2028) | Farnborough, UK | Arts / culture | Public day |
 | Jul 14–30, 2028 | [LA 2028 Olympics](arts-culture.md#la-2028-olympics) | Los Angeles, USA | Arts / culture | Volunteer program (opens ~2027) |
 | **Date TBA** | | | | |
+| One city at a time through the ye… | [AWS Community Day India](india.md#aws-community-day-india) | Multiple cities | India | Cheap |
 | `~2027 (TBA)` | [KubeCon + CloudNativeCon India 2027](tech-global.md#kubecon--cloudnativecon-india-2027) | India | Tech | Academic pricing; no visa |
 | `~2027 (TBA)` | [KubeCon + CloudNativeCon India 2027](india.md#kubecon--cloudnativecon-india-2027) | India | India | Academic rate |
 | ⚠️ Unverified: 2026 dates TBA | [MAMI Mumbai Film Festival 2026](india.md#mami-mumbai-film-festival-2026) | Mumbai | India | Student passes historically |

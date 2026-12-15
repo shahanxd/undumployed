@@ -8,23 +8,21 @@
 
 | Event | Dates | Location | Access | Student angle |
 |-------|-------|----------|--------|---------------|
-| [EMNLP 2026](#emnlp-2026) | **Oct 24–29, 2026** | Budapest, Hungary | Registration | Volunteer + D&I subsidy calls closed (Sep 1 / Sep 7) |
-| [MICRO-59 (2026)](#micro-59-2026) | **Oct 31–Nov 4, 2026** | Athens, Greece | Registration | Travel grants closed Sep 16 |
-| [FOCS 2026](#focs-2026) | **Nov 8–11, 2026** | New York City, USA | Registration | Travel awards closed Sep 19 |
-| [ACM CCS 2026](#acm-ccs-2026) | **Nov 15–19, 2026** | The Hague, Netherlands | Registration | Student travel grants |
-| [NeurIPS 2026](#neurips-2026) | **Dec 6–12, 2026** | Sydney (+ Atlanta, Paris) | Registration | FA + volunteer applications close **Oct 6** |
-| [AGU Fall Meeting 2026](#agu-fall-meeting-2026) | `~mid-Dec 2026` | USA | Registration | Cheap student rate (travel grants closed) |
 | [CODS 2026](#cods-2026) | **Dec 13–16, 2026** | DA-IICT, Gandhinagar, India | Registration | Student rate; author travel grants by Oct 9 |
 | [IndoML 2026](#indoml-2026) | **Dec 18–20, 2026** | IIT Kharagpur Kolkata campus, India | Regular ₹15,000; students via forums | Student forums closed; results by Oct 30 |
 | [ICON 2026](#icon-2026) | **Dec 20–23, 2026** | Guwahati, India | Registration | Student rate |
 | [ICVGIP 2026](#icvgip-2026) | **Dec 21–24, 2026** | IIT Kharagpur Research Park, Kolkata | Registration | Student fee includes accommodation |
 | [ACM India Annual Event 2027](#acm-india-annual-event-2027) | `~Feb 2027 (TBA)` | India | Free/low-cost | Open to students |
 | [AAAI-27](#aaai-27) | **Feb 16–23, 2027** | Montréal, Canada | Registration | Student Scholar Volunteer Program |
+| [SIGCSE TS 2027](#sigcse-ts-2027) | **Feb 17–20, 2027** | Sacramento, USA | Registration | Student volunteers; Henry Walker travel grant (up to $1,000) |
 | [NCC 2027](#ncc-2027) | `~Feb/Mar 2027` | India (host TBA) | Registration | Student rate |
 | [APS Global Physics Summit 2027](#aps-global-physics-summit-2027) | **Apr 11–16, 2027** | Atlanta, USA + online | Registration | Abstracts due Oct 22, 2026; student travel grants |
+| [EGU General Assembly 2027](#egu-general-assembly-2027) | **Apr 4–9, 2027** | Vienna + virtual | Registration | Abstracts **Jan 12**; EDI support **Feb 5**; virtual fee waiver |
 | [ICLR 2027](#iclr-2027) | **Apr 26–30, 2027** | California, USA | Registration | Financial assistance + volunteers |
 | [AISTATS 2027](#aistats-2027) | `~Apr/May 2027 (TBA)` | Montréal, Canada | Registration | Student rate |
+| [ICSE 2027](#icse-2027) | **Apr 25–May 1, 2027** | Dublin, Ireland | Registration | Student volunteers **Jan 8**; CAPS travel support **Dec 20, 2026** |
 | [CHI 2027](#chi-2027) | **May 10–14, 2027** | Pittsburgh, USA | Registration | Student Volunteers (free reg) |
+| [The Web Conference 2027 (WWW)](#the-web-conference-2027-www) | **May 12–14, 2027** | Dublin, Ireland | Registration | PhD Symposium + travel form by **Jan 6** |
 | [NSDI 2027](#nsdi-2027) | **May 11–13, 2027** | Providence, USA | Registration | USENIX student grants |
 | [IEEE S&P 2027](#ieee-sp-2027) | **May 17–20, 2027** | Montréal, Canada | Registration | Student travel grants |
 | [ICRA 2027](#icra-2027) | **May 24–28, 2027** | Seoul, South Korea | Registration | RAS travel support; student rate |
@@ -47,6 +45,12 @@
 | [IROS 2027](#iros-2027) | Sep 26–Oct 1, 2027 | Florence, Italy | Registration | Student rate; travel awards ~Jun |
 | [SOSP 2027](#sosp-2027) | `~Oct 2027 (TBA)` | TBA | Registration | SIGOPS travel grants |
 | [COLM 2027](#colm-2027) | `~Oct 2027 (TBA)` | TBA | Registration | Register early (2026 sold out) |
+| [EMNLP 2027](#emnlp-2027) | `~early Nov 2027 (TBA)` | Mexico / Central America | Registration | Volunteer + subsidy calls ~Aug–Sep |
+| [MICRO-60 (2027)](#micro-60-2027) | `~Oct/Nov 2027 (TBA)` | TBA | Registration | Travel grants ~Sep |
+| [FOCS 2027](#focs-2027) | `~Oct/Nov 2027 (TBA)` | TBA | Registration | Travel awards ~Sep |
+| [ACM CCS 2027](#acm-ccs-2027) | `~Nov 15–19, 2027` | Atlanta, USA | Registration | Student travel grants |
+| [NeurIPS 2027](#neurips-2027) | `~Dec 2027 (TBA)` | Europe (city TBA) | Registration | FA + volunteer calls ~Aug–Oct |
+| [AGU27 Annual Meeting](#agu27-annual-meeting) | **Dec 13–17, 2027** | Washington DC + online | Registration | Abstracts Jun–Aug 2027; student travel grants |
 ---
 
 ## How student funding works
@@ -59,82 +63,6 @@
 ---
 
 ## Oct–Dec 2026
-
-### EMNLP 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=ai,cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Oct 24–29, 2026 | **Location:** Budapest, Hungary | **Access:** Registration
-
-| Field | Details |
-|-------|---------|
-| Student angle | Volunteer call (free registration only, no travel or hotel) closed Sep 1, 2026; D&I subsidies closed Sep 7, 2026. Still available: student registration with ACL student membership |
-| Visa | Schengen |
-
-**What it is:** The second big NLP conference of the year (with ACL). Findings papers, workshops, industry track.
-**Apply:** [2026.emnlp.org](https://2026.emnlp.org/)
-
----
-
-### MICRO-59 (2026)
-<!-- tags: stage=hs,ug,pg,phd,grad; field=ee,cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Oct 31–Nov 4, 2026 | **Location:** Athens, Greece | **Access:** Registration
-
-| Field | Details |
-|-------|---------|
-| Student angle | ACM SIGMICRO / IEEE TCuARCH student travel grants, though the 2026 deadline (Sep 16) has passed; inaugural industry track |
-| Visa | Schengen |
-
-**What it is:** Top microarchitecture conference (with ISCA).
-**Apply:** [microarch.org/micro59](https://microarch.org/micro59/)
-
----
-
-### FOCS 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,math; region=north-america; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 8–11, 2026 | **Location:** NYU Kimmel Center, New York City, USA | **Access:** Registration
-
-**Student angle:** IEEE TCMF student/postdoc travel awards, but the 2026 deadline (Sep 19) has passed. Needs a US B1/B2.
-
-**What it is:** Theory of computing's second flagship (with STOC).
-**Apply:** [focs.computer.org/2026](https://focs.computer.org/2026/)
-
----
-
-### ACM CCS 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Nov 15–19, 2026 (main conference Nov 16–18) | **Location:** World Forum, The Hague, Netherlands | **Access:** Registration
-
-**Student angle:** ACM SIGSAC student travel grants; student registration €1,000 (the €850 early rate closed Sep 28). Schengen visa: refunds drop to 50% after Oct 6 and stop after Oct 14, visa refusals included.
-
-**What it is:** The ACM Conference on Computer and Communications Security, one of the top security venues along with IEEE S&P and USENIX Security.
-**Apply:** [sigsac.org/ccs/CCS2026](https://www.sigsac.org/ccs/CCS2026/)
-
----
-
-### NeurIPS 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=ai,cs; region=global; funding=unpaid; citizenship=any; gates=; format=hybrid -->
-> **Dates:** Dec 6–12, 2026 | **Location:** ICC Sydney, Australia; official satellite venues Atlanta (Dec 9–13) and Paris (Dec 9–13) | **Access:** Registration (can hit capacity)
-
-| Field | Details |
-|-------|---------|
-| Cost | Student registration a few hundred USD (early rates end Oct 31, 2026); virtual cheaper |
-| Student angle | **Financial Assistance + Volunteer applications close Oct 6, 2026, 23:59 AoE** (decisions by Oct 14 for FA, Oct 20 for volunteers). FA = free registration + prepaid hotel; flights, meals and local transport are not covered, so pair it with [ANRF ITS](../fellowships/research-and-networking.md#anrf-international-travel-support-its) for airfare. FA can also cover a virtual-only registration. Volunteers pay registration upfront and are refunded after their shifts; no hotel. Volunteering is open for Sydney and Atlanta now; Paris opens later. Pick the venue you can realistically reach |
-| Visa | Australia visitor visa (subclass 600, apply 2+ months ahead) · US B1/B2 for Atlanta · Schengen for Paris |
-
-**What it is:** The largest ML research conference. Sydney is the main venue; Atlanta and Paris are official satellites. Pick the one whose visa you can get before December.
-**Apply:** [neurips.cc/Conferences/2026](https://neurips.cc/Conferences/2026) · FA: [neurips.cc/Conferences/2026/FinancialAssistance](https://neurips.cc/Conferences/2026/FinancialAssistance)
-
----
-
-### AGU Fall Meeting 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=physics,chem,bio; region=north-america; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** `~mid-Dec 2026` | **Location:** USA | **Access:** Registration
-
-**Student angle:** AGU student travel grants are tied to the summer abstract deadline, so the 2026 round has closed; very cheap student member registration; largest earth/space-science meeting (25,000+).
-
-**What it is:** The American Geophysical Union's annual meeting, covering earth, ocean, atmospheric, planetary and space science.
-**Apply:** [agu.org/annual-meeting](https://www.agu.org/annual-meeting)
-
----
 
 ### CODS 2026
 <!-- tags: stage=hs,ug,pg,phd,grad; field=ai,cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
@@ -249,6 +177,51 @@
 
 **What it is:** The International Conference on Artificial Intelligence and Statistics, a smaller conference where machine learning meets statistics.
 **Apply:** [aistats.org/aistats2027](https://aistats.org/aistats2027/)
+
+---
+
+### SIGCSE TS 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs,edu; region=north-america; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Feb 17–20, 2027** | **Location:** Sacramento, California, USA | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | Student volunteers (up to 8 hours of duties for the student volunteer rate; the form opened ~Nov 2026; apply before registering) and the Henry Walker Travel Grant (up to US$1,000 for travel, hotel and meals; registration is not covered; SIGCSE membership needed) |
+| Visa | US B1/B2 (visa support letters available) |
+
+**What it is:** ACM's flagship computing-education symposium (1,500+ attendees): papers on teaching CS, workshops and a big educator crowd. Good for students heading into edtech, TA roles or CS-education research.
+**Reality check:** The volunteer programme gives no travel or hotel money, and the US visa wait makes February unrealistic unless you already hold a B1/B2.
+**Apply:** [2027.sigcse-ts.acm.org](https://2027.sigcse-ts.acm.org/)
+
+---
+
+### EGU General Assembly 2027
+<!-- tags: stage=ug,pg,phd,grad; field=physics,any; region=europe; funding=unpaid; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Apr 4–9, 2027** (abstract deadline **Jan 12, 2027, 13:00 CET**) | **Location:** Vienna, Austria + virtual (trial regional hub in Perth) | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | Roland Schlich travel support for early-career scientists closed **Dec 1, 2026** (decisions by Jan 9); **EDI Participation Support closes Feb 5, 2027, 23:59 CET**; a registration-fee waiver exists for virtual participants. Abstract fee €50 and EGU membership required |
+| Visa | Schengen |
+
+**What it is:** Europe's biggest geoscience meeting (atmosphere, ocean, solid Earth, planetary and space science). Students are explicitly the target audience; virtual participation is allowed.
+**Reality check:** The cheap route from India is a virtual presentation with a fee waiver. Travel support needs you to be first and presenting author, and the main round has already closed.
+**Apply:** [egu27.eu](https://www.egu27.eu/attendance/financial_support_and_waivers.html)
+
+---
+
+### ICSE 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Apr 25–May 1, 2027** | **Location:** Dublin, Ireland (Convention Centre Dublin) | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | **Student Volunteers: apply by Jan 8, 2027 (AoE)**; interviews Jan 13–22; results Jan 29. About 20 hours of duties for main-conference registration, for master's/PhD students from any country. **SIGSOFT CAPS travel support closes Dec 20, 2026** (notifications by Jan 17, 2027): reimburses flights, hotel and meals for undergraduates, people based in low and lower-middle income countries, and SIGSOFT members |
+| Visa | Ireland short-stay visa (separate from Schengen); allow 8 weeks |
+
+**What it is:** The top software engineering conference: research papers, SE in practice, new ideas, doctoral and student research competitions, and a long list of co-located workshops.
+**Reality check:** Volunteering covers the main conference only, not travel or hotel, so pair it with CAPS. India counts as lower-middle income on the World Bank list, which helps with CAPS, but slots are limited.
+**Apply:** [conf.researchr.org/home/icse-2027](https://conf.researchr.org/home/icse-2027)
 
 ---
 
@@ -381,6 +354,21 @@
 
 **What it is:** The International Conference on Machine Learning, one of the three big ML conferences with NeurIPS and ICLR.
 **Apply:** [icml.cc](https://icml.cc/)
+
+---
+
+### The Web Conference 2027 (WWW)
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **May 12–14, 2027** (workshops and tutorials May 10–11) | **Location:** Dublin Royal Convention Centre, Ireland | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | PhD Symposium: submit by **Jan 6, 2027** (notification Feb 1) and include the Fair Access travel-funding form, CV, advisor letter and cost estimates in the same submission. Each accepted PhD Symposium paper needs a registration at the PhD rate |
+| Visa | Ireland short-stay visa |
+
+**What it is:** The ACM Web Conference (formerly WWW): research on the web, search, social, graph and web-scale AI, plus a PhD symposium, workshops, industry track and Web4All.
+**Reality check:** Travel funding is tied to a PhD Symposium submission or a paper, so it is for PhD students with something to present. Check the site for volunteer calls closer to May.
+**Apply:** [www2027.thewebconf.org](https://www2027.thewebconf.org/)
 
 ---
 
@@ -517,6 +505,96 @@
 
 ---
 
+### EMNLP 2027
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs; region=north-america; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~early Nov 2027 (TBA)` | **Location:** Mexico or Central America (tentative; city TBA) | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | Volunteer and D&I subsidy calls usually open ~Aug–Sep; nothing announced yet. The 2026 volunteer call gave free registration only, no travel or hotel |
+| Visa | Check Mexican/Central American requirements; a valid US visa often helps |
+
+**What it is:** The second big NLP conference of the year (with ACL). Findings papers, workshops, industry track. 2026 was in Budapest.
+**Reality check:** Dates and city come from the joint ACL workshop call and are tentative; the 2027 site is not up yet.
+**Apply:** [aclweb.org/portal](https://aclweb.org/portal/content/joint-call-workshops-proposals-2027)
+
+---
+
+### MICRO-60 (2027)
+<!-- tags: stage=ug,pg,phd,grad; field=ee,cs; region=global; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Oct/Nov 2027 (TBA)` | **Location:** TBA | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | ACM SIGMICRO / IEEE TCuARCH student travel grants (the 2026 deadline was mid-September, so expect ~Sep 2027) |
+| Visa | Depends on host |
+
+**What it is:** Top microarchitecture conference (with ISCA). MICRO-59 ran in Athens in 2026.
+**Reality check:** Host and dates not announced as of Dec 2026; watch microarch.org.
+**Apply:** [microarch.org](https://microarch.org/)
+
+---
+
+### FOCS 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs,math; region=global; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Oct/Nov 2027 (TBA)` | **Location:** TBA | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | IEEE TCMF student/postdoc travel awards (the 2026 deadline was mid-September) |
+| Visa | Depends on host |
+
+**What it is:** Theory of computing's second flagship (with STOC). FOCS 2026 ran at NYU in New York.
+**Reality check:** Host and dates not announced as of Dec 2026; the paper deadline is expected ~Apr 2027.
+**Apply:** [focs.computer.org](https://focs.computer.org/)
+
+---
+
+### ACM CCS 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs; region=north-america; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Nov 15–19, 2027` | **Location:** Atlanta, USA | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | ACM SIGSAC student travel grants (applications usually open after paper notification, ~Jul–Aug); full papers due Jan 14 and Apr 29, 2027 |
+| Visa | US B1/B2: apply the day you have acceptance |
+
+**What it is:** The ACM Conference on Computer and Communications Security, one of the top security venues along with IEEE S&P and USENIX Security. CCS 2026 was in The Hague.
+**Reality check:** Dates come from a deadline tracker that links the CCS site, whose CFP is still pending; confirm on sigsac.org. A US-hosted CCS means a B1/B2 you may not have.
+**Apply:** [sigsac.org/ccs/CCS2027](https://sigsac.org/ccs/CCS2027/)
+
+---
+
+### NeurIPS 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=ai,cs; region=europe; funding=unpaid; citizenship=any; gates=; format=hybrid -->
+> **Dates:** `~Dec 2027 (TBA)` | **Location:** Europe (host city not announced) | **Access:** Registration (can hit capacity)
+
+| Field | Details |
+|-------|---------|
+| Student angle | Financial Assistance (free registration + hotel) and volunteer applications opened in ~Aug and closed Oct 6 for 2026; expect the same pattern. Pair FA with [ANRF ITS](../fellowships/research-and-networking.md#anrf-international-travel-support-its) for airfare |
+| Visa | Schengen (apply 8–10 weeks ahead) |
+
+**What it is:** The largest ML research conference. NeurIPS 2026 ran in Sydney with Atlanta and Paris satellites; 2027 moves to Europe, then the western US in 2028.
+**Reality check:** Only 'Europe, December 2027' is on the official Future Meetings page. The May paper deadline seen on trackers is an estimate from 2026.
+**Apply:** [neurips.cc/Conferences/FutureMeetings](https://neurips.cc/Conferences/FutureMeetings)
+
+---
+
+### AGU27 Annual Meeting
+<!-- tags: stage=hs,ug,pg,phd,grad; field=physics,chem,bio; region=north-america; funding=unpaid; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Dec 13–17, 2027** | **Location:** Walter E. Washington Convention Center, Washington DC, USA + online | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Student angle | AGU student travel grants are tied to the summer abstract deadline: abstracts open Jun 2027 and close Aug 2027, registration and housing open Aug 2027; cheap student member registration |
+| Visa | US B1/B2 |
+
+**What it is:** The American Geophysical Union's annual meeting, the largest earth and space science meeting (25,000+). AGU26 ran Dec 7–11, 2026 in San Francisco.
+**Reality check:** Abstract fee and AGU membership are required to present; the travel grant is competitive and favours first authors.
+**Apply:** [agu.org/agu27](https://www.agu.org/agu27)
+
+---
+
 ## India circuit
 
 Cheap, no visa, and where Indian faculty and labs actually recruit: [CODS 2026](#cods-2026) (Dec) · [IndoML 2026](#indoml-2026) (Dec) · [ICON 2026](#icon-2026) (Dec) · [ICVGIP 2026](#icvgip-2026) (Dec) · [ACM India Annual Event](#acm-india-annual-event-2027) (Feb) · [NCC 2027](#ncc-2027) (Feb/Mar). Also see [india.md](india.md) for KubeCon India, IndiaFOSS and PyCon India, which are developer rather than research events.
@@ -525,4 +603,4 @@ Cheap, no visa, and where Indian faculty and labs actually recruit: [CODS 2026](
 
 *[← Back to Events](README.md) | [Tech & developer →](tech-global.md) | [India events →](india.md) | [Arts & culture →](arts-culture.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (past events rolled to 2027 editions; before that October 2026, deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

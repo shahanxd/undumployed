@@ -10,7 +10,7 @@
 |---------|-------------------|--------|-----|-------|
 | [AWS Cloud Clubs: Captain](#aws-cloud-clubs-captain) | Next: `~Sep–Oct 2027` (2026 closed Oct 4) | ✅ Credits + cert vouchers + swag | 18+, 12+ months left in college | UG / PG |
 | [Cursor Campus Leads](#cursor-campus-leads) | `~Jan 2027` | ✅ SF trip + 6 mo Cursor Ultra + event budget | Current university students | UG / PG |
-| [AWS Community Builders](#aws-community-builders) | `~Jan 2027` | ✅ AWS credits + swag | 18+, public AWS content | UG / PG / PhD |
+| [AWS Community Builders](#aws-community-builders) | Next: not announced (waitlist open; the 2026 window opened early Jan) | ✅ AWS credits + swag | 18+, public AWS content | UG / PG / PhD |
 | [Google Developer Groups on Campus: Organizer](#google-developer-groups-on-campus-organizer) | `~Apr–Jun 2027` | ✅ Event support + swag + Google credits | Students 1+ yr left | UG / PG |
 | [Microsoft Student Ambassadors](#microsoft-student-ambassadors) | `Rolling` (no application) | ✅ $150/mo Azure + M365 + VS Enterprise + swag | Any higher-ed student, any major | UG / PG / PhD |
 | [Hack Club](#hack-club) | `Rolling` | ✅ Grants + hardware + free stickers | Teens 13–18, anywhere | HS |
@@ -20,7 +20,7 @@
 | [Global Shapers (WEF)](#global-shapers-wef) | `Rolling` via local hub | ❌ Free to join | 18–27 at joining, near a hub city | UG / PG |
 | [AIESEC](#aiesec) | `Rolling` | ❌ You pay (program fee + travel) | 18–30 | UG / PG |
 | [Enactus](#enactus) | `Rolling` via campus team | ❌ Free to join (project funding via competitions) | Students on a member campus, mostly UG | UG / PG |
-| [Apple Swift Student Challenge](#apple-swift-student-challenge) | Next: `~Feb 2027` | ✅ Prize (WWDC trip for Distinguished Winners) | Students 13+ | HS / UG / PG |
+| [Apple Swift Student Challenge](#apple-swift-student-challenge) | **Feb 8–28, 2027** (submissions open) | ✅ Prize (WWDC trip for Distinguished Winners) | Students 13+ | HS / UG / PG |
 | [Google Gemini Student Ambassador (India)](#google-gemini-student-ambassador-india) | Next: `~Apr 2027` | ✅ Tiered rewards (Pixel, buds, vouchers) | Indian college students, any major | UG / PG |
 | [Notion Campus Leaders](#notion-campus-leaders) | Next: `~Apr–May 2027` (2026 window closed) | ✅ Event budget + swag + Notion Plus | University students with a club plan | UG / PG |
 | [Women Techmakers Ambassador](#women-techmakers-ambassador) | Next: `~Apr–Jun 2027` | ❌ Free to join (event support) | Women + allies, 18+ | UG / PG / PhD |
@@ -200,7 +200,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | 2026 done (winners announced May 2026). Next: `~Feb 2027` (three-week submission window) |
+| Deadline | Submissions open **Feb 8–28, 2027** (due Feb 28, 11:59 pm PST); new for 2027, the app can target any Apple platform, not only iPad/iPhone. Free Meet with Apple prep sessions on Jan 14 and Feb 4. 2026 winners were announced May 2026 |
 | Duration | Build an app playground in your own time |
 | Who | Students 13+ enrolled in an accredited institution (or equivalent); up to three lifetime wins |
 | Stipend | None; travel covered for Distinguished Winners only |
@@ -242,7 +242,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 2027` · applications open for two weeks each January; join the waitlist to get the link |
+| Deadline | No 2027 window announced on the official page as of Dec 2026, which offers a waitlist. Recent cycles opened for about two weeks in early January, so join the waitlist rather than assuming a date |
 | Duration | 1 year, renewable |
 | Who | 18+, anyone with public AWS content (blogs, talks, open source). Not student-specific; strong Cloud Club captains often get in |
 | Stipend | Credits + swag; no cash |
@@ -494,4 +494,4 @@ Join these on campus; they're the pipeline for most of the programs above.
 
 ---
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

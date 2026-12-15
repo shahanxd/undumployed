@@ -29,9 +29,9 @@
 | [Dubai Airshow 2027](#dubai-airshow-2027) | **Nov 15–19, 2027** | DWC, Dubai, UAE | Trade | Student/university registration |
 | [Farnborough International Airshow 2028](#farnborough-international-airshow-2028) | `~Jul 2028` (biennial) | Farnborough, UK | Trade + public day | Public day |
 | [LA 2028 Olympics](#la-2028-olympics) | Jul 14–30, 2028 | Los Angeles, USA | Ticketed | Volunteer program (opens ~2027) |
-| [Sony World Photography Awards: Student](#sony-world-photography-awards-student) | **Closes Nov 27, 2026** | Online | **Free** entry | Photography students 18–30 (college must register with WPO) |
-| [Wildlife Photographer of the Year 63](#wildlife-photographer-of-the-year-63) | `~Oct–Dec 2026` entries | Online | **Free** up to age 26 (last cycle's rule); £35 otherwise | Free for 17 and under and for 18–26 |
-| [World Press Photo Contest 2027](#world-press-photo-contest-2027) | `~Dec 2026–Jan 2027` | Online | **Free** | Any age (pro-level) |
+| [Sony World Photography Awards: Student](#sony-world-photography-awards-student) | Next: `~Nov 2027` (2027 round closed Nov 27, 2026; next cycle opens Jun 1, 2027) | Online | **Free** entry | Photography students 18–30 (college must register with WPO) |
+| [Wildlife Photographer of the Year 64](#wildlife-photographer-of-the-year-64) | Next: `~Oct–Dec 2027` entries (63 closed Dec 3, 2026) | Online | **Free** up to age 26 (WPY 63 rule); £35 otherwise | Free for 17 and under and for 18–26 |
+| [World Press Photo Contest 2027](#world-press-photo-contest-2027) | **Closes Jan 13, 2027, 13:00 CET** (opened Dec 1, 2026) | Online | **Free** | Any age (pro-level) |
 | [D&AD New Blood Awards 2027](#dad-new-blood-awards-2027) | `~Mar 2027 deadline` (briefs out ~Oct 2026) | Online | Free (survey voucher) or £15 | Students; non-students with under 6 months' paid creative work |
 | [One Show Young Ones 2027](#one-show-young-ones-2027) | `~Mar 2027 deadline` | Online | Low entry fee | Students only |
 | [Red Dot: Design Concept / Junior Prize 2027](#red-dot-design-concept--junior-prize-2027) | `~Jan–May 2027` | Online | Paid (reduced student fee) | Students |
@@ -254,12 +254,12 @@ Most are free or low-fee (each entry gives the cost) and judged by working profe
 
 ### Sony World Photography Awards: Student
 <!-- tags: stage=hs,ug,pg; field=media; region=remote; funding=prize; citizenship=any; gates=enrolled-only,age-limit; format=remote -->
-> **Deadline:** **Student competition closes Nov 27, 2026, 16:00 GMT** (Youth + Single Image close Jan 5, 2027; Series Jan 12, 2027; next cycle opens Jun 1, 2027) | **Access:** **Free**
+> **Deadline:** Next: `~Nov 2027` (the 2027 Student round closed Nov 27, 2026; Youth and Single Image close Jan 5, 2027 and Series Jan 12, 2027; the next awards cycle opens `~Jun 1, 2027`) | **Access:** **Free**
 
 | Field | Details |
 |-------|---------|
-| Who | Aged 18–30, on a photography programme at an institution registered with the World Photography Organisation (ask your college to register before Nov 27); Youth category 12–19 |
-| Prize | Winner: about €30,000 of Sony equipment for their institution; winner and shortlist flown to the London ceremony and exhibited. Brief-based (2027 theme "Journeys"), 5–10 images |
+| Who | Aged 18–30, on a photography programme at an institution registered with the World Photography Organisation (ask your college to register before the student round opens, ~Jun 2027); Youth category 12–19 |
+| Prize | Winner: about €30,000 of Sony equipment for their institution; winner and shortlist flown to the London ceremony and exhibited. Brief-based (the 2027 theme was "Journeys"; the next brief comes with the new cycle), 5–10 images |
 
 **Apply:** [worldphoto.org/sony-world-photography-awards/student](https://www.worldphoto.org/sony-world-photography-awards/student)
 
@@ -332,17 +332,17 @@ Most are free or low-fee (each entry gives the cost) and judged by working profe
 
 ### World Press Photo Contest 2027
 <!-- tags: stage=hs,ug,pg,phd,grad; field=media; region=remote; funding=prize; citizenship=any; gates=work-experience; format=remote -->
-> **Deadline:** `~Dec 2026–Jan 2027` (entries typically open early Dec, close mid-Jan) | **Access:** **Free**
+> **Deadline:** **Jan 13, 2027, 13:00 CET (Amsterdam time)**; entries opened Dec 1, 2026; winners announced Apr 8, 2027 | **Access:** **Free**
 
-**Who:** professional photojournalists/documentary photographers of any age, but student work is eligible if it meets the standard. There are six regional categories. **Apply:** [worldpressphoto.org/contest](https://www.worldpressphoto.org/contest)
+**Who:** professional photojournalists/documentary photographers of any age, but student work is eligible if it meets the standard, but you must prove professional status when registering (press card, association recommendation letter or a 2025/26 publication credit), so check you can before you start. Prizes: €1,000 per winner, €10,000 for Photo of the Year, plus a trip to Amsterdam. There are six regional categories. **Apply:** [worldpressphoto.org/contest](https://www.worldpressphoto.org/contest)
 
 ---
 
-### Wildlife Photographer of the Year 63
+### Wildlife Photographer of the Year 64
 <!-- tags: stage=hs,ug,pg,phd,grad; field=media; region=remote; funding=prize; citizenship=any; gates=age-limit; format=remote -->
-> **Deadline:** `~Oct–Dec 2026` entries for WPY 63 (WPY 62 closed Dec 4, 2025) | **Access:** **Free** for 17 and under and, last cycle, for entrants aged 18–26; £35 for everyone else
+> **Deadline:** Next: `~Oct–Dec 2027` entries for WPY 64 (WPY 63 ran Oct 19–Dec 3, 2026; the cycle repeats yearly) | **Access:** **Free** for 17 and under and, in the WPY 63 round, for entrants aged 18–26 (10 images for under-18s, 25 for 18–26); £35 for everyone else
 
-**Prize:** exhibition at the Natural History Museum, London; Grand Title and Young Grand Title. **Apply:** [nhm.ac.uk/wpy/competition](https://www.nhm.ac.uk/wpy/competition)
+**Prize:** exhibition at the Natural History Museum, London; Grand Title (up to £15,000 in the latest round) and Young Grand Title; WPY 63 added a Positive Action category. **Apply:** [nhm.ac.uk/wpy/competition](https://www.nhm.ac.uk/wpy/competition)
 
 ---
 
@@ -358,4 +358,4 @@ Most are free or low-fee (each entry gives the cost) and judged by working profe
 
 *[← Back to Events](README.md) | [Tech & developer →](tech-global.md) | [Research conferences →](research-conferences.md) | [India events →](india.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (past events rolled to next editions; before that October 2026, deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

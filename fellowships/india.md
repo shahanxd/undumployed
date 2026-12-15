@@ -25,25 +25,28 @@
 | [UGC NET-JRF](#ugc-net-jrf) | Next: June 2027 cycle `~Apr–May 2027` (Dec 2026 exam Dec 14–19) | ✅ ₹37k/mo | PG holders, humanities/social sci/commerce | PG → PhD |
 | [CSIR-UGC NET-JRF](#csir-ugc-net-jrf) | Next: June 2027 cycle `~Apr–May 2027` (Dec 2026 exam Dec 19, 22, 27) | ✅ ₹37k/mo | M.Sc/final-year science students | PG → PhD |
 | [Jagriti Yatra](#jagriti-yatra) | Next: Yatra 2027 applications `~Apr–Oct 2027` (Yatra 2026 runs Nov 23–Dec 8) | ✅ Partial (scholarships) | Ages 21–27 | UG+ |
-| [Young India Fellowship](#young-india-fellowship) | **Nov 29, 2026** (priority) · **Jan 10, 2027** (Round 1) · **Mar 21, 2027** (Round 2, final) | ✅ 25–100% tuition waiver | Graduates, any discipline, no age limit | UG+ |
-| [LAMP Fellowship](#lamp-fellowship) | Opens **Nov 29, 2026**; closes `~late Dec 2026` (2027-28 cycle) | ✅ ₹23k/mo | Graduates ≤25, Indian citizens | UG+ |
-| [Amazon Future Engineer Scholarship](#amazon-future-engineer-scholarship) | **Nov 30, 2026** (for 2026-27 first-years) | ✅ ₹50k/yr + laptop | Women, first-year B.E./B.Tech (CS/IT preferred), income <₹4L | UG |
-| [Central Sector Scholarship (PM-USP CSSS)](#central-sector-scholarship-pm-usp-csss) | **Nov 30, 2026** (fresh 2026-27 applications; renewals closed Oct 31) | ✅ ₹12k–20k/yr | Top-20-percentile Class 12, income <₹4.5L | UG / PG |
-| [PM YASASVI](#pm-yasasvi) | **Nov 30, 2026** (NSP fresh applications) | ✅ ₹75k–1.25L/yr | OBC/EBC/DNT, Class 9 & 11 | HS |
-| [National Scholarship Portal (NSP) schemes](#national-scholarship-portal-nsp-schemes) | **Nov 30, 2026** (most post-matric & higher-ed schemes; pre-matric closed Oct 31) | ✅ Varies | SC/ST/OBC/minority/PwD/EWS students | HS / UG / PG |
-| [ONGC Foundation Scholarship](#ongc-foundation-scholarship) | ⚠️ Unverified: ~Nov 30, 2026 (2026-27 call reported open from Oct 18) | ✅ ₹48k/yr | SC/ST/OBC/Gen-EWS first-year engg/MBBS/MBA/geo | UG / PG |
-| [Teach For India Fellowship](#teach-for-india-fellowship) | **Dec 6, 2026** (current round; window runs to ~Mar 2027) | ✅ ₹30k/mo + housing | Graduates by Jun 2027 | UG+ |
-| [INSPIRE SHE](#inspire-she) | ⚠️ Unverified: ~Dec 7, 2026 (SHE-2025 call reported open, for 2025 Class 12 passers) | ✅ ₹80k/yr | Top 1% Class 12, B.Sc/Int. M.Sc natural sciences | UG |
+| [Young India Fellowship](#young-india-fellowship) | **Jan 10, 2027** (Round 1) · **Mar 21, 2027** (Round 2, final); priority date Nov 29 has passed | ✅ 25–100% tuition waiver | Graduates, any discipline, no age limit | UG+ |
+| [LAMP Fellowship](#lamp-fellowship) | **Dec 19, 2026** (11:59 PM IST); online test **Jan 3, 2027** | ✅ ₹23k/mo | Graduates ≤25, Indian citizens | UG+ |
+| [Amazon Future Engineer Scholarship](#amazon-future-engineer-scholarship) | Next: ~Nov 2027 | ✅ ₹50k/yr + laptop | Women, first-year B.E./B.Tech (CS/IT preferred), income <₹4L | UG |
+| [Central Sector Scholarship (PM-USP CSSS)](#central-sector-scholarship-pm-usp-csss) | Next: ~Nov 2027 | ✅ ₹12k–20k/yr | Top-20-percentile Class 12, income <₹4.5L | UG / PG |
+| [PM YASASVI](#pm-yasasvi) | Next: ~Nov 2027 | ✅ ₹75k–1.25L/yr | OBC/EBC/DNT, Class 9 & 11 | HS |
+| [National Scholarship Portal (NSP) schemes](#national-scholarship-portal-nsp-schemes) | Next: ~Nov 2027 | ✅ Varies | SC/ST/OBC/minority/PwD/EWS students | HS / UG / PG |
+| [ONGC Foundation Scholarship](#ongc-foundation-scholarship) | Next: ~Nov 2027 | ✅ ₹48k/yr | SC/ST/OBC/Gen-EWS first-year engg/MBBS/MBA/geo | UG / PG |
+| [Teach For India Fellowship](#teach-for-india-fellowship) | **Feb 7, 2027** (11:59 PM IST, current round) | ✅ ₹30k/mo + housing | Graduates by Jun 2027 | UG+ |
+| [INSPIRE SHE](#inspire-she) | Next: `~Nov 2027` (SHE-2025 call closed **Dec 7, 2026**; scheme was redesigned) | ✅ ₹80k/yr | Top 1% Class 12, B.Sc/Int. M.Sc natural sciences | UG |
 | [Olympiad pathway (HBCSE)](#olympiad-pathway-hbcse) | Informatics: ZCO **Dec 12, 2026** (ZIO held Nov 21); maths/science Next ~Jun 2027 | ✅ Free; opens NIUS/IISER doors | Class 8–12 | HS |
 | [HDFC Parivartan ECSS](#hdfc-parivartan-ecss) | **Dec 15, 2026** (extended from Oct 31) | ✅ Up to ₹75k | Class 1 → PG, income ≤₹2.5L | HS / UG / PG |
 | [Bhumi Fellowship](#bhumi-fellowship) | **Dec 25, 2026** (2027 cohort) | ✅ ₹30k/mo | Ages 20–30, grads/final-year UG; Tamil Nadu | UG+ |
 | [PM Scholarship Scheme (KSB)](#pm-scholarship-scheme-ksb) | **Dec 31, 2026** (fresh 2026-27 applications) | ✅ ₹2.5–3k/mo | Wards of ex-servicemen/ex-Coast Guard | UG |
-| [Gandhi Fellowship](#gandhi-fellowship) | **Open now** for the 2027-29 batch; no published cutoff | ✅ ₹24,500/mo | Graduates by Jun 2027, ≤26 | UG+ |
+| [FFE Scholarship (Engineering, MBBS, Law)](#ffe-scholarship-engineering-mbbs-law) | **Dec 31, 2026** (new first-year applicants) | ✅ ₹50,000+/yr + mentoring | First-year B.E./B.Tech, MBBS, 5-yr law; entrance-rank cut-offs; income ≤₹4L | UG |
+| [AICTE Pragati and Saksham Scholarships](#aicte-pragati-and-saksham-scholarships) | `~Dec 31, 2026` (extended on NSP from Oct 31; confirm on scholarships.gov.in) | ✅ ₹50,000/yr | Girls (Pragati) / ≥40% disability (Saksham), first-year AICTE degree or diploma, income <₹8L | UG |
+| [Gandhi Fellowship](#gandhi-fellowship) | **Mar 31, 2027** (2027-29 batch; reviewed on a rolling basis) | ✅ ₹24,500/mo | Graduates by Jun 2027, ≤26 | UG+ |
 | [ATL Marathon](#atl-marathon) | ⚠️ Unverified: no 2026-27 call found (Nov 2026) | ✅ Prize/internship | Class 6–12, any school | HS |
+| [Azim Premji Scholarship](#azim-premji-scholarship) | Submissions **Jan 10–31, 2027** (Round 2; register and upload documents now) | ✅ ₹30k/yr, up to ₹1.5L | Girls from govt schools in 21 states/UTs, first-year UG/diploma | UG |
 | [NIUS (HBCSE)](#nius-hbcse) | ~Jan–Mar 2027 | ✅ Travel + stay | First/second-year science UG | UG |
 | [India Fellow](#india-fellow) | ~Jan–May 2027 (18th cohort) | ✅ Stipend | Graduates 20–30 | UG+ |
 | [YUVIKA (ISRO)](#yuvika-isro) | ~Feb–Mar 2027 | ✅ Full (travel, stay) | Class 9 | HS |
-| [DBT-JRF (BET)](#dbt-jrf-bet) | ~Feb–Mar 2027 | ✅ ₹37k/mo | M.Sc/M.Tech biotech & allied | PG → PhD |
+| [DBT-JRF (BET)](#dbt-jrf-bet) | `~Mar–Apr 2027` (2026: applications Mar 19–Apr 9, test May 17; 2027 notice not out yet) | ✅ ₹37k/mo | M.Sc/M.Tech biotech & allied | PG → PhD |
 | [TalentSprint WE (Google)](#talentsprint-we-google) | ~Feb–May 2027 (Cohort 7) | ✅ 100% fee + ₹1L | First-year women in CSE/ECE/EEE/IT | UG |
 | [ICMR-JRF](#icmr-jrf) | ~Apr–May 2027 | ✅ ₹37k/mo | M.Sc life/social sci, ≤28 | PG → PhD |
 | [NMMS](#nmms) | Next: `~Aug–Nov 2027` (state exam; 2026-27 NSP applications closed Nov 15) | ✅ ₹12k/yr | Class 8, income <₹3.5L | HS |
@@ -201,15 +204,15 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Unverified: ~Dec 7, 2026. News reports (Nov 16, 2026) say DST has opened the SHE-2025 call for students who passed Class 12 in 2025, closing Dec 7 on the INSPIRE portal. We could not load the portal to confirm. DST had said in Jul 2026 that the scheme was being redesigned, not scrapped |
+| Deadline | Next: `~Nov 2027`, unannounced. The SHE-2025 call for students who passed Class 12 in 2025 ran **Nov 7–Dec 7, 2026** (23:59 IST) on the INSPIRE portal and is closed. DST had said in Jul 2026 that the scheme was being redesigned, not scrapped; the call offered 12,000 scholarships |
 | Duration | Up to 5 years (B.Sc/B.S./Int. M.Sc) |
 | Who | Top 1% Class 12 board, or JEE Adv/NEET top-10,000, or IISER/NISER/DAE-CBS admits, or Olympiad medallists; enrolled in **natural sciences** (not engineering); age 17–22 |
-| Stipend | ₹60,000/yr + ₹20,000 summer research mentorship |
+| Stipend | ₹5,000/month (₹60,000/yr), plus a ₹20,000/yr mentorship grant in the 3rd and 4th years |
 | Stage | UG |
 
 **What it is:** DST's Scholarship for Higher Education, the successor to KVPY. Historically ~12,000 awards a year for basic-science undergrads.
 
-**Reality check:** If you passed Class 12 in 2025 and are in a natural-science degree, check the INSPIRE portal now; the reported call is short and needs a department endorsement letter, so ask for it early. No call has been reported yet for 2026 Class 12 passers. Apply only through online-inspire.gov.in.
+**Reality check:** The SHE-2025 call is closed; it covered only 2025 Class 12 passers aged 17–22 in natural-science degrees and needed a department endorsement form. The redesigned scheme may change the eligibility cohort, so if you passed Class 12 in 2026 do not assume the same rules. Watch online-inspire.gov.in and apply only there.
 
 **Apply:** [online-inspire.gov.in](https://online-inspire.gov.in)
 
@@ -336,6 +339,26 @@
 ---
 
 ## Undergraduate & PG scholarships
+
+### AICTE Pragati and Saksham Scholarships
+<!-- tags: stage=ug; field=any; region=india; funding=stipend; citizenship=indian-only; gates=women-only,diversity,enrolled-only; format=in-person -->
+> **Type:** Government scholarship (technical education) | **Location:** India | **Funded:** ✅ ₹50,000 per year
+
+| Field | Details |
+|-------|---------|
+| Deadline | `~Dec 31, 2026` on the National Scholarship Portal. AICTE's 2026-27 notice (Jun 2026) set Oct 31; the NSP scheme list has since extended it, as reported in early Dec 2026, so confirm on scholarships.gov.in. Institute verification runs to `~Jan 15, 2027` |
+| Duration | Degree: up to 4 years (3 for lateral entry); diploma: up to 3 years (2 for lateral entry) |
+| Who | Pragati: girls (up to two per family) admitted to the first year, or second year by lateral entry, of an AICTE-approved degree or diploma. Saksham: students with 40% or more disability, same entry rules. Family income under ₹8L/yr; no other scholarship or stipend; gap since the qualifying exam ≤2 years |
+| Stipend | ₹50,000/yr as a lump sum for fees, a computer, books and equipment, paid by DBT |
+| Stage | UG |
+
+**What it is:** AICTE's two flagship scholarships for technical education. Pragati has 10,000 awards (5,000 degree + 5,000 diploma) across 23 states/UTs, and all eligible girls from the north-eastern states and several UTs get it. Saksham covers all eligible students with disabilities. A third scheme, Swanath (orphans and wards of martyred personnel), runs on the same portal.
+
+**Reality check:** Your college has to verify the form on NSP before the cut-off, so apply and then chase the scholarship office. Pragati ranks on Class 12 marks (degree) or Class 10 (diploma). Holding any other scholarship or stipend rules you out, or you must refund. You can file for both Pragati and Saksham but get only one.
+
+**Apply:** [scholarships.gov.in](https://scholarships.gov.in/Students) (guidelines at [aicte.gov.in](https://aicte.gov.in/schemes/students-development-schemes))
+
+---
 
 ### Reliance Foundation UG Scholarship
 <!-- tags: stage=ug; field=any; region=india; funding=stipend; citizenship=indian-only; gates=enrolled-only; format=in-person -->
@@ -497,6 +520,26 @@
 
 ---
 
+### Azim Premji Scholarship
+<!-- tags: stage=ug; field=any; region=india; funding=stipend; citizenship=indian-only; gates=women-only,enrolled-only; format=in-person -->
+> **Type:** Scholarship for girls | **Location:** India | **Funded:** ✅ ₹30,000/yr for the whole first degree (up to ₹1.5 lakh)
+
+| Field | Details |
+|-------|---------|
+| Deadline | Round 2 submissions **Jan 10–31, 2027** (Round 1 for the 2026 cohort is closed). If you missed Round 1, register and upload your documents now and submit in the January window. Renewals for the 2024 and 2025 cohorts run separately |
+| Duration | Until the degree or diploma ends (2–5 years) |
+| Who | Girls who passed both Class 10 and Class 12 as regular students at a government school or college in Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chhattisgarh, Delhi, Jharkhand, Karnataka, Madhya Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Odisha, Puducherry, Rajasthan, Sikkim, Telangana, Tripura, Uttar Pradesh or Uttarakhand, and are in the first year (2026-27) of a first regular UG degree or diploma anywhere in India. Not distance mode |
+| Stipend | ₹30,000/yr, usable for tuition or other education costs |
+| Stage | UG |
+
+**What it is:** The Azim Premji Foundation's scholarship for girls from government schools to finish college. It is not based on marks, caste, income or religion. The Foundation says more than 1.9 lakh girls have received it since 2024.
+
+**Reality check:** The gate is your schooling, not your marks: Class 10 or 12 at a private school rules you out, and so does admission to Azim Premji University or any Wipro scholarship such as [Wipro Santoor](#wipro-santoor-womens-scholarship). Second-years and above cannot apply as new applicants. It is free at every stage; ignore anyone who asks for money.
+
+**Apply:** [azimpremjifoundation.org → Applications](https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship/applications/)
+
+---
+
 ### Amazon Future Engineer Scholarship
 <!-- tags: stage=ug,pg; field=cs,ai,ee; region=india; funding=stipend; citizenship=indian-only; gates=women-only,diversity,enrolled-only; format=in-person -->
 > **Type:** Scholarship for women in CS | **Location:** India | **Funded:** ✅ ₹50,000/yr until graduation + laptop
@@ -514,6 +557,26 @@
 **Reality check:** Apply in your first year; second-years can't enter. It's women-only and strictly need-based: an FFE volunteer checks your family's finances, and selection is partly first-come, so don't leave it to the last day. If you miss it, FFE's own general scholarship runs to Dec 31.
 
 **Apply:** [ffe.org/amazon-future-engineer](https://ffe.org/amazon-future-engineer/)
+
+---
+
+### FFE Scholarship (Engineering, MBBS, Law)
+<!-- tags: stage=ug; field=cs,ee,mech,civil,med,law; region=india; funding=stipend; citizenship=indian-only; gates=enrolled-only; format=in-person -->
+> **Type:** Merit-cum-means scholarship | **Location:** India | **Funded:** ✅ ₹50,000 or more a year (FFE, Oct 2026) + mentoring and training
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Dec 31, 2026** for new first-year applicants (FFE's 2026-27 scholarship policy; the season opened Aug 1, 2026). Renewals use a separate login |
+| Duration | The length of the course, renewed each year |
+| Who | First-year (2026-27) B.E./B.Tech, 5-year integrated dual-degree M.Tech, MBBS or 5-year integrated law; Class 12 passed after 2024; admitted on the open (general) rank within FFE's state-wise cut-offs, which run from about 500 to 1,30,000 on JEE Main, 50,000 on NEET and 7,000 on CLAT; gross family income up to ₹4L/yr per the FFE policy. B.Arch, BDS, nursing and lateral entry are not eligible |
+| Stipend | ₹50,000 or more a year |
+| Stage | UG |
+
+**What it is:** A Bengaluru trust that backs students who did well in state or national entrance exams but cannot afford a professional course. Beyond the money, scholars get mentoring from industry professionals, English and aptitude training, Coursera courses and mock interviews.
+
+**Reality check:** The rank cut-offs are strict and use the general rank, not the category rank, so check your state's row on FFE's table before you start. An FFE volunteer verifies your family's finances, and you need fee receipts, an income proof and your counselling letter. Related routes run through the same trust: [Amazon Future Engineer](#amazon-future-engineer-scholarship) for women, and the WSP-FFE scholarship for government colleges (applicants told by Feb 15, 2027).
+
+**Apply:** [ffe.org/scholarships](https://ffe.org/scholarships)
 
 ---
 
@@ -605,7 +668,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | Class of 2028 (2027 intake): priority deadline **Nov 29, 2026**, Round 1 **Jan 10, 2027**, Round 2 **Mar 21, 2027** (final). You can apply once per cycle; review is rolling, decisions come at the end of each round. |
+| Deadline | Class of 2028 (2027 intake): priority deadline **Nov 29, 2026** (passed), Round 1 **Jan 10, 2027**, Round 2 **Mar 21, 2027** (final). You can apply once per cycle; review is rolling, decisions come at the end of each round. |
 | Duration | 1 year residential, Jul 2027 to early Jul 2028 |
 | Who | Completed UG in any discipline (final-years graduating by summer 2027 OK); no age limit (Class of 2027 ranges 20–33) |
 | Stipend | Fee (2027 intake): tuition ₹7.98L + residence ₹2.28L + meals. Chancellor's Scholarship or a 25% tuition waiver with every offer; need-based form opens for one week after each round's offers; "no admitted Fellow pays the full fee" |
@@ -625,9 +688,9 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | Applications for 2027-28 open **Nov 29, 2026** (PRS notice); close `~late Dec 2026` (2026-27 closed Dec 21, 2025). Online test in January, then interviews; results by end-March |
+| Deadline | **Dec 19, 2026**, 11:59 PM IST for the 2027-28 batch (opened Nov 29; the form cannot be saved part-way, so prepare both essays first). Shortlisted applicants take a mandatory two-hour online test on **Jan 3, 2027**, then interviews; the fellowship starts mid-June 2027 |
 | Duration | ~11 months, Jun/Jul 2027 → Apr 2028 (Monsoon to Budget session) |
-| Who | Indian citizens, bachelor's degree completed before the fellowship starts, age ≤25 (2026-27 rule: born on or after Jun 1, 2000) |
+| Who | Indian citizens, bachelor's degree completed before the fellowship starts, age ≤25 (2027-28: born on or after Jun 1, 2001; OCI/PIO card holders are not eligible) |
 | Stipend | ₹23,000/month; no housing |
 | Stage | UG+ |
 
@@ -645,7 +708,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 6, 2026** (11:59 PM IST, current round; the Sep 13 and Nov 1 rounds have passed). The 2027 cycle runs Jul 2026–Mar 2027 with one application per cycle; earlier rounds get city preference |
+| Deadline | **Feb 7, 2027** (11:59 PM IST; the current round on apply.teachforindia.org, after the Sep, Nov 1 and Dec 6 rounds). The 2027 cycle runs Jul 2026–Mar 2027 with one application per cycle; earlier rounds get city preference |
 | Duration | 2 years, from Jun 2027 (residential institute + full-time teaching Grades 1–10) |
 | Who | Indian citizens/OCI with a bachelor's degree completed by Jun/Jul 2027; any discipline |
 | Stipend | ₹30k/mo + HRA + health cover up to ₹1L; year-1 summer internship option |
@@ -665,9 +728,9 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ~Nov 2026–Apr 2027 (expected) for the 2027-29 batch, reviewed on a rolling basis once open; batch starts ~Jul 2027 |
+| Deadline | **Mar 31, 2027** ("Apply before 31 Mar 2027" on the fellowship's own application portal; posted Sep 25, 2026). Applications are reviewed on a rolling basis, so apply early; the batch starts `~Jul 2027` |
 | Duration | 23 months, full-time residential |
-| Who | Graduates (any discipline) by Jun 2027; ≥55% in Class 10, 12, graduation; age ≤25, or 26–29 with ≥1 year full-time work |
+| Who | Graduates (any discipline) by Jun 2027; ≥55% in Class 10, 12, graduation; age 26 or younger on Jun 30, 2027; the 55% is an average across Class 10, Class 12 and graduation; past fellows cannot reapply |
 | Stipend | ₹24,500/mo all-in |
 | Stage | UG+ |
 
@@ -765,7 +828,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Open now**: 2027 cohort applications opened Aug 15, 2026; no closing date published (spots limited, apply early) |
+| Deadline | **Dec 25, 2026** for the 2027 cohort (applications opened Aug 15, 2026; spots are limited, so apply early) |
 | Duration | 2 years |
 | Who | Indian citizens aged 20–30; graduates or final-year UG students, any discipline; full-time (no parallel job or course); English required, Tamil not |
 | Stipend | ₹30,000/month grant (all-inclusive) + health insurance; housing only during basecamp, after which rent and food are on you |
@@ -1051,7 +1114,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ~Feb–Mar 2027 applications; Biotechnology Eligibility Test ~Apr 2027 |
+| Deadline | `~Mar–Apr 2027` applications and `~May 2027` test, run by NTA for DBT (the 2026 round: applications Mar 19–Apr 9, Biotechnology Eligibility Test May 17). No 2027 notice had been posted by Dec 2026; watch rcb.res.in/BET |
 | Duration | 5 years |
 | Who | M.Sc/M.Tech/M.V.Sc in biotechnology & allied; ≥60%; age ≤28; Category-I gets fellowship, Category-II can be taken by DBT-supported institutes |
 | Stipend | Paid via RCB |
@@ -1195,4 +1258,4 @@
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Study Abroad](study-abroad.md) | [Research & Networking](research-and-networking.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (deadline sweep of the Dec–Mar scholarships and fellowships; other entries as of October 2026). Deadlines shift, so always confirm on the official site before applying.*

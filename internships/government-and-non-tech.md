@@ -11,9 +11,10 @@
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
 | [MEA Internship Programme](#mea-internship-programme) | Next: Term I call `~Jan–Feb 2027` (Apr–Sep; Term II closed Oct 5) | ✅ ₹10,000/month + airfare | Indian graduates ≤ 25; each term open to half the states/UTs | UG (final) / PG |
+| [MoSPI National Internship in Official Statistics (NIOS)](#mospi-national-internship-in-official-statistics-nios) | Next: Phase I `~Feb–Mar 2027` (2026-27 Phase I ran Feb 20–Mar 20, 2026; Phase II Aug 3–31, 2026) | ✅ ₹10,000/month | UG (2nd yr done) / PG / PhD / recent grads with a stats or maths paper | UG / PG / PhD |
 | [NITI Aayog Internship](#niti-aayog-internship) | Rolling: applications open 1st–10th of every month | ❌ Unpaid | UG (2+ yrs done), PG, research scholars | UG / PG / PhD |
-| [IMF Fund Internship Program](#imf-fund-internship-program) | **Dec 5, 2026** | ✅ Paid + travel | PhD (econ) / Master's | PG / PhD |
-| [RBI Summer Internship & Research Internship](#rbi-summer-internship--research-internship) | Research: **Jul–Nov 2026** (Jan 2027 batch), then Jan–May 2027; Summer: `~Oct–Dec 2026` ⚠️ | ✅ Stipend (Research ₹45,000/month) | Penultimate-yr PG or law students; graduates heading for a PhD | UG (law) / PG / PhD |
+| [IMF Fund Internship Program](#imf-fund-internship-program) | Next: ~Dec 2027 | ✅ Paid + travel | PhD (econ) / Master's | PG / PhD |
+| [RBI Summer Internship & Research Internship](#rbi-summer-internship--research-internship) | Summer: **Oct 15 to Dec 15, 2026** (closes tomorrow) · Research: **Jul–Nov 2026** (Jan 2027 batch), then Jan–May 2027 | ✅ Summer ₹25,000/month · Research ₹45,000/month | Penultimate-yr PG or law students; graduates heading for a PhD | UG (law) / PG / PhD |
 | [Wire services & foreign bureaus: Reuters, AP, AFP, BBC India](#wire-services--foreign-bureaus-reuters-ap-afp-bbc-india) | Reuters `~Nov–Dec 2026`; AP plans due early 2027; BBC India trainees closed Aug 2026 | ✅ Paid (Reuters/AP/BBC); AFP varies | Journalism students, final yr/PG | UG / PG |
 | [SEBI, Ministry of Finance (DEA), MeitY, NIC internships](#sebi-ministry-of-finance-dea-meity-nic-internships) | MeitY/NIC: Next `~Apr 2027` (2026 closed Apr 29); SEBI, DEA: no call since 2022 | ✅ ₹10,000/month (MeitY/NIC) | UG/PG CS, electronics, law, econ (MeitY/NIC); PG/PhD econ, law, finance (DEA) | UG / PG |
 | [J-PAL South Asia: RA & summer interns](#j-pal-south-asia-ra--summer-interns) | RA `Rolling`; interns `~Jan–Mar 2027` | ✅ Paid | Econ/stats/public policy UG & PG | UG / PG |
@@ -68,15 +69,15 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Research Internship** (batches start Jan 1 and Jul 1): applications **Jul–Nov 2026** for the Jan 2027 batch, then Jan–May 2027 for the Jul 2027 batch; email the form, CV, references and SoP to the department you want. **Summer Internship** (Apr–Jul 2027): applications `~Oct–Dec 2026` via the RBI Opportunities portal. ⚠️ Unverified: the summer call has run mid-Oct to mid-Dec in recent years; confirm on the portal |
-| Duration | Summer: 2–3 months. Research: 6 months, extendable six months at a time (2 years max) |
-| Who | Summer: penultimate-year students of a PG course (management, statistics, law, commerce, economics, econometrics, banking, finance), a 5-year integrated law course or a 3-year LLB; up to 125 interns. Research: Indian or foreign graduates heading for a PhD, with a PG in economics, statistics, finance or international trade, an MBA (Finance), or a B.E./B.Tech/B.Sc (CS) or data-science degree for DSIM/DEPR |
-| Stipend | Research ₹45,000/month (find your own housing in Mumbai). Summer ~₹20,000/month ⚠️ Unverified |
+| Deadline | **Research Internship** (batches start Jan 1 and Jul 1): applications **Jul–Nov 2026** for the Jan 2027 batch, then Jan–May 2027 for the Jul 2027 batch; email the form, CV, references and SoP to the department you want. **Summer Placement** (Apr–Jul 2027): online form **Oct 15 to Dec 15, 2026** on the RBI Opportunities portal, for the RBI office of the state where your college is; interviews Jan–Feb, results Feb–Mar |
+| Duration | Summer: up to 3 months within Apr–Jul. Research: 6 months, extendable six months at a time (2 years max) |
+| Who | Summer: penultimate-year students of a PG course (management, statistics, law, commerce, economics, econometrics, banking, finance), a 5-year integrated law course or a 3-year LLB; up to 200 selected a year. Research: Indian or foreign graduates heading for a PhD, with a PG in economics, statistics, finance or international trade, an MBA (Finance), or a B.E./B.Tech/B.Sc (CS) or data-science degree for DSIM/DEPR |
+| Stipend | Research ₹45,000/month (find your own housing in Mumbai). Summer ₹25,000/month from April 2027 + AC II-tier return rail fare (arrange your own stay) |
 | Stage | UG (law) / PG / PhD |
 
 **What it is:** The Summer Internship attaches you to a department (monetary policy, financial stability, fintech, legal, HR) for a supervised project. The Research Internship (DEPR, DSIM, Financial Stability or International Department; at most 20 a year) is a real pre-doc: you co-author working papers with RBI economists, and it's a recognised springboard to econ PhDs abroad.
 
-**Reality check:** Summer slots are few (up to 125) and skew to top B-schools, DSE, JNU, ISI, IGIDR, NLUs. Research Internship wants econometrics + coding (Stata/R/Python) and a writing sample. Law is the one undergraduate route: penultimate-year LLB and 5-year integrated law students can apply.
+**Reality check:** Summer slots are limited (up to 200) and skew to top B-schools, DSE, JNU, ISI, IGIDR, NLUs. Research Internship wants econometrics + coding (Stata/R/Python) and a writing sample. Law is the one undergraduate route: penultimate-year LLB and 5-year integrated law students can apply.
 
 **Apply:** [opportunities.rbi.org.in](https://opportunities.rbi.org.in/) → Internships · Research Internship scheme and form: [rbi.org.in](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3496)
 
@@ -99,6 +100,26 @@
 **Reality check:** Competitive, but state-wise merit lists and priority for aspirational districts mean applicants from small-town India have a real shot. Apply as early in the window as possible; a clear regional/thematic interest statement matters.
 
 **Apply:** [internship.mea.gov.in](https://internship.mea.gov.in/)
+
+---
+
+### MoSPI National Internship in Official Statistics (NIOS)
+<!-- tags: stage=ug,pg,phd; field=math,econ,cs,policy; region=india; funding=stipend; citizenship=any; gates=; format=in-person -->
+> **Type:** Government internship (Ministry of Statistics & Programme Implementation) | **Location:** New Delhi (Group A) or MoSPI regional offices / state statistics directorates across India (Group B) | **Funded:** ✅ ₹10,000/month
+
+| Field | Details |
+|-------|---------|
+| Deadline | Two application phases a year on the NIOS portal. The 2026-27 Phase I window was Feb 20 to Mar 20, 2026 and Phase II was Aug 3 to 31, 2026. Next Phase I: `~Feb–Mar 2027` (not announced yet) |
+| Duration | 2 to 6 months. Current students can only take 2–3 month slots; graduates and PhD scholars can take 2–6 months |
+| Who | UG students who have finished 2nd year / 4th semester with at least one statistics or maths paper and 75%+ in Class 12; PG students with a stats or maths paper (or PhD scholars in statistics, economics, demography and similar) with 70%+ in graduation; graduates of the last two years with 70%+. Apply to Group A or Group B, not both |
+| Stipend | ₹10,000/month, paid after each monthly progress report; ₹500/day for field visits (max 10 days) at regional offices. No travel allowance; arrange your own stay |
+| Stage | UG / PG / PhD |
+
+**What it is:** A government-run placement in the national statistics office: national accounts, price indices, surveys such as PLFS and ASUSE, data informatics (Python, web apps, ML) and research on official data. You write a report at the end and get a government certificate.
+
+**Reality check:** Selection is by aggregate marks and your office preference, so marks and place choice decide it, not a long interview loop. Since MoSPI pays nothing for travel or lodging, a Group B office in your home state is the cheapest route. The Delhi data-informatics slots are the ones with real coding content.
+
+**Apply:** [internship.mospi.gov.in](https://internship.mospi.gov.in/)
 
 ---
 
@@ -588,4 +609,4 @@ Pre-doc and RA-style roles for economics and statistics students. Most pay, and 
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Tech Companies](tech-companies.md) | [Finance, Quant & Consulting](finance-quant-consulting.md) | [Fellowships: India](../fellowships/india.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (partial sweep: rows with an official 2027 date were updated; the rest still carry last cycle's pattern; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

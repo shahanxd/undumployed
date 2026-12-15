@@ -30,33 +30,54 @@ made in delhi, mostly with students in india in mind (class 9 to phd, any field)
 
 ---
 
-## ⚡ Closing in December 2026
+## ⚡ Closing soon: mid-December 2026 to mid-January 2027
 
 | Deadline | Opportunity | What | For |
 |----------|-------------|------|-----|
-| **Dec 1** | [NGSF Internship Program](internships/research-india.md#ngsf-internship-program-next-gen-scientists-foundation) | ₹6,000/mo + train fare | UG / PG life-science, Indian institutes, PI-accepted |
-| **Dec 1** | [HKPFS: Hong Kong PhD Fellowship](fellowships/study-abroad.md#hong-kong-phd-fellowship-scheme-hkpfs) | HK$344k/yr | PhD, any field, 8 HK univs |
-| **Dec 1** | [Advent of Code](competitions/competitive-programming.md#advent-of-code) | ❌ Free | anyone |
-| **Dec 2** | [Topcoder](competitions/competitive-programming.md#topcoder) | Tournament cash prizes | Topcoder members |
-| **Dec 2** | ⚡ [Gemma 4 Developer Agent Competition (Kaggle)](competitions/case-business-and-research.md#gemma-4-developer-agent-competition-kaggle) | $110k prizes | 18+, teams of up to 5, online |
-| **Dec 5** | [IMF Fund Internship Program](internships/government-and-non-tech.md#imf-fund-internship-program) | Paid + travel | PhD (econ) / Master's |
-| **Dec 5** | [Putnam](competitions/competitive-programming.md#putnam-competition) | Cash prizes | UG at US/Canadian universities |
-| **Dec 6** | [Teach For India Fellowship](fellowships/india.md#teach-for-india-fellowship) | ₹30k/mo + housing | Graduates by Jun 2027 |
-| **Dec 8** | [Gates Cambridge](fellowships/study-abroad.md#gates-cambridge-scholarship) | Full | PhD / master's, any country |
-| **Dec 8** | [Harding Distinguished Scholars (Cambridge)](fellowships/study-abroad.md#harding-distinguished-postgraduate-scholars-cambridge) | Full | PhD, any field |
-| **Dec 8** | [Cambridge Trust / Nehru Trust](fellowships/study-abroad.md#cambridge-trust--jawaharlal-nehru-memorial-scholarships) | Full / partial | Master's & PhD; Nehru = Indian PhD |
-| **Dec 8** | [Shell Eco-marathon](competitions/case-business-and-research.md#shell-eco-marathon) | Prizes | university teams |
-| **Dec 12** | [Olympiad pathway (HBCSE)](fellowships/india.md#olympiad-pathway-hbcse) | Free; opens NIUS/IISER doors | Class 8–12 |
-| **Dec 15** | [Purdue SURF](internships/research-global.md#purdue-surf) | $6,500 stipend | UG, incl. international institutions |
-| **Dec 15** | [EPFL Excellence Fellowship](fellowships/study-abroad.md#epfl-masters-excellence-fellowships) | CHF 10k/sem | Master's, top results |
-| **Dec 15** | [MBZUAI](fellowships/study-abroad.md#mbzuai-full-scholarship-abu-dhabi) | PhD funded; MSc only with an assistantship / merit award | MSc / PhD in AI |
-| **Dec 15** | [HDFC Parivartan ECSS](fellowships/india.md#hdfc-parivartan-ecss) | Up to ₹75k | Class 1 → PG, income ≤₹2.5L |
 | **Dec 15** | [ACM-W Scholarships](fellowships/research-and-networking.md#acm-w-scholarships-for-conference-attendance) | up to $1,200 | Women students in computing |
+| **Dec 15** | [EPFL Excellence Fellowship](fellowships/study-abroad.md#epfl-masters-excellence-fellowships) | CHF 10k/sem | Master's, top results |
+| **Dec 15** | [Empresario (IIT Kharagpur)](startups/README.md#empresario-iit-kharagpur) | Prizes (₹50L listed), mentoring, incubation | students to working professionals, worldwide |
+| **Dec 15** | [HDFC Parivartan ECSS](fellowships/india.md#hdfc-parivartan-ecss) | Up to ₹75k | Class 1 → PG, income ≤₹2.5L |
+| **Dec 15** | [ICTS Bengaluru: S. N. Bhatt Summer Fellowship](internships/research-india.md#icts-bengaluru-s-n-bhatt-summer-fellowship) | Stipend + accommodation | 3rd yr+ UG, MSc; physics/maths |
+| **Dec 15** | [MBZUAI](fellowships/study-abroad.md#mbzuai-full-scholarship-abu-dhabi) | PhD funded; MSc only with an assistantship / merit award | MSc / PhD in AI |
 | **Dec 15** | [Non-Trivial Fellowship](startups/README.md#non-trivial-fellowship) | $10k scholarships + project grants | ages 14–20, pre-university |
+| **Dec 15** | [Purdue SURF](internships/research-global.md#purdue-surf) | $6,500 stipend | UG, incl. international institutions |
+| **Dec 16** | [ETH Zurich SSRF](internships/research-global.md#eth-zurich-ssrf) | CHF 4,000 + travel | UG / MSc CS-adjacent |
+| **Dec 19** | [LAMP Fellowship](fellowships/india.md#lamp-fellowship) | ₹23k/mo | Graduates ≤25, Indian citizens |
 | **Dec 25** | [Bhumi Fellowship](fellowships/india.md#bhumi-fellowship) | ₹30k/mo | Ages 20–30, grads/final-year UG; Tamil Nadu |
-| **Dec 31** | [Winter of Code programs (India)](open-source/README.md#winter-of-code-programs-india) | ❌ Certificates | beginners, India |
-| **Dec 31** | [PM Scholarship Scheme (KSB)](fellowships/india.md#pm-scholarship-scheme-ksb) | ₹2.5–3k/mo | Wards of ex-servicemen/ex-Coast Guard |
+| **Dec 25** | [UTRIP: UTokyo](internships/research-global.md#utrip-university-of-tokyo) | Free housing + one-time allowance (¥140,000 for Asia) | 2nd-yr+ UG natural sci |
 | **Dec 31** | [DD Robocon India 2027](competitions/case-business-and-research.md#dd-abu-robocon-india) | Travel to ABU Robocon (Solo, Indonesia) for winner | engineering college teams |
+| **Dec 31** | [FFE Scholarship (Engineering, MBBS, Law)](fellowships/india.md#ffe-scholarship-engineering-mbbs-law) | ₹50,000+/yr + mentoring | First-year B.E./B.Tech, MBBS, 5-yr law; entrance-rank cut-of |
+| **Dec 31** | [PM Scholarship Scheme (KSB)](fellowships/india.md#pm-scholarship-scheme-ksb) | ₹2.5–3k/mo | Wards of ex-servicemen/ex-Coast Guard |
+| **Dec 31** | [Winter of Code programs (India)](open-source/README.md#winter-of-code-programs-india) | Certificates | beginners, India |
+| **Jan 1** | [NYU Abu Dhabi UG](fellowships/study-abroad.md#nyu-abu-dhabi-undergraduate) | Full need | Class 12 |
+| **Jan 1** | [US need-blind full-need UG](fellowships/study-abroad.md#us-need-blind-full-need-universities) | Full need | Class 12, financial need |
+| **Jan 2** | [Tata Scholarship at Cornell](fellowships/study-abroad.md#tata-scholarship-at-cornell) | Full need | Indian UG applicants, need-based |
+| **Jan 4** | [Entrepreneur First (EF) Bangalore](startups/README.md#entrepreneur-first-ef-bangalore) | Stipend + investment | outliers, no idea needed |
+| **Jan 4** | [Karnataka Elevate](startups/README.md#karnataka-elevate) | Up to ₹50L grant | Karnataka-registered startups |
+| **Jan 5** | ⚡ [Google Agent Harness on Physical-Engineering's Last Exam (Kaggle)](competitions/case-business-and-research.md#google-agent-harness-on-physical-engineerings-last-exam-kaggle) | $400k prizes | Kaggle account, online, see rules |
+| **Jan 6** | [Cambridge Trust / Nehru Trust](fellowships/study-abroad.md#cambridge-trust--jawaharlal-nehru-memorial-scholarships) | Full / partial | Master's & PhD; Nehru = Indian PhD |
+| **Jan 6** | [Eiffel Excellence (France)](fellowships/study-abroad.md#eiffel-excellence-scholarship-france) | €1,181–1,400/mo | Master's ≤29 / PhD ≤35 |
+| **Jan 6** | [Gates Cambridge](fellowships/study-abroad.md#gates-cambridge-scholarship) | Full | PhD / master's, any country |
+| **Jan 6** | [Harding Distinguished Scholars (Cambridge)](fellowships/study-abroad.md#harding-distinguished-postgraduate-scholars-cambridge) | Full | PhD, any field |
+| **Jan 6** | [NFL Big Data Bowl 2027 (Kaggle)](competitions/case-business-and-research.md#nfl-big-data-bowl-2027-kaggle) | $100k pool, $45k student track + Combine trip for finalists | students (own track), online |
+| **Jan 6** | [Weidenfeld-Hoffmann (Oxford)](fellowships/study-abroad.md#weidenfeld-hoffmann-scholarships-oxford) | Full | Master's, leadership, developing countries |
+| **Jan 7** | [Conrad Challenge](competitions/case-business-and-research.md#conrad-challenge) | Prizes/scholarships; aid for the stage fee | ages 13–18, global |
+| **Jan 8** | [FIRST Tech Challenge India](competitions/case-business-and-research.md#first-tech-challenge-india) | ~₹50,622 per qualifier + kit | ages 12–18 teams |
+| **Jan 10** | [Young India Fellowship](fellowships/india.md#young-india-fellowship) | 25–100% tuition waiver | Graduates, any discipline, no age limit |
+| **Jan 11** | [Imperial President's PhD](fellowships/study-abroad.md#imperial-college-presidents-phd-scholarships) | Full | PhD, any dept, first-class (top 5–10%) |
+| **Jan 11** | ⚡ [Open Agentic Web Challenge (Cognizant AI Lab)](hackathons/README.md#open-agentic-web-challenge-cognizant-ai-lab) | $13k prizes | 18+ or age of majority, solo or team, online |
+| **Jan 12** | [SIGGRAPH 2027 Student Volunteers](fellowships/research-and-networking.md#siggraph-student-volunteer-program) | Registration + some travel | Students (any level) |
+| **Jan 13** | ⚡ [Google Quantum AI: Verifiable Quantum Circuit Compilation (Kaggle)](competitions/case-business-and-research.md#google-quantum-ai-verifiable-quantum-circuit-compilation-kaggle) | $150k prizes | Kaggle account, online, see rules |
+| **Jan 14** | [Diamond Challenge](competitions/case-business-and-research.md#diamond-challenge) | $100k pool | HS, global |
+| **Jan 14** | [KAIST UG international scholarship](fellowships/study-abroad.md#kaist-undergraduate-international-scholarship) | Tuition + KRW 350k/mo | Class 12 |
+| **Jan 14** | [MPIA Summer Internship (Heidelberg)](internships/research-global.md#mpia-summer-internship-heidelberg) | ~€1,000/mo net + travel | UG / MSc worldwide, astronomy |
+| **Jan 15** | [EO GSEA (Global Student Entrepreneur Awards)](startups/README.md#eo-gsea-global-student-entrepreneur-awards) | $100k prize pool | student business owners, 18–30 |
+| **Jan 15** | [EY Techathon](competitions/case-business-and-research.md#ey-techathon) | ₹3 lakh grand prize + PPI | students, India |
+| **Jan 15** | [JNCASR: North-East Summer Research Fellowship (NE-SRF)](internships/research-india.md#jncasr-north-east-summer-research-fellowship-ne-srf) | ₹25,000 consolidated, paid on completion | UG/PG students domiciled in the eight NE states |
+| **Jan 15** | [JNCASR: Summer Research Fellowship](internships/research-india.md#jncasr-summer-research-fellowship-srfp) | ₹12,500/mo + travel support | UG/PG sci/eng/pharma/med, 65%+ |
+| **Jan 15** | [Stipendium Hungaricum (Hungary)](fellowships/study-abroad.md#stipendium-hungaricum-hungary) | Tuition-free + HUF 43,700/mo + housing | Bachelor's / master's / PhD, nominated via UGC |
+| **Jan 15** | [TIIP: Academia Sinica](internships/research-global.md#tiip-academia-sinica-taiwan) | Stipend + half airfare | final-yr UG / MSc |
 
 ⚡ = a [drop](drops.md): a one-off that won't come round again.
 

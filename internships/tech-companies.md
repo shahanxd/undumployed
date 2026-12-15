@@ -4,21 +4,21 @@
 
 **Jump to:** [Big Tech India](#big-tech-india) · [Semiconductor & hardware](#semiconductor--hardware) · [Indian product companies](#indian-product-companies) · [AI labs](#ai-labs) · [How Big Tech intern hiring works in India](#how-big-tech-intern-hiring-works-in-india)
 
-**Where we are in the cycle (late September 2026):** Summer-2027 intern hiring for India runs roughly Aug–Nov 2026. Amazon SDE (6-month, 2027 batch) and Microsoft SWE Intern India are open now. Adobe, Qualcomm and TI post Aug–Oct and, like Microsoft, are mostly campus-first; Google SWE India listings usually appear Sep–Oct. Google STEP India opens ~Nov. Off-campus applicants: set alerts on the official career sites this month, not in January.
+**Where we are in the cycle (late September 2026):** Summer-2027 intern hiring for India runs roughly Aug–Nov 2026. Amazon SDE (6-month, 2027 batch) and Microsoft SWE Intern India are open now. Adobe, Qualcomm and TI post Aug–Oct and, like Microsoft, are mostly campus-first; Google SWE India listings usually appear Sep–Oct. Google STEP India has no 2027 posting yet (checked Dec 2026). Off-campus applicants: set alerts on the official career sites this month, not in January.
 
 ## At a glance
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
-| [Microsoft Explore India](#microsoft-explore-india) | ⚠️ Unverified: `~Oct–Nov 2026` (not posted yet) | ✅ Paid | 2nd-year UG | UG |
+| [Microsoft Explore India](#microsoft-explore-india) | Next: ~Nov 2027 | ✅ Paid | 2nd-year UG | UG |
 | [Qualcomm India Interim Engineering Intern](#qualcomm-india-interim-engineering-intern) | `~Aug–Oct 2026` + rolling | ✅ Paid | UG/PG ECE/CS | UG / PG |
 | [Texas Instruments India](#texas-instruments-india) | Next: ~Oct 2027 | ✅ Paid | Pre-final UG/PG EE/ECE/CS | UG / PG |
-| [Amazon Future Engineer Scholarship (→ internship)](#amazon-future-engineer-scholarship--internship) | ~Nov 2026 (for 2026-27 first-years) | ✅ ₹50k/yr + laptop + internship interview | 1st-year CS/IT women, income <₹4L | UG |
-| [Google SWE Intern India (Summer 2027)](#google-swe-intern-india-summer-2027) | ⚠️ Unverified: `~Nov–Dec 2026` (BS/MS listing not up yet; PhD roles are) | ✅ Paid | Pre-final year UG / 1st-yr PG | UG / PG |
-| [Salesforce, Oracle, Cisco, LinkedIn, Sprinklr: campus-cycle MNCs](#salesforce-oracle-cisco-linkedin-sprinklr-campus-cycle-mncs) | `~Aug–Nov 2026` | ✅ Paid | Pre-final UG/PG | UG / PG |
-| [Walmart Global Tech & Target India](#walmart-global-tech--target-india) | `~Aug–Nov 2026`; CodeHers `~Feb–Mar 2027` | ✅ Paid | Pre-final UG/PG | UG / PG |
+| [Amazon Future Engineer Scholarship (→ internship)](#amazon-future-engineer-scholarship--internship) | Next: ~Nov 2027 | ✅ ₹50k/yr + laptop + internship interview | 1st-year CS/IT women, income <₹4L | UG |
+| [Google SWE Intern India (Summer 2027)](#google-swe-intern-india-summer-2027) | ⚠️ Unverified: `~Nov–Dec 2026` (no BS/MS SWE listing found by mid-Dec; PhD roles are up) | ✅ Paid | Pre-final year UG / 1st-yr PG | UG / PG |
+| [Salesforce, Oracle, Cisco, LinkedIn, Sprinklr: campus-cycle MNCs](#salesforce-oracle-cisco-linkedin-sprinklr-campus-cycle-mncs) | Next: ~Nov 2027 | ✅ Paid | Pre-final UG/PG | UG / PG |
+| [Walmart Global Tech & Target India](#walmart-global-tech--target-india) | CodeHers `~Feb 2027` · campus next `~Aug–Nov 2027` | ✅ Paid | Pre-final UG/PG | UG / PG |
 | [AMD, Arm & Micron India design centres](#amd-arm--micron-india-design-centres) | Arm India opens **Nov 2026**; AMD campus Aug–Nov | ✅ Paid | UG/PG ECE/EE/CS | UG / PG |
-| [Google STEP India](#google-step-india) | `~Nov–Dec 2026` | ✅ Paid | 2nd-year B.Tech (women / PwD focus) | UG |
+| [Google STEP India](#google-step-india) | ⚠️ Unverified: no 2027 posting; STEP page removed from Google Careers (checked Dec 2026) | ✅ Paid | 2nd-year B.Tech (women / PwD focus) | UG |
 | [Consumer internet: Swiggy, Zomato, Zepto, Meesho](#consumer-internet-swiggy-zomato-zepto-meesho) | `~Sep–Jan 2027` (campus-led) | ✅ Paid | Pre-final/final UG, PG, MBA | UG / PG |
 | [Fintech: Razorpay, CRED, PhonePe, Groww, Navi](#fintech-razorpay-cred-phonepe-groww-navi) | `~Sep–Jan 2027` + rolling | ✅ Paid | Pre-final/final UG, PG, MBA | UG / PG |
 | [Google Student Researcher (incl. DeepMind)](#google-student-researcher-incl-deepmind) | `~Oct–Mar 2027` | ✅ Paid | UG/PG/PhD with research | UG / PG / PhD |
@@ -71,7 +71,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Unverified: `~Nov–Dec 2026`. As of Oct 26, 2026 the India BS/MS SWE intern listing for summer 2027 still isn't up; Google's careers site shows only PhD roles for India ("Software Engineering PhD Intern, Summer 2027" and "Silicon Engineering Intern, PhD, Summer 2027"). Once it appears it's rolling until filled, so set a job alert. |
+| Deadline | ⚠️ Unverified: `~Nov–Dec 2026`. As of mid-Dec 2026 no India BS/MS SWE intern listing for summer 2027 had turned up either (last year's second-year role was posted in Dec 2025); Google's careers site shows only PhD roles for India ("Software Engineering PhD Intern, Summer 2027" and "Silicon Engineering Intern, PhD, Summer 2027"). Once it appears it's rolling until filled, so set a job alert. |
 | Duration | 10–12 weeks, May–Aug 2027 |
 | Who | Pre-final year B.Tech/dual-degree, or 1st-year M.Tech/MS; CS or related; must be returning to school |
 | Stipend | Paid + relocation |
@@ -91,7 +91,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Nov–Dec 2026` for summer 2027 (India opens ~Nov, closes ~mid-Dec; rolling review) |
+| Deadline | ⚠️ Unverified: no 2027 India STEP posting found on Google Careers in Dec 2026, and the old STEP program page now redirects to the careers site without a description. Google has not said STEP has ended, so treat any "STEP 2027" post that does not link to google.com/about/careers as unconfirmed. Earlier pattern was India opening ~Nov and closing ~mid-Dec |
 | Duration | 10–12 weeks, summer 2027 |
 | Who | 2nd-year B.Tech/B.E. (3rd-year dual degree) in CS or closely related. India cohort is aimed at **women** and **students with disabilities**; programming beyond coursework expected |
 | Stipend | Paid |
@@ -101,7 +101,7 @@
 
 **Reality check:** Two coding interviews, easier than the SWE intern loop but still DSA. If you're not in the target groups, your application is unlikely to be read in India. Apply to the regular SWE internship in your 3rd year instead.
 
-**Apply:** [google.com/about/careers/…/programs/step](https://www.google.com/about/careers/applications/buildyourfuture/programs/step)
+**Apply:** [google.com/about/careers](https://www.google.com/about/careers/applications/jobs/results/?q=STEP&target_level=INTERN_AND_APPRENTICE) (search "STEP", intern level, India) and set a job alert
 
 ---
 
@@ -619,4 +619,4 @@ Anthropic doesn't run a student internship, so this fellowship is the way in, an
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Finance, Quant & Consulting](finance-quant-consulting.md) | [Government & Non-Tech](government-and-non-tech.md) | [Research (India)](research-india.md) | [Research (Global)](research-global.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (partial sweep: rows with an official 2027 date were updated; the rest still carry last cycle's pattern; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

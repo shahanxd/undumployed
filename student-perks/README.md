@@ -30,9 +30,9 @@ The ten highest-value perks, sorted by how quickly you can claim them.
 | Perk | What you get | Requirement | How long | India | Link |
 |------|--------------|-------------|----------|-------|------|
 | **GitHub Student Developer Pack** | GitHub Pro, 3,000 Actions minutes + 180 Codespaces hours/month, 20 GB Codespaces storage, plus every partner offer in the section below | GSDP verification (student ID / college email), 13+ | Re-verify roughly every year | ✅ | [education.github.com/pack](https://education.github.com/pack) |
-| **GitHub Copilot Student** | Full Copilot (chat, completions, agent) free | GSDP-verified student, teacher, or OSS maintainer | While verified | ✅ | [github.com/education/students](https://github.com/education/students) |
+| **GitHub Copilot Student** | Unlimited code completions plus an allowance of GitHub AI Credits; chat and agent use is limited and runs on auto model selection only (changed from the earlier full-Copilot offer) | GSDP-verified student, teacher, or OSS maintainer | While verified | ✅ | [github.com/education/students](https://github.com/education/students) |
 | **GitHub Foundations certification** | Exam fee waived for pack holders | GSDP | One attempt | ✅ | Inside the pack ("GitHub Foundations" experience) |
-| **JetBrains Student Pack** | All JetBrains IDEs (IntelliJ Ultimate, PyCharm Pro, CLion, WebStorm, etc.) + JetBrains AI in-IDE quota | University email, ISIC card, or GSDP | 1 year, renewable while a student | ✅ | [jetbrains.com/community/education](https://www.jetbrains.com/community/education/#students) |
+| **JetBrains Student Pack** | All JetBrains IDEs (IntelliJ Ultimate, PyCharm Pro, CLion, WebStorm, etc.) + a limited JetBrains AI trial (the IDEs stay free after the trial ends) | University email, ISIC/ITIC card, or GSDP; full-time student in a programme of 1 year or more | Free for the duration of your studies (renew yearly) | ✅ | [jetbrains.com/community/education](https://www.jetbrains.com/community/education/#students) |
 | **Azure for Students** | US$100 credit + free monthly amounts of 20+ services for 12 months + 65+ always-free services, incl. Azure OpenAI. No credit card | School email, full-time university student, 18+ | 12 months, renew annually | ✅ | [azure.microsoft.com/free/students](https://azure.microsoft.com/en-us/free/students) |
 | **Azure for Students Starter** | Free app-hosting tier without credit | 13–17 or no card | Ongoing | ✅ | Same page |
 | **Microsoft Student Ambassadors** | US$150/month Azure credits, Microsoft 365, Visual Studio Enterprise, badges, swag | Register (no application); any higher-ed student, any major; benefits unlock at milestones | While a student | ✅ | [studentambassadors.com](https://studentambassadors.com) |
@@ -55,13 +55,13 @@ The ten highest-value perks, sorted by how quickly you can claim them.
 | **MATLAB** | Full suite via campus-wide licence if your college has one (most IITs/NITs/DTU/DU do); otherwise MATLAB Student Suite is paid | College email on a TAH licence | While enrolled | ⚠️ depends on college | [mathworks.com/academia](https://www.mathworks.com/academia/tah-support-program/eligibility.html) |
 | **Tableau for Students** | Tableau Desktop + Prep, free (page geo-blocked during check; program long-standing) | Student verification | 1 year, renewable | ✅ ⚠️ | [tableau.com/academic/students](https://www.tableau.com/academic/students) |
 | **Figma Education** | Figma Professional + FigJam + Dev Mode free | Student/teacher email + verification | 2 years, re-verify | ✅ | [figma.com/education](https://www.figma.com/education/) |
-| **Notion Education Plus** | Plus plan free for a one-member workspace (unlimited blocks, uploads, version history) | Email from an institution listed in WHED | While a student | ✅ | [notion.com/product/notion-for-education](https://www.notion.com/product/notion-for-education) |
+| **Notion Education Plus** | Education plan free for a one-member workspace (unlimited pages and blocks, uploads, 30-day version history) | School email from an institution listed in WHED (student IDs are not accepted); re-verify once a year | While a student | ✅ | [notion.com/product/notion-for-education](https://www.notion.com/product/notion-for-education) |
 | **Canva for Education** | Canva Pro features free | K-12 teachers and their students only (not higher ed) | While verified | ✅ (school only) | [canva.com/education](https://www.canva.com/education/) |
 | **Vercel / Netlify / Cloudflare Pages / Render** | Generous free tiers for hosting; no student-specific plan | None | Ongoing | ✅ | Official sites |
 | **Overleaf** | Free plan; Premium if your institution has a licence (many IITs/IISc do) | Institution email | While enrolled | ⚠️ depends on college | [overleaf.com/edu](https://www.overleaf.com/edu) |
 | **Cursor** | Free tier; the 2025 "free year of Pro for students" is **no longer advertised**. The students page now says to look out for promotions at campus events; Campus Leads get 6 months Ultra |  |  | ⚠️ changed | [cursor.com/students](https://cursor.com/students) |
 | **Replit / Lovable / Bolt / Windsurf** | No verified standing student discount as of Sept 2026 |  |  | ⚠️ |  |
-| **Heroku** | Student credits **ended Nov 2022** with the free tier |  |  | ❌ ended |  |
+| **Heroku** | The GitHub pack page now lists a US$13/month credit for 24 months. The old free tier and 2022 student credits are gone; confirm in the pack before relying on it | GSDP |  | ⚠️ back via pack | Inside pack |
 
 ---
 
@@ -81,13 +81,13 @@ The pack bundles 100+ offers. These are the fifteen worth claiming first (values
 | 8 | **.TECH** | `.tech` domain, 1 year | ~US$50 |
 | 9 | **Termius** | Pro + Team plan | ~US$120/yr |
 | 10 | **Bootstrap Studio** | Full licence | US$60 |
-| 11 | **Educative** | 6 months free ⚠️ | ~US$100 |
+| 11 | **Educative** | 6 months free + 30% off | ~US$100 |
 | 12 | **FrontendMasters** | 6 months free ⚠️ | ~US$230 |
 | 13 | **DataCamp** | 3 months free ⚠️ | ~US$75 |
 | 14 | **Datadog** | Pro plan, 10 servers, 2 years ⚠️ | large |
-| 15 | **GitKraken / GitLens Pro** | Pro while a student ⚠️ | ~US$60/yr |
+| 15 | **GitKraken / GitLens Pro** | Free for 6 months, then up to 80% off Pro while a student | ~US$30/yr |
 
-Also in the pack: LambdaTest, Polypane, Deepnote, Visme, POEditor, NativeScript, SQLGate, Microsoft 365 (bundle), GitHub Foundations exam. Check the "Offers" tab; the list churns every few months.
+Also in the pack (page read Dec 2026): 1Password (2 years free), Boot.dev (3 months), Heroku (US$13/month credit for 24 months), Notion Education plan with extra AI responses, Sentry, BrowserStack, New Relic, LambdaTest, Polypane, Deepnote, Visme, POEditor, NativeScript, SQLGate, Microsoft 365 (bundle), GitHub Foundations exam. Check the "Offers" tab; the list churns every few months.
 
 ---
 
@@ -95,7 +95,7 @@ Also in the pack: LambdaTest, Polypane, Deepnote, Visme, POEditor, NativeScript,
 
 | Perk | What you get | Requirement | How long | India | Link |
 |------|--------------|-------------|----------|-------|------|
-| **Google AI Pro for students (India)** | The ₹1,950/mo plan for free: Gemini app with the Pro models, Veo video, Deep Research, NotebookLM with higher limits, Gemini in Gmail/Docs, 2 TB storage | College student in India, 18+, verify eligibility, add a valid payment method (charged only if you don't cancel after the free period). Also open to students whose 2025 trial ended | Free period per the offer page (2025 offer was 12 months ⚠️ confirm); **redeem by Dec 31, 2026** | ✅ | [gemini.google/students](https://gemini.google/students/) |
+| **Google AI Pro for students (India)** | The ₹1,950/mo plan for free: Gemini app with the Pro models, Veo video, Deep Research, NotebookLM with higher limits, Gemini in Gmail/Docs, 2 TB storage | College student in India, 18+, verify eligibility, add a valid payment method (charged only if you don't cancel after the free period). Also open to students whose 2025 trial ended | Offer page says redeem until **Dec 31, 2026**; free for 1 year. ⚠️ The page we could read (Dec 2026) describes the offer for US students and lists the US$19.99 price; the India edition and ₹ price were not re-confirmed, so check the page from an Indian connection before relying on it | ✅ | [gemini.google/students](https://gemini.google/students/) |
 | **GitHub Copilot Student** | See Dev & cloud | GSDP | While verified | ✅ | [github.com/education/students](https://github.com/education/students) |
 | **Microsoft Copilot (free tier) + M365 via Student Ambassadors** | Copilot app free; Ambassadors get Microsoft 365 with Copilot features | Microsoft account / ambassador registration | Ongoing | ✅ | [studentambassadors.com](https://studentambassadors.com) |
 | **JetBrains AI (in-IDE)** | Included quota with the free student IDE licence | JetBrains student licence | While licensed | ✅ | [jetbrains.com/ai](https://www.jetbrains.com/ai/) |
@@ -184,7 +184,7 @@ Also in the pack: LambdaTest, Polypane, Deepnote, Visme, POEditor, NativeScript,
 
 | Perk | Status |
 |------|--------|
-| **Heroku for Students / free tier** | Ended Nov 2022 |
+| **Heroku free tier / 2022 student credits** | Ended Nov 2022 (a new US$13/month credit appears in the GitHub pack, see above) |
 | **Cursor Pro free for students (1 year)** | 2025 promotion; no longer advertised on cursor.com/students in Sept 2026 |
 | **Perplexity Pro free year (US universities)** | Expired Dec 31, 2024 |
 | **ChatGPT Plus free 2 months for students** | US/Canada, Apr–May 2025 only |
@@ -196,4 +196,4 @@ Also in the pack: LambdaTest, Polypane, Deepnote, Visme, POEditor, NativeScript,
 
 ---
 
-*Last verified: September 2026. Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: September 2026; GitHub pack, JetBrains, Notion, Figma, Azure and Google AI Pro rechecked Dec 14, 2026. Deadlines shift, so always confirm on the official site before applying.*

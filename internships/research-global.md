@@ -23,32 +23,32 @@
 | [OIST Research Internship](#oist-research-internship) | Next: `~Apr 15, 2027` for Fall 2027 (Spring closed Oct 15) | ✅ Full | final-2-yr UG / MSc, STEM | UG / PG |
 | [EPFL E3](#epfl-e3) | Next: ~Nov 2027 | ✅ CHF 1,800–2,500/mo + travel | UG (2 yrs done) / MSc engineering | UG / PG |
 | [EPFL Life Sciences Summer Research](#epfl-life-sciences-summer-research-program) | Next: ~Nov 2027 | ✅ Stipend | UG / 1st-yr MSc life sci | UG / PG |
-| [Summer@EPFL](#summerepfl) | Next: ~Nov 2027 | ✅ CHF 1,800/mo + travel | UG (2nd yr+) / MSc in CS, EE, comm | UG / PG |
+| [Summer@EPFL](#summerepfl) | Next: **Nov 28, 2027** (for summer 2028) | ✅ CHF 1,800/mo + travel | UG (2nd yr+) / MSc in CS, EE, comm | UG / PG |
 | [AI Safety Camp](#ai-safety-camp) | Next: ~Nov 2027 | ❌ Unpaid, remote | any | UG / PG / PhD |
-| [DAAD RISE Germany](#daad-rise-germany) | **Nov 30, 2026** | ✅ Stipend | UG at N. American / UK / Irish univs | UG |
+| [DAAD RISE Germany](#daad-rise-germany) | Next: ~Nov 2027 | ✅ Stipend | UG at N. American / UK / Irish univs | UG |
 | [TIIP: Academia Sinica](#tiip-academia-sinica-taiwan) | **Jan 15, 2027** | ✅ Stipend + half airfare | final-yr UG / MSc | UG / PG |
 | [Aalto AScI Summer Research](#aalto-asci-summer-research) | **Jan 31, 2027** | ✅ Paid €2,000+/mo | UG / MSc worldwide | UG / PG |
 | [Amgen Scholars Asia](#amgen-scholars-asia) | **Feb 1, 2027** | ✅ Full | UG enrolled in Asia, biosci | UG |
 | [Amgen Scholars Europe](#amgen-scholars-europe) | **Feb 1, 2027** | ✅ Full | UG enrolled in Europe, biosci | UG |
-| [Caltech SURF](#caltech-surf) | **Mar 1, 2027** (opens Nov 1) | ✅ $8,110 (2026) | UG with Caltech mentor | UG |
+| [Caltech SURF](#caltech-surf) | **Feb 22, 2027** | ✅ $8,110 (2026) | UG with Caltech mentor | UG |
 | [Cohere Labs Scholars](#cohere-labs-scholars-program) | Next: ~Sep 2027 (for a Jan 2028 start) | ✅ Paid, remote | any, ML curiosity | UG / PG / PhD |
-| [SPAR](#spar) | `~Dec 2026–Jan 2027` (Spring 2027 round) | ❌ Unpaid (expenses covered), remote | HS 13+ to professionals, worldwide | HS / UG / PG / PhD |
-| [Viterbi-IUSSTF](#viterbi-iusstf-usc) | `~Dec 2026` | ✅ Full | Indian 3rd-yr EE/CS, CGPA 8.5+ | UG / PG |
-| [ETH Zurich SSRF](#eth-zurich-ssrf) | `~Dec 16, 2026` (opens Nov 1) | ✅ CHF 4,000 + travel | UG / MSc CS-adjacent | UG / PG |
-| [UTRIP: UTokyo](#utrip-university-of-tokyo) | `~Jan 7, 2027` | ✅ Housing + meals; airfare for some | 2nd-yr+ UG natural sci | UG |
+| [SPAR](#spar) | **Dec 16, 2026 to Jan 13, 2027** (Spring 2027 round) | ❌ Unpaid (expenses covered), remote | HS 13+ to professionals, worldwide | HS / UG / PG / PhD |
+| [Viterbi-IUSSTF](#viterbi-iusstf-usc) | Next: not announced (IUSSTF: no call for summer 2027) | ✅ Full | Indian 3rd-yr EE/CS, CGPA 8.5+ | UG / PG |
+| [ETH Zurich SSRF](#eth-zurich-ssrf) | **Dec 16, 2026** (13:00 CET) | ✅ CHF 4,000 + travel | UG / MSc CS-adjacent | UG / PG |
+| [UTRIP: UTokyo](#utrip-university-of-tokyo) | **Dec 25, 2026** (17:00 JST) | ✅ Free housing + one-time allowance (¥140,000 for Asia) | 2nd-yr+ UG natural sci | UG |
 | [NUS SoC Summer Research](#nus-soc-summer-research-internship) | `~mid-Jan 2027` | ✅ S$500/wk | UG / MSc computing | UG / PG |
-| [Perimeter PSI START](#perimeter-psi-start) | `~Jan 2027` | ✅ Paid | pre-grad physics | UG |
-| [PSI Summer Student](#psi-summer-student-programme) | `~Jan 2027` | ✅ Stipend | 3rd-yr+ physics/eng/IT; non-EU needs a PSI–university agreement | UG / PG |
-| [CERN Summer Student](#cern-summer-student-programme) | `~Jan 2027` (opens Dec) | ✅ CHF 94/day + travel | 3rd-yr+ physics/CS/eng/math | UG / PG |
-| [CERN openlab](#cern-openlab-summer-student) | `~Jan 2027` | ✅ CHF 94/day + travel | 3rd-yr+ CS/math/eng/physics | UG / PG |
-| [NIMS Internship](#nims-internship) | `~late Jan 2027` (call opens Dec 2026; faculty-first) | ✅ ¥2,560/day + housing | UG / MSc / PhD, materials | UG / PG / PhD |
+| [Perimeter PSI START](#perimeter-psi-start) | **Jan 17, 2027** (opens mid-Dec) | ✅ Paid | pre-grad physics | UG |
+| [PSI Summer Student](#psi-summer-student-programme) | **Jan 31, 2027** (opens mid-Dec) | ✅ Stipend | 3rd-yr+ physics/eng/IT; non-EU needs a PSI–university agreement | UG / PG |
+| [CERN Summer Student](#cern-summer-student-programme) | **Jan 21, 2027** (23:59 Geneva) | ✅ CHF 94/day + travel | 3rd-yr+ physics/CS/eng/math | UG / PG |
+| [CERN openlab](#cern-openlab-summer-student) | **Jan 21, 2027** (23:59 Geneva) | ✅ CHF 94/day + travel | 3rd-yr+ CS/math/eng/physics | UG / PG |
+| [NIMS Internship](#nims-internship) | `~Dec 2026–Jan 2027` (call opens Dec for ~1 month; faculty-first) | ✅ ¥2,560/day + housing | UG / MSc / PhD, materials | UG / PG / PhD |
 | [GSI/FAIR Summer Student](#gsifair-summer-student-program) | `~Jan 31, 2027` (opens Dec) | ✅ Daily allowance + housing | UG (3 yrs done) / MSc physics | UG / PG |
-| [Kupcinet-Getz (Weizmann)](#kupcinet-getz-weizmann) | `~Feb 2, 2027` | ✅ Full | UG / MSc sci, GPA 3.6+ | UG / PG |
+| [Kupcinet-Getz (Weizmann)](#kupcinet-getz-weizmann) | **Jan 20, 2027** (opens Dec 20) | ✅ Full | UG / MSc sci, GPA 3.6+ | UG / PG |
 | [NTU Global Connect](#ntu-global-connect-programme) | `~Feb 15, 2027` | ✅ SGD 5,000 + housing | UG / MSc (by research), any country | UG / PG |
-| [DESY Summer Student](#desy-summer-student-programme) | `~Feb 15, 2027` | ✅ €28.50/day + hostel | UG physics / computing | UG |
+| [DESY Summer Student](#desy-summer-student-programme) | `~Jan 31, 2027` (opens ~mid-Dec) | ✅ €28.50/day + hostel | UG physics / computing | UG |
 | [CUHK SURP](#cuhk-surp) | `~mid-Feb 2027` | ❌ Fee-paying (~US$2,700 incl. housing) | overseas UG, any field | UG |
 | [Charpak Summer Training](#charpak-summer-training-scholarship) | `~Feb–Mar 2027` | ✅ €700/mo | Indian UG/PG <30 with French lab invite | UG / PG |
-| [LASR Labs](#lasr-labs) | `~Feb–Mar 2027` | ✅ £15,000 | ML-capable | PG / PhD |
+| [LASR Labs](#lasr-labs) | Next: not announced (Winter 2027 closed; Summer 2027 cohort TBA) | ✅ £15,000 | ML-capable | PG / PhD |
 | [MATS Summer 2027](#mats) | `~Mar–Apr 2027` | ✅ $19.2k ($1,600/week) + housing + compute | any, 18+ | UG / PG / PhD |
 | [OIST Research Internship](#oist-research-internship) | `~Apr 15, 2027` (Fall 2027) | ✅ Full | final-2-yr UG / MSc | UG / PG |
 | [PIBBSS Fellowship](#pibbss-fellowship) | `~Apr–Jul 2027` (next cohort) | ✅ $3,000/mo + housing + flight | PhD-level researchers from other disciplines | PG / PhD / Postdoc |
@@ -64,10 +64,10 @@
 | [Australia faculty-first (ANU / UNSW / Melbourne)](#australia-faculty-first-anu--unsw--melbourne) | `Rolling` (ANU FRT: Next `~Aug–Sep 2027`) | ⚠️ Varies | UG / MSc | UG / PG |
 | [Anthropic Fellows](#anthropic-fellows-program) | Rolling: open now for the Jan 2027 cohort | ✅ $3,850/week + ~$15k/mo compute | needs US/UK/Canada work rights | PG / PhD / professionals |
 | [DAAD WISE](#daad-wise) | ⚠️ Unverified: DAAD lists it as "not available right now" | ✅ Stipend + travel | Indian UG/PG, CGPA 8+ | UG / PG |
-| [Khorana Program](#khorana-program) | ⚠️ Paused: no call since Oct 2024 (described as on hold) | ✅ Airfare + stipend | Indian pre-final-yr biotech | UG / PG |
+| [Khorana Program](#khorana-program) | ⚠️ Paused: IUSSTF says no call for summer 2027 | ✅ Airfare + stipend | Indian pre-final-yr biotech | UG / PG |
 | [IRIS@NUS](#irisnus) | Next: `~Jul–Aug 2027` | ✅ Full | UG / MSc any field | UG / PG |
 | [Mitacs Globalink](#mitacs-globalink) | Next: `~Aug–Sep 2027` | ✅ Full | Indian B.E/B.Tech at listed colleges (not IITs for 2027), 70%+ | UG |
-| [ERA:AI Fellowship](#eraai-fellowship) | Next: not announced (Winter 2027 closed) | ✅ Stipend + meals + travel + visa | any career stage, AI safety/governance | UG / PG / PhD |
+| [ERA:AI Fellowship](#eraai-fellowship) | Next: not announced (Winter 2027, starts Jan 18, closed) | ✅ Stipend + meals + travel + visa | any career stage, AI safety/governance | UG / PG / PhD |
 
 ---
 
@@ -79,7 +79,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~late Jan 2027` (opens ~Dec 2026; CERN says "no later than end of January", so check careers.cern/summer for the exact date) |
+| Deadline | **Jan 21, 2027**, 23:59 Geneva time (applications are open on careers.cern; selection runs through March–April) |
 | Duration | 8–13 weeks, Jun–Sep 2027 |
 | Who | Bachelor's or Master's (not PhD) in physics, engineering, CS or maths; ≥6 semesters completed by summer; still enrolled at program start; never worked at CERN >3 months. All nationalities apply through the main portal (only Canada/Japan/USA have separate routes). India is a CERN Associate Member State. |
 | Stipend | CHF 94/calendar day + travel lump sum + insurance; you find your own housing (CERN hostel helps) |
@@ -87,7 +87,7 @@
 
 **What it is:** Attach to an experiment, accelerator, computing or engineering group, do a real project, attend the lecture series and present at the end. It's the most recognised summer line on a physics/CS CV.
 
-**Reality check:** ~300 places for ~5,000+ applicants. Third-year (or later) status is a hard gate. The motivation letter must be specific about what you'd do at CERN. "I love physics" applications go nowhere. Two reference letters are required; line them up in November.
+**Reality check:** ~300 places for ~5,000+ applicants. Third-year (or later) status is a hard gate. The motivation letter must be specific about what you'd do at CERN. "I love physics" applications go nowhere. Two reference letters are required; line them up now.
 
 **Apply:** [careers.cern/summer](https://careers.cern/programmes/summer-studentship/)
 
@@ -99,8 +99,8 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~late Jan 2027` (2026 round is closed; same calendar as the main summer programme) |
-| Duration | 9 weeks, from ~late June 2027 |
+| Deadline | **Jan 21, 2027**, 23:59 Geneva time (applications are open; replies by early April 2027) |
+| Duration | 9 weeks, starting Jun 21 or Jun 28, 2027 |
 | Who | Bachelor's/Master's in CS, maths, engineering or physics; ≥3 years of full-time study by June 2027; strong coding skills |
 | Stipend | CHF 94/day + travel reimbursement + health insurance + housing assistance |
 | Stage | UG / PG |
@@ -139,8 +139,8 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 16, 2026` (portal opens ~Nov 1, 2026; 2025 deadline was Dec 16) |
-| Duration | 2 months, ~Jul 1 to Aug 28, 2027 |
+| Deadline | **Dec 16, 2026**, 13:00 CET (window Nov 1 to Dec 16; decisions by end of February 2027) |
+| Duration | 2 months, Jul 2 to Aug 27, 2027 (about 20 fellows) |
 | Who | Bachelor's/Master's in CS or adjacent (EE, maths, physics); ≥2 years completed by start; graduating no earlier than the year after the fellowship; available for the full 2 months |
 | Stipend | CHF 4,000 for housing/living + travel + visa |
 | Stage | UG / PG |
@@ -159,7 +159,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Nov 29, 2026** (23:39 AoE) for summer 2027; decisions by Jan 25 |
+| Deadline | **Closed** for summer 2027 (was Nov 29, 2026). Next: **Nov 28, 2027** (23:59 AoE) for summer 2028 |
 | Duration | 2–3 months, summer 2027 |
 | Who | Enrolled in a Bachelor's (2nd year or above when applying) or Master's; not PhD, not EPFL students; CS, computer engineering, telecom or EE; other disciplines with a provable CS record may apply; must still be enrolled during the fellowship |
 | Stipend | CHF 1,800/month (pro rata) + travel refund (2nd-class train or economy airfare); you find housing, EPFL staff usually help |
@@ -279,8 +279,8 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Feb 15, 2027` (2027 programme "in preparation"; historical deadline is Feb 15; watch the site) |
-| Duration | 7.5 weeks, ~mid-Jul to early Sep 2027 |
+| Deadline | `~Jan 31, 2027`: DESY says the 2027 call is not open yet and expects it from mid-Dec 2026 to Jan 31; reference letters due Feb 16, 2027; applicants hear by end of March |
+| Duration | 7.5 weeks, Jul 20 to Sep 9, 2027 (the full period is mandatory) |
 | Who | Undergraduates in physics or related (scientific computing, engineering) who will have completed ≥3 years by summer; any nationality |
 | Stipend | €28.50/day + DESY hostel free + at least partial travel reimbursement |
 | Stage | UG |
@@ -319,7 +319,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 2027` (2026 round closed; decisions in April; watch site for 2027 dates) |
+| Deadline | **Jan 31, 2027** (applications open mid-Dec 2026; apply to one centre only; decisions in April) |
 | Duration | 8–12 weeks, ~Jul–Aug 2027 |
 | Who | ≥3 years of full-time study in physics, natural sciences, engineering or IT; Bachelor's finishing by summer or Master's students; not already holding a Master's. **Third-country (non-EU/EFTA) nationals need a collaboration agreement between their university and PSI plus proof the internship is compulsory for their degree.** |
 | Stipend | Financial support to cover living costs; group-dependent |
@@ -441,7 +441,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Mar 1, 2027** (application opens Nov 1, 2026; awards announced Apr 1) |
+| Deadline | **Feb 22, 2027** (awards announced Apr 1) |
 | Duration | 10 weeks, mid-Jun to Aug 2027 |
 | Who | Continuing undergraduates anywhere (still enrolled the following fall) with ≥1 year completed and GPA ≥2.5/4; campus track open to international students; **JPL track is US citizens/PR only**. You must secure a Caltech faculty mentor and co-write the proposal *before* applying. |
 | Stipend | Fixed award: $8,110 for the 10 weeks in 2026 (2027 figure not yet posted); your mentor must agree to contribute to it. Campus housing is limited, not guaranteed and at your cost; F-1/J-1 visa instructions follow the award |
@@ -461,7 +461,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 2026` for summer 2027 (the summer-2026 call closed Dec 31, 2025; watch iusstf.org from November) |
+| Deadline | Next: not announced. IUSSTF's page says it will not announce a Viterbi call for summer 2027; the summer-2026 call closed Dec 31, 2025 (extended). Watch iusstf.org |
 | Duration | 8 weeks, ~mid-May to mid-Jul 2027 |
 | Who | Indian citizens at Indian institutions; 3rd year of a 4-year B.Tech, 3rd/4th of a 5-year, or 1st-year Master's; **CGPA 8.5+/10 (80%+)**; EE, ECE, computer engineering, computational sciences |
 | Stipend | Airfare + accommodation + contingency stipend |
@@ -481,7 +481,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Paused: no call since the summer-2025 round (closed Oct 7, 2024), IUSSTF lists no 2026 or 2027 round, and partner WINStep Forward describes the program as on hold. Past calls closed between October and January. |
+| Deadline | ⚠️ Paused: no call since the summer-2025 round (closed Oct 7, 2024), and IUSSTF's Khorana page says it will not announce a call for summer 2027. Past calls closed between October and January. |
 | Duration | 10–12 weeks, mid-May to end-Jul |
 | Who | Indian citizens, **pre-final year** B.Tech/M.Tech/B.Sc/M.Sc/MBBS/B.Pharm in biotech, biomedical and allied fields; CGPA 8.0+ or 80%+ (65% for MBBS). First-year, final-year and PhD students ineligible. |
 | Stipend | Round-trip airfare + stipend + health insurance. Accommodation, visa fee, bench fees are on you. |
@@ -501,9 +501,9 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 2027` (2027 applications open "at the end of 2026"; 2026 school ran Jun 15–26) |
-| Duration | 2-week school + up to 15-week paid internship (May–Aug) |
-| Who | Undergraduates planning to apply to a physics graduate program starting 2027/2028 or later; foundations in classical and quantum mechanics; any nationality (Perimeter states it hosts students of any nationality) |
+| Deadline | **Jan 17, 2027** (opens mid-Dec 2026; reference letters by **Jan 30**; selection by end of Feb) |
+| Duration | 2-week school (Jun 14–25, 2027) + up to 15-week paid internship (May 3–Aug 20) |
+| Who | Undergraduates planning to apply to a physics graduate program starting 2028 or later; foundations in classical and quantum mechanics; any nationality (Perimeter states it hosts students of any nationality) |
 | Stipend | School fully covered; internship paid |
 | Stage | UG |
 
@@ -739,19 +739,19 @@
 
 ### UTRIP: University of Tokyo
 <!-- tags: stage=ug; field=physics,chem,bio,math; region=east-asia; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
-> **Type:** Research Internship (natural sciences) | **Location:** Tokyo, Japan | **Funded:** ✅ Accommodation + meals + Japanese course; FUTI award for airfare/stipend
+> **Type:** Research Internship (natural sciences) | **Location:** Tokyo, Japan | **Funded:** ✅ Free housing + one-time allowance (¥140,000 for universities in Asia) + Japanese course
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 7, 2027` (2026 window was Nov 25, 2025 to Jan 7, 2026; recommendation letters a week later; results early April) |
-| Duration | ~6 weeks, Jun–Jul/Aug |
+| Deadline | **Dec 25, 2026**, 17:00 JST (window Nov 12 to Dec 25; the recommendation form has the same deadline; selection emails mid-to-late March, website early April) |
+| Duration | ~6 weeks, ~Jun 23 to Aug 3, 2027 |
 | Who | 2nd-year or later undergraduates at universities outside Japan majoring in physics, astronomy, chemistry, biology, earth/planetary science, maths-adjacent; TOEFL/IELTS unless English-medium for 8 years; health insurance required |
-| Stipend | Accommodation, meals, Japanese course covered; Friends of UTokyo (FUTI) award covers airfare/stipend for selected participants |
+| Stipend | Free shared housing; one-time allowance by region (¥140,000 for Asia, per UTRIP's financial support page as reported); US-enrolled students can use the FUTI award |
 | Stage | UG |
 
 **What it is:** The School of Science's flagship summer research internship, with graduate-school-style lab life in a UTokyo group.
 
-**Reality check:** Natural sciences only (no engineering/CS unless the lab is in the School of Science). Choose 2–3 host labs from the list and justify each. Applications open late November, so be ready.
+**Reality check:** Natural sciences only (no engineering/CS unless the lab is in the School of Science). Choose 2–3 host labs from the list and justify each. The window opened Nov 12 and closes Dec 25, so the recommendation letter needs to be requested now.
 
 **Apply:** [s.u-tokyo.ac.jp/en/utrip](https://www.s.u-tokyo.ac.jp/en/utrip/)
 
@@ -803,7 +803,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~late Jan 2027`: one open call a year, opening Dec 2026; your host researcher submits the application (2026 call closed Jan 30, 2026; results by mid-March). Off-cycle visits are possible if a researcher agrees |
+| Deadline | `~Dec 2026–Jan 2027`: NIMS says the next round opens in December 2026 for about one month, with exact dates to be posted on its site; your host researcher submits the application. Off-cycle visits are possible if a researcher agrees |
 | Duration | Up to 90 days (longer only by arrangement with the host); stays run April–March, so summer 2027 falls under the Dec 2026 call |
 | Who | Current UG, Master's or PhD students (must stay enrolled throughout) in materials science, nanotech, energy materials, computational materials; your university needs no agreement with NIMS |
 | Stipend | ¥2,560/day + accommodation paid, only if you stay in NIMS-arranged housing; flights generally self-funded (the 2026 call covered them for undergraduates). Support is not guaranteed for every intern |
@@ -925,8 +925,8 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Feb 2, 2027` (2026 deadline was Feb 2; watch site from ~Dec 2026) |
-| Duration | 8 weeks, ~mid-Jun to mid-Aug 2027 |
+| Deadline | **Jan 20, 2027** (applications open Dec 20, 2026; results in March) |
+| Duration | 8 weeks, Jun 16 to Aug 12, 2027 |
 | Who | Bachelor's/Master's (not PhD) in physical sciences, chemistry, life sciences, maths or CS; ≥1 year completed; recent graduates welcome; **GPA ≥3.6/4** in major courses; fluent English |
 | Stipend | US$1,100 in two instalments + ≤$400 flight subsidy + free dorm + medical insurance + partial meals |
 | Stage | UG / PG |
@@ -981,7 +981,7 @@ A rare paid route into AI safety for people trained in maths, physics, philosoph
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Feb–Mar 2027` for the Jun–Sep 2027 cohort (applications not yet open; sign up for notification) |
+| Deadline | Next: not announced. The Winter 2027 cohort (Jan 11 to Apr 9, £5,000/month) is closed; LASR says its next cohorts run `~Jun–Sep` and `~Sep–Dec 2027`. Join its expression-of-interest list |
 | Duration | ~3 months, Jun–Sep 2027 |
 | Who | ML engineering experience + strong quantitative skills; no formal prior AI-safety experience required; encourages under-represented groups |
 | Stipend | £15,000 living stipend + meals + travel + visa support |
@@ -1067,4 +1067,4 @@ What *does* work from an Indian campus, ranked by ease: KAUST VSRP → SIPGA/IRI
 
 *[← Back to README](../README.md) | [Research (India) →](research-india.md) | [All Deadlines](../deadlines.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (partial sweep: rows with an official 2027 date were updated; the rest still carry last cycle's pattern; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*

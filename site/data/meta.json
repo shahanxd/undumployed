@@ -1,13 +1,13 @@
 {
-"builtOn": "2026-11-30",
+"builtOn": "2026-12-14",
 "lastVerified": "November 2026",
 "counts": {
-"opportunities": 566,
-"events": 170,
+"opportunities": 576,
+"events": 171,
 "perks": 94,
 "inferredTags": 0,
-"unverified": 57,
-"drops": 5
+"unverified": 53,
+"drops": 6
 },
 "categories": [
 {
@@ -240,10 +240,9 @@
 ],
 "aliases": {
 "competitions/case-business-and-research.md#enactus": "communities/ambassador-programs.md#enactus",
-"events/india.md#devcon-8-ethereum-2026": "events/tech-global.md#devcon-8-ethereum-2026",
 "events/india.md#indoml-2026": "events/research-conferences.md#indoml-2026",
 "events/india.md#kubecon--cloudnativecon-india-2027": "events/tech-global.md#kubecon--cloudnativecon-india-2027",
-"events/tech-global.md#neurips-2026": "events/research-conferences.md#neurips-2026",
+"events/tech-global.md#neurips-2027": "events/research-conferences.md#neurips-2027",
 "fellowships/research-and-networking.md#fulbright-nehru-doctoral-research-fellowships-cross-ref": "fellowships/study-abroad.md#fulbright-nehru-doctoral-research-fellowships",
 "internships/government-and-non-tech.md#isro-centres": "internships/research-india.md#isro-centres-student-internships--projects",
 "internships/research-global.md#anthropic-fellows-program": "fellowships/research-and-networking.md#anthropic-fellows-program",

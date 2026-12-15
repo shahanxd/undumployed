@@ -12,10 +12,11 @@
 |---------|-------------------|--------|-----|-------|
 | [NGSF Internship Program](#ngsf-internship-program-next-gen-scientists-foundation) | Opens **Dec 1, 2026** · closes **Mar 30, 2027** | ✅ ₹6,000/mo + train fare | UG / PG life-science, Indian institutes, PI-accepted | UG / PG |
 | [HRI Prayagraj: Visiting Students Programme (Physics)](#hri-prayagraj-visiting-students-programme-physics) | **Oct 31, 2026** (Jan–Apr visit) · **Feb 28, 2027** (May–Aug visit) | ✅ Stipend + 3AC fare + hostel | Final-yr BSc / last 2 yrs BTech / MSc | UG / PG |
-| [IAS–INSA–NASI Summer Research Fellowship](#iasinsanasi-summer-research-fellowship-srfp) | **Nov 30, 2026** | ✅ Stipend + train fare | UG/PG in any science/eng, 65%+ | UG / PG |
-| [NCBS / inStem Bengaluru: summer research](#ncbs--instem-bengaluru-summer-research) | **Nov 30, 2026** (via IAS SRFP) + faculty-first | ✅ Via SRFP / lab funds | UG/PG life sciences | UG / PG |
-| [ICTS Bengaluru: S. N. Bhatt Summer Fellowship](#icts-bengaluru-s-n-bhatt-summer-fellowship) | `~Dec 20, 2026` | ✅ Stipend + accommodation | 3rd yr+ UG, MSc; physics/maths | UG / PG |
-| [JNCASR: Summer Research Fellowship](#jncasr-summer-research-fellowship-srfp) | `~Jan 31, 2027` (opens ~Dec 22) | ✅ ₹10,000/mo + sleeper fare | UG/PG sci/eng/pharma/med, 65%+ | UG / PG |
+| [IAS–INSA–NASI Summer Research Fellowship](#iasinsanasi-summer-research-fellowship-srfp) | Next: ~Nov 2027 | ✅ Stipend + train fare | UG/PG in any science/eng, 65%+ | UG / PG |
+| [NCBS / inStem Bengaluru: summer research](#ncbs--instem-bengaluru-summer-research) | Next: ~Nov 2027 | ✅ Via SRFP / lab funds | UG/PG life sciences | UG / PG |
+| [ICTS Bengaluru: S. N. Bhatt Summer Fellowship](#icts-bengaluru-s-n-bhatt-summer-fellowship) | **Dec 15, 2026** (referees **Dec 31**) | ✅ Stipend + accommodation | 3rd yr+ UG, MSc; physics/maths | UG / PG |
+| [JNCASR: Summer Research Fellowship](#jncasr-summer-research-fellowship-srfp) | **Jan 15, 2027** (portal open since Dec 2) | ✅ ₹12,500/mo + travel support | UG/PG sci/eng/pharma/med, 65%+ | UG / PG |
+| [JNCASR: North-East Summer Research Fellowship (NE-SRF)](#jncasr-north-east-summer-research-fellowship-ne-srf) | **Jan 15, 2027** | ✅ ₹25,000 consolidated, paid on completion | UG/PG students domiciled in the eight NE states | UG / PG |
 | [TIFR Hyderabad: VSRP](#tifr-hyderabad-vsrp) | `~Jan 31, 2027` | ✅ ₹9,000/mo + travel + free hostel | Final-yr BSc, pre-final/final MSc/BTech | UG / PG |
 | [NCRA-TIFR Pune: VSRP (radio astronomy)](#ncra-tifr-pune-vsrp-radio-astronomy) | `~Feb 16, 2027` | ✅ ₹9,000/mo + travel | UG/PG physics/eng | UG / PG |
 | [IISER Pune: Summer Student Programme](#iiser-pune-summer-student-programme) | `~Feb 20, 2027` | ❌ Unpaid (free hostel) | UG/PG in sciences | UG / PG |
@@ -728,15 +729,15 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 20, 2026` with referee letters by `~Dec 31` (2025 dates for the 2026 program); results early March |
+| Deadline | **Dec 15, 2026**, 5 PM IST, with referee letters by **Dec 31, 2026** (postal applications must reach ICTS by Dec 21); applications are reviewed in January and results come in February |
 | Duration | Mid-May to mid-July |
-| Who | 3rd/4th/5th-yr UG and master's students in science/engineering; exceptional 2nd-years encouraged. Areas: astrophysics & relativity, biological physics, statistical physics/condensed matter, probability |
-| Stipend | Stipend + on-campus accommodation |
+| Who | UG students of science, maths or engineering who will have finished 3rd or 4th year by May 2027; exceptional 2nd-years; Master's students who are not in their final year by May 2027 (clarified Oct 29, 2026). Indian and foreign nationals. Areas: physical and natural sciences (astrophysics, biological physics, statistical physics, fluids, string theory) and mathematical sciences (applied maths, CS, algebra and geometry, probability) |
+| Stipend | Stipend + on-campus accommodation (amount not stated on the call) |
 | Stage | UG / PG |
 
 **What it is:** ICTS's flagship summer program for theoretical physics and maths; you work with faculty/postdocs and attend ICTS programs running concurrently.
 
-**Reality check:** One of the earliest deadlines of the season (December); only the Academies' SRFP (Nov 30) closes earlier. Two referee letters are mandatory. Line them up in November.
+**Reality check:** One of the earliest deadlines of the season, and it is this week: the form closes Dec 15. Two referee letters are mandatory and are due Dec 31, so message your referees today.
 
 **Apply:** [icts.res.in/academic/summer-research-program](https://www.icts.res.in/academic/summer-research-program)
 
@@ -904,14 +905,14 @@
 
 ### JNCASR: Summer Research Fellowship (SRFP)
 <!-- tags: stage=ug,pg; field=bio,chem,physics,med,mech; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
-> **Type:** Research Fellowship (portal) | **Location:** Bengaluru (JNCASR + partner labs) | **Funded:** ✅ ₹10,000/month + sleeper fare
+> **Type:** Research Fellowship (portal) | **Location:** Bengaluru (JNCASR + partner labs) | **Funded:** ✅ ₹12,500/month + travel support
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 31, 2027` (2026: portal open Dec 22 to Jan 31) |
-| Duration | 2 continuous months, summer |
+| Deadline | **Jan 15, 2027** (JNCASR announced the SRFP 2027 call and opened the portal on Dec 2, 2026) |
+| Duration | 2 continuous months, Apr–Jul 2027 |
 | Who | UG/PG in science, engineering, pharmacy, medicine, agriculture, veterinary; 65%+ in core subjects (X, XII) and first class in degree so far; year-eligibility varies by field (e.g. life sciences: 1st–2nd-yr BSc or 1st-yr MSc). ₹500 application fee; one referee letter fetched automatically |
-| Stipend | ₹10,000/month + travel |
+| Stipend | ₹12,500/month + travel support |
 | Stage | UG / PG |
 
 **What it is:** Running since 1991 (2,600+ alumni). Fields: life sciences, chemical sciences, chemical biology, physical sciences, materials, engineering. Fellows can be placed at JNCASR or at partner institutes.
@@ -919,6 +920,26 @@
 **Reality check:** Good odds compared with the Academies' SRFP; the ₹500 fee filters casual applicants. Life-science and materials labs at JNCASR are internationally strong.
 
 **Apply:** [jncasr.ac.in/academic/fandeprogrammes/srfp](https://www.jncasr.ac.in/academic/fandeprogrammes/srfp)
+
+---
+
+### JNCASR: North-East Summer Research Fellowship (NE-SRF)
+<!-- tags: stage=ug,pg; field=bio,chem,physics,mech,any; region=india; funding=stipend; citizenship=indian-only; gates=enrolled-only; format=in-person -->
+> **Type:** Research Fellowship (portal) | **Location:** Bengaluru | **Funded:** ✅ ₹25,000 consolidated, paid on completion
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 15, 2027** (the NE-SRF 2027 call is listed as open on JNCASR's Fellowships & Extension Programmes page) |
+| Duration | 8 weeks in summer 2027 |
+| Who | Students domiciled in the eight north-eastern states, in science and engineering streams. Year and marks rules are on the NE-SRF page; read them before you pay the application fee |
+| Stipend | ₹25,000 consolidated on completion; about 15 places; small application fee (₹250 reported) |
+| Stage | UG / PG |
+
+**What it is:** A sibling of the main SRFP reserved for students from the North-East, placed in JNCASR's research units for a short, supervised project. JNCASR ran the first selected-candidate list for NE-SRF 2026 alongside the SRFP list.
+
+**Reality check:** The pool is limited to NE-domiciled students and the cohort is small, so the odds are much better than the open SRFP, but domicile proof is the usual stumbling block. If you also meet the open SRFP rules, apply to both before Jan 15.
+
+**Apply:** [jncasr.ac.in/fandeprogrammes](https://www.jncasr.ac.in/fandeprogrammes)
 
 ---
 
@@ -1258,4 +1279,4 @@ The research-heavy pick for law and public-policy students: 4–8 weeks of statu
 
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Research (Global) →](research-global.md)*
 
-*Last verified: October 2026 (deadline sweep; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: December 2026 (partial sweep: rows with an official 2027 date were updated; the rest still carry last cycle's pattern; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
