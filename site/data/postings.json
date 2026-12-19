@@ -1,15 +1,16 @@
 {
-"updated": "2026-12-19T11:57Z",
+"updated": "2026-12-19T16:59Z",
 "companies": 262,
 "failed": [
-"Airbus",
-"Bank of America",
-"Broadcom",
-"Deutsche Bank",
-"KLA",
-"Morgan Stanley",
-"Rockwell Automation",
-"Target"
+"Analog Devices",
+"Barclays",
+"Cadence",
+"GE Aerospace",
+"Marvell",
+"NVIDIA",
+"Salesforce",
+"SpaceX",
+"Thomson Reuters"
 ],
 "read": {
 "Adobe": "2026-12-07",
@@ -824,19 +825,6 @@
 {
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
-"title": "2027 | Americas | Returnship Program | New York City Area | Internal Audit, Business Audit | Seasonal Intern",
-"location": "New York, United States",
-"url": "https://higher.gs.com/roles/191707_GS_EARLY_CAREER",
-"type": "intern",
-"area": "business",
-"where": "abroad",
-"posted": null,
-"id": "99919ca0cff0",
-"firstSeen": "2026-12-19"
-},
-{
-"company": "Goldman Sachs",
-"tier": "Banks, payments & fintech",
 "title": "2027 | Americas | Returnship Program | New York City Area | Controllers | Seasonal Intern",
 "location": "New York, United States / Jersey City, United States",
 "url": "https://higher.gs.com/roles/191741_GS_EARLY_CAREER",
@@ -850,14 +838,14 @@
 {
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
-"title": "2027 | Americas | Returnship Program | New York City Area | Asset & Wealth Management | Seasonal Intern",
-"location": "New York, United States",
-"url": "https://higher.gs.com/roles/191815_GS_EARLY_CAREER",
+"title": "2027 | Americas | Returnship Program | Dallas | Risk | Seasonal Intern",
+"location": "Dallas, United States",
+"url": "https://higher.gs.com/roles/191820_GS_EARLY_CAREER",
 "type": "intern",
 "area": "other",
 "where": "abroad",
 "posted": null,
-"id": "20eb157f365b",
+"id": "888955f9f007",
 "firstSeen": "2026-12-19"
 },
 {
@@ -897,6 +885,19 @@
 "where": "abroad",
 "posted": null,
 "id": "40b1fba8e125",
+"firstSeen": "2026-12-19"
+},
+{
+"company": "Goldman Sachs",
+"tier": "Banks, payments & fintech",
+"title": "2027 | Americas | Returnship Program | Dallas | Compliance | Seasonal Intern",
+"location": "Dallas, United States",
+"url": "https://higher.gs.com/roles/191789_GS_EARLY_CAREER",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": null,
+"id": "5e86d07f081d",
 "firstSeen": "2026-12-19"
 },
 {
@@ -10147,19 +10148,6 @@
 "tier": "Product & software",
 "title": "(New Grad) Account Development Representative II - Phoenix",
 "location": "Phoenix, Arizona, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356",
-"type": "grad",
-"area": "business",
-"where": "abroad",
-"posted": "2026-10-26",
-"id": "2a59f955a08e",
-"firstSeen": "2026-10-26"
-},
-{
-"company": "Samsara",
-"tier": "Product & software",
-"title": "(New Grad) Account Development Representative II - Phoenix",
-"location": "Phoenix, Arizona, United States",
 "url": "https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054",
 "type": "grad",
 "area": "business",
@@ -10171,14 +10159,14 @@
 {
 "company": "Samsara",
 "tier": "Product & software",
-"title": "(New Grad) Account Development Representative II - Atlanta",
-"location": "Atlanta, Georgia, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360",
+"title": "(New Grad) Account Development Representative II - Phoenix",
+"location": "Phoenix, Arizona, United States",
+"url": "https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356",
 "type": "grad",
 "area": "business",
 "where": "abroad",
 "posted": "2026-10-26",
-"id": "f5f8e54effab",
+"id": "2a59f955a08e",
 "firstSeen": "2026-10-26"
 },
 {
@@ -10192,6 +10180,19 @@
 "where": "abroad",
 "posted": "2026-10-26",
 "id": "d8e8c46e63c4",
+"firstSeen": "2026-10-26"
+},
+{
+"company": "Samsara",
+"tier": "Product & software",
+"title": "(New Grad) Account Development Representative II - Atlanta",
+"location": "Atlanta, Georgia, United States",
+"url": "https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360",
+"type": "grad",
+"area": "business",
+"where": "abroad",
+"posted": "2026-10-26",
+"id": "f5f8e54effab",
 "firstSeen": "2026-10-26"
 },
 {
