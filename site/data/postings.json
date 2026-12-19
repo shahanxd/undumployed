@@ -1,16 +1,15 @@
 {
-"updated": "2026-12-19T16:59Z",
+"updated": "2026-12-19T21:13Z",
 "companies": 262,
 "failed": [
-"Analog Devices",
-"Barclays",
-"Cadence",
-"GE Aerospace",
-"Marvell",
-"NVIDIA",
-"Salesforce",
-"SpaceX",
-"Thomson Reuters"
+"Applied Materials",
+"BlackRock",
+"Caterpillar",
+"GE Vernova",
+"Mastercard",
+"PayPal",
+"Shell",
+"Wells Fargo"
 ],
 "read": {
 "Adobe": "2026-12-07",
@@ -799,19 +798,6 @@
 {
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
-"title": "2027 | Americas | Returnship Program | Salt Lake City | Controllers | Seasonal Intern",
-"location": "Salt Lake City, United States",
-"url": "https://higher.gs.com/roles/191821_GS_EARLY_CAREER",
-"type": "intern",
-"area": "other",
-"where": "abroad",
-"posted": null,
-"id": "94b66a2f663d",
-"firstSeen": "2026-12-19"
-},
-{
-"company": "Goldman Sachs",
-"tier": "Banks, payments & fintech",
 "title": "2027 | Americas | Returnship Program | New York City Area | Internal Audit, Technology Audit | Seasonal Intern",
 "location": "New York, United States",
 "url": "https://higher.gs.com/roles/191829_GS_EARLY_CAREER",
@@ -825,6 +811,19 @@
 {
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
+"title": "2027 | Americas | Returnship Program | New York City Area | Internal Audit, Business Audit | Seasonal Intern",
+"location": "New York, United States",
+"url": "https://higher.gs.com/roles/191707_GS_EARLY_CAREER",
+"type": "intern",
+"area": "business",
+"where": "abroad",
+"posted": null,
+"id": "99919ca0cff0",
+"firstSeen": "2026-12-19"
+},
+{
+"company": "Goldman Sachs",
+"tier": "Banks, payments & fintech",
 "title": "2027 | Americas | Returnship Program | New York City Area | Controllers | Seasonal Intern",
 "location": "New York, United States / Jersey City, United States",
 "url": "https://higher.gs.com/roles/191741_GS_EARLY_CAREER",
@@ -833,6 +832,19 @@
 "where": "abroad",
 "posted": null,
 "id": "de31481501aa",
+"firstSeen": "2026-12-19"
+},
+{
+"company": "Goldman Sachs",
+"tier": "Banks, payments & fintech",
+"title": "2027 | Americas | Returnship Program | New York City Area | Asset & Wealth Management | Seasonal Intern",
+"location": "New York, United States",
+"url": "https://higher.gs.com/roles/191815_GS_EARLY_CAREER",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": null,
+"id": "20eb157f365b",
 "firstSeen": "2026-12-19"
 },
 {
@@ -898,19 +910,6 @@
 "where": "abroad",
 "posted": null,
 "id": "5e86d07f081d",
-"firstSeen": "2026-12-19"
-},
-{
-"company": "Goldman Sachs",
-"tier": "Banks, payments & fintech",
-"title": "2027 | Americas | Returnship Program | Dallas | Asset & Wealth Management | Seasonal Intern",
-"location": "Dallas, United States",
-"url": "https://higher.gs.com/roles/191788_GS_EARLY_CAREER",
-"type": "intern",
-"area": "other",
-"where": "abroad",
-"posted": null,
-"id": "83fb6614cf83",
 "firstSeen": "2026-12-19"
 },
 {
@@ -1267,19 +1266,6 @@
 {
 "company": "JPMorgan Chase",
 "tier": "Banks, payments & fintech",
-"title": "Research Analyst",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805463",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-12-18",
-"id": "9ad14ee6e7e8",
-"firstSeen": "2026-12-18"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
 "title": "Regulatory Reporting Analyst",
 "location": "Mumbai, Maharashtra, India",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818205",
@@ -1301,19 +1287,6 @@
 "where": "india",
 "posted": "2026-12-18",
 "id": "95d7ad2d518e",
-"firstSeen": "2026-12-18"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Product Delivery Associate",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815107",
-"type": "job",
-"area": "product",
-"where": "india",
-"posted": "2026-12-18",
-"id": "d39ab11187cb",
 "firstSeen": "2026-12-18"
 },
 {
@@ -2918,6 +2891,19 @@
 {
 "company": "JPMorgan Chase",
 "tier": "Banks, payments & fintech",
+"title": "Compliance officer – Investigations – Associate",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816574",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-15",
+"id": "5d26a0c3f3ec",
+"firstSeen": "2026-12-15"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
 "title": "Client Service Specialist",
 "location": "Mumbai, Maharashtra, India",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814519",
@@ -2965,6 +2951,19 @@
 "where": "india",
 "posted": "2026-12-15",
 "id": "b327e4b68e74",
+"firstSeen": "2026-12-15"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Alternatives Investor Relations Associate",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816585",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-15",
+"id": "616e7b2b73e8",
 "firstSeen": "2026-12-15"
 },
 {
@@ -3778,12 +3777,12 @@
 "tier": "Big tech",
 "title": "Mechanical Engineer Intern, RIVR",
 "location": "Zurich, Zurich, CHE",
-"url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
+"url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
 "type": "intern",
 "area": "core",
 "where": "abroad",
 "posted": "2026-12-14",
-"id": "5dfe765bf1a0",
+"id": "bc286edfe957",
 "firstSeen": "2026-12-14"
 },
 {
@@ -3791,12 +3790,12 @@
 "tier": "Big tech",
 "title": "Mechanical Engineer Intern, RIVR",
 "location": "Zurich, Zurich, CHE",
-"url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
+"url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
 "type": "intern",
 "area": "core",
 "where": "abroad",
 "posted": "2026-12-14",
-"id": "bc286edfe957",
+"id": "5dfe765bf1a0",
 "firstSeen": "2026-12-14"
 },
 {
@@ -8259,6 +8258,19 @@
 "firstSeen": "2026-11-12"
 },
 {
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Brand Specialist - German",
+"location": "Tamil Nadu, India",
+"url": "https://www.amazon.jobs/en/jobs/10590914/brand-specialist-german",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-11-12",
+"id": "7e49de0b3e57",
+"firstSeen": "2026-11-12"
+},
+{
 "company": "Akuna Capital",
 "tier": "Quant & trading",
 "title": "India Single Stock Options Trader",
@@ -10148,12 +10160,12 @@
 "tier": "Product & software",
 "title": "(New Grad) Account Development Representative II - Phoenix",
 "location": "Phoenix, Arizona, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054",
+"url": "https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356",
 "type": "grad",
 "area": "business",
 "where": "abroad",
 "posted": "2026-10-26",
-"id": "71c3d41ac249",
+"id": "2a59f955a08e",
 "firstSeen": "2026-10-26"
 },
 {
@@ -10161,12 +10173,12 @@
 "tier": "Product & software",
 "title": "(New Grad) Account Development Representative II - Phoenix",
 "location": "Phoenix, Arizona, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356",
+"url": "https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054",
 "type": "grad",
 "area": "business",
 "where": "abroad",
 "posted": "2026-10-26",
-"id": "2a59f955a08e",
+"id": "71c3d41ac249",
 "firstSeen": "2026-10-26"
 },
 {
