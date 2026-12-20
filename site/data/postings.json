@@ -1,15 +1,15 @@
 {
-"updated": "2026-12-20T17:17Z",
+"updated": "2026-12-20T21:32Z",
 "companies": 262,
 "failed": [
-"Analog Devices",
-"Barclays",
-"Cadence",
-"GE Aerospace",
-"Marvell",
-"NVIDIA",
-"Salesforce",
-"Thomson Reuters"
+"Applied Materials",
+"BlackRock",
+"Caterpillar",
+"GE Vernova",
+"Mastercard",
+"PayPal",
+"Shell",
+"Wells Fargo"
 ],
 "read": {
 "Adobe": "2026-12-20",
@@ -1123,19 +1123,6 @@
 {
 "company": "Wabtec",
 "tier": "Core engineering & manufacturing",
-"title": "Technician Apprentice",
-"location": "Marhowra, India",
-"url": "https://jobs.smartrecruiters.com/Wabtec/3743990017528545",
-"type": "intern",
-"area": "other",
-"where": "india",
-"posted": "2026-12-18",
-"id": "348b0012863b",
-"firstSeen": "2026-12-18"
-},
-{
-"company": "Wabtec",
-"tier": "Core engineering & manufacturing",
 "title": "Junior Service Engineer",
 "location": "Gandhidham, India",
 "url": "https://jobs.smartrecruiters.com/Wabtec/3743990017528406",
@@ -1671,12 +1658,12 @@
 "tier": "Product & software",
 "title": "Community & Belonging Partner",
 "location": "Remote",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
 "type": "job",
 "area": "other",
 "where": "remote",
 "posted": "2026-12-18",
-"id": "7a5f7fc4dc74",
+"id": "e435540a1428",
 "firstSeen": "2026-12-18"
 },
 {
@@ -1697,12 +1684,12 @@
 "tier": "Product & software",
 "title": "Community & Belonging Partner",
 "location": "Remote",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
 "type": "job",
 "area": "other",
 "where": "remote",
 "posted": "2026-12-18",
-"id": "e435540a1428",
+"id": "7a5f7fc4dc74",
 "firstSeen": "2026-12-18"
 },
 {
@@ -4076,12 +4063,12 @@
 "tier": "Big tech",
 "title": "Mechanical Engineer Intern, RIVR",
 "location": "Zurich, Zurich, CHE",
-"url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
+"url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
 "type": "intern",
 "area": "core",
 "where": "abroad",
 "posted": "2026-12-14",
-"id": "bc286edfe957",
+"id": "5dfe765bf1a0",
 "firstSeen": "2026-12-14"
 },
 {
@@ -4089,12 +4076,12 @@
 "tier": "Big tech",
 "title": "Mechanical Engineer Intern, RIVR",
 "location": "Zurich, Zurich, CHE",
-"url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
+"url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
 "type": "intern",
 "area": "core",
 "where": "abroad",
 "posted": "2026-12-14",
-"id": "5dfe765bf1a0",
+"id": "bc286edfe957",
 "firstSeen": "2026-12-14"
 },
 {
@@ -4410,6 +4397,19 @@
 "firstSeen": "2026-12-11"
 },
 {
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Loss Prevention Specialist, NOC",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10626728/loss-prevention-specialist-noc",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-11",
+"id": "af551ec0a2bd",
+"firstSeen": "2026-12-11"
+},
+{
 "company": "Affirm",
 "tier": "Banks, payments & fintech",
 "title": "Social Media Specialist - Community, Early Career (SF)",
@@ -4686,6 +4686,19 @@
 "company": "Asana",
 "tier": "Product & software",
 "title": "Software Engineer Intern",
+"location": "Reykjavík",
+"url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+"type": "intern",
+"area": "software",
+"where": "abroad",
+"posted": "2026-12-10",
+"id": "e4781e18491f",
+"firstSeen": "2026-12-10"
+},
+{
+"company": "Asana",
+"tier": "Product & software",
+"title": "Software Engineer Intern",
 "location": "Vancouver, BC",
 "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
 "type": "intern",
@@ -4706,19 +4719,6 @@
 "where": "abroad",
 "posted": "2026-12-10",
 "id": "e6f4c91b1444",
-"firstSeen": "2026-12-10"
-},
-{
-"company": "Asana",
-"tier": "Product & software",
-"title": "Software Engineer Intern",
-"location": "Reykjavík",
-"url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-12-10",
-"id": "e4781e18491f",
 "firstSeen": "2026-12-10"
 },
 {
@@ -4784,19 +4784,6 @@
 "where": "india",
 "posted": "2026-12-09",
 "id": "0526c42dfc1e",
-"firstSeen": "2026-12-09"
-},
-{
-"company": "Wabtec",
-"tier": "Core engineering & manufacturing",
-"title": "Diploma Trainee",
-"location": "Mysore, India",
-"url": "https://jobs.smartrecruiters.com/Wabtec/3743990017330276",
-"type": "intern",
-"area": "other",
-"where": "india",
-"posted": "2026-12-09",
-"id": "c27db7c1c61b",
 "firstSeen": "2026-12-09"
 },
 {
@@ -4881,13 +4868,13 @@
 "company": "Lucid",
 "tier": "Chips & hardware",
 "title": "Intern, Supply Chain - Summer 2027",
-"location": "Phoenix, AZ",
-"url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+"location": "Newark, CA",
+"url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
 "type": "intern",
 "area": "other",
 "where": "abroad",
 "posted": "2026-12-09",
-"id": "49f17d17a8ac",
+"id": "bed964759379",
 "firstSeen": "2026-12-09"
 },
 {
@@ -5206,19 +5193,6 @@
 "company": "MongoDB",
 "tier": "Product & software",
 "title": "Technical Services Engineer",
-"location": "Bengaluru",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8445058",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-08",
-"id": "73f09cb6cc25",
-"firstSeen": "2026-12-08"
-},
-{
-"company": "MongoDB",
-"tier": "Product & software",
-"title": "Technical Services Engineer",
 "location": "Gurugram",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650",
 "type": "job",
@@ -5226,6 +5200,19 @@
 "where": "india",
 "posted": "2026-12-08",
 "id": "f63c7a23574c",
+"firstSeen": "2026-12-08"
+},
+{
+"company": "MongoDB",
+"tier": "Product & software",
+"title": "Technical Services Engineer",
+"location": "Bengaluru",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8445058",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-08",
+"id": "73f09cb6cc25",
 "firstSeen": "2026-12-08"
 },
 {
@@ -7416,19 +7403,6 @@
 "company": "Lightmatter",
 "tier": "AI labs & AI startups",
 "title": "Design Verification, Intern Summer 2027",
-"location": "Mountain View, CA",
-"url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
-"type": "intern",
-"area": "hardware",
-"where": "abroad",
-"posted": "2026-11-24",
-"id": "fa42fdda0403",
-"firstSeen": "2026-11-24"
-},
-{
-"company": "Lightmatter",
-"tier": "AI labs & AI startups",
-"title": "Design Verification, Intern Summer 2027",
 "location": "Boston, MA",
 "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
 "type": "intern",
@@ -7436,6 +7410,19 @@
 "where": "abroad",
 "posted": "2026-11-24",
 "id": "e4db54a6464c",
+"firstSeen": "2026-11-24"
+},
+{
+"company": "Lightmatter",
+"tier": "AI labs & AI startups",
+"title": "Design Verification, Intern Summer 2027",
+"location": "Mountain View, CA",
+"url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
+"type": "intern",
+"area": "hardware",
+"where": "abroad",
+"posted": "2026-11-24",
+"id": "fa42fdda0403",
 "firstSeen": "2026-11-24"
 },
 {
@@ -9392,13 +9379,13 @@
 "company": "Lightmatter",
 "tier": "AI labs & AI startups",
 "title": "Analog Engineering Intern - Summer 2027",
-"location": "Mountain View, CA",
-"url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
+"location": "Boston, MA; Mountain View, CA",
+"url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
 "type": "intern",
 "area": "hardware",
 "where": "abroad",
 "posted": "2026-11-11",
-"id": "2ae8e4c802de",
+"id": "358dfa4126d1",
 "firstSeen": "2026-11-11"
 },
 {
@@ -10068,19 +10055,6 @@
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
 "title": "Product Design Intern",
-"location": "San Francisco, Seattle, New York City",
-"url": "https://stripe.com/jobs/search?gh_jid=8332681",
-"type": "intern",
-"area": "product",
-"where": "abroad",
-"posted": "2026-11-05",
-"id": "f7fc0ebc29f4",
-"firstSeen": "2026-11-05"
-},
-{
-"company": "Stripe",
-"tier": "Banks, payments & fintech",
-"title": "Product Design Intern",
 "location": "Toronto",
 "url": "https://stripe.com/jobs/search?gh_jid=8332683",
 "type": "intern",
@@ -10088,6 +10062,19 @@
 "where": "abroad",
 "posted": "2026-11-05",
 "id": "7fdbde96eaca",
+"firstSeen": "2026-11-05"
+},
+{
+"company": "Stripe",
+"tier": "Banks, payments & fintech",
+"title": "Product Design Intern",
+"location": "San Francisco, Seattle, New York City",
+"url": "https://stripe.com/jobs/search?gh_jid=8332681",
+"type": "intern",
+"area": "product",
+"where": "abroad",
+"posted": "2026-11-05",
+"id": "f7fc0ebc29f4",
 "firstSeen": "2026-11-05"
 },
 {
@@ -11810,19 +11797,6 @@
 "company": "Sigma Computing",
 "tier": "Product & software",
 "title": "Technical Writer Intern (Summer 2027)",
-"location": "San Francisco, CA",
-"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
-"type": "intern",
-"area": "other",
-"where": "abroad",
-"posted": "2026-10-14",
-"id": "54c8127648dd",
-"firstSeen": "2026-10-14"
-},
-{
-"company": "Sigma Computing",
-"tier": "Product & software",
-"title": "Technical Writer Intern (Summer 2027)",
 "location": "New York, NY",
 "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
 "type": "intern",
@@ -11830,6 +11804,19 @@
 "where": "abroad",
 "posted": "2026-10-14",
 "id": "5241443fd62d",
+"firstSeen": "2026-10-14"
+},
+{
+"company": "Sigma Computing",
+"tier": "Product & software",
+"title": "Technical Writer Intern (Summer 2027)",
+"location": "San Francisco, CA",
+"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": "2026-10-14",
+"id": "54c8127648dd",
 "firstSeen": "2026-10-14"
 },
 {
@@ -15320,19 +15307,6 @@
 "company": "Epic Games",
 "tier": "Product & software",
 "title": "Machine Learning Intern",
-"location": "London,England,United Kingdom",
-"url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-08-07",
-"id": "7866f2fe1813",
-"firstSeen": "2026-08-07"
-},
-{
-"company": "Epic Games",
-"tier": "Product & software",
-"title": "Machine Learning Intern",
 "location": "BLANK,BLANK,Multiple Locations",
 "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
 "type": "intern",
@@ -15353,6 +15327,19 @@
 "where": "abroad",
 "posted": "2026-08-07",
 "id": "eae52d02324e",
+"firstSeen": "2026-08-07"
+},
+{
+"company": "Epic Games",
+"tier": "Product & software",
+"title": "Machine Learning Intern",
+"location": "London,England,United Kingdom",
+"url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-08-07",
+"id": "7866f2fe1813",
 "firstSeen": "2026-08-07"
 },
 {
@@ -15918,19 +15905,6 @@
 "company": "DRW",
 "tier": "Quant & trading",
 "title": "Software Developer Intern",
-"location": "Amsterdam",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-07-13",
-"id": "d49ee108cbb5",
-"firstSeen": "2026-07-13"
-},
-{
-"company": "DRW",
-"tier": "Quant & trading",
-"title": "Software Developer Intern",
 "location": "London",
 "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
 "type": "intern",
@@ -15943,14 +15917,14 @@
 {
 "company": "DRW",
 "tier": "Quant & trading",
-"title": "Quantitative Trading Analyst Intern",
-"location": "London",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/7957243",
+"title": "Software Developer Intern",
+"location": "Amsterdam",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
 "type": "intern",
-"area": "data",
+"area": "software",
 "where": "abroad",
 "posted": "2026-07-13",
-"id": "bdafcb7ea55f",
+"id": "d49ee108cbb5",
 "firstSeen": "2026-07-13"
 },
 {
@@ -15969,14 +15943,14 @@
 {
 "company": "DRW",
 "tier": "Quant & trading",
-"title": "Quantitative Research Intern",
-"location": "Chicago, New York City",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
+"title": "Quantitative Trading Analyst Intern",
+"location": "London",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7957243",
 "type": "intern",
 "area": "data",
 "where": "abroad",
 "posted": "2026-07-13",
-"id": "3ef50f095941",
+"id": "bdafcb7ea55f",
 "firstSeen": "2026-07-13"
 },
 {
@@ -15990,6 +15964,19 @@
 "where": "abroad",
 "posted": "2026-07-13",
 "id": "88c104bd7042",
+"firstSeen": "2026-07-13"
+},
+{
+"company": "DRW",
+"tier": "Quant & trading",
+"title": "Quantitative Research Intern",
+"location": "Chicago, New York City",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-07-13",
+"id": "3ef50f095941",
 "firstSeen": "2026-07-13"
 },
 {
