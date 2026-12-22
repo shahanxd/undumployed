@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:55Z",
+"updated": "2026-12-22T23:01Z",
 "companies": 342,
 "failed": [
 "3M",
@@ -365,6 +365,32 @@
 "firstSeen": "2026-12-22"
 },
 {
+"company": "Wise",
+"tier": "Banks, payments & fintech",
+"title": "Compliance Officer - IFSCA",
+"location": "Hyderabad, India",
+"url": "https://jobs.smartrecruiters.com/Wise/744000168548708",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "36847eae46ae",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Waymo",
+"tier": "AI labs & AI startups",
+"title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+"location": "Mountain View, California",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-12-22",
+"id": "1de45af7f2bb",
+"firstSeen": "2026-12-22"
+},
+{
 "company": "Wabtec",
 "tier": "Core engineering & manufacturing",
 "title": "Service Engineer",
@@ -443,6 +469,19 @@
 "firstSeen": "2026-12-22"
 },
 {
+"company": "Sigma Computing",
+"tier": "Product & software",
+"title": "Finance Field CTO",
+"location": "Remote",
+"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8237071003",
+"type": "job",
+"area": "business",
+"where": "remote",
+"posted": "2026-12-22",
+"id": "29b5d661ec27",
+"firstSeen": "2026-12-22"
+},
+{
 "company": "Roblox",
 "tier": "Product & software",
 "title": "Support Escalations Specialist",
@@ -466,6 +505,84 @@
 "where": "india",
 "posted": "2026-12-22",
 "id": "8c2a91781daf",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "MongoDB",
+"tier": "Product & software",
+"title": "Sales Intern",
+"location": "Toronto",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+"type": "intern",
+"area": "business",
+"where": "abroad",
+"posted": "2026-12-22",
+"id": "85f25919dbe8",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "MongoDB",
+"tier": "Product & software",
+"title": "2027 - Sales Intern, US",
+"location": "Austin; New York City",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+"type": "intern",
+"area": "business",
+"where": "abroad",
+"posted": "2026-12-22",
+"id": "54266ddf2065",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "LinkedIn",
+"tier": "Big tech",
+"title": "Global Support Consultant, SaaS [NAMER Shift]",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/LinkedIn3/744000168535069",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "4eb7d672ade3",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "LinkedIn",
+"tier": "Big tech",
+"title": "Global Support Consultant, SaaS [EMEA Shift]",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/LinkedIn3/744000168534890",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "bf17e92a0f1e",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "LinkedIn",
+"tier": "Big tech",
+"title": "Global Support Consultant, Marketing Solutions [NAMER Shitft]",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/LinkedIn3/744000168534419",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "d17a26acedd3",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "LinkedIn",
+"tier": "Big tech",
+"title": "Global Support Consultant, Marketing Solutions [EMEA Shitft]",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/LinkedIn3/744000168583249",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "7fa1d00da977",
 "firstSeen": "2026-12-22"
 },
 {
@@ -588,19 +705,6 @@
 {
 "company": "JPMorgan Chase",
 "tier": "Banks, payments & fintech",
-"title": "Fund Servicing Analyst",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816262",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-22",
-"id": "aa84be683a65",
-"firstSeen": "2026-12-22"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
 "title": "Client Ops Associate",
 "location": "Mumbai, Maharashtra, India",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817781",
@@ -609,6 +713,19 @@
 "where": "india",
 "posted": "2026-12-22",
 "id": "b99c0e9c4303",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Associate Client Support",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818275",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "fdeba8f4e628",
 "firstSeen": "2026-12-22"
 },
 {
@@ -1444,81 +1561,94 @@
 "firstSeen": "2026-12-22"
 },
 {
-"company": "Amazon",
+"company": "Apple",
 "tier": "Big tech",
-"title": "Reliability & Maintenance Engineer, RME",
-"location": "Chennai, Tamil Nadu, India",
-"url": "https://www.amazon.jobs/en/jobs/10635089/reliability-maintenance-engineer-rme",
-"type": "job",
-"area": "core",
-"where": "india",
-"posted": "2026-12-22",
-"id": "3c1d33570168",
-"firstSeen": "2026-12-22"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "MHLS Advisor [S], MyHR Live Support",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.amazon.jobs/en/jobs/10630368/mhls-advisor-s-myhr-live-support",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-12-22",
-"id": "5aa9d9cd72cb",
-"firstSeen": "2026-12-22"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "EU FBA Ops Specialist",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.amazon.jobs/en/jobs/10635221/eu-fba-ops-specialist",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-22",
-"id": "292c40c41f72",
-"firstSeen": "2026-12-22"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "EU FBA Ops Specialist",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.amazon.jobs/en/jobs/10635220/eu-fba-ops-specialist",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-22",
-"id": "46a2e15acc2e",
-"firstSeen": "2026-12-22"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "EU FBA Ops Specialist",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.amazon.jobs/en/jobs/10635219/eu-fba-ops-specialist",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-22",
-"id": "dccef372cf96",
-"firstSeen": "2026-12-22"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Applied Scientist I, Prime Video Experiences Technology",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
+"title": "Database Engineer (Search SRE)",
+"location": "India",
+"url": "https://jobs.apple.com/en-in/details/200701643/database-engineer-search-sre",
 "type": "job",
 "area": "data",
 "where": "india",
 "posted": "2026-12-22",
-"id": "86200c0112d7",
+"id": "2ca362d50169",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10636030/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "49874afba498",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Transportation Representative, AmazonNowCO, RoW APEX",
+"location": "Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10634123/transportation-representative-amazonnowco-row-apex",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "111f928439d9",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+"location": "Seattle, Washington, USA",
+"url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+"type": "grad",
+"area": "data",
+"where": "abroad",
+"posted": "2026-12-22",
+"id": "462301333bf6",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Quality Auditor, NOC Vigil",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil",
+"type": "job",
+"area": "core",
+"where": "india",
+"posted": "2026-12-22",
+"id": "1c97a3203282",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Mechatronic Apprentice I",
+"location": "Temple Terrace, Florida, USA",
+"url": "https://www.amazon.jobs/en/jobs/10635979/mechatronic-apprentice-i",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": "2026-12-22",
+"id": "f11b5bdcc274",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Business Intelligence Engineer, Risk and Compliance Solutions (RCS)",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.amazon.jobs/en/jobs/10636034/business-intelligence-engineer-risk-and-compliance-solutions-rcs",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-22",
+"id": "bcca23406ed2",
 "firstSeen": "2026-12-22"
 },
 {
@@ -4085,6 +4215,32 @@
 {
 "company": "Amazon",
 "tier": "Big tech",
+"title": "Transportation Representative, AmazonNowCO, RoW APEX",
+"location": "Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10634125/transportation-representative-amazonnowco-row-apex",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-21",
+"id": "22836569477d",
+"firstSeen": "2026-12-21"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Quality Auditor, NOC Vigil",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10634075/quality-auditor-noc-vigil",
+"type": "job",
+"area": "core",
+"where": "india",
+"posted": "2026-12-21",
+"id": "4e99f9bf4c60",
+"firstSeen": "2026-12-21"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
 "title": "Marketing Intern",
 "location": "Shanghai, CHN",
 "url": "https://www.amazon.jobs/en/jobs/10634787/marketing-intern",
@@ -6050,12 +6206,12 @@
 "tier": "Product & software",
 "title": "Intern Program Manager (12 month contract)",
 "location": "Hybrid",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
 "type": "intern",
 "area": "other",
 "where": "abroad",
 "posted": "2026-12-18",
-"id": "7ef44df425bb",
+"id": "df605a2f8663",
 "firstSeen": "2026-12-18"
 },
 {
@@ -6063,12 +6219,12 @@
 "tier": "Product & software",
 "title": "Intern Program Manager (12 month contract)",
 "location": "Hybrid",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
 "type": "intern",
 "area": "other",
 "where": "abroad",
 "posted": "2026-12-18",
-"id": "df605a2f8663",
+"id": "7ef44df425bb",
 "firstSeen": "2026-12-18"
 },
 {
@@ -6381,32 +6537,6 @@
 "where": "india",
 "posted": "2026-12-18",
 "id": "fece5a7d3821",
-"firstSeen": "2026-12-18"
-},
-{
-"company": "Apple",
-"tier": "Big tech",
-"title": "Software Engineer Intern – AI & Data Platforms (AiDP), London",
-"location": "United Kingdom",
-"url": "https://jobs.apple.com/en-in/details/200699899/software-engineer-intern-ai-data-platforms-aidp-london",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-12-18",
-"id": "f6073e3d50da",
-"firstSeen": "2026-12-18"
-},
-{
-"company": "Apple",
-"tier": "Big tech",
-"title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
-"location": "United Kingdom",
-"url": "https://jobs.apple.com/en-in/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-12-18",
-"id": "f262c43d2f1b",
 "firstSeen": "2026-12-18"
 },
 {
@@ -7881,19 +8011,6 @@
 {
 "company": "Amazon",
 "tier": "Big tech",
-"title": "Support Engineer, Amazon Pharmacy Operations",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.amazon.jobs/en/jobs/10632100/support-engineer-amazon-pharmacy-operations",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-17",
-"id": "7f81519e1ed7",
-"firstSeen": "2026-12-17"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
 "title": "Sourcing Recruiter Intern DEU2027",
 "location": "Munich, Bavaria, DEU",
 "url": "https://www.amazon.jobs/en/jobs/10631942/sourcing-recruiter-intern-deu2027",
@@ -9345,19 +9462,6 @@
 "where": "india",
 "posted": "2026-12-16",
 "id": "7f7194930532",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Associate, Quality Services",
-"location": "Chennai, Tamil Nadu, India",
-"url": "https://www.amazon.jobs/en/jobs/10605153/associate-quality-services",
-"type": "job",
-"area": "core",
-"where": "india",
-"posted": "2026-12-16",
-"id": "4bd194f63670",
 "firstSeen": "2026-12-16"
 },
 {
@@ -12793,19 +12897,6 @@
 "firstSeen": "2026-12-10"
 },
 {
-"company": "LinkedIn",
-"tier": "Big tech",
-"title": "Enterprise Engineer (Workday Functional HCM & Learning)",
-"location": "Bengaluru, India",
-"url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166373519",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-10",
-"id": "9aa9a110a428",
-"firstSeen": "2026-12-10"
-},
-{
 "company": "Hitachi",
 "tier": "Core engineering & manufacturing",
 "title": "Intern - Manufacturing Engineer",
@@ -12951,7 +13042,7 @@
 {
 "company": "Dropbox",
 "tier": "Product & software",
-"title": "Global Collections Analyst Intern",
+"title": "Global Collections Analyst Intern (Summer 2027)",
 "location": "Remote - Ireland",
 "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
 "type": "intern",
@@ -14496,32 +14587,6 @@
 "firstSeen": "2026-12-08"
 },
 {
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Software Engineering Intern",
-"location": "San Francisco, California, USA",
-"url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-12-08",
-"id": "2fc99d7e0d90",
-"firstSeen": "2026-12-08"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Software Engineering Intern",
-"location": "San Francisco, California, USA",
-"url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-12-08",
-"id": "a6e0e74a3c8a",
-"firstSeen": "2026-12-08"
-},
-{
 "company": "3M",
 "tier": "Core engineering & manufacturing",
 "title": "Sourcing Specialist - Polymers",
@@ -15663,19 +15728,6 @@
 "where": "abroad",
 "posted": "2026-12-03",
 "id": "d8e05016192a",
-"firstSeen": "2026-12-03"
-},
-{
-"company": "Supabase",
-"tier": "Product & software",
-"title": "Legal Operations Specialist",
-"location": "Remote, Global (remote)",
-"url": "https://jobs.ashbyhq.com/supabase/161645ae-4043-4af1-92c5-2bd0183dd4d6",
-"type": "job",
-"area": "business",
-"where": "remote",
-"posted": "2026-12-03",
-"id": "27c7ab28b4d9",
 "firstSeen": "2026-12-03"
 },
 {
@@ -17457,19 +17509,6 @@
 "where": "abroad",
 "posted": "2026-11-30",
 "id": "7799672b8aa5",
-"firstSeen": "2026-11-30"
-},
-{
-"company": "NielsenIQ",
-"tier": "Product & software",
-"title": "Support Specialist",
-"location": "Chennai, India",
-"url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164284048",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-11-30",
-"id": "f3b1418d4613",
 "firstSeen": "2026-11-30"
 },
 {
@@ -24493,19 +24532,6 @@
 "firstSeen": "2026-11-20"
 },
 {
-"company": "Apple",
-"tier": "Big tech",
-"title": "Software Engineer - AI & Data Platforms",
-"location": "India",
-"url": "https://jobs.apple.com/en-in/details/200696143/software-engineer-ai-data-platforms",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-11-20",
-"id": "b1081ba622b3",
-"firstSeen": "2026-11-20"
-},
-{
 "company": "Airbnb",
 "tier": "Big tech",
 "title": "Partnerships Enablement Intern",
@@ -24958,19 +24984,6 @@
 "where": "india",
 "posted": "2026-11-18",
 "id": "950b1ea9f1b9",
-"firstSeen": "2026-11-18"
-},
-{
-"company": "Apple",
-"tier": "Big tech",
-"title": "Java Frontend Engineer",
-"location": "India",
-"url": "https://jobs.apple.com/en-in/details/200694466/java-frontend-engineer",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-11-18",
-"id": "220b7d292dca",
 "firstSeen": "2026-11-18"
 },
 {
@@ -26485,19 +26498,6 @@
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
 "title": "Product Design Intern",
-"location": "Toronto",
-"url": "https://stripe.com/jobs/search?gh_jid=8332683",
-"type": "intern",
-"area": "product",
-"where": "abroad",
-"posted": "2026-11-05",
-"id": "7fdbde96eaca",
-"firstSeen": "2026-11-05"
-},
-{
-"company": "Stripe",
-"tier": "Banks, payments & fintech",
-"title": "Product Design Intern",
 "location": "San Francisco, Seattle, New York City",
 "url": "https://stripe.com/jobs/search?gh_jid=8332681",
 "type": "intern",
@@ -26505,6 +26505,19 @@
 "where": "abroad",
 "posted": "2026-11-05",
 "id": "f7fc0ebc29f4",
+"firstSeen": "2026-11-05"
+},
+{
+"company": "Stripe",
+"tier": "Banks, payments & fintech",
+"title": "Product Design Intern",
+"location": "Toronto",
+"url": "https://stripe.com/jobs/search?gh_jid=8332683",
+"type": "intern",
+"area": "product",
+"where": "abroad",
+"posted": "2026-11-05",
+"id": "7fdbde96eaca",
 "firstSeen": "2026-11-05"
 },
 {
@@ -27223,19 +27236,6 @@
 "firstSeen": "2026-10-31"
 },
 {
-"company": "Waymo",
-"tier": "AI labs & AI startups",
-"title": "2027 Summer Intern, PhD, Research Scientist",
-"location": "Mountain View, CA, USA",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-10-30",
-"id": "6153265e691d",
-"firstSeen": "2026-10-30"
-},
-{
 "company": "Ubisoft",
 "tier": "Product & software",
 "title": "R&D Engineer (GEN AI/ ML)",
@@ -27630,19 +27630,6 @@
 "tier": "Product & software",
 "title": "(New Grad) Account Development Representative II - Phoenix",
 "location": "Phoenix, Arizona, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054",
-"type": "grad",
-"area": "business",
-"where": "abroad",
-"posted": "2026-10-26",
-"id": "71c3d41ac249",
-"firstSeen": "2026-10-26"
-},
-{
-"company": "Samsara",
-"tier": "Product & software",
-"title": "(New Grad) Account Development Representative II - Phoenix",
-"location": "Phoenix, Arizona, United States",
 "url": "https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356",
 "type": "grad",
 "area": "business",
@@ -27654,14 +27641,14 @@
 {
 "company": "Samsara",
 "tier": "Product & software",
-"title": "(New Grad) Account Development Representative II - Atlanta",
-"location": "Atlanta, Georgia, United States",
-"url": "https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055",
+"title": "(New Grad) Account Development Representative II - Phoenix",
+"location": "Phoenix, Arizona, United States",
+"url": "https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054",
 "type": "grad",
 "area": "business",
 "where": "abroad",
 "posted": "2026-10-26",
-"id": "d8e8c46e63c4",
+"id": "71c3d41ac249",
 "firstSeen": "2026-10-26"
 },
 {
@@ -27675,6 +27662,19 @@
 "where": "abroad",
 "posted": "2026-10-26",
 "id": "f5f8e54effab",
+"firstSeen": "2026-10-26"
+},
+{
+"company": "Samsara",
+"tier": "Product & software",
+"title": "(New Grad) Account Development Representative II - Atlanta",
+"location": "Atlanta, Georgia, United States",
+"url": "https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055",
+"type": "grad",
+"area": "business",
+"where": "abroad",
+"posted": "2026-10-26",
+"id": "d8e8c46e63c4",
 "firstSeen": "2026-10-26"
 },
 {
@@ -29147,19 +29147,6 @@
 "firstSeen": "2026-10-07"
 },
 {
-"company": "Supabase",
-"tier": "Product & software",
-"title": "Executive Assistant to the CEO",
-"location": "Remote, APAC",
-"url": "https://jobs.ashbyhq.com/supabase/b566fbf8-2894-4314-9533-8fa920e80c19",
-"type": "job",
-"area": "other",
-"where": "remote",
-"posted": "2026-10-06",
-"id": "2e8e256352e5",
-"firstSeen": "2026-10-06"
-},
-{
 "company": "Squarepoint",
 "tier": "Quant & trading",
 "title": "Intern Software Developer - Warsaw 2027",
@@ -29176,19 +29163,6 @@
 "company": "Sigma Computing",
 "tier": "Product & software",
 "title": "AI/ML PhD Intern (Summer 2027)",
-"location": "New York, New York",
-"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-10-06",
-"id": "debabc0bf970",
-"firstSeen": "2026-10-06"
-},
-{
-"company": "Sigma Computing",
-"tier": "Product & software",
-"title": "AI/ML PhD Intern (Summer 2027)",
 "location": "San Francisco, CA",
 "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
 "type": "intern",
@@ -29196,6 +29170,19 @@
 "where": "abroad",
 "posted": "2026-10-06",
 "id": "604d868a671f",
+"firstSeen": "2026-10-06"
+},
+{
+"company": "Sigma Computing",
+"tier": "Product & software",
+"title": "AI/ML PhD Intern (Summer 2027)",
+"location": "New York, New York",
+"url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-10-06",
+"id": "debabc0bf970",
 "firstSeen": "2026-10-06"
 },
 {
@@ -31123,19 +31110,6 @@
 "firstSeen": "2026-09-09"
 },
 {
-"company": "Tanium",
-"tier": "Product & software",
-"title": "Sales Intern – Summer 2027",
-"location": "Addison, TX (Hybrid)",
-"url": "https://job-boards.greenhouse.io/tanium/jobs/8180996",
-"type": "intern",
-"area": "business",
-"where": "abroad",
-"posted": "2026-09-09",
-"id": "c5739314b2db",
-"firstSeen": "2026-09-09"
-},
-{
 "company": "Qube Research & Technologies",
 "tier": "Quant & trading",
 "title": "2027 - Internship, Data Engineering",
@@ -31706,32 +31680,6 @@
 "posted": "2026-09-03",
 "id": "ae105b4a795e",
 "firstSeen": "2026-09-03"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Communications Specialist, Operations Internal Communications",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://www.amazon.jobs/en/jobs/10528739/communications-specialist-operations-internal-communications",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-09-03",
-"id": "cf4e0da6458f",
-"firstSeen": "2026-09-03"
-},
-{
-"company": "Supabase",
-"tier": "Product & software",
-"title": "Platform Engineer - Compute Capacity",
-"location": "Remote, Global (remote)",
-"url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
-"type": "job",
-"area": "software",
-"where": "remote",
-"posted": "2026-09-02",
-"id": "14572bcd8e03",
-"firstSeen": "2026-09-02"
 },
 {
 "company": "Point72",
@@ -32563,19 +32511,6 @@
 "where": "india",
 "posted": "2026-08-18",
 "id": "00d82214ff73",
-"firstSeen": "2026-08-18"
-},
-{
-"company": "Stripe",
-"tier": "Banks, payments & fintech",
-"title": "Integration Engineer, Metronome",
-"location": "Remote",
-"url": "https://stripe.com/jobs/search?gh_jid=8080454",
-"type": "job",
-"area": "software",
-"where": "remote",
-"posted": "2026-08-18",
-"id": "b27b428f19f7",
 "firstSeen": "2026-08-18"
 },
 {
@@ -33739,19 +33674,6 @@
 "company": "DRW",
 "tier": "Quant & trading",
 "title": "Software Developer Intern",
-"location": "London",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-07-13",
-"id": "1fcb08a276df",
-"firstSeen": "2026-07-13"
-},
-{
-"company": "DRW",
-"tier": "Quant & trading",
-"title": "Software Developer Intern",
 "location": "Amsterdam",
 "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
 "type": "intern",
@@ -33759,6 +33681,19 @@
 "where": "abroad",
 "posted": "2026-07-13",
 "id": "d49ee108cbb5",
+"firstSeen": "2026-07-13"
+},
+{
+"company": "DRW",
+"tier": "Quant & trading",
+"title": "Software Developer Intern",
+"location": "London",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
+"type": "intern",
+"area": "software",
+"where": "abroad",
+"posted": "2026-07-13",
+"id": "1fcb08a276df",
 "firstSeen": "2026-07-13"
 },
 {
@@ -34176,19 +34111,6 @@
 "posted": "2026-06-15",
 "id": "35413c04ec73",
 "firstSeen": "2026-06-15"
-},
-{
-"company": "Gusto",
-"tier": "Product & software",
-"title": "Future Opportunities: Early Career Sales Talent",
-"location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
-"url": "https://job-boards.greenhouse.io/gusto/jobs/8001931",
-"type": "grad",
-"area": "business",
-"where": "abroad",
-"posted": "2026-06-11",
-"id": "05e6001e0795",
-"firstSeen": "2026-06-11"
 },
 {
 "company": "Lokal",
@@ -34864,19 +34786,6 @@
 "where": "india",
 "posted": "2026-04-17",
 "id": "b13a9837a24b",
-"firstSeen": "2026-04-17"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Transportation Specialist",
-"location": "Hyderabad, Telangana, India",
-"url": "https://www.amazon.jobs/en/jobs/10394495/transportation-specialist",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-04-17",
-"id": "6160fb8a54d9",
 "firstSeen": "2026-04-17"
 },
 {
