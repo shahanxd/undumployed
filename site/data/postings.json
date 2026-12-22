@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T03:41Z",
+"updated": "2026-12-22T13:55Z",
 "companies": 342,
 "failed": [
 "3M",
@@ -352,16 +352,315 @@
 },
 "postings": [
 {
+"company": "Wise",
+"tier": "Banks, payments & fintech",
+"title": "People Operations Specialist",
+"location": "Hyderabad, India",
+"url": "https://jobs.smartrecruiters.com/Wise/744000168471790",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "edb0e1e2d827",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Wabtec",
+"tier": "Core engineering & manufacturing",
+"title": "Service Engineer",
+"location": "Gandhidham, India",
+"url": "https://jobs.smartrecruiters.com/Wabtec/3743990017579626",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-22",
+"id": "a20b27eed198",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Verkada",
+"tier": "Product & software",
+"title": "Supply Chain Internship - Taiwan",
+"location": "Taipei, Taiwan",
+"url": "https://job-boards.greenhouse.io/verkada/jobs/5331169007",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": "2026-12-22",
+"id": "6cff30260d28",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "TrueFoundry",
+"tier": "AI labs & AI startups",
+"title": "Software Engineer – EO Team",
+"location": "Bengaluru, India (Hybrid)",
+"url": "https://app.careerpuck.com/job-board/truefoundry/job/5518110008?gh_jid=5518110008",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-22",
+"id": "20e5b19af24e",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "TrueFoundry",
+"tier": "AI labs & AI startups",
+"title": "Growth Engineer",
+"location": "Bengaluru, India",
+"url": "https://app.careerpuck.com/job-board/truefoundry/job/5516548008?gh_jid=5516548008",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-22",
+"id": "ec93e3372456",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Swiggy",
+"tier": "Indian product & startups",
+"title": "Business Analyst",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/Swiggy/6000000001668925",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "679c282b37ce",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Sutherland",
+"tier": "Product & software",
+"title": "Engineer - Data & Analytics",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/Sutherland/744000168472459",
+"type": "job",
+"area": "data",
+"where": "india",
+"posted": "2026-12-22",
+"id": "e67c8ae030c7",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Roblox",
+"tier": "Product & software",
+"title": "Support Escalations Specialist",
+"location": "Gurugram, Haryana, India",
+"url": "https://careers.roblox.com/jobs/8496858?gh_jid=8496858",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "5a902b77fb7a",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "NielsenIQ",
+"tier": "Product & software",
+"title": "Apprentice - Data Operations Analyst",
+"location": "Vadodara, India",
+"url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168516933",
+"type": "intern",
+"area": "data",
+"where": "india",
+"posted": "2026-12-22",
+"id": "8c2a91781daf",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Trade Lifecyle Analyst",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817835",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "4ba18af210b7",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Specialty Product Associate",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816560",
+"type": "job",
+"area": "product",
+"where": "india",
+"posted": "2026-12-22",
+"id": "4bd503470687",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Specialty Product Analyst",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816561",
+"type": "job",
+"area": "product",
+"where": "india",
+"posted": "2026-12-22",
+"id": "e795b02f9914",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Program Management - Process Improvement - Strategic Transformation - Associate",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784790",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "c01204489243",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Payment Lifecycle Specialist",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818674",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "70cfa0b2eb8f",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Payment Lifecycle Associate I",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817807",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "71e91ee64b49",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Lending Advisor Support - Analyst",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817367",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "03243a601191",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Fund Servicing Associate I",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818741",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "386ed7725e0e",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Fund Servicing Associate",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818281",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "a9edc641674b",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Fund Servicing Analyst",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816262",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "aa84be683a65",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Client Ops Associate",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817781",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "b99c0e9c4303",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Associate - Financial Planning and Analysis",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819432",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "de45380e7585",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "JPMorgan Chase",
+"tier": "Banks, payments & fintech",
+"title": "Asset Management - Request for Proposal - Associate",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815101",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "ca5222e08002",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Google",
+"tier": "Big tech",
+"title": "AI Sales Specialist",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://www.google.com/about/careers/applications/jobs/results/139491644293423814",
+"type": "job",
+"area": "data",
+"where": "india",
+"posted": "2026-12-22",
+"id": "3714b8f27519",
+"firstSeen": "2026-12-22"
+},
+{
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
-"title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
-"location": "Hyderabad, India",
-"url": "https://higher.gs.com/roles/188638_GS_EARLY_CAREER",
+"title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
+"location": "Bengaluru, India",
+"url": "https://higher.gs.com/roles/191281_GS_MID_CAREER",
 "type": "job",
 "area": "software",
 "where": "india",
 "posted": null,
-"id": "f7f4f3ace318",
+"id": "4cc07fe33ed8",
 "firstSeen": "2026-12-22"
 },
 {
@@ -458,6 +757,19 @@
 {
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
+"title": "Human Capital Management - Analyst - HRIS - Bengaluru",
+"location": "Bengaluru, India",
+"url": "https://higher.gs.com/roles/184978_GS_MID_CAREER",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": null,
+"id": "bfb604bbe050",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Goldman Sachs",
+"tier": "Banks, payments & fintech",
 "title": "Global Banking and Market Operations - FCO Analytics - Associate - Hyderabad",
 "location": "Hyderabad, India",
 "url": "https://higher.gs.com/roles/187894_GS_MID_CAREER",
@@ -531,19 +843,6 @@
 "where": "india",
 "posted": null,
 "id": "bd96721b3978",
-"firstSeen": "2026-12-22"
-},
-{
-"company": "Goldman Sachs",
-"tier": "Banks, payments & fintech",
-"title": "Global Banking & Markets -FCO Franchise-Analyst-Bengaluru",
-"location": "Bengaluru, India",
-"url": "https://higher.gs.com/roles/187886_GS_MID_CAREER",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": null,
-"id": "b0c180b54231",
 "firstSeen": "2026-12-22"
 },
 {
@@ -835,14 +1134,14 @@
 {
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
-"title": "Asset & Wealth Management - -Retail SMA Oversight - Associate - Hyderabad",
-"location": "Hyderabad, India",
-"url": "https://higher.gs.com/roles/188893_GS_MID_CAREER",
+"title": "Asset & Wealth Management - Global Data & Reporting - Analyst- Bengaluru",
+"location": "Bengaluru, India",
+"url": "https://higher.gs.com/roles/191080_GS_MID_CAREER",
 "type": "job",
-"area": "other",
+"area": "data",
 "where": "india",
 "posted": null,
-"id": "1edeca5e0c03",
+"id": "386d097c7cf2",
 "firstSeen": "2026-12-22"
 },
 {
@@ -900,19 +1199,6 @@
 {
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
-"title": "2027 | Americas | Returnship Program | New York City Area | Internal Audit, Business Audit | Seasonal Intern",
-"location": "New York, United States",
-"url": "https://higher.gs.com/roles/191707_GS_EARLY_CAREER",
-"type": "intern",
-"area": "business",
-"where": "abroad",
-"posted": null,
-"id": "99919ca0cff0",
-"firstSeen": "2026-12-22"
-},
-{
-"company": "Goldman Sachs",
-"tier": "Banks, payments & fintech",
 "title": "2027 | Americas | Returnship Program | New York City Area | Controllers | Seasonal Intern",
 "location": "New York, United States / Jersey City, United States",
 "url": "https://higher.gs.com/roles/191741_GS_EARLY_CAREER",
@@ -921,6 +1207,19 @@
 "where": "abroad",
 "posted": null,
 "id": "de31481501aa",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Goldman Sachs",
+"tier": "Banks, payments & fintech",
+"title": "2027 | Americas | Returnship Program | Dallas | Risk | Seasonal Intern",
+"location": "Dallas, United States",
+"url": "https://higher.gs.com/roles/191820_GS_EARLY_CAREER",
+"type": "intern",
+"area": "other",
+"where": "abroad",
+"posted": null,
+"id": "888955f9f007",
 "firstSeen": "2026-12-22"
 },
 {
@@ -965,14 +1264,14 @@
 {
 "company": "Goldman Sachs",
 "tier": "Banks, payments & fintech",
-"title": "2027 | Americas | Returnship Program | Dallas | Human Capital Management | Seasonal Intern",
+"title": "2027 | Americas | Returnship Program | Dallas | Compliance | Seasonal Intern",
 "location": "Dallas, United States",
-"url": "https://higher.gs.com/roles/191823_GS_EARLY_CAREER",
+"url": "https://higher.gs.com/roles/191789_GS_EARLY_CAREER",
 "type": "intern",
 "area": "other",
 "where": "abroad",
 "posted": null,
-"id": "9253112575a6",
+"id": "5e86d07f081d",
 "firstSeen": "2026-12-22"
 },
 {
@@ -999,6 +1298,19 @@
 "where": "abroad",
 "posted": null,
 "id": "b075a52b6ca8",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Eurofins",
+"tier": "Core engineering & manufacturing",
+"title": "Infrastructure Windows IT System Engineer",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/Eurofins/744000168497077",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-22",
+"id": "9de386b0724b",
 "firstSeen": "2026-12-22"
 },
 {
@@ -1030,6 +1342,19 @@
 {
 "company": "Bosch",
 "tier": "Core engineering & manufacturing",
+"title": "eAxle System engineer_Performance",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168448311",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-22",
+"id": "4a008b70e96b",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Bosch",
+"tier": "Core engineering & manufacturing",
 "title": "eAxle Function Safety Engineer",
 "location": "Bengaluru, India",
 "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168445649",
@@ -1038,6 +1363,279 @@
 "where": "india",
 "posted": "2026-12-22",
 "id": "80eb25e1bbf5",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Bosch",
+"tier": "Core engineering & manufacturing",
+"title": "Product Development Engineer",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168491958",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-22",
+"id": "a35243f389ce",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Bosch",
+"tier": "Core engineering & manufacturing",
+"title": "MES Application Engineer-ECF2",
+"location": "bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168461099",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-22",
+"id": "851f54977bfa",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Bosch",
+"tier": "Core engineering & manufacturing",
+"title": "IN_RBIC_BPS Co-ordinator and Industrial Engineer_VDS_IN",
+"location": "Kuruli, India",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168460960",
+"type": "job",
+"area": "core",
+"where": "india",
+"posted": "2026-12-22",
+"id": "b35f5af525db",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Bosch",
+"tier": "Core engineering & manufacturing",
+"title": "ECT2_Embedded-IoT-TestEngineer_Kadi",
+"location": "pune, India",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168462029",
+"type": "job",
+"area": "hardware",
+"where": "india",
+"posted": "2026-12-22",
+"id": "adeab135297b",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Bosch",
+"tier": "Core engineering & manufacturing",
+"title": "Business_Coordination_Specialist_EAL1",
+"location": "bangalore, India",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168462729",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "ba9c91c647c1",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Apple",
+"tier": "Big tech",
+"title": "ML System Software Engineer",
+"location": "India",
+"url": "https://jobs.apple.com/en-in/details/200702422/ml-system-software-engineer",
+"type": "job",
+"area": "data",
+"where": "india",
+"posted": "2026-12-22",
+"id": "b597f054cb95",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Reliability & Maintenance Engineer, RME",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.amazon.jobs/en/jobs/10635089/reliability-maintenance-engineer-rme",
+"type": "job",
+"area": "core",
+"where": "india",
+"posted": "2026-12-22",
+"id": "3c1d33570168",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "MHLS Advisor [S], MyHR Live Support",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10630368/mhls-advisor-s-myhr-live-support",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "5aa9d9cd72cb",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "EU FBA Ops Specialist",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10635221/eu-fba-ops-specialist",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "292c40c41f72",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "EU FBA Ops Specialist",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10635220/eu-fba-ops-specialist",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "46a2e15acc2e",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "EU FBA Ops Specialist",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10635219/eu-fba-ops-specialist",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-22",
+"id": "dccef372cf96",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Applied Scientist I, Prime Video Experiences Technology",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
+"type": "job",
+"area": "data",
+"where": "india",
+"posted": "2026-12-22",
+"id": "86200c0112d7",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "Utility & Grid Connectivity Coordinator",
+"location": "Ahmedabad, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168497769",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "f87e259fbd1a",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "Section In-Charge (Transmission Lines)",
+"location": "Pune, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168488159",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "7d8a657cf145",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "Safety Officer (HSE)- Substations",
+"location": "Khavda, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168487250",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "1b53610bffed",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "Safety Officer (HSE) - (Transmission Lines)",
+"location": "Pune, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168488499",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "fb0d4270026c",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "Quality Assurance / Quality Control (QA/QC) Engineer - Transmission Lines",
+"location": "Pune, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168488689",
+"type": "job",
+"area": "core",
+"where": "india",
+"posted": "2026-12-22",
+"id": "39891cd1ec04",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "Quality Assurance / Quality Control (QA/QC) Engineer - Substations",
+"location": "Khavda, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168487819",
+"type": "job",
+"area": "core",
+"where": "india",
+"posted": "2026-12-22",
+"id": "85b9d50813b9",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "Planning In Charge - Transmission Lines",
+"location": "Pune, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168488259",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "98249263503f",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "BIM Specialist I",
+"location": "Gurgaon, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168459079",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "1d56db0d507b",
+"firstSeen": "2026-12-22"
+},
+{
+"company": "AECOM",
+"tier": "Core engineering & manufacturing",
+"title": "BIM Modeler - Water",
+"location": "Bengaluru, India",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000168502507",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-12-22",
+"id": "07c59102b7a5",
 "firstSeen": "2026-12-22"
 },
 {
@@ -1303,7 +1901,7 @@
 {
 "company": "Saviynt",
 "tier": "Product & software",
-"title": "Advisory Solutions Engineer",
+"title": "Advisory Solutions Engineer (Pre-Sales)",
 "location": "Bengaluru, India (remote)",
 "url": "https://jobs.lever.co/saviynt/a9a0dcb9-42e5-405f-a5eb-1dd61209672c",
 "type": "job",
@@ -2291,26 +2889,13 @@
 {
 "company": "JPMorgan Chase",
 "tier": "Banks, payments & fintech",
-"title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814688",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-21",
-"id": "d12da472cf0c",
-"firstSeen": "2026-12-21"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
 "title": "Client Data",
 "location": "Hyderabad, Telangana, India",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776626",
 "type": "job",
 "area": "data",
 "where": "india",
-"posted": "2026-12-21",
+"posted": "2026-12-22",
 "id": "395c17c98459",
 "firstSeen": "2026-12-21"
 },
@@ -3500,19 +4085,6 @@
 {
 "company": "Amazon",
 "tier": "Big tech",
-"title": "【Class of 2029 | Internship】Business Intel Engineer",
-"location": "Tokyo, JPN",
-"url": "https://www.amazon.jobs/en/jobs/10634951/class-of-2029-internship-business-intel-engineer",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-12-22",
-"id": "773f3e0b34f3",
-"firstSeen": "2026-12-21"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
 "title": "Marketing Intern",
 "location": "Shanghai, CHN",
 "url": "https://www.amazon.jobs/en/jobs/10634787/marketing-intern",
@@ -3521,19 +4093,6 @@
 "where": "abroad",
 "posted": "2026-12-21",
 "id": "e5d8ea6bb3f5",
-"firstSeen": "2026-12-21"
-},
-{
-"company": "Amazon",
-"tier": "Big tech",
-"title": "Electrical BIM Designer, DC Design Engineering, Design Services (DS)",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://www.amazon.jobs/en/jobs/10634955/electrical-bim-designer-dc-design-engineering-design-services-ds",
-"type": "job",
-"area": "core",
-"where": "india",
-"posted": "2026-12-22",
-"id": "0d12e155ed80",
 "firstSeen": "2026-12-21"
 },
 {
@@ -4041,19 +4600,6 @@
 "where": "india",
 "posted": "2026-12-20",
 "id": "baff2220608c",
-"firstSeen": "2026-12-20"
-},
-{
-"company": "Bosch",
-"tier": "Core engineering & manufacturing",
-"title": "Hardware SPjM",
-"location": "bengaluru, India",
-"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168044768",
-"type": "job",
-"area": "hardware",
-"where": "india",
-"posted": "2026-12-20",
-"id": "5ff4ac855194",
 "firstSeen": "2026-12-20"
 },
 {
@@ -5099,19 +5645,6 @@
 {
 "company": "JPMorgan Chase",
 "tier": "Banks, payments & fintech",
-"title": "Transaction Specialist",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814740",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-12-18",
-"id": "a63f5867c42f",
-"firstSeen": "2026-12-18"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
 "title": "Regulatory Reporting Analyst",
 "location": "Mumbai, Maharashtra, India",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818205",
@@ -5146,19 +5679,6 @@
 "where": "india",
 "posted": "2026-12-18",
 "id": "1df5fee5d903",
-"firstSeen": "2026-12-18"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Data Scientist Associate",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818232",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-12-18",
-"id": "3b46bcfdd8ec",
 "firstSeen": "2026-12-18"
 },
 {
@@ -5335,12 +5855,12 @@
 "tier": "Product & software",
 "title": "Community & Belonging Partner",
 "location": "Remote",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
 "type": "job",
 "area": "other",
 "where": "remote",
 "posted": "2026-12-18",
-"id": "c956ab431a4c",
+"id": "e435540a1428",
 "firstSeen": "2026-12-18"
 },
 {
@@ -5348,12 +5868,12 @@
 "tier": "Product & software",
 "title": "Community & Belonging Partner",
 "location": "Remote",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
 "type": "job",
 "area": "other",
 "where": "remote",
 "posted": "2026-12-18",
-"id": "e435540a1428",
+"id": "c956ab431a4c",
 "firstSeen": "2026-12-18"
 },
 {
@@ -5530,12 +6050,12 @@
 "tier": "Product & software",
 "title": "Intern Program Manager (12 month contract)",
 "location": "Hybrid",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
 "type": "intern",
 "area": "other",
 "where": "abroad",
 "posted": "2026-12-18",
-"id": "df605a2f8663",
+"id": "7ef44df425bb",
 "firstSeen": "2026-12-18"
 },
 {
@@ -5543,12 +6063,12 @@
 "tier": "Product & software",
 "title": "Intern Program Manager (12 month contract)",
 "location": "Hybrid",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
 "type": "intern",
 "area": "other",
 "where": "abroad",
 "posted": "2026-12-18",
-"id": "7ef44df425bb",
+"id": "df605a2f8663",
 "firstSeen": "2026-12-18"
 },
 {
@@ -5944,19 +6464,6 @@
 {
 "company": "AECOM",
 "tier": "Core engineering & manufacturing",
-"title": "Utility & Grid Connectivity Coordinator",
-"location": "Ahmedabad, India",
-"url": "https://jobs.smartrecruiters.com/AECOM2/744000167865993",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-12-18",
-"id": "1162c7cbfd31",
-"firstSeen": "2026-12-18"
-},
-{
-"company": "AECOM",
-"tier": "Core engineering & manufacturing",
 "title": "Structural Design Engineer",
 "location": "Gurgaon, India",
 "url": "https://jobs.smartrecruiters.com/AECOM2/744000167841319",
@@ -6277,19 +6784,6 @@
 "where": "india",
 "posted": "2026-12-17",
 "id": "d2c9349e842f",
-"firstSeen": "2026-12-17"
-},
-{
-"company": "Sutherland",
-"tier": "Product & software",
-"title": "Java Developer",
-"location": "Mumbai, India",
-"url": "https://jobs.smartrecruiters.com/Sutherland/744000167593609",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-17",
-"id": "ad3fb1f9014b",
 "firstSeen": "2026-12-17"
 },
 {
@@ -7387,6 +7881,19 @@
 {
 "company": "Amazon",
 "tier": "Big tech",
+"title": "Support Engineer, Amazon Pharmacy Operations",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.amazon.jobs/en/jobs/10632100/support-engineer-amazon-pharmacy-operations",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-17",
+"id": "7f81519e1ed7",
+"firstSeen": "2026-12-17"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
 "title": "Sourcing Recruiter Intern DEU2027",
 "location": "Munich, Bavaria, DEU",
 "url": "https://www.amazon.jobs/en/jobs/10631942/sourcing-recruiter-intern-deu2027",
@@ -8232,84 +8739,6 @@
 {
 "company": "JPMorgan Chase",
 "tier": "Banks, payments & fintech",
-"title": "Specialty Product Specialist",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816555",
-"type": "job",
-"area": "product",
-"where": "india",
-"posted": "2026-12-16",
-"id": "0bd402331262",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Specialty Product Specialist",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816558",
-"type": "job",
-"area": "product",
-"where": "india",
-"posted": "2026-12-16",
-"id": "9358486ac6e6",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Specialty Product Specialist",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816556",
-"type": "job",
-"area": "product",
-"where": "india",
-"posted": "2026-12-16",
-"id": "0623992fb8c0",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Payment Lifecycle Specialist",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817295",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-12-16",
-"id": "1c906e2f62f5",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Payment Lifecycle Specialist",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817310",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-12-16",
-"id": "a3b89b2c8f7b",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Payment Lifecycle Analyst",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817314",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-16",
-"id": "b87757227c7b",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
 "title": "Operational Risk Controller Associate",
 "location": "Bengaluru, Karnataka, India",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815162",
@@ -8350,19 +8779,6 @@
 "company": "JPMorgan Chase",
 "tier": "Banks, payments & fintech",
 "title": "Fund Servicing Analyst",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815116",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-16",
-"id": "8a330ab68a50",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Fund Servicing Analyst",
 "location": "Bengaluru, Karnataka, India",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815826",
 "type": "job",
@@ -8370,19 +8786,6 @@
 "where": "india",
 "posted": "2026-12-16",
 "id": "515d892a2094",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Fund Services",
-"location": "Mumbai, Maharashtra, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817782",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-12-16",
-"id": "284ab337ee04",
 "firstSeen": "2026-12-16"
 },
 {
@@ -8506,19 +8909,6 @@
 "company": "Five9",
 "tier": "Product & software",
 "title": "AI Engineer, Agent Tuning",
-"location": "India, Bengaluru (Hybrid)",
-"url": "https://www.five9.com/about/careers/job-detail?gh_jid=6295236004",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-12-16",
-"id": "e0e4de7ce9e8",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "Five9",
-"tier": "Product & software",
-"title": "AI Engineer, Agent Tuning",
 "location": "India, Chennai (Hybrid)",
 "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6295247004",
 "type": "job",
@@ -8526,6 +8916,19 @@
 "where": "india",
 "posted": "2026-12-16",
 "id": "a5a12257200a",
+"firstSeen": "2026-12-16"
+},
+{
+"company": "Five9",
+"tier": "Product & software",
+"title": "AI Engineer, Agent Tuning",
+"location": "India, Bengaluru (Hybrid)",
+"url": "https://www.five9.com/about/careers/job-detail?gh_jid=6295236004",
+"type": "job",
+"area": "data",
+"where": "india",
+"posted": "2026-12-16",
+"id": "e0e4de7ce9e8",
 "firstSeen": "2026-12-16"
 },
 {
@@ -8830,19 +9233,6 @@
 {
 "company": "Bosch",
 "tier": "Core engineering & manufacturing",
-"title": "ECT2_Embedded-IoT-TestEngineer_Kadi",
-"location": "pune, India",
-"url": "https://jobs.smartrecruiters.com/BoschGroup/744000167360219",
-"type": "job",
-"area": "hardware",
-"where": "india",
-"posted": "2026-12-16",
-"id": "96e9e62dbf16",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "Bosch",
-"tier": "Core engineering & manufacturing",
 "title": "EBH1_Embedded Testing_5 to 7Y_NaOS-Prj-New",
 "location": "bangalore, India",
 "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359550",
@@ -8958,6 +9348,19 @@
 "firstSeen": "2026-12-16"
 },
 {
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Associate, Quality Services",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.amazon.jobs/en/jobs/10605153/associate-quality-services",
+"type": "job",
+"area": "core",
+"where": "india",
+"posted": "2026-12-16",
+"id": "4bd194f63670",
+"firstSeen": "2026-12-16"
+},
+{
 "company": "Airbus",
 "tier": "Core engineering & manufacturing",
 "title": "Technology Analyst - SAP Basis",
@@ -9059,19 +9462,6 @@
 "where": "abroad",
 "posted": "2026-12-16",
 "id": "6913e420418e",
-"firstSeen": "2026-12-16"
-},
-{
-"company": "AECOM",
-"tier": "Core engineering & manufacturing",
-"title": "Transport Planner",
-"location": "Gurgaon, India",
-"url": "https://jobs.smartrecruiters.com/AECOM2/744000167491071",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-12-16",
-"id": "184e794483aa",
 "firstSeen": "2026-12-16"
 },
 {
@@ -9920,32 +10310,6 @@
 "firstSeen": "2026-12-15"
 },
 {
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Quant Analytics Analyst - Card Marketing",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805765",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-12-15",
-"id": "59368c12c064",
-"firstSeen": "2026-12-15"
-},
-{
-"company": "JPMorgan Chase",
-"tier": "Banks, payments & fintech",
-"title": "Associate - Financial Planning and Analysis",
-"location": "Bengaluru, Karnataka, India",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812326",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-15",
-"id": "b5496837c7f3",
-"firstSeen": "2026-12-15"
-},
-{
 "company": "Invesco",
 "tier": "Banks, payments & fintech",
 "title": "Early Career Intern – Offensive Security",
@@ -10021,19 +10385,6 @@
 "where": "india",
 "posted": "2026-12-15",
 "id": "75256805fdda",
-"firstSeen": "2026-12-15"
-},
-{
-"company": "Gruve",
-"tier": "Indian product & startups",
-"title": "Network Automation & DevOps Engineer",
-"location": "India (Remote)",
-"url": "https://gruve.ai/careers/?gh_jid=5507446008",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-15",
-"id": "b87e2991409c",
 "firstSeen": "2026-12-15"
 },
 {
@@ -10216,58 +10567,6 @@
 "where": "india",
 "posted": "2026-12-15",
 "id": "7be2462a8e5d",
-"firstSeen": "2026-12-15"
-},
-{
-"company": "Bosch",
-"tier": "Core engineering & manufacturing",
-"title": "System test Engineer Electrification",
-"location": "coimbatore, India",
-"url": "https://jobs.smartrecruiters.com/BoschGroup/744000167191448",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-15",
-"id": "d8f759aec691",
-"firstSeen": "2026-12-15"
-},
-{
-"company": "Bosch",
-"tier": "Core engineering & manufacturing",
-"title": "Full-Stack Automation Developer:",
-"location": "bengaluru, India",
-"url": "https://jobs.smartrecruiters.com/BoschGroup/744000167117062",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-15",
-"id": "7ab918db591e",
-"firstSeen": "2026-12-15"
-},
-{
-"company": "Bosch",
-"tier": "Core engineering & manufacturing",
-"title": "Emb_C++_Linux_ Developer_EBH",
-"location": "hosur road bangalore, India",
-"url": "https://jobs.smartrecruiters.com/BoschGroup/744000167114330",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-15",
-"id": "2a0e257feb2f",
-"firstSeen": "2026-12-15"
-},
-{
-"company": "Bosch",
-"tier": "Core engineering & manufacturing",
-"title": "EAD2-JD003 Drive Software Developer",
-"location": "hosur road bangalore, India",
-"url": "https://jobs.smartrecruiters.com/BoschGroup/744000167187116",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-15",
-"id": "c0d14690c6ff",
 "firstSeen": "2026-12-15"
 },
 {
@@ -10801,6 +11100,19 @@
 "where": "india",
 "posted": "2026-12-14",
 "id": "cead26e3f24c",
+"firstSeen": "2026-12-14"
+},
+{
+"company": "NICE",
+"tier": "Product & software",
+"title": "Automation Engineer",
+"location": "India - Pune",
+"url": "https://boards.eu.greenhouse.io/nice/jobs/5073377101?gh_jid=5073377101",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-12-14",
+"id": "8e29c5b054a2",
 "firstSeen": "2026-12-14"
 },
 {
@@ -11389,45 +11701,6 @@
 "firstSeen": "2026-12-12"
 },
 {
-"company": "AECOM",
-"tier": "Core engineering & manufacturing",
-"title": "Hydrogeology Consultant",
-"location": "Gurugram, India",
-"url": "https://jobs.smartrecruiters.com/AECOM2/744000166790890",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-12",
-"id": "40f29b6a6645",
-"firstSeen": "2026-12-12"
-},
-{
-"company": "AECOM",
-"tier": "Core engineering & manufacturing",
-"title": "Assistant Engineer - Water Science (Hydro-chemistry)",
-"location": "Gurugram, India",
-"url": "https://jobs.smartrecruiters.com/AECOM2/744000166790989",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-12",
-"id": "4722ccc5a658",
-"firstSeen": "2026-12-12"
-},
-{
-"company": "AECOM",
-"tier": "Core engineering & manufacturing",
-"title": "Air Quality Consultant",
-"location": "Gurugram, India",
-"url": "https://jobs.smartrecruiters.com/AECOM2/744000166791089",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-12-12",
-"id": "6c4a1dafd33b",
-"firstSeen": "2026-12-12"
-},
-{
 "company": "Wabtec",
 "tier": "Core engineering & manufacturing",
 "title": "Specialist - Payment collection",
@@ -11464,19 +11737,6 @@
 "where": "india",
 "posted": "2026-12-11",
 "id": "7f3091565e37",
-"firstSeen": "2026-12-11"
-},
-{
-"company": "Toast",
-"tier": "Product & software",
-"title": "Fraud Analyst",
-"location": "Bangalore , Karnataka , India",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8446117",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-11",
-"id": "87a8d6454da4",
 "firstSeen": "2026-12-11"
 },
 {
@@ -12169,32 +12429,6 @@
 "firstSeen": "2026-12-11"
 },
 {
-"company": "AECOM",
-"tier": "Core engineering & manufacturing",
-"title": "Engineer - Electrical (MEP)",
-"location": "Gurugram, India",
-"url": "https://jobs.smartrecruiters.com/AECOM2/744000166604719",
-"type": "job",
-"area": "core",
-"where": "india",
-"posted": "2026-12-11",
-"id": "7bb149e1c74a",
-"firstSeen": "2026-12-11"
-},
-{
-"company": "AECOM",
-"tier": "Core engineering & manufacturing",
-"title": "Commissioning Engineer",
-"location": "Gandhinagar, India",
-"url": "https://jobs.smartrecruiters.com/AECOM2/744000166591479",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-11",
-"id": "b5af91a8534b",
-"firstSeen": "2026-12-11"
-},
-{
 "company": "Zebra Technologies",
 "tier": "Chips & hardware",
 "title": "QA Engineer Level 2",
@@ -12494,19 +12728,6 @@
 "firstSeen": "2026-12-10"
 },
 {
-"company": "NICE",
-"tier": "Product & software",
-"title": "Software Engineer, CX",
-"location": "India - Pune",
-"url": "https://boards.eu.greenhouse.io/nice/jobs/5073612101?gh_jid=5073612101",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-10",
-"id": "dd6dd38e4ded",
-"firstSeen": "2026-12-10"
-},
-{
 "company": "Morgan Stanley",
 "tier": "Banks, payments & fintech",
 "title": "Investment Banking Division - Analyst, Investment Banking (Mumbai)",
@@ -12582,19 +12803,6 @@
 "where": "india",
 "posted": "2026-12-10",
 "id": "9aa9a110a428",
-"firstSeen": "2026-12-10"
-},
-{
-"company": "LinkedIn",
-"tier": "Big tech",
-"title": "Enterprise Engineer (Workday Functional Benefits and HCM)",
-"location": "Bengaluru, India",
-"url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166463066",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-10",
-"id": "b2762ca99a22",
 "firstSeen": "2026-12-10"
 },
 {
@@ -12861,13 +13069,13 @@
 "company": "Asana",
 "tier": "Product & software",
 "title": "Software Engineer Intern",
-"location": "Warsaw",
-"url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+"location": "Reykjavík",
+"url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
 "type": "intern",
 "area": "software",
 "where": "abroad",
 "posted": "2026-12-10",
-"id": "e6f4c91b1444",
+"id": "e4781e18491f",
 "firstSeen": "2026-12-10"
 },
 {
@@ -12887,13 +13095,13 @@
 "company": "Asana",
 "tier": "Product & software",
 "title": "Software Engineer Intern",
-"location": "Reykjavík",
-"url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+"location": "Warsaw",
+"url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
 "type": "intern",
 "area": "software",
 "where": "abroad",
 "posted": "2026-12-10",
-"id": "e4781e18491f",
+"id": "e6f4c91b1444",
 "firstSeen": "2026-12-10"
 },
 {
@@ -13276,7 +13484,7 @@
 {
 "company": "MongoDB",
 "tier": "Product & software",
-"title": "Software Engineer 3",
+"title": "Software Engineer 3- Atlas Clusters",
 "location": "Gurugram",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
 "type": "job",
@@ -13872,19 +14080,6 @@
 "firstSeen": "2026-12-08"
 },
 {
-"company": "Razorpay",
-"tier": "Indian product & startups",
-"title": "Executive, Group Compliance",
-"location": "Bengaluru",
-"url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-12-08",
-"id": "839e97166008",
-"firstSeen": "2026-12-08"
-},
-{
 "company": "Procter & Gamble",
 "tier": "Core engineering & manufacturing",
 "title": "Territory Business Executive | Pharma Selling",
@@ -14106,19 +14301,6 @@
 "firstSeen": "2026-12-08"
 },
 {
-"company": "Groww",
-"tier": "Indian product & startups",
-"title": "Finance Content Writer - Mutual Funds & Wealth Advisory",
-"location": "Bengaluru, India",
-"url": "https://job-boards.eu.greenhouse.io/groww/jobs/5052631101",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-08",
-"id": "0eff5897c2c4",
-"firstSeen": "2026-12-08"
-},
-{
 "company": "Google",
 "tier": "Big tech",
 "title": "Field Sales Representative, Retail, Google Cloud",
@@ -14327,6 +14509,19 @@
 "firstSeen": "2026-12-08"
 },
 {
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Software Engineering Intern",
+"location": "San Francisco, California, USA",
+"url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
+"type": "intern",
+"area": "software",
+"where": "abroad",
+"posted": "2026-12-08",
+"id": "a6e0e74a3c8a",
+"firstSeen": "2026-12-08"
+},
+{
 "company": "3M",
 "tier": "Core engineering & manufacturing",
 "title": "Sourcing Specialist - Polymers",
@@ -14444,19 +14639,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"company": "Snowflake",
-"tier": "Product & software",
-"title": "Sales Development Representative (Outbound)",
-"location": "IN-Delhi-Remote / IN-Mumbai-MSO (remote)",
-"url": "https://jobs.ashbyhq.com/snowflake/c25ed96e-b4cb-4394-a8a0-f613e9ade710",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-07",
-"id": "35e4ac344e8b",
-"firstSeen": "2026-12-07"
-},
-{
 "company": "Qube Research & Technologies",
 "tier": "Quant & trading",
 "title": "2027 – Internship, Data Scientist",
@@ -14506,19 +14688,6 @@
 "where": "india",
 "posted": "2026-12-07",
 "id": "1913e0620fd7",
-"firstSeen": "2026-12-07"
-},
-{
-"company": "Paytm",
-"tier": "Indian product & startups",
-"title": "Content - Telco (Business Development)",
-"location": "Noida, Uttar Pradesh",
-"url": "https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-07",
-"id": "0d988074cc95",
 "firstSeen": "2026-12-07"
 },
 {
@@ -15000,19 +15169,6 @@
 "where": "india",
 "posted": "2026-12-06",
 "id": "bf4a837beede",
-"firstSeen": "2026-12-06"
-},
-{
-"company": "Qube Research & Technologies",
-"tier": "Quant & trading",
-"title": "AI Solutions Engineer",
-"location": "Mumbai",
-"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964905002",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-12-06",
-"id": "211ba6b63976",
 "firstSeen": "2026-12-06"
 },
 {
@@ -15705,19 +15861,6 @@
 "firstSeen": "2026-12-03"
 },
 {
-"company": "NielsenIQ",
-"tier": "Product & software",
-"title": "Associate Software Engineer (Java, spring boot, devops, AKS, Cloud)",
-"location": "Pune, India",
-"url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165021209",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-12-03",
-"id": "aa174a853d21",
-"firstSeen": "2026-12-03"
-},
-{
 "company": "NVIDIA",
 "tier": "Big tech",
 "title": "Sales Operations Intern - 2027",
@@ -16160,19 +16303,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"company": "Groww",
-"tier": "Indian product & startups",
-"title": "Associate - Influencer Marketing",
-"location": "Bengaluru-VTP, India",
-"url": "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-12-02",
-"id": "00240ccfe7aa",
-"firstSeen": "2026-12-02"
-},
-{
 "company": "Graphcore",
 "tier": "Chips & hardware",
 "title": "Cloud Software Engineering Intern",
@@ -16196,19 +16326,6 @@
 "where": "abroad",
 "posted": "2026-12-02",
 "id": "86f63f189aa4",
-"firstSeen": "2026-12-02"
-},
-{
-"company": "Glean",
-"tier": "AI labs & AI startups",
-"title": "Accounting Apprentice (4PM to 1AM IST Shift)",
-"location": "Bangalore, India",
-"url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759914005",
-"type": "intern",
-"area": "business",
-"where": "india",
-"posted": "2026-12-02",
-"id": "eeb0d0e6c044",
 "firstSeen": "2026-12-02"
 },
 {
@@ -16784,6 +16901,19 @@
 "firstSeen": "2026-12-01"
 },
 {
+"company": "Razorpay",
+"tier": "Indian product & startups",
+"title": "Analyst, Financial Operations",
+"location": "Bengaluru",
+"url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759115005",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-12-01",
+"id": "a83e457cbdfc",
+"firstSeen": "2026-12-01"
+},
+{
 "company": "Procter & Gamble",
 "tier": "Core engineering & manufacturing",
 "title": "Data Engineer",
@@ -17171,32 +17301,6 @@
 "where": "abroad",
 "posted": "2026-11-30",
 "id": "2bc739678539",
-"firstSeen": "2026-11-30"
-},
-{
-"company": "Swiggy",
-"tier": "Indian product & startups",
-"title": "Executive - Videographer",
-"location": "Ahmedabad, India",
-"url": "https://jobs.smartrecruiters.com/Swiggy/6000000001616057",
-"type": "job",
-"area": "other",
-"where": "india",
-"posted": "2026-11-30",
-"id": "c5b06a83eb5b",
-"firstSeen": "2026-11-30"
-},
-{
-"company": "Swiggy",
-"tier": "Indian product & startups",
-"title": "Content Executive",
-"location": "Bengaluru, India",
-"url": "https://jobs.smartrecruiters.com/Swiggy/6000000001616123",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-11-30",
-"id": "8c0ac3af0b18",
 "firstSeen": "2026-11-30"
 },
 {
@@ -18825,19 +18929,6 @@
 "firstSeen": "2026-11-25"
 },
 {
-"company": "Experian",
-"tier": "Product & software",
-"title": "Application Support Analyst",
-"location": "Hyderabad, India",
-"url": "https://jobs.smartrecruiters.com/Experian/744000163717049",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-11-25",
-"id": "d42bca8efb18",
-"firstSeen": "2026-11-25"
-},
-{
 "company": "Endava",
 "tier": "Product & software",
 "title": "SAP Extended Warehouse Management (EWM) SME",
@@ -19225,19 +19316,6 @@
 "where": "abroad",
 "posted": "2026-11-24",
 "id": "b42de4f144a7",
-"firstSeen": "2026-11-24"
-},
-{
-"company": "Google",
-"tier": "Big tech",
-"title": "Data Engineer",
-"location": "Gurugram, Haryana, India / Pune, Maharashtra, India",
-"url": "https://www.google.com/about/careers/applications/jobs/results/125395708730581702",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-11-24",
-"id": "4e54db1397a6",
 "firstSeen": "2026-11-24"
 },
 {
@@ -19680,19 +19758,6 @@
 "where": "india",
 "posted": "2026-11-23",
 "id": "fc50e90fa29d",
-"firstSeen": "2026-11-23"
-},
-{
-"company": "Kong",
-"tier": "Product & software",
-"title": "Analyst, International Accounting",
-"location": "Maharashtra, India (remote)",
-"url": "https://jobs.ashbyhq.com/kong/7bff13f0-87af-4a5b-98a5-24f4c027faad",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-11-23",
-"id": "08534db93b12",
 "firstSeen": "2026-11-23"
 },
 {
@@ -24597,19 +24662,6 @@
 "firstSeen": "2026-11-19"
 },
 {
-"company": "Eurofins",
-"tier": "Core engineering & manufacturing",
-"title": "IT Validation & Automation Engineer",
-"location": "Bengaluru, India",
-"url": "https://jobs.smartrecruiters.com/Eurofins/744000162448029",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-11-19",
-"id": "95aa35ae52e9",
-"firstSeen": "2026-11-19"
-},
-{
 "company": "Etched",
 "tier": "AI labs & AI startups",
 "title": "Production Intern",
@@ -24870,19 +24922,6 @@
 "firstSeen": "2026-11-18"
 },
 {
-"company": "Harvey",
-"tier": "AI labs & AI startups",
-"title": "GTM Technology Product Owner - Quote to Cash",
-"location": "Remote (remote)",
-"url": "https://jobs.ashbyhq.com/harvey/c440afde-e272-4580-99c5-d11cc4b720cc",
-"type": "job",
-"area": "product",
-"where": "remote",
-"posted": "2026-11-18",
-"id": "4f204f89f6f3",
-"firstSeen": "2026-11-18"
-},
-{
 "company": "Experian",
 "tier": "Product & software",
 "title": "Security Vulnerability Analyst",
@@ -25000,19 +25039,6 @@
 "firstSeen": "2026-11-17"
 },
 {
-"company": "NICE",
-"tier": "Product & software",
-"title": "Specialist AI Solution Strategist",
-"location": "India - Mumbai",
-"url": "https://boards.eu.greenhouse.io/nice/jobs/5036476101?gh_jid=5036476101",
-"type": "job",
-"area": "data",
-"where": "india",
-"posted": "2026-11-17",
-"id": "9c8145aa2080",
-"firstSeen": "2026-11-17"
-},
-{
 "company": "Hevo Data",
 "tier": "Indian product & startups",
 "title": "Technical Writer",
@@ -25036,19 +25062,6 @@
 "where": "abroad",
 "posted": "2026-11-17",
 "id": "28ba4284cd99",
-"firstSeen": "2026-11-17"
-},
-{
-"company": "Apple",
-"tier": "Big tech",
-"title": "Operations Engineer",
-"location": "India",
-"url": "https://jobs.apple.com/en-in/details/200695144/operations-engineer",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-11-17",
-"id": "5d3a849bab38",
 "firstSeen": "2026-11-17"
 },
 {
@@ -25232,19 +25245,6 @@
 "posted": "2026-11-16",
 "id": "51c8e372d602",
 "firstSeen": "2026-11-16"
-},
-{
-"company": "Swiggy",
-"tier": "Indian product & startups",
-"title": "Executive - Graphic Designer",
-"location": "Mumbai, India",
-"url": "https://jobs.smartrecruiters.com/Swiggy/6000000001576834",
-"type": "job",
-"area": "product",
-"where": "india",
-"posted": "2026-11-14",
-"id": "ed7ca5b15b14",
-"firstSeen": "2026-11-14"
 },
 {
 "company": "Dozee",
@@ -26485,19 +26485,6 @@
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
 "title": "Product Design Intern",
-"location": "San Francisco, Seattle, New York City",
-"url": "https://stripe.com/jobs/search?gh_jid=8332681",
-"type": "intern",
-"area": "product",
-"where": "abroad",
-"posted": "2026-11-05",
-"id": "f7fc0ebc29f4",
-"firstSeen": "2026-11-05"
-},
-{
-"company": "Stripe",
-"tier": "Banks, payments & fintech",
-"title": "Product Design Intern",
 "location": "Toronto",
 "url": "https://stripe.com/jobs/search?gh_jid=8332683",
 "type": "intern",
@@ -26505,6 +26492,19 @@
 "where": "abroad",
 "posted": "2026-11-05",
 "id": "7fdbde96eaca",
+"firstSeen": "2026-11-05"
+},
+{
+"company": "Stripe",
+"tier": "Banks, payments & fintech",
+"title": "Product Design Intern",
+"location": "San Francisco, Seattle, New York City",
+"url": "https://stripe.com/jobs/search?gh_jid=8332681",
+"type": "intern",
+"area": "product",
+"where": "abroad",
+"posted": "2026-11-05",
+"id": "f7fc0ebc29f4",
 "firstSeen": "2026-11-05"
 },
 {
@@ -26859,19 +26859,6 @@
 "firstSeen": "2026-11-04"
 },
 {
-"company": "Toast",
-"tier": "Product & software",
-"title": "Tax Operations Specialist I",
-"location": "Chennai",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8348999",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-11-03",
-"id": "e7ab36720a6e",
-"firstSeen": "2026-11-03"
-},
-{
 "company": "Swiggy",
 "tier": "Indian product & startups",
 "title": "Tele Sales Executive",
@@ -26882,32 +26869,6 @@
 "where": "india",
 "posted": "2026-11-03",
 "id": "c258a4ba0dc2",
-"firstSeen": "2026-11-03"
-},
-{
-"company": "Swiggy",
-"tier": "Indian product & startups",
-"title": "Tele - Sales",
-"location": "Bengaluru, India",
-"url": "https://jobs.smartrecruiters.com/Swiggy/6000000001545462",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-11-03",
-"id": "0439c43e6a4b",
-"firstSeen": "2026-11-03"
-},
-{
-"company": "Swiggy",
-"tier": "Indian product & startups",
-"title": "Tele - Sales",
-"location": "Bengaluru, India",
-"url": "https://jobs.smartrecruiters.com/Swiggy/6000000001545456",
-"type": "job",
-"area": "business",
-"where": "india",
-"posted": "2026-11-03",
-"id": "c95f27b43dff",
 "firstSeen": "2026-11-03"
 },
 {
@@ -27171,19 +27132,6 @@
 "firstSeen": "2026-11-02"
 },
 {
-"company": "NICE",
-"tier": "Product & software",
-"title": "Professional Services Engineer, Actimize(PL/SQL Developer, BFSI)",
-"location": "India - Pune",
-"url": "https://boards.eu.greenhouse.io/nice/jobs/5024594101?gh_jid=5024594101",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-11-02",
-"id": "375e3bf42403",
-"firstSeen": "2026-11-02"
-},
-{
 "company": "JFrog",
 "tier": "Product & software",
 "title": "Finance Collection Analyst",
@@ -27304,19 +27252,6 @@
 "company": "Stripe",
 "tier": "Banks, payments & fintech",
 "title": "PhD Machine Learning Engineer, Intern",
-"location": "San Francisco, New York City, Seattle",
-"url": "https://stripe.com/jobs/search?gh_jid=8328662",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-10-30",
-"id": "c089703b17cc",
-"firstSeen": "2026-10-30"
-},
-{
-"company": "Stripe",
-"tier": "Banks, payments & fintech",
-"title": "PhD Machine Learning Engineer, Intern",
 "location": "Toronto",
 "url": "https://stripe.com/jobs/search?gh_jid=8328664",
 "type": "intern",
@@ -27324,6 +27259,19 @@
 "where": "abroad",
 "posted": "2026-10-30",
 "id": "8189da242597",
+"firstSeen": "2026-10-30"
+},
+{
+"company": "Stripe",
+"tier": "Banks, payments & fintech",
+"title": "PhD Machine Learning Engineer, Intern",
+"location": "San Francisco, New York City, Seattle",
+"url": "https://stripe.com/jobs/search?gh_jid=8328662",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-10-30",
+"id": "c089703b17cc",
 "firstSeen": "2026-10-30"
 },
 {
@@ -27808,19 +27756,6 @@
 "firstSeen": "2026-10-23"
 },
 {
-"company": "NICE",
-"tier": "Product & software",
-"title": "Professional Services Engineer, Actimize(PL/SQL Developer, BFSI)",
-"location": "India - Pune",
-"url": "https://boards.eu.greenhouse.io/nice/jobs/5012008101?gh_jid=5012008101",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-10-23",
-"id": "6d3ce8f02875",
-"firstSeen": "2026-10-23"
-},
-{
 "company": "MongoDB",
 "tier": "Product & software",
 "title": "2027 - Summer Software Engineer Intern, Dublin",
@@ -27845,19 +27780,6 @@
 "posted": "2026-10-23",
 "id": "ddced07fda72",
 "firstSeen": "2026-10-23"
-},
-{
-"company": "Zscaler",
-"tier": "Product & software",
-"title": "Escalation Engineer",
-"location": "Bangalore, IND",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5263563007",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-10-22",
-"id": "19daf71bcf85",
-"firstSeen": "2026-10-22"
 },
 {
 "company": "Twitch",
@@ -29888,19 +29810,6 @@
 "firstSeen": "2026-09-30"
 },
 {
-"company": "Databricks",
-"tier": "Product & software",
-"title": "Software Engineer (Infrastructure)",
-"location": "Bengaluru, India",
-"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-09-30",
-"id": "1a137a140cff",
-"firstSeen": "2026-09-30"
-},
-{
 "company": "Continental",
 "tier": "Core engineering & manufacturing",
 "title": "Salesforce DevOps Engineer",
@@ -30189,7 +30098,7 @@
 {
 "company": "MongoDB",
 "tier": "Product & software",
-"title": "Software Engineer 3",
+"title": "Software Engineer 3, Enterprise Advanced",
 "location": "Gurugram",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8208074",
 "type": "job",
@@ -30249,19 +30158,6 @@
 "where": "india",
 "posted": "2026-09-23",
 "id": "4bc54b01d17d",
-"firstSeen": "2026-09-23"
-},
-{
-"company": "MongoDB",
-"tier": "Product & software",
-"title": "Cloud Operations Engineer",
-"location": "Bengaluru",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8184637",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-09-23",
-"id": "c98a95585c55",
 "firstSeen": "2026-09-23"
 },
 {
@@ -30327,19 +30223,6 @@
 "where": "india",
 "posted": "2026-09-23",
 "id": "a457ad2ebd03",
-"firstSeen": "2026-09-23"
-},
-{
-"company": "FamPay",
-"tier": "Indian product & startups",
-"title": "Security Engineer Intern",
-"location": "Bengaluru",
-"url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-"type": "intern",
-"area": "software",
-"where": "india",
-"posted": "2026-09-23",
-"id": "e2333f2a0fd8",
 "firstSeen": "2026-09-23"
 },
 {
@@ -30811,19 +30694,6 @@
 "firstSeen": "2026-09-16"
 },
 {
-"company": "Point72",
-"tier": "Quant & trading",
-"title": "Software Engineer, Macro Middle Office Technology",
-"location": "India",
-"url": "https://boards.greenhouse.io/point72/jobs/8794052002?gh_jid=8794052002",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-09-16",
-"id": "1d451c70334c",
-"firstSeen": "2026-09-16"
-},
-{
 "company": "IMC Trading",
 "tier": "Quant & trading",
 "title": "Software Engineer (Java) - Global Research Platform",
@@ -31139,19 +31009,6 @@
 "company": "Lyft",
 "tier": "Product & software",
 "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-"location": "New York, NY",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-"type": "intern",
-"area": "data",
-"where": "abroad",
-"posted": "2026-09-11",
-"id": "51bff33cf9b1",
-"firstSeen": "2026-09-11"
-},
-{
-"company": "Lyft",
-"tier": "Product & software",
-"title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
 "location": "San Francisco, CA",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
 "type": "intern",
@@ -31159,6 +31016,19 @@
 "where": "abroad",
 "posted": "2026-09-11",
 "id": "7df7a88d08a1",
+"firstSeen": "2026-09-11"
+},
+{
+"company": "Lyft",
+"tier": "Product & software",
+"title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+"location": "New York, NY",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+"type": "intern",
+"area": "data",
+"where": "abroad",
+"posted": "2026-09-11",
+"id": "51bff33cf9b1",
 "firstSeen": "2026-09-11"
 },
 {
@@ -31788,19 +31658,6 @@
 {
 "company": "Jump Trading",
 "tier": "Quant & trading",
-"title": "Campus Python Software Engineer (Intern)",
-"location": "Hong Kong; Shanghai",
-"url": "https://www.jumptrading.com/hr/job?gh_jid=8027923",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-09-03",
-"id": "bc090a2f0698",
-"firstSeen": "2026-09-03"
-},
-{
-"company": "Jump Trading",
-"tier": "Quant & trading",
 "title": "Campus C++ Software Engineer (Intern)",
 "location": "Hong Kong; Shanghai",
 "url": "https://www.jumptrading.com/hr/job?gh_jid=8027860",
@@ -31848,6 +31705,19 @@
 "where": "india",
 "posted": "2026-09-03",
 "id": "ae105b4a795e",
+"firstSeen": "2026-09-03"
+},
+{
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Communications Specialist, Operations Internal Communications",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.amazon.jobs/en/jobs/10528739/communications-specialist-operations-internal-communications",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-09-03",
+"id": "cf4e0da6458f",
 "firstSeen": "2026-09-03"
 },
 {
@@ -32147,6 +32017,19 @@
 "where": "india",
 "posted": "2026-08-28",
 "id": "a7989e5ec29f",
+"firstSeen": "2026-08-28"
+},
+{
+"company": "Paytm",
+"tier": "Indian product & startups",
+"title": "DGM-Legal Contracts",
+"location": "Noida, Uttar Pradesh",
+"url": "https://jobs.lever.co/paytm/d0811a7c-21e2-43d5-a06b-90637a509d95",
+"type": "job",
+"area": "business",
+"where": "india",
+"posted": "2026-08-28",
+"id": "08b30c408e10",
 "firstSeen": "2026-08-28"
 },
 {
@@ -32464,19 +32347,6 @@
 {
 "company": "Verkada",
 "tier": "Product & software",
-"title": "Embedded Software Engineering Intern 2027",
-"location": "San Mateo, CA United States",
-"url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
-"type": "intern",
-"area": "hardware",
-"where": "abroad",
-"posted": "2026-08-25",
-"id": "7883b2905d5f",
-"firstSeen": "2026-08-25"
-},
-{
-"company": "Verkada",
-"tier": "Product & software",
 "title": "Backend Software Engineering Intern 2027",
 "location": "San Mateo, CA United States",
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
@@ -32589,6 +32459,19 @@
 "where": "abroad",
 "posted": "2026-08-21",
 "id": "2038b6cb234c",
+"firstSeen": "2026-08-21"
+},
+{
+"company": "Point72",
+"tier": "Quant & trading",
+"title": "Software Engineer, Macro Middle Office",
+"location": "India",
+"url": "https://boards.greenhouse.io/point72/jobs/8605296002?gh_jid=8605296002",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-08-21",
+"id": "49214c9bd841",
 "firstSeen": "2026-08-21"
 },
 {
@@ -32739,12 +32622,12 @@
 "tier": "Indian product & startups",
 "title": "Agent Product Builder",
 "location": "Hyderabad, Telangana, India",
-"url": "https://www.highradius.com/about/careers-list/?gh_jid=7734235003",
+"url": "https://www.highradius.com/about/careers-list/?gh_jid=7734268003",
 "type": "job",
 "area": "product",
 "where": "india",
 "posted": "2026-08-18",
-"id": "266385173dc4",
+"id": "db1c417c374a",
 "firstSeen": "2026-08-18"
 },
 {
@@ -32752,12 +32635,12 @@
 "tier": "Indian product & startups",
 "title": "Agent Product Builder",
 "location": "Hyderabad, Telangana, India",
-"url": "https://www.highradius.com/about/careers-list/?gh_jid=7734268003",
+"url": "https://www.highradius.com/about/careers-list/?gh_jid=7734235003",
 "type": "job",
 "area": "product",
 "where": "india",
 "posted": "2026-08-18",
-"id": "db1c417c374a",
+"id": "266385173dc4",
 "firstSeen": "2026-08-18"
 },
 {
@@ -33671,6 +33554,19 @@
 "firstSeen": "2026-07-17"
 },
 {
+"company": "Point72",
+"tier": "Quant & trading",
+"title": "SDLC Engineer",
+"location": "India",
+"url": "https://boards.greenhouse.io/point72/jobs/8555513002?gh_jid=8555513002",
+"type": "job",
+"area": "software",
+"where": "india",
+"posted": "2026-07-16",
+"id": "f0f38b12f745",
+"firstSeen": "2026-07-16"
+},
+{
 "company": "SambaNova Systems",
 "tier": "Chips & hardware",
 "title": "Forward Deployment Engineer",
@@ -33843,19 +33739,6 @@
 "company": "DRW",
 "tier": "Quant & trading",
 "title": "Software Developer Intern",
-"location": "Amsterdam",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
-"type": "intern",
-"area": "software",
-"where": "abroad",
-"posted": "2026-07-13",
-"id": "d49ee108cbb5",
-"firstSeen": "2026-07-13"
-},
-{
-"company": "DRW",
-"tier": "Quant & trading",
-"title": "Software Developer Intern",
 "location": "London",
 "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
 "type": "intern",
@@ -33863,6 +33746,19 @@
 "where": "abroad",
 "posted": "2026-07-13",
 "id": "1fcb08a276df",
+"firstSeen": "2026-07-13"
+},
+{
+"company": "DRW",
+"tier": "Quant & trading",
+"title": "Software Developer Intern",
+"location": "Amsterdam",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
+"type": "intern",
+"area": "software",
+"where": "abroad",
+"posted": "2026-07-13",
+"id": "d49ee108cbb5",
 "firstSeen": "2026-07-13"
 },
 {
@@ -34531,19 +34427,6 @@
 {
 "company": "Point72",
 "tier": "Quant & trading",
-"title": "Software Engineer (.NET), Macro Middle Office",
-"location": "Bengaluru, India",
-"url": "https://boards.greenhouse.io/point72/jobs/8428205002?gh_jid=8428205002",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-05-21",
-"id": "d57223c4cd20",
-"firstSeen": "2026-05-21"
-},
-{
-"company": "Point72",
-"tier": "Quant & trading",
 "title": "Network Support Engineer",
 "location": "India",
 "url": "https://boards.greenhouse.io/point72/jobs/8556046002?gh_jid=8556046002",
@@ -34984,6 +34867,19 @@
 "firstSeen": "2026-04-17"
 },
 {
+"company": "Amazon",
+"tier": "Big tech",
+"title": "Transportation Specialist",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.amazon.jobs/en/jobs/10394495/transportation-specialist",
+"type": "job",
+"area": "other",
+"where": "india",
+"posted": "2026-04-17",
+"id": "6160fb8a54d9",
+"firstSeen": "2026-04-17"
+},
+{
 "company": "WorldQuant",
 "tier": "Quant & trading",
 "title": "Quantitative Researcher",
@@ -35112,19 +35008,6 @@
 "posted": "2026-04-06",
 "id": "e672176d5a93",
 "firstSeen": "2026-04-06"
-},
-{
-"company": "Point72",
-"tier": "Quant & trading",
-"title": "SDLC Engineer",
-"location": "India",
-"url": "https://boards.greenhouse.io/point72/jobs/8396438002?gh_jid=8396438002",
-"type": "job",
-"area": "software",
-"where": "india",
-"posted": "2026-04-02",
-"id": "9745885546fb",
-"firstSeen": "2026-04-02"
 },
 {
 "company": "Sigmoid",
