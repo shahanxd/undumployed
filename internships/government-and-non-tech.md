@@ -14,7 +14,7 @@
 | [MoSPI National Internship in Official Statistics (NIOS)](#mospi-national-internship-in-official-statistics-nios) | Next: Phase I `~Feb–Mar 2027` (2026-27 Phase I ran Feb 20–Mar 20, 2026; Phase II Aug 3–31, 2026) | ✅ ₹10,000/month | UG (2nd yr done) / PG / PhD / recent grads with a stats or maths paper | UG / PG / PhD |
 | [NITI Aayog Internship](#niti-aayog-internship) | Rolling: applications open 1st–10th of every month | ❌ Unpaid | UG (2+ yrs done), PG, research scholars | UG / PG / PhD |
 | [IMF Fund Internship Program](#imf-fund-internship-program) | Next: ~Dec 2027 | ✅ Paid + travel | PhD (econ) / Master's | PG / PhD |
-| [RBI Summer Internship & Research Internship](#rbi-summer-internship--research-internship) | Summer: **Oct 15 to Dec 15, 2026** (closes tomorrow) · Research: **Jul–Nov 2026** (Jan 2027 batch), then Jan–May 2027 | ✅ Summer ₹25,000/month · Research ₹45,000/month | Penultimate-yr PG or law students; graduates heading for a PhD | UG (law) / PG / PhD |
+| [RBI Summer Internship & Research Internship](#rbi-summer-internship--research-internship) | Research: `~Jan–May 2027` (Jul 2027 batch) · Summer: next `~Oct–Dec 2027` | ✅ Summer ₹25,000/month · Research ₹45,000/month | Penultimate-yr PG or law students; graduates heading for a PhD | UG (law) / PG / PhD |
 | [Wire services & foreign bureaus: Reuters, AP, AFP, BBC India](#wire-services--foreign-bureaus-reuters-ap-afp-bbc-india) | Reuters `~Nov–Dec 2026`; AP plans due early 2027; BBC India trainees closed Aug 2026 | ✅ Paid (Reuters/AP/BBC); AFP varies | Journalism students, final yr/PG | UG / PG |
 | [SEBI, Ministry of Finance (DEA), MeitY, NIC internships](#sebi-ministry-of-finance-dea-meity-nic-internships) | MeitY/NIC: Next `~Apr 2027` (2026 closed Apr 29); SEBI, DEA: no call since 2022 | ✅ ₹10,000/month (MeitY/NIC) | UG/PG CS, electronics, law, econ (MeitY/NIC); PG/PhD econ, law, finance (DEA) | UG / PG |
 | [J-PAL South Asia: RA & summer interns](#j-pal-south-asia-ra--summer-interns) | RA `Rolling`; interns `~Jan–Mar 2027` | ✅ Paid | Econ/stats/public policy UG & PG | UG / PG |
@@ -38,6 +38,14 @@
 | [BARC OCES / DGFS (career program)](#barc-oces--dgfs-career-program) | Next: `~Dec 2026–Jan 2027` (2026 cycle closed Jan 21, 2026) | ✅ ₹74,000/month training stipend | Engineering/science grads, GATE or BARC exam | UG (final) / PG |
 | [World Bank Group Internship](#world-bank-group-internship) | Next: `~Jan–Feb 2027` (spring/summer cycle; winter/fall applications run Jul–Aug) | ✅ Paid hourly | Final-year UG; Master's/PhD students | UG (final) / PG / PhD |
 | [ADB Internship Program](#adb-internship-program) | Next: `~Jan–Mar 2027` (2026 closed Mar 16) | ✅ Stipend + partial airfare | Master's/PhD from ADB member countries | PG / PhD |
+| [PM Internship Scheme](#pm-internship-scheme) | `Rolling` by round; ⚠️ Unverified: current round dates, check the portal | ✅ ₹9,000/month minimum | Age 18–25, final-year or finished students, not in full-time work | UG / PG |
+| [Lok Sabha Internship Programmes](#lok-sabha-internship-programmes) | Next: `~Oct–Nov 2027` (PRIDE internship advertisement) | ✅ Monthly stipend | Indians aged 21–28 (PRIDE); top-ranked college students by nomination | UG / PG |
+| [TRAI Internship](#trai-internship) | Next: `~Apr 2027` (2026-27 call closed Apr 20, 2026) | ✅ ₹10,000/month | Engineering, law (NLU), CA/cost and degree students with 60%+ | UG / PG |
+| [IRDAI Internship](#irdai-internship) | ⚠️ Unverified: the 2026 batch was advertised in May for June | ✅ Paid (₹15,000/month reported for 2026) | Graduate, postgraduate and research students | UG / PG |
+| [Ministry of Women and Child Development Internship](#ministry-of-women-and-child-development-internship) | ⚠️ Unverified: batch windows are posted on the portal | ✅ ₹20,000/month (per ministry advertisements) | Women aged 21–40 from non-tier-1 cities and rural areas | UG / PG |
+| [MP-IDSA Internship](#mp-idsa-internship) | `Rolling` | ✅ ₹10,000/month after 2 unpaid months | Master's students (final year) and holders, age ≤30 | PG |
+| [ATREE Internship](#atree-internship) | `Rolling` (year-round) | ❌ Mostly unpaid; some project support | Students and professionals in ecology and sustainability | UG / PG |
+| [Inlaks Ravi Sankaran Internship](#inlaks-ravi-sankaran-internship) | Next: `~Mar–Apr 2027` (2026 applications closed) | ✅ Up to USD 10,000 | Indian graduates in wildlife and conservation, born 1996 or later | UG / PG |
 
 ---
 
@@ -69,7 +77,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Research Internship** (batches start Jan 1 and Jul 1): applications **Jul–Nov 2026** for the Jan 2027 batch, then Jan–May 2027 for the Jul 2027 batch; email the form, CV, references and SoP to the department you want. **Summer Placement** (Apr–Jul 2027): online form **Oct 15 to Dec 15, 2026** on the RBI Opportunities portal, for the RBI office of the state where your college is; interviews Jan–Feb, results Feb–Mar |
+| Deadline | **Research Internship** (batches start Jan 1 and Jul 1): applications `~Jan–May 2027` for the Jul 2027 batch, then Jul–Nov for the January one; email the form, CV, references and SoP to the department you want. **Summer Placement** (Apr–Jul): next `~Oct–Dec 2027` (the 2026 form closed Dec 15), on the RBI Opportunities portal, for the RBI office of the state where your college is; interviews Jan–Feb, results Feb–Mar |
 | Duration | Summer: up to 3 months within Apr–Jul. Research: 6 months, extendable six months at a time (2 years max) |
 | Who | Summer: penultimate-year students of a PG course (management, statistics, law, commerce, economics, econometrics, banking, finance), a 5-year integrated law course or a 3-year LLB; up to 200 selected a year. Research: Indian or foreign graduates heading for a PhD, with a PG in economics, statistics, finance or international trade, an MBA (Finance), or a B.E./B.Tech/B.Sc (CS) or data-science degree for DSIM/DEPR |
 | Stipend | Research ₹45,000/month (find your own housing in Mumbai). Summer ₹25,000/month from April 2027 + AC II-tier return rail fare (arrange your own stay) |
@@ -208,6 +216,106 @@ One of the few technical options among government internships: unpaid project wo
 **Reality check:** Excellent for a government science career; wrong choice if you want a summer experience. For a DAE-institute summer research stint, see the IMSc Chennai and HRI Prayagraj programmes in [research-india.md](research-india.md).
 
 **Apply:** [barcocesexam.in](https://www.barcocesexam.in/) (opens only during the Dec–Jan application window) · details and brochure: [barc.gov.in → Careers → Officers](https://www.barc.gov.in/careers/officers.html)
+
+---
+
+### PM Internship Scheme
+<!-- tags: stage=ug,grad,pg; field=any; region=india; funding=stipend; citizenship=indian-only; gates=noc,age-limit; format=in-person -->
+> **Type:** Government-run company internships | **Location:** Across India | **Funded:** ✅ ₹9,000/month minimum
+
+| Field | Details |
+|-------|---------|
+| Deadline | `Rolling` by round; ⚠️ Unverified: current round dates, check the portal |
+| Duration | Set per posting |
+| Who | Indian citizens aged 18–25 not in full-time work; final-year UG and PG students are eligible since April 2026 with a college NOC. The official FAQ has also barred family income above ₹12L and holders of MBA or PhD-level degrees |
+| Stipend | At least ₹9,000/month |
+| Stage | UG / PG |
+
+**What it is:** A Ministry of Corporate Affairs scheme placing young people in large companies and public sector units. You apply to listed openings on one portal.
+
+**Reality check:** Each posting has its own location and closing date, and many are operational roles. Check where the seat is before you accept.
+
+**Apply:** [pminternship.mca.gov.in](https://pminternship.mca.gov.in/)
+
+---
+
+### Lok Sabha Internship Programmes
+<!-- tags: stage=ug,pg,grad; field=any,law,policy,econ; region=india; funding=stipend; citizenship=indian-only; gates=age-limit; format=in-person -->
+> **Type:** Parliament internship | **Location:** Parliament, New Delhi | **Funded:** ✅ Monthly stipend
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Oct–Nov 2027` (PRIDE internship advertisement) |
+| Duration | PRIDE programme: January to December |
+| Who | Lok Sabha Internship Programme: Indian citizens aged 21–28, 5 selected a year. A separate research internship (LSTPIRD) takes ages 18–25 nominated by top-ranked institutions |
+| Stipend | Monthly stipend and stationery allowance; an LSTPIRD notice lists ₹25,000/month for 3 months, then ₹40,000 (⚠️ Unverified: the notice text carries old dates) |
+| Stage | UG / PG |
+
+**What it is:** Time inside the Lok Sabha Secretariat learning how Parliament works, with library access and research work.
+
+**Reality check:** Five seats in the open programme. For the research track, ask your placement or dean's office whether your institute sends nominations.
+
+**Apply:** [sansad.in/ls/pride/internship](https://sansad.in/ls/pride/internship)
+
+---
+
+### TRAI Internship
+<!-- tags: stage=ug,pg; field=cs,ee,law,econ,policy; region=india; funding=stipend; citizenship=indian-only; gates=noc,enrolled-only; format=in-person -->
+> **Type:** Regulator internship | **Location:** New Delhi, Delhi, Kolkata, Hyderabad, Bengaluru, Jaipur, Bhopal | **Funded:** ✅ ₹10,000/month
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Apr 2027` (2026-27 call closed Apr 20, 2026) |
+| Duration | 2–3 months (6 for M.Tech, MCA and cost accountancy) |
+| Who | 60%+ in the last exam and one of: 4th-year engineering, 4th or 5th-year integrated degree, 2nd year done at an IIT/NIT or NLU law, a completed 3-year degree, M.Tech/MCA at IIT/NIT. Application must be sponsored by your institute |
+| Stipend | ₹10,000 per month, paid after your report is accepted; no pay if admitted on relaxed criteria |
+| Stage | UG / PG |
+
+**What it is:** Project work with the telecom and broadcasting regulator on technology, law, economics or policy, with regional offices as options.
+
+**Reality check:** Applications go by post with an emailed copy, with institute sponsorship and two references, so it takes more than a day to assemble.
+
+**Apply:** [trai.gov.in/career/trai-internship](https://www.trai.gov.in/career/trai-internship)
+
+---
+
+### IRDAI Internship
+<!-- tags: stage=ug,pg,phd; field=econ,business,law,math; region=india; funding=stipend; citizenship=indian-only; format=in-person -->
+> **Type:** Regulator internship | **Location:** Hyderabad head office | **Funded:** ✅ Paid (₹15,000/month reported for 2026)
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: the 2026 batch was advertised in May for June |
+| Duration | 2–3 months |
+| Who | Students on UG, PG or research programmes; the 2026 call took 15, for graduates, postgraduates and final-year PG students (press report) |
+| Stipend | ₹15,000/month per a press report on the 2026 call; no housing |
+| Stage | UG / PG |
+
+**What it is:** Project work on insurance from the regulator's side.
+
+**Reality check:** Only about 15 seats in 2026, and you have to live in Hyderabad on your own money beyond the stipend.
+
+**Apply:** [irdai.gov.in/internship](https://irdai.gov.in/internship)
+
+---
+
+### Ministry of Women and Child Development Internship
+<!-- tags: stage=ug,pg,phd,grad; field=any,policy,humanities; region=india; funding=stipend; citizenship=indian-only; gates=women-only,age-limit; format=in-person -->
+> **Type:** Ministry internship | **Location:** New Delhi | **Funded:** ✅ ₹20,000/month (per ministry advertisements)
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: batch windows are posted on the portal |
+| Duration | About 2 months per batch |
+| Who | Women students, scholars, teachers and social activists aged 21–40 from non-tier-1 cities and rural areas |
+| Stipend | ₹20,000/month |
+| Stage | UG / PG |
+
+**What it is:** Short batches inside the ministry studying its schemes and policies for women and children.
+
+**Reality check:** Applicants from tier-1 cities are not the target and are unlikely to be taken.
+
+**Apply:** [wcd.intern.nic.in](https://wcd.intern.nic.in/)
 
 ---
 
@@ -419,6 +527,26 @@ Pre-doc and RA-style roles for economics and statistics students. Most pay, and 
 
 ---
 
+### MP-IDSA Internship
+<!-- tags: stage=pg,phd,grad; field=policy,econ,law,humanities; region=india; funding=stipend; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Defence and strategic studies internship | **Location:** New Delhi | **Funded:** ✅ ₹10,000/month after 2 unpaid months
+
+| Field | Details |
+|-------|---------|
+| Deadline | `Rolling` |
+| Duration | At least 6 months, up to a year |
+| Who | Master's degree in a relevant field or final year of one, age not over 30 on Jan 1. Foreign nationals need a research visa |
+| Stipend | First two months unpaid; then ₹10,000/month for Indians if retained |
+| Stage | PG |
+
+**What it is:** Research with a centre at India's main defence think tank, run under the Ministry of Defence.
+
+**Reality check:** You need two references and two writing samples of 3,000–5,000 words, and only retained interns get paid.
+
+**Apply:** [idsa.in/internship](https://www.idsa.in/internship) · hr.idsa@nic.in
+
+---
+
 ## Law
 
 ### Supreme Court & High Court judge internships
@@ -500,6 +628,46 @@ Pre-doc and RA-style roles for economics and statistics students. Most pay, and 
 **Reality check:** Case-style interviews plus a written test. Sattva hires the most interns; Bridgespan takes none, so aim for its Associate Consultant hiring after graduation.
 
 **Apply:** [dasra.org/careers](https://dasra.org/careers) · [Sattva internships](https://sattva-talent.freshteam.com/jobs) · [Bridgespan applicant toolkit](https://www.bridgespan.org/careers-at-bridgespan/bridgespan-applicant-toolkit)
+
+---
+
+### ATREE Internship
+<!-- tags: stage=ug,pg,grad; field=bio,policy,civil; region=india; funding=unpaid; citizenship=any; format=in-person -->
+> **Type:** Environment research internship | **Location:** Bengaluru and field sites | **Funded:** ❌ Mostly unpaid; some project support
+
+| Field | Details |
+|-------|---------|
+| Deadline | `Rolling` (year-round) |
+| Duration | 8 weeks minimum |
+| Who | UG, graduate and PG students in ecology, conservation, sustainability or related fields; early and mid-career people welcome |
+| Stipend | Generally unpaid; interns on a funded project may get a modest scholarship |
+| Stage | UG / PG |
+
+**What it is:** Work with an ATREE researcher on ecology, water, conservation or policy projects.
+
+**Reality check:** Email the faculty member whose work you want, not just the general form; a project supervisor is what gets you in and sometimes paid.
+
+**Apply:** [atree.org/internship](https://www.atree.org/internship/)
+
+---
+
+### Inlaks Ravi Sankaran Internship
+<!-- tags: stage=grad,pg; field=bio; region=global; funding=stipend; citizenship=indian-only; gates=age-limit; format=in-person -->
+> **Type:** Funded overseas conservation internship | **Location:** A research group or conservation organisation abroad | **Funded:** ✅ Up to USD 10,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Mar–Apr 2027` (2026 applications closed) |
+| Duration | 6 weeks to 3 months |
+| Who | Indian passport holders living in India, born on or after Jan 1, 1996, with a bachelor's in any subject and real prior conservation work |
+| Stipend | Living allowance, internship fees and return airfare, up to USD 10,000 in total |
+| Stage | UG / PG |
+
+**What it is:** Pays for you to train abroad with a university lab, NGO or agency you have lined up.
+
+**Reality check:** Only 1–2 awards a year, and you have to show how the attachment helps conservation in India.
+
+**Apply:** [inlaksfoundation.org](https://inlaksfoundation.org/opportunities/internships/the-inlaks-ravi-sankaran-internship/)
 
 ---
 

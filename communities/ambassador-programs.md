@@ -29,6 +29,8 @@
 | [GitHub Campus Experts](#github-campus-experts) | Next: `~Jul 2027` | ✅ Swag + event support + training | Students 1+ yr left, community track record | UG / PG |
 | [Claude Campus Ambassador (Anthropic)](#claude-campus-ambassador-anthropic) | Next: `~Sep 2027` (2026 window: Sep 1–12) | ✅ US$3,600 stipend + API credits | 18+, worldwide, UG / grad / PhD tracks | UG / PG / PhD |
 | [Twilio Champions](#twilio-champions) | Rolling, open through **Feb 28, 2027** (2027 cohort) | ❌ Free to join (perks) | Devs who teach/speak | UG / PG / PhD |
+| [Red Bull Student Marketeer](#red-bull-student-marketeer) | `Rolling` (per campus) | ✅ Paid part-time role | Enrolled students, campus-wise | UG / PG |
+| [ElevenLabs Ambassador Program](#elevenlabs-ambassador-program) | `Rolling` | ✅ Credits, event funding, merch | 18+ with a community or audience | UG / PG |
 
 ---
 
@@ -356,6 +358,26 @@
 
 ---
 
+### ElevenLabs Ambassador Program
+<!-- tags: stage=ug,pg,grad; field=cs,ai,media,design; region=remote; funding=free; citizenship=any; gates=age-limit; format=hybrid -->
+> **Type:** Community and creator ambassador | **Location:** Remote, plus local events | **Funded:** ✅ Platform credits, early access, event funding and merch
+
+| Field | Details |
+|-------|---------|
+| Deadline | Rolling |
+| Duration | Ongoing |
+| Who | 18 or older, an ElevenLabs account and something you made with it, plus a real community or audience. Two tracks: community builder and content creator |
+| Stipend | No salary; perks depend on activity |
+| Stage | UG / PG / any |
+
+**What it is:** Voice AI company ambassadors host meetups or make content and get credits and funding to do it. A 15-minute call follows a shortlisted form.
+
+**Reality check:** Bring a project and a plan. A form with no example of your own work is unlikely to move on.
+
+**Apply:** [elevenlabs.io/ambassador](https://elevenlabs.io/ambassador)
+
+---
+
 ## Community & non-profit programs
 
 ### Hack Club
@@ -455,6 +477,26 @@
 **Reality check:** Strong for business, economics and social-sector students; less so for pure tech. Impact is judged on outcomes, not decks. Delhi University teams tend to dominate the India rounds, and a year on an Enactus project is a widely respected "worked with real beneficiaries" line on social-sector and consulting applications.
 
 **Apply:** [enactus.org](https://enactus.org/)
+
+---
+
+### Red Bull Student Marketeer
+<!-- tags: stage=ug,pg; field=business,media; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Paid brand ambassador job | **Location:** Your city or campus | **Funded:** ✅ Paid student job with event experience
+
+| Field | Details |
+|-------|---------|
+| Deadline | No single date; roles open city by city on the Red Bull jobs site |
+| Duration | Part time, alongside your studies |
+| Who | Current students; each listing names its city or campus |
+| Stipend | Part-time pay set by the listing |
+| Stage | UG / PG |
+
+**What it is:** You run campus marketing for Red Bull: events, sampling and ideas of your own, reporting to a local marketing lead. It is a real part-time job.
+
+**Reality check:** If no role is listed for your city, set a job alert. It involves sales and sampling, not only posting online.
+
+**Apply:** [jobs.redbull.com Student Marketeer](https://jobs.redbull.com/int-en/microsite/student-marketeer)
 
 ---
 

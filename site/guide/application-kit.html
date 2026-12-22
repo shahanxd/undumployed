@@ -47,6 +47,10 @@
 <link rel="modulepreload" href="/js/drawer.js">
 <link rel="modulepreload" href="/js/ics.js">
 <link rel="modulepreload" href="/js/sparks.js">
+<link rel="modulepreload" href="/js/me.js">
+<link rel="modulepreload" href="/js/plan.js">
+<link rel="modulepreload" href="/js/cal.js">
+<link rel="modulepreload" href="/js/lists.js">
 <script>
   // Pick the theme before first paint so there is no flash: saved choice, else the system setting.
   (function () {
@@ -74,6 +78,7 @@
   html[data-home][data-theme="storm"] { background: #0d1626 url("data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASogABIAPu1qq08ppiOiMBgIATAdiUAVHoFV0xgD08iTy1ZIvvJyqAAA/qiqQuVgEOE03HN2vSBIS1d3biLMeWn8JjOuynVmkfCp3KbncGN79ncxpNicXqmnuFquaRH83LJAZdivVjvOdsNsE7k5RQMSwILTHOi1U7Xi4i23+b2kAnZmQHJTEzwWHMs2ay2d8LVTe/z3wYtQriyq9iyzEAAA") 100% 30%/cover no-repeat fixed; }
   html[data-home] body { background: transparent; }
 </style>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Application Kit","description":"Build this once. Update it every 3 months. It unlocks most opportunities.","url":"https://undumployed.vercel.app/guide/application-kit","author":{"@type":"Organization","name":"undumployed","url":"https://undumployed.vercel.app"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"undumployed","item":"https://undumployed.vercel.app/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://undumployed.vercel.app/guides"},{"@type":"ListItem","position":3,"name":"Application Kit","item":"https://undumployed.vercel.app/guide/application-kit"}]}]}</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -159,7 +164,123 @@
   </div>
 </header>
 
-<main id="main" class="main" tabindex="-1"><article class="seo-copy container"><h1>Application Kit</h1><p>Build this once. Update it every 3 months. It unlocks most opportunities.</p></article></main>
+<main id="main" class="main" tabindex="-1"><article class="seo-copy container"><h1>Application Kit</h1>
+<p>Build this once. Update it every 3 months. It unlocks most opportunities.</p>
+<h2>The Standard Kit</h2>
+<table><tr><th>Document</th><th>Used For</th><th>Status</th></tr><tr><td><strong>Resume / CV</strong></td><td>Everything</td><td>Build first</td></tr><tr><td><strong>Statement of Purpose (SoP)</strong></td><td>Research internships, fellowships, grad programs</td><td>Tailor per application</td></tr><tr><td><strong>Transcripts</strong></td><td>Almost all international programs</td><td>Get official + scan unofficial</td></tr><tr><td><strong>Letter of Recommendation (LOR)</strong></td><td>Research programs, fellowships</td><td>Ask 3+ months in advance</td></tr><tr><td><strong>NOC (No Objection Certificate)</strong></td><td>DRDO, ISRO, some IIT programs</td><td>From college admin</td></tr><tr><td><strong>GitHub profile</strong></td><td>All tech roles, GSoC, open source</td><td>Clean + pinned projects</td></tr><tr><td><strong>Portfolio</strong></td><td>Design / UX / architecture / arts roles and programs</td><td>Mandatory for design, see below</td></tr><tr><td><strong>Writing sample</strong></td><td>Policy, journalism, law, research fellowships (LAMP, PRS, YIF, think tanks)</td><td>1–2 pieces, see below</td></tr><tr><td><strong>Media Kit</strong></td><td>Insider / creator programs</td><td>Optional but high-impact</td></tr></table>
+<h2>Resume</h2>
+<p><strong>For research programs:</strong></p>
+<ul>
+<li>Use a 2-column academic CV format</li>
+<li>List research experience, publications, projects, courses, conferences</li>
+<li>Include CGPA, relevant coursework</li>
+<li>Europass format for European programs (ETH, EPFL, DAAD)</li>
+</ul>
+<p><strong>For corporate roles:</strong></p>
+<ul>
+<li>1 page maximum</li>
+<li>Reverse chronological (most recent first)</li>
+<li>Quantify everything: &quot;Built X that reduced Y by Z%&quot;</li>
+<li>No photo, no address beyond city</li>
+</ul>
+<p><strong>Tools:</strong> LaTeX (Overleaf), Canva, or a clean Word template. Avoid decorative templates.</p>
+<p><strong>Resume templates worth using (free):</strong></p>
+<ul>
+<li><strong>Jake&#x27;s Resume</strong> (LaTeX) is the de-facto standard for Big Tech / quant / startup applications in India and the US. Single column, ATS-safe. <a href="https://www.overleaf.com/latex/templates/jakes-resume/syzfjbzwjncs">Overleaf template</a> · <a href="https://github.com/jakegut/resume">GitHub source</a></li>
+<li><strong>Overleaf CV gallery</strong> for academic CVs (2-column &quot;moderncv&quot;, &quot;AltaCV&quot;, &quot;Awesome CV&quot; are all fine). <a href="https://www.overleaf.com/gallery/tagged/cv">overleaf.com/gallery/tagged/cv</a></li>
+<li><strong>Europass</strong> is the EU standard; some German/French/Italian programs and DAAD forms ask for it explicitly. Build it online, export PDF. <a href="https://europa.eu/europass/en/create-europass-cv">europa.eu/europass</a></li>
+<li><strong>Harvard OCS / MIT CAPD formats</strong>: the classic 1-page reverse-chronological Word/Google Doc templates that consulting and finance recruiters are used to. <a href="https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/">Harvard resume &amp; cover letter guide</a> · <a href="https://capd.mit.edu/resources/">MIT CAPD resume resources</a></li>
+<li>Stick to one of these. Recruiters can spot a Canva &quot;creative&quot; template from across the room, and ATS parsers can&#x27;t read it.</li>
+</ul>
+<h2>Statement of Purpose (SoP)</h2>
+<p><strong>Structure that works:</strong></p>
+<ol>
+<li><strong>Opening</strong>: the specific problem or question you&#x27;re interested in (not &quot;I have always been passionate about...&quot;)</li>
+<li><strong>Your background</strong>: what you&#x27;ve done that&#x27;s relevant. Specific, not generic.</li>
+<li><strong>Why this program</strong>: reference specific faculty, projects, labs, or features. Show you did your research.</li>
+<li><strong>What you&#x27;ll contribute</strong>: concrete, not vague aspirations.</li>
+<li><strong>What&#x27;s next</strong>: how this fits your longer-term direction.</li>
+</ol>
+<p><strong>Length:</strong> 1–2 pages. If a program specifies a word limit, follow it exactly.</p>
+<p><strong>Common mistakes:</strong></p>
+<ul>
+<li>Generic openers about childhood curiosity</li>
+<li>No specific reference to the program&#x27;s faculty or research</li>
+<li>Listing what the program offers without saying what you bring</li>
+<li>Passive voice throughout</li>
+</ul>
+<h2>Letter of Recommendation (LOR)</h2>
+<p><strong>Ask early, at least 2–3 months before the deadline.</strong></p>
+<p><strong>Who to ask:</strong></p>
+<ul>
+<li>A professor who has seen you work on a project or research</li>
+<li>A supervisor from an internship or research position</li>
+<li>Not a professor whose class you attended without other interaction</li>
+</ul>
+<p><strong>What to give them:</strong></p>
+<ul>
+<li>Your CV / resume</li>
+<li>The program you&#x27;re applying to and its deadline</li>
+<li>What you want them to highlight (specific project, skill, quality)</li>
+<li>A brief reminder of the work you did together</li>
+</ul>
+<p><strong>Waive your right to view it</strong>. Letters are more credible when waived.</p>
+<h2>Transcripts</h2>
+<ul>
+<li>Get an official sealed transcript from your university</li>
+<li>Keep 5–10 photocopies of unofficial transcripts scanned as PDF</li>
+<li>For programs requiring conversion to 4.0 scale: use WES (World Education Services) if required, or calculate using the program&#x27;s stated conversion method</li>
+</ul>
+<h2>NOC (No Objection Certificate)</h2>
+<p>Required for: DRDO, ISRO, some IIT programs, government labs.</p>
+<p><strong>How to get one:</strong></p>
+<ol>
+<li>Email your college&#x27;s Academic/Dean office with the internship details</li>
+<li>Specify: organization name, dates, nature of work</li>
+<li>Get the letter on college letterhead with a seal</li>
+</ol>
+<p>Allow 1–2 weeks processing time.</p>
+<h2>GitHub Profile</h2>
+<p>Critical for: GSoC, LFX, Outreachy, all tech roles, research programs with a CS component.</p>
+<p><strong>What makes a strong GitHub:</strong></p>
+<ul>
+<li><strong>Pinned repositories</strong> showing your 4–6 best projects</li>
+<li><strong>README files</strong>: each pinned project should have a clear README explaining what it does, why you built it, and how to run it</li>
+<li><strong>Commit history</strong> with consistent contributions, not one giant commit</li>
+<li><strong>Contributions to open source</strong>, even small bug fixes or documentation</li>
+<li><strong>Green squares</strong> (the activity graph) matter less than quality, but showing consistent work helps</li>
+</ul>
+<p><strong>Before applying:</strong> Go through your profile as a stranger. Is it clear what you build?</p>
+<h2>For Insider Programs: Media Kit</h2>
+<p>A simple 1-page PDF or link with:</p>
+<ul>
+<li>Your name and city</li>
+<li>Your platforms (Instagram/X/YouTube/blog) + follower counts</li>
+<li>Content samples (3–5 best posts or pieces)</li>
+<li>Contact email</li>
+</ul>
+<p>Not required but high-impact for brand photowalks and insider applications.</p>
+<h2>Portfolio for design students</h2>
+<p>For UX/product/communication/industrial design and architecture, the portfolio <em>is</em> the application. Resumes are skimmed; portfolios are read.</p>
+<ul>
+<li><strong>3–5 case studies, not 20 screens.</strong> Each: problem → constraints → process (research, sketches, iterations, what you rejected and why) → final → outcome or what you&#x27;d do next. Recruiters at Google/Microsoft/Adobe/Figma-style teams look for reasoning, not polish.</li>
+<li><strong>One live link</strong> (Behance, Dribbble, Notion, Framer, or a simple personal site) + a <strong>PDF version ≤15 MB</strong>. Many portals only accept PDFs.</li>
+<li>Put your best case study first and your name + role + contact on page 1. Password-protect NDA work rather than leaving it out.</li>
+<li>Competitions that double as portfolio pieces: Adobe Design Achievement Awards, D&amp;AD New Blood, Red Dot Junior, Lexus Design Award India. See <a href="https://github.com/shahanxd/undumployed/blob/master/competitions/case-business-and-research.md">Case, business &amp; research competitions</a>.</li>
+<li>Free tools: Figma (education plan), Framer (free tier), Notion; see <a href="https://github.com/shahanxd/undumployed/blob/master/student-perks/README.md">Student perks</a>.</li>
+</ul>
+<h2>Writing sample for policy / journalism / law</h2>
+<p>Policy fellowships (LAMP, PRS, YIF, think-tank RA posts), journalism internships and many law/LLM applications ask for a <strong>writing sample</strong>. Keep two ready:</p>
+<ul>
+<li><strong>Analytical piece (800–1,500 words):</strong> a policy brief, op-ed or short research note on one specific issue, like a bill, a court judgment or a dataset. Structure: the question → evidence → argument → a concrete recommendation. Cite sources. No &quot;in today&#x27;s fast-paced world&quot; openers.</li>
+<li><strong>Reported / published piece (if you have one):</strong> a campus-paper article, a Scroll/Wire/Print contribution, a Substack post with real reporting. Link + PDF.</li>
+<li>For law: a moot memorial or a case note (1,500–2,500 words) is the standard sample.</li>
+<li>Rules: the sample must be <em>solely yours</em>, recent (≤2 years), and match the program&#x27;s word limit exactly. Follow the format the program specifies.</li>
+<li>Where these are asked: <a href="https://github.com/shahanxd/undumployed/blob/master/internships/government-and-non-tech.md">Government &amp; non-tech internships</a>, <a href="https://github.com/shahanxd/undumployed/blob/master/fellowships/india.md">Fellowships: India</a>, <a href="https://github.com/shahanxd/undumployed/blob/master/fellowships/study-abroad.md">Study abroad</a>.</li>
+</ul>
+<p><em>See also: <a href="/guide/how-to-cold-email">Cold-email guide</a> · <a href="/guide/interviews-and-tests">Interviews &amp; tests</a> · <a href="/guide/timeline-by-year">Timeline by year</a> · <a href="/guide/visas-for-indian-passport">Visas for an Indian passport</a></em></p>
+<p><em><a href="https://github.com/shahanxd/undumployed/blob/master/README.md">← Back to README</a> | <a href="/guide/how-to-cold-email">Cold Email Guide →</a></em></p>
+<p><em>Last verified: September 2026. Deadlines shift, so always confirm on the official site before applying.</em></p></article></main>
 
 <footer class="footer">
   <div class="container footer-inner">

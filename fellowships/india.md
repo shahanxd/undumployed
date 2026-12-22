@@ -26,7 +26,7 @@
 | [CSIR-UGC NET-JRF](#csir-ugc-net-jrf) | Next: June 2027 cycle `~Apr–May 2027` (Dec 2026 exam Dec 19, 22, 27) | ✅ ₹37k/mo | M.Sc/final-year science students | PG → PhD |
 | [Jagriti Yatra](#jagriti-yatra) | Next: Yatra 2027 applications `~Apr–Oct 2027` (Yatra 2026 runs Nov 23–Dec 8) | ✅ Partial (scholarships) | Ages 21–27 | UG+ |
 | [Young India Fellowship](#young-india-fellowship) | **Jan 10, 2027** (Round 1) · **Mar 21, 2027** (Round 2, final); priority date Nov 29 has passed | ✅ 25–100% tuition waiver | Graduates, any discipline, no age limit | UG+ |
-| [LAMP Fellowship](#lamp-fellowship) | **Dec 19, 2026** (11:59 PM IST); online test **Jan 3, 2027** | ✅ ₹23k/mo | Graduates ≤25, Indian citizens | UG+ |
+| [LAMP Fellowship](#lamp-fellowship) | Next: `~Nov–Dec 2027` (2027-28 closed Dec 19) | ✅ ₹23k/mo | Graduates ≤25, Indian citizens | UG+ |
 | [Amazon Future Engineer Scholarship](#amazon-future-engineer-scholarship) | Next: ~Nov 2027 | ✅ ₹50k/yr + laptop | Women, first-year B.E./B.Tech (CS/IT preferred), income <₹4L | UG |
 | [Central Sector Scholarship (PM-USP CSSS)](#central-sector-scholarship-pm-usp-csss) | Next: ~Nov 2027 | ✅ ₹12k–20k/yr | Top-20-percentile Class 12, income <₹4.5L | UG / PG |
 | [PM YASASVI](#pm-yasasvi) | Next: ~Nov 2027 | ✅ ₹75k–1.25L/yr | OBC/EBC/DNT, Class 9 & 11 | HS |
@@ -35,7 +35,7 @@
 | [Teach For India Fellowship](#teach-for-india-fellowship) | **Feb 7, 2027** (11:59 PM IST, current round) | ✅ ₹30k/mo + housing | Graduates by Jun 2027 | UG+ |
 | [INSPIRE SHE](#inspire-she) | Next: `~Nov 2027` (SHE-2025 call closed **Dec 7, 2026**; scheme was redesigned) | ✅ ₹80k/yr | Top 1% Class 12, B.Sc/Int. M.Sc natural sciences | UG |
 | [Olympiad pathway (HBCSE)](#olympiad-pathway-hbcse) | Informatics: ZCO **Dec 12, 2026** (ZIO held Nov 21); maths/science Next ~Jun 2027 | ✅ Free; opens NIUS/IISER doors | Class 8–12 | HS |
-| [HDFC Parivartan ECSS](#hdfc-parivartan-ecss) | **Dec 15, 2026** (extended from Oct 31) | ✅ Up to ₹75k | Class 1 → PG, income ≤₹2.5L | HS / UG / PG |
+| [HDFC Parivartan ECSS](#hdfc-parivartan-ecss) | Next: `~Aug 2027` (2026-27 closed Dec 15) | ✅ Up to ₹75k | Class 1 → PG, income ≤₹2.5L | HS / UG / PG |
 | [Bhumi Fellowship](#bhumi-fellowship) | **Dec 25, 2026** (2027 cohort) | ✅ ₹30k/mo | Ages 20–30, grads/final-year UG; Tamil Nadu | UG+ |
 | [PM Scholarship Scheme (KSB)](#pm-scholarship-scheme-ksb) | **Dec 31, 2026** (fresh 2026-27 applications) | ✅ ₹2.5–3k/mo | Wards of ex-servicemen/ex-Coast Guard | UG |
 | [FFE Scholarship (Engineering, MBBS, Law)](#ffe-scholarship-engineering-mbbs-law) | **Dec 31, 2026** (new first-year applicants) | ✅ ₹50,000+/yr + mentoring | First-year B.E./B.Tech, MBBS, 5-yr law; entrance-rank cut-offs; income ≤₹4L | UG |
@@ -73,6 +73,26 @@
 | [Punjab Good Governance Fellowship](#punjab-good-governance-fellowship) | ⚠️ Unverified: no open call (2025 intake closed) | ✅ ₹1.2L/mo | Graduates with work experience | UG+ |
 | [L'Oréal India For Young Women in Science](#loréal-india-for-young-women-in-science) | ⚠️ Unverified: no 2026-27 dates on loreal.com | ✅ ₹2.5L | Girls after Class 12, science UG, low income | UG |
 | [Infosys Foundation STEM Stars](#infosys-foundation-stem-stars) | ⚠️ Unverified: no official 2026-27 dates | ✅ Up to ₹1L/yr | Girls in STEM/medical UG, low income | UG |
+| [CCRT Cultural Talent Search Scholarship](#ccrt-cultural-talent-search-scholarship) | Next: `~May 2027` (2026-27 closed Jun 10, 2026, extended from May 31) | ✅ ₹3,600/yr + tuition up to ₹9,000/yr | Age 10–14 with arts training | HS |
+| [CCRT Scholarship to Young Artistes](#ccrt-scholarship-to-young-artistes) | Next: `~Jun–Jul 2027` (2026-27 closed Jul 31, 2026) | ✅ ₹5,000/month for 2 years | Age 18–25 with 5+ years of arts training | UG / PG |
+| [SBI Platinum Jubilee Asha Scholarship](#sbi-platinum-jubilee-asha-scholarship) | Next: `~Jul–Sep 2027` (2026-27 opened Jul 22; closed Sep 2026) | ✅ ₹15,000 to ₹15 lakh | Class 9 to PG, MBBS, IIT, IIM, overseas; 75%+ marks | HS / UG / PG |
+| [LIC Golden Jubilee Scholarship](#lic-golden-jubilee-scholarship) | Next: `~Sep 2027` (2026 closed Sep 30) | ✅ ₹15,000–50,000/yr | First-year students after Class 10 or 12; income ≤₹4.5L | HS / UG |
+| [Bharti Airtel Scholarship](#bharti-airtel-scholarship) | ⚠️ Unverified: 2026-27 shown as open with no closing date; next cycle `~Aug–Oct 2027` | ✅ Full tuition + hostel and mess | First-year tech UG at top-50 NIRF engineering colleges | UG |
+| [Tata Capital Pankh Scholarship](#tata-capital-pankh-scholarship) | **Dec 31, 2026** (extended from Dec 15) | ✅ Up to ₹18,000 | Class 11–12, general degree, diploma, ITI; 60%+ | HS / UG |
+| [Legrand Empowering Scholarship](#legrand-empowering-scholarship) | ⚠️ Unverified: official page says applications open for 2026-27, no closing date shown | ✅ 80% of fees, up to ₹80k–1L/yr | First-year UG girls, disabled and LGBTQ+ students | UG |
+| [Siemens Scholarship Program](#siemens-scholarship-program) | Next: `~Sep 2027` (2026-27 closed; no date given yet) | ✅ Tuition + book and hostel allowances | First-year engineering at government colleges | UG |
+| [Cummins Nurturing Brilliance Scholarship](#cummins-nurturing-brilliance-scholarship) | ⚠️ Unverified: no dates on the official page | ✅ Tuition and related costs, no fixed cap | Engineering students in select districts; income ≤₹6L | UG |
+| [Swami Dayanand Education Foundation Scholarship](#swami-dayanand-education-foundation-scholarship) | Next: `~Aug–Nov 2027` (2026-27 closed Nov 30, extended) | ✅ Renewable yearly scholarship | First-year professional UG; merit and need | UG |
+| [Aspire Leaders Program](#aspire-leaders-program) | **Jan 10, 2027** | ✅ Free | Age 18–29, first-generation or limited-income university students and grads | UG / PG |
+| [Inlaks Fellowship for Social Engagement](#inlaks-fellowship-for-social-engagement) | Next: `~late 2027` (2027 applications closed) | ✅ ₹25,000–45,000/month | Indians born on or after Jan 1, 1991, graduates or 3 years experience | UG / PG |
+| [Inlaks Fine Art Award](#inlaks-fine-art-award) | Next: `~Aug 2027` (2026 applications closed) | ✅ ₹3,00,000 | Young visual artists, final year onwards | UG / PG |
+| [UP Chief Minister Fellowship](#up-chief-minister-fellowship) | Next: `~Sep–Oct 2027` (2026-27 closed Oct 5, 2026, extended) | ✅ Monthly honorarium | Graduates with 60%+, Hindi, age ≤40 | UG / PG |
+| [Meghalaya CMLEAD Fellowship](#meghalaya-cmlead-fellowship) | Next: `~Jun 2027` (2026-27 closed Jun 15, 2026) | ✅ ₹60,000/month | Young professionals for district education roles | PG |
+| [Chhattisgarh CM Good Governance Fellowship](#chhattisgarh-cm-good-governance-fellowship) | Next: `~Mar 2027` (2026-28 batch closed Mar 31, 2026) | ✅ Full tuition + ₹50,000/month | Chhattisgarh-domiciled graduates with a CAT score | PG |
+| [Lila Poonawalla Foundation Scholarship](#lila-poonawalla-foundation-scholarship) | Next: `~Aug 2027` (2026 applications opened Aug–Sep) | ✅ Scholarship, amount set by trustees | Girls in engineering, nursing and science in Pune, Vidarbha, Hyderabad, Bengaluru | UG / PG |
+| [ICSSR Doctoral Fellowship](#icssr-doctoral-fellowship) | Next: `~Jun–Aug 2027` (2026-27 closed Aug 4, 2026, extended) | ✅ Monthly fellowship + contingency | Social science PhD scholars | PhD |
+| [Inlaks Research and Travel Grant](#inlaks-research-and-travel-grant) | Next: `~mid 2027` (2026 round closed; interviews were in Oct) | ✅ Up to about USD 8,000 | Indian humanities and social science PhD students | PhD |
+| [Tata Steel Women of Mettle](#tata-steel-women-of-mettle) | Next: `~Sep 2027` (2026 closed Oct 8) | ✅ Up to ₹2.5L per team + job route | Women, 2nd/3rd-year B.Tech at listed colleges | UG |
 
 ---
 
@@ -304,7 +324,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 15, 2026** (2026-27 cycle, extended from Oct 31; the same date for school, UG and PG) |
+| Deadline | Next: `~Aug 2027`. The 2026-27 round opened in August and, after extensions, closed Dec 15, 2026 for school, UG and PG |
 | Duration | Multi-year: support continues while you stay eligible |
 | Who | Indian students from Class 1 to PG, including diploma/ITI/polytechnic; ≥55% in last exam; family income ≤₹2.5L/yr; preference for those hit by a personal/family crisis in the last 3 years |
 | Stipend | School ₹15k (Class 1–6) / ₹18k (Class 7–12, diploma, ITI, polytechnic); UG ₹30k general / ₹50k professional; PG ₹35k general / ₹75k professional (2026-27) |
@@ -335,6 +355,26 @@
 **Reality check:** Small, discretionary, paperwork-driven. Good backstop, not a primary plan.
 
 **Apply:** [tatatrusts.org → Education grants](https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants)
+
+---
+
+### CCRT Cultural Talent Search Scholarship
+<!-- tags: stage=hs; field=humanities; region=india; funding=stipend; citizenship=indian-only; gates=age-limit; format=in-person -->
+> **Type:** Arts scholarship (Ministry of Culture) | **Location:** India | **Funded:** ✅ ₹3,600/yr + tuition up to ₹9,000/yr
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~May 2027` (2026-27 closed Jun 10, 2026, extended from May 31) |
+| Duration | Yearly scholarship; renewal per scheme rules |
+| Who | Children aged 10–14 in recognised schools or from traditional performing-art families, usually with 3+ years of training (not needed for creative writing). 2026-27: born Jul 1, 2012 to Jun 30, 2016 |
+| Stipend | ₹3,600/year plus reimbursement of Guru tuition up to ₹9,000/year |
+| Stage | HS |
+
+**What it is:** A national scholarship for children in music, dance, drama, painting, sculpture, crafts and literary arts. 650 new awards a year, with slots for tribal, disabled and traditional-artist-family children.
+
+**Reality check:** The completed form has to physically reach CCRT in New Delhi with original recent artwork. Old-year forms are rejected.
+
+**Apply:** [ccrtindia.gov.in](https://ccrtindia.gov.in/scholarship-fellowship/cultural-talent-search-scholarship-scheme)
 
 ---
 
@@ -660,6 +700,186 @@
 
 ---
 
+### CCRT Scholarship to Young Artistes
+<!-- tags: stage=ug,pg,grad; field=humanities,design; region=india; funding=stipend; citizenship=indian-only; gates=age-limit; format=in-person -->
+> **Type:** Arts scholarship (Ministry of Culture) | **Location:** India | **Funded:** ✅ ₹5,000/month for 2 years
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jun–Jul 2027` (2026-27 closed Jul 31, 2026) |
+| Duration | 2 years |
+| Who | Indian nationals aged 18–25 on Apr 1 of the year (no relaxation), with at least 5 years of training under a Guru or institute. Classical and light classical music, classical dance, theatre, mime, visual art (BFA or equivalent), folk and traditional arts |
+| Stipend | ₹5,000/month for living, materials and training; 400 awards |
+| Stage | UG / PG |
+
+**What it is:** Government support for advanced training in India for young performers and visual artists. Selection is by interview or live performance before an expert committee.
+
+**Reality check:** Applications for 2026-27 were offline only, and you need certificates from your Gurus for the 5 years. Start collecting them before the June advertisement.
+
+**Apply:** [culture.gov.in scheme page](https://culture.gov.in/offering/schemes-services/award-scholarships-young-artists-different-cultural-fields)
+
+---
+
+### SBI Platinum Jubilee Asha Scholarship
+<!-- tags: stage=hs,ug,pg; field=any; region=india; funding=stipend; citizenship=indian-only; format=in-person -->
+> **Type:** Merit-cum-means scholarship (SBI Foundation) | **Location:** India; overseas track too | **Funded:** ✅ ₹15,000 to ₹15 lakh
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jul–Sep 2027` (2026-27 opened Jul 22; closed Sep 2026) |
+| Duration | Yearly, renewable if you keep meeting the criteria |
+| Who | Indian nationals with 75% or 7.5 CGPA (relaxed for SC/ST and PwBD). Family income up to ₹3L for school, ₹6L for other tracks. UG/PG need a NIRF top-300 or NAAC A institution |
+| Stipend | From ₹15,000 (school) and up to ₹75,000 (UG) to ₹15 lakh (overseas postgraduate) |
+| Stage | HS / UG / PG |
+
+**What it is:** One of the largest private scholarships in India, with about 25,000 awards in 2026-27 across seven tracks. Half the slots are for women.
+
+**Reality check:** The income cap and the institution filter knock out many applicants before marks matter. Buddy4Study runs the process.
+
+**Apply:** [sbifoundation.in](https://sbifoundation.in/ashascholarship1) · [sbiashascholarship.co.in](https://sbiashascholarship.co.in/)
+
+---
+
+### LIC Golden Jubilee Scholarship
+<!-- tags: stage=hs,ug; field=any; region=india; funding=stipend; citizenship=indian-only; format=in-person -->
+> **Type:** Need-based scholarship (LIC) | **Location:** India | **Funded:** ✅ ₹15,000–50,000/yr
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027` (2026 closed Sep 30) |
+| Duration | Full course, subject to renewal |
+| Who | 60%+ in Class 10 or 12 (or diploma), newly admitted to the first year, parental income up to ₹4.5L/yr |
+| Stipend | MBBS/BAMS/BHMS/BDS ₹50,000; engineering and architecture ₹40,000; other degrees, diplomas and ITI ₹20,000; after Class 10 ₹15,000 (all per year) |
+| Stage | HS / UG |
+
+**What it is:** LIC Golden Jubilee Foundation scholarship, with each of LIC's divisional offices picking 80 students after Class 12 and 40 after Class 10, split between boys and girls.
+
+**Reality check:** Ranking is strictly by marks within your LIC division, so 60% only gets you into the pool. Keep the income certificate ready for the second-stage document check.
+
+**Apply:** [licindia.in/golden-jubilee-foundation](https://licindia.in/golden-jubilee-foundation)
+
+---
+
+### Bharti Airtel Scholarship
+<!-- tags: stage=ug; field=cs,ai,ee; region=india; funding=stipend; citizenship=indian-only; gates=enrolled-only; format=in-person -->
+> **Type:** Merit-cum-means scholarship | **Location:** India | **Funded:** ✅ Full tuition + hostel and mess
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: 2026-27 shown as open with no closing date; next cycle `~Aug–Oct 2027` |
+| Duration | Full course, up to 5 years |
+| Who | First year of UG or 5-year integrated ECE, telecom, IT, CS, data science, aerospace or AI-type programmes at a top-50 NIRF engineering institute; Indian citizen and resident; family income up to ₹8L; no other scholarship for the same costs |
+| Stipend | 100% of annual fees plus hostel and mess charges |
+| Stage | UG |
+
+**What it is:** Bharti Airtel Foundation pays the whole cost of a tech degree for selected students, with preference for girls. 500 students were awarded in 2025-26.
+
+**Reality check:** Core branches like mechanical or civil are not on the list, and the NIRF top-50 filter is strict. Check your institute is ranked before applying.
+
+**Apply:** [bhartiairtelfoundation.org](http://bhartiairtelfoundation.org/bharti-airtel-scholarship)
+
+---
+
+### Tata Capital Pankh Scholarship
+<!-- tags: stage=hs,ug; field=any; region=india; funding=stipend; citizenship=indian-only; format=in-person -->
+> **Type:** Need-based scholarship | **Location:** India | **Funded:** ✅ Up to ₹18,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Dec 31, 2026** for the open 2026-27 tracks, extended from Dec 15. Next: `~Sep–Dec 2027` |
+| Duration | One academic year |
+| Who | Indian students with 60%+ in the previous year. Income limit varies by track (₹4L for Class 11–12). Preference for girls, disabled, orphaned, single-parent and SC/ST students |
+| Stipend | Fee reimbursement, up to about ₹15,000–18,000 depending on the track |
+| Stage | HS / UG |
+
+**What it is:** Tata Capital's yearly scholarship, run through Buddy4Study, for school and college students from low-income families.
+
+**Reality check:** It reimburses fees you have actually paid and will not cover a whole year at a private college.
+
+**Apply:** [buddy4study.com Pankh page](https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme) · [tatacapital.com](https://www.tatacapital.com/sustainability/education.html)
+
+---
+
+### Legrand Empowering Scholarship
+<!-- tags: stage=ug; field=any; region=india; funding=stipend; citizenship=indian-only; gates=diversity; format=in-person -->
+> **Type:** Scholarship with mentoring | **Location:** India | **Funded:** ✅ 80% of fees, up to ₹80k–1L/yr
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: official page says applications open for 2026-27, no closing date shown |
+| Duration | Until the end of the degree |
+| Who | First year of a UG degree, passed Class 12 in 2025-26, family income under ₹5L. Girls need 80% in Class 10 and 12; special category (disability, LGBTQ+, single parent or orphan and others) needs 70% |
+| Stipend | 80% of course fees: up to ₹80,000/yr general, ₹1,00,000/yr special category |
+| Stage | UG |
+
+**What it is:** Group Legrand India's scholarship for girls and under-represented students, with mentoring.
+
+**Reality check:** 80% is needed in both Class 10 and 12 for the general category, so one weak board year rules you out.
+
+**Apply:** [legrandscholarship.co.in](https://legrandscholarship.co.in/)
+
+---
+
+### Siemens Scholarship Program
+<!-- tags: stage=ug; field=cs,ee,mech; region=india; funding=stipend; citizenship=indian-only; gates=enrolled-only; format=in-person -->
+> **Type:** Scholarship with industry training | **Location:** India | **Funded:** ✅ Tuition + book and hostel allowances
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027` (2026-27 closed; no date given yet) |
+| Duration | 4 years |
+| Who | Economically disadvantaged first-year engineering students at government colleges; half the awards are for girls. Renewal needs all subjects cleared with first class |
+| Stipend | Tuition reimbursement plus allowances for books, hostel and extra classes |
+| Stage | UG |
+
+**What it is:** A four-year scholarship with internships, technical and soft-skill training and mentoring, modelled on German dual education. Over 2,300 students so far.
+
+**Reality check:** A single backlog can end the support. Ask your college whether it is on the Siemens list before counting on it.
+
+**Apply:** [siemens.com scholarship page](https://www.siemens.com/in/en/company/sustainability/corporate-citizenship/siemens-scholarship-program.html)
+
+---
+
+### Cummins Nurturing Brilliance Scholarship
+<!-- tags: stage=ug; field=ee,mech,civil,cs; region=india; funding=stipend; citizenship=indian-only; gates=age-limit; format=in-person -->
+> **Type:** Need-based engineering scholarship | **Location:** Select locations in India | **Funded:** ✅ Tuition and related costs, no fixed cap
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: no dates on the official page |
+| Duration | Through the course, subject to renewal |
+| Who | Professional engineering students with 60%+ in all previous exams, age up to 25, family income up to ₹6L, studying in listed locations (Pune, Phaltan, Ahilyanagar, Indore, Jamshedpur, Ranchi, Dharashiv, Vidisha, Guna and others) |
+| Stipend | Full tuition and essential expenses based on need, plus mentoring |
+| Stage | UG |
+
+**What it is:** Cummins India Foundation has supported engineering degree and diploma students since 2006.
+
+**Reality check:** Location is the gate: if your college is outside the listed places you are out. One scholar per family.
+
+**Apply:** [cummins.com](https://www.cummins.com/en/in/company/corporate-responsibility/global-impact/projects/higher-education/india-scholarship-program) · [nurturingbrilliance.org](https://nurturingbrilliance.org/)
+
+---
+
+### Swami Dayanand Education Foundation Scholarship
+<!-- tags: stage=ug; field=any; region=india; funding=stipend; citizenship=indian-only; format=in-person -->
+> **Type:** Merit-cum-means scholarship | **Location:** India | **Funded:** ✅ Renewable yearly scholarship
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Aug–Nov 2027` (2026-27 closed Nov 30, extended) |
+| Duration | Renewable each year of the degree |
+| Who | First-year students in approved professional undergraduate programmes; judged on marks, financial need and family circumstances |
+| Stipend | Amount is set in the applicant handbook; check it there |
+| Stage | UG |
+
+**What it is:** SDEF's India scholarship for professional degrees. In 2026-27 applications opened Aug 15, with results due mid-December and money from January.
+
+**Reality check:** You must upload a signed SDEF Scholar Pledge or the application is incomplete.
+
+**Apply:** [swamidayanand.org](https://swamidayanand.org/india-scholarships-2026-27)
+
+---
+
 ## Post-college fellowships (1–2 years)
 
 ### Young India Fellowship
@@ -688,7 +908,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 19, 2026**, 11:59 PM IST for the 2027-28 batch (opened Nov 29; the form cannot be saved part-way, so prepare both essays first). Shortlisted applicants take a mandatory two-hour online test on **Jan 3, 2027**, then interviews; the fellowship starts mid-June 2027 |
+| Deadline | Next: `~Nov–Dec 2027`. Applications for the 2027-28 batch ran Nov 29 to Dec 19, 2026 (the form can't be saved part-way, so prepare both essays first). If you applied: shortlisted applicants take a mandatory two-hour online test on **Jan 3, 2027**, then interviews; the fellowship starts mid-June 2027 |
 | Duration | ~11 months, Jun/Jul 2027 → Apr 2028 (Monsoon to Budget session) |
 | Who | Indian citizens, bachelor's degree completed before the fellowship starts, age ≤25 (2027-28: born on or after Jun 1, 2001; OCI/PIO card holders are not eligible) |
 | Stipend | ₹23,000/month; no housing |
@@ -862,6 +1082,66 @@
 
 ---
 
+### Aspire Leaders Program
+<!-- tags: stage=ug,pg,grad; field=any; region=remote,global; funding=free; citizenship=any; gates=age-limit; format=remote -->
+> **Type:** Online leadership program (founded at Harvard) | **Location:** Online | **Funded:** ✅ Free
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 10, 2027** |
+| Duration | 6 weeks, 3–5 hours a week; Cohort 1 of 2027 runs Jan 21 to Mar 4 |
+| Who | 18–29, enrolled in or graduated from a university, and from a limited-income background or first in your family at university (self-declared, no documents) |
+| Stipend | No stipend; free, with a certificate (optional paid e-credential $5) |
+| Stage | UG / PG |
+
+**What it is:** Live masterclasses with faculty and industry people, plus a global peer network. Open worldwide.
+
+**Reality check:** Aspire said in Nov 2026 that places go by lottery among eligible applicants, so applying on time does not guarantee a seat.
+
+**Apply:** [aspireleaders.org](https://www.aspireleaders.org/program/aspire-leaders-program/)
+
+---
+
+### Inlaks Fellowship for Social Engagement
+<!-- tags: stage=grad,pg; field=any; region=india; funding=stipend; citizenship=indian-only; gates=age-limit; format=in-person -->
+> **Type:** Social-impact fellowship | **Location:** India | **Funded:** ✅ ₹25,000–45,000/month
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~late 2027` (2027 applications closed) |
+| Duration | 2 years, after a 6-month probation and with regular reviews |
+| Who | Indian citizens living in India, born on or after Jan 1, 1991, with a bachelor's degree (or 3 years relevant work), not studying during the fellowship |
+| Stipend | ₹45,000, ₹35,000 or ₹25,000/month depending on the location category |
+| Stage | UG / PG |
+
+**What it is:** Two years of paid work on a social project under a mentor, from the Inlaks Shivdasani Foundation.
+
+**Reality check:** You cannot combine it with a degree or PhD, and you must attend three Foundation workshops.
+
+**Apply:** [inlaksfoundation.org](https://inlaksfoundation.org/opportunities/fellowships/inlaks-shivdasani-fellowship-for-social-engagement/)
+
+---
+
+### Inlaks Fine Art Award
+<!-- tags: stage=ug,pg,grad; field=design,humanities; region=india; funding=stipend; citizenship=indian-only; gates=age-limit; format=in-person -->
+> **Type:** Art award with residency | **Location:** India | **Funded:** ✅ ₹3,00,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Aug 2027` (2026 applications closed) |
+| Duration | 1 year, including a 4-week residency in India |
+| Who | Indian citizens in India born on or after Jan 1, 1996: final-year students or recent graduates of leading visual art institutes, or self-taught artists with exhibition history. First-year master's students are excluded |
+| Stipend | ₹3,00,000 for the year |
+| Stage | UG / PG |
+
+**What it is:** Money and a residency for a year of independent work, ending in an open day.
+
+**Reality check:** You cannot hold a similar government scholarship at the same time, and re-applicants need a new body of work.
+
+**Apply:** [inlaksfoundation.org](https://inlaksfoundation.org/opportunities/awards/inlaks-fine-art-award/)
+
+---
+
 ## Government & state fellowships
 
 ### Haryana CM Good Governance Associates
@@ -944,6 +1224,66 @@
 
 ---
 
+### UP Chief Minister Fellowship
+<!-- tags: stage=grad,pg; field=any; region=india; funding=stipend; citizenship=indian-only; gates=age-limit; format=in-person -->
+> **Type:** State government fellowship | **Location:** Uttar Pradesh, block-level field posting | **Funded:** ✅ Monthly honorarium
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep–Oct 2027` (2026-27 closed Oct 5, 2026, extended) |
+| Duration | Full-time; see the official guidelines for tenure |
+| Who | Graduation with first class or 60%+, proficient in Hindi, age 40 or below, willing to do field work. Experience with data is preferred |
+| Stipend | Press reports put it at ₹40,000/month plus a tablet grant; the official guidelines could not be opened to confirm |
+| Stage | UG / PG |
+
+**What it is:** Fellows work with the Planning Department on development programmes in the state's aspirational blocks.
+
+**Reality check:** This is a field posting in a block, not a Lucknow desk job, and no study or other employment is allowed alongside it.
+
+**Apply:** [cmfellowship.upsdc.gov.in](http://cmfellowship.upsdc.gov.in/)
+
+---
+
+### Meghalaya CMLEAD Fellowship
+<!-- tags: stage=grad,pg; field=edu,policy; region=india; funding=stipend; citizenship=indian-only; format=in-person -->
+> **Type:** State education fellowship | **Location:** 12 districts of Meghalaya | **Funded:** ✅ ₹60,000/month
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jun 2027` (2026-27 closed Jun 15, 2026) |
+| Duration | 1 year, extendable to 2 |
+| Who | Full eligibility is in the job description on the page; education experience is preferred but not required |
+| Stipend | ₹60,000/month |
+| Stage | PG |
+
+**What it is:** District fellows work inside the Meghalaya education system on the state's reform priorities, run with Mantra4Change.
+
+**Reality check:** The first cohort had only 12 seats and it is new, so check that a second call actually appears.
+
+**Apply:** [ssa.megeducation.gov.in/CMLEAD](https://ssa.megeducation.gov.in/CMLEAD/cmleadfellowship)
+
+---
+
+### Chhattisgarh CM Good Governance Fellowship
+<!-- tags: stage=grad,pg; field=policy,business; region=india; funding=full; citizenship=indian-only; format=in-person -->
+> **Type:** Fellowship with MBA in Public Policy at IIM Raipur | **Location:** IIM Raipur and district offices | **Funded:** ✅ Full tuition + ₹50,000/month
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Mar 2027` (2026-28 batch closed Mar 31, 2026) |
+| Duration | 2 years |
+| Who | Chhattisgarh domicile only; bachelor's with 60% (55% reserved) and a recent CAT score; group discussion and interview |
+| Stipend | Tuition paid by the state plus ₹50,000/month |
+| Stage | PG |
+
+**What it is:** You study for an IIM Raipur MBA in Public Policy and Governance while working with state departments and district collectorates.
+
+**Reality check:** Only for Chhattisgarh domiciles, and without a CAT score you cannot apply.
+
+**Apply:** [iimraipur.ac.in/mba-ppg](https://iimraipur.ac.in/mba-ppg)
+
+---
+
 ## Women-specific & inclusion
 
 ### L'Oréal India For Young Women in Science
@@ -1023,6 +1363,46 @@
 **Reality check:** Not for fresh graduates: the minimum age is 27, and you can't hold a regular job.
 
 **Apply:** [dst.gov.in → WISE-KIRAN](https://dst.gov.in/scientific-programmes/wise-kiran)
+
+---
+
+### Lila Poonawalla Foundation Scholarship
+<!-- tags: stage=ug,pg; field=cs,ee,mech,civil,med; region=india; funding=stipend; citizenship=indian-only; gates=women-only; format=in-person -->
+> **Type:** Scholarship for girls | **Location:** Pune, Wardha-Nagpur, Amravati, Hyderabad, Bengaluru | **Funded:** ✅ Scholarship, amount set by trustees
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Aug 2027` (2026 applications opened Aug–Sep) |
+| Duration | Through the course |
+| Who | Girls entering B.E./B.Tech, engineering after diploma, B.Sc Nursing, and some Pune PG and science programmes; criteria are on the application portal |
+| Stipend | Set by the LPF trustees |
+| Stage | UG / PG |
+
+**What it is:** A long-running foundation that funds and mentors girls in professional courses in a few cities.
+
+**Reality check:** It is city-bound, and dates differ by city and course, so check yours early.
+
+**Apply:** [lilapoonawallafoundation.com](https://www.lilapoonawallafoundation.com/) · apply at lpfscholarship.com
+
+---
+
+### Tata Steel Women of Mettle
+<!-- tags: stage=ug; field=mech,ee,civil,chem,cs; region=india; funding=prize; citizenship=any; gates=women-only,campus-only,enrolled-only; format=hybrid -->
+> **Type:** Scholarship challenge | **Location:** India | **Funded:** ✅ ₹20L total scholarships
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027` (2026 registration ran Sep 16 to Oct 8) |
+| Duration | About 3 months to the finale |
+| Who | Women in 2nd or 3rd year of a 4-year B.Tech/BE at 55 listed institutes, engineering branches, no active backlogs; solo or pairs |
+| Stipend | Ranks 1 to 5: ₹2.5L per team; ranks 6 to 10: ₹1.5L; most of it paid on joining Tata Steel |
+| Stage | UG |
+
+**What it is:** An aptitude test, a project and a finale. Winners get scholarships tied to an internship or management trainee role at Tata Steel.
+
+**Reality check:** Only a small part is paid while you study. The rest depends on accepting and joining Tata Steel.
+
+**Apply:** [tatasteelwom.com](https://tatasteelwom.com/)
 
 ---
 
@@ -1245,6 +1625,46 @@
 **Reality check:** Final-year PhD students *can* apply for ECF, which is worth knowing in year 4.
 
 **Apply:** [indiaalliance.org](https://indiaalliance.org)
+
+---
+
+### ICSSR Doctoral Fellowship
+<!-- tags: stage=phd; field=econ,policy,law,humanities,business,edu,media; region=india; funding=stipend; citizenship=indian-only; gates=enrolled-only; format=in-person -->
+> **Type:** Doctoral fellowship | **Location:** India | **Funded:** ✅ Monthly fellowship + contingency
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jun–Aug 2027` (2026-27 closed Aug 4, 2026, extended) |
+| Duration | Full-term or short-term schemes |
+| Who | PhD scholars in social sciences; criteria are in the guidelines PDF. Your institution or supervisor must forward the application. One scheme per year |
+| Stipend | Monthly fellowship and contingency as set in the year's guidelines |
+| Stage | PhD |
+
+**What it is:** The main national fellowship for social science PhDs without a JRF, with full-term, short-term and contingency-grant routes.
+
+**Reality check:** Applications without the forwarding letter are rejected, so get it from your institute well before the date.
+
+**Apply:** [icssr.org](https://www.icssr.org/node/624) · [app.icssr.org](https://app.icssr.org/)
+
+---
+
+### Inlaks Research and Travel Grant
+<!-- tags: stage=phd; field=humanities,econ,policy,law; region=global; funding=stipend; citizenship=indian-only; gates=age-limit,enrolled-only; format=in-person -->
+> **Type:** Short research visit abroad | **Location:** Universities abroad | **Funded:** ✅ Up to about USD 8,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~mid 2027` (2026 round closed; interviews were in Oct) |
+| Duration | Up to 3 months, used within 9 months of the award |
+| Who | Indian passport holders in India, born on or after Jan 1, 1991, with a confirmed PhD synopsis, first class in bachelor's and master's, and positive replies from the experts you want to work with |
+| Stipend | Travel up to USD 1,000, maintenance USD 2,000/month, materials USD 500, health USD 500 |
+| Stage | PhD |
+
+**What it is:** Funds a short visit abroad for archives, supervision or collaboration.
+
+**Reality check:** Get written yeses from hosts before the call opens. You cannot also apply for the Inlaks-King's India Institute Studentship that year.
+
+**Apply:** [inlaksfoundation.org](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/)
 
 ---
 

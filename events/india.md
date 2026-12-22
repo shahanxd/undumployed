@@ -24,12 +24,12 @@
 | [TiEcon Mumbai / Delhi 2027](#tiecon-mumbai--delhi-2027) | Delhi-NCR `~Dec 2027`; Mumbai `~2027 (TBA)` | India Habitat Centre, New Delhi / Mumbai | Ticketed | Delhi student pass ₹1,500 + GST |
 | [Bangalore Literature Festival 2027](#bangalore-literature-festival-2027) | `~Dec 2027 (TBA)` | Bengaluru | **Free** | Free |
 | [WordCamp Delhi 2027](#wordcamp-delhi-2027) | ⚠️ Unverified: `~Dec 2027` | Dr Ambedkar Intl Centre, New Delhi | Ticketed (~₹1,000) | Cheap; volunteer |
-| [Serendipity Arts Festival 2026](#serendipity-arts-festival-2026) | **Dec 13–20, 2026** | Panaji, Goa | **Free** | Free |
-| [IndoML 2026](#indoml-2026) | **Dec 18–20, 2026** | Kolkata | Regular ₹15,000; students via forums | Student forums closed; results by Oct 30 |
-| [Sunburn Festival 2026](#sunburn-festival-2026) | **Dec 18–19, 2026** | Mumbai | Ticketed | none |
-| [Techfest 2026 (IIT Bombay)](#techfest-2026-iit-bombay) | **Dec 16–18, 2026** | Mumbai | Open | Competitions, workshops |
+| [Serendipity Arts Festival 2027](#serendipity-arts-festival-2027) | `~Dec 2027` | Panaji, Goa | **Free** | Free |
+| [IndoML 2027](#indoml-2027) | `~Dec 2027` | India (TBA) | Regular ₹15,000; students via forums | Student forums close `~Aug–Sep 2027` |
+| [Sunburn Festival 2027](#sunburn-festival-2027) | `~Dec 2027` | Mumbai | Ticketed | none |
+| [Techfest 2027 (IIT Bombay)](#techfest-2027-iit-bombay) | `~Dec 2027` | Mumbai | Open | Competitions, workshops |
 | [Mood Indigo 2026 (IIT Bombay)](#mood-indigo-2026-iit-bombay) | **Dec 21–24, 2026** | Mumbai | Open | Competitions |
-| [Shaastra / Saarang 2027 (IIT Madras)](#shaastra--saarang-2027-iit-madras) | `~Jan 2027` | Chennai | Open | Competitions |
+| [Shaastra / Saarang 2027 (IIT Madras)](#shaastra--saarang-2027-iit-madras) | **Jan 2–10, 2027** | Chennai | Open | Competitions |
 | [Vibrant Gujarat Global Summit 2027](#vibrant-gujarat-global-summit-2027) | **Jan 10, 2027** (inauguration) | Gandhinagar | Delegate | none |
 | [Jaipur Literature Festival 2027](#jaipur-literature-festival-2027) | **Jan 14–18, 2027** | Jaipur | **Free** registration (paid delegate optional) | Free |
 | [Tata Mumbai Marathon 2027](#tata-mumbai-marathon-2027) | **Jan 17, 2027** | Mumbai | Registration | Dream Run open to all |
@@ -45,12 +45,12 @@
 | [Surajkund International Crafts Mela 2027](#surajkund-international-crafts-mela-2027) | `~Feb 2027 (TBA)` | Faridabad, Haryana | Ticketed (~₹120–180) | Student concession |
 | [Magnetic Fields Nomads](#magnetic-fields-nomads) | `~Feb 2027 (TBA)` | Khetri, Rajasthan | Ticketed (residential) | none |
 | [Nullcon Goa 2027](#nullcon-goa-2027) | **Feb 24–28, 2027** (conf Feb 27–28) | Goa | Ticketed | Student tickets; CTF |
-| [Tryst / Techkriti / Cognizance / Apogee 2027](#tryst--techkriti--cognizance--apogee-2027) | `~Mar 2027` | Delhi / Kanpur / Roorkee / Pilani | Open | Competitions |
+| [Tryst / Techkriti / Cognizance / Apogee 2027](#tryst--techkriti--cognizance--apogee-2027) | **Jan 28–31, 2027** · Cognizance **Mar 12–14** | Delhi / Kanpur / Roorkee / Pilani | Open | Competitions |
 | [Convergence India 2027](#convergence-india-2027) | **Mar 23–25, 2027** | Bharat Mandapam, New Delhi | Trade (free pre-reg) | Free |
 | [Startup Mahakumbh 2027](#startup-mahakumbh-2027) | ⚠️ Unverified: `~2027 (TBA)` | Bharat Mandapam, New Delhi | Free/cheap registration | Free visitor pass (2025) |
 | [Google I/O Extended India 2027](#google-io-extended-india-2027) | `~May 2027` (through Jul) | Every major city | **Free** (GDG) | Free |
-| [KubeCon + CloudNativeCon India 2027](#kubecon--cloudnativecon-india-2027) | `~2027 (TBA)` | India | Ticketed | Academic rate |
-| [Open Source Summit India 2027](#open-source-summit-india-2027) | `~Jun 2027 (TBA)` | India | Ticketed | LF scholarship |
+| [KubeCon + CloudNativeCon India 2027](#kubecon--cloudnativecon-india-2027) | **Sep 9–10, 2027** | Bengaluru | Ticketed | Academic rate |
+| [Open Source Summit India 2027](#open-source-summit-india-2027) | **Sep 9–10, 2027** | Bengaluru | Ticketed | LF scholarship |
 | [The Fifth Elephant 2027](#the-fifth-elephant-2027) | `~Jul 2027 (TBA)` | Bengaluru | Ticketed | Student discount |
 | [Global Fintech Fest 2027](#global-fintech-fest-2027) | `~Sep 2027 (TBA)` | Jio World Centre, Mumbai | Ticketed | Student passes historically |
 | [PyCon India 2027](#pycon-india-2027) | `~Sep 2027 (TBA)` | TBA | Ticketed | Scholarships + student tickets |
@@ -62,6 +62,17 @@
 | [India Mobile Congress 2027](#india-mobile-congress-2027) | `~Oct 2027 (TBA)` | New Delhi | Free visitor pass | Free expo; student zone |
 | [Thomso 2027 (IIT Roorkee)](#thomso-2027-iit-roorkee) | `~Oct 2027 (TBA)` | IIT Roorkee | Open to college students | Inter-college competitions |
 | [Vedanta Delhi Half Marathon 2027](#vedanta-delhi-half-marathon-2027) | `~Oct 2027 (TBA)` | New Delhi | Registration ~Jul–Sep | 5K/10K open to anyone |
+| [India International Science Festival 2026](#india-international-science-festival-2026) | **Jan 11–14, 2027** | Pune | Registration on the festival site | Hackathon, young scientist sessions |
+| [Kerala Literature Festival 2027](#kerala-literature-festival-2027) | **Jan 21–24, 2027** | Kozhikode Beach | Free entry; paid student delegate pass | Free entry; student pass ₹899 |
+| [Hyderabad Literary Festival 2027](#hyderabad-literary-festival-2027) | **Jan 22–24, 2027** | Sattva Knowledge City, Hyderabad | Open, free | Free |
+| [Pune International Film Festival 2027](#pune-international-film-festival-2027) | **Jan 14–21, 2027** | Pune | Delegate registration, age 18+ | ₹800 for the week, 18+ |
+| [Alcheringa 2027 (IIT Guwahati)](#alcheringa-2027-iit-guwahati) | `~Feb 4–7, 2027` | IIT Guwahati | College registration | National cultural competitions |
+| [Elan and nVision 2027 (IIT Hyderabad)](#elan-and-nvision-2027-iit-hyderabad) | **Jan 8–10, 2027** | IIT Hyderabad | Registration | Tech and cultural contests |
+| [E-Summit IIT Roorkee 2027](#e-summit-iit-roorkee-2027) | **Jan 29–31, 2027** | IIT Roorkee | Registration | Pitch contests, founder talks |
+| [Pune Design Festival 2027](#pune-design-festival-2027) | **Feb 12–13, 2027** | Pune International Centre | Registration (not yet open) | Student design competition |
+| [India Design ID Delhi 2027](#india-design-id-delhi-2027) | **Feb 18–21, 2027** | NSIC Okhla, New Delhi (venue as in past editions, check) | Ticketed | Meet studios and brands |
+| [Grace Hopper Celebration India 2027](#grace-hopper-celebration-india-2027) | **Jan 20–22, 2027** | KTPO, Bengaluru | Ticketed; registration closed **Dec 10, 2026**; next `~Dec 2027` | Under-25 day, free hackathon |
+| [SPIC MACAY International Convention 2027](#spic-macay-international-convention-2027) | **May 24–30, 2027** | IIT Delhi | Online registration | Free week with stay and food |
 ---
 
 ## Oct–Dec 2026
@@ -106,41 +117,6 @@
 
 ---
 
-### Serendipity Arts Festival 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,design; region=india; funding=free; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 13–20, 2026 (11th edition, 8 days) | **Location:** Panaji, Goa | **Access:** **Free**
-
-**What it is:** Free multi-disciplinary arts festival across Panaji: theatre, dance, visual arts, food. Student residencies/volunteering available. Serendipity Arts also launches a London festival, Jun 19–27, 2027, in South Kensington (serendipityarts.org).
-**Apply:** [serendipityartsfestival.com](https://www.serendipityartsfestival.com/)
-
----
-
-### IndoML 2026
-<!-- tags: stage=ug,pg,phd,grad; field=ai,cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 18–20, 2026 | **Location:** IIT Kharagpur Kolkata Extension Centre (Research Park, Rajarhat), Kolkata | **Access:** Regular registration ₹15,000; students attend through two forums (applications closed)
-
-The Indian Symposium on Machine Learning is a friendly first research event: selected students present posters, meet mentors and get help with fees and travel. Both student forums have closed for 2026 (graduate Aug 31, undergraduate Sep 15), with results by Oct 30. Full entry: [research-conferences.md](research-conferences.md#indoml-2026).
-
----
-
-### Sunburn Festival 2026
-<!-- tags: stage=hs,ug,pg,phd,grad; field=any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 18–19, 2026 (closing party Dec 20, ticketed separately) | **Location:** Mahalaxmi Racecourse, Mumbai | **Access:** Ticketed (from ~₹3,500)
-
-**What it is:** Electronic dance music festival; it moved from Goa to Mumbai in 2025.
-**Apply:** [sunburn.in](https://www.sunburn.in/)
-
----
-
-### Techfest 2026 (IIT Bombay)
-<!-- tags: stage=ug,pg,phd; field=cs,ai,ee,mech; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
-> **Dates:** **Dec 16–18, 2026** (30th edition; per IIT Bombay's competition and accommodation pages) | **Location:** IIT Bombay, Powai | **Access:** Open (register; hostel stay available)
-
-**What it is:** IIT Bombay's science and technology fest, with robotics competitions, hackathons, workshops, exhibitions and lectures.
-**Apply:** [techfest.org](https://techfest.org/)
-
----
-
 ### Mood Indigo 2026 (IIT Bombay)
 <!-- tags: stage=ug,pg,phd; field=any; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
 > **Dates:** **Dec 21–24, 2026** (56th edition, four days) | **Location:** IIT Bombay | **Access:** Open (register)
@@ -154,7 +130,7 @@ The Indian Symposium on Machine Learning is a friendly first research event: sel
 
 ### Shaastra / Saarang 2027 (IIT Madras)
 <!-- tags: stage=ug,pg,phd; field=any; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
-> **Dates:** `~Jan 2027` (both in the first half of January) | **Location:** IIT Madras, Chennai | **Access:** Open
+> **Dates:** **Jan 2–6, 2027** (Shaastra) and **Jan 6–10, 2027** (Saarang) | **Location:** IIT Madras, Chennai | **Access:** Shaastra needs a [Shaastra passport](https://shaastra.org/passport); Saarang passes are at [sales.saarang.org](https://sales.saarang.org/)
 
 **What it is:** IIT Madras's tech fest (Shaastra) and cultural fest (Saarang).
 **Apply:** [shaastra.org](https://shaastra.org/) · [saarang.org](https://saarang.org/)
@@ -189,7 +165,7 @@ The Indian Symposium on Machine Learning is a friendly first research event: sel
 
 ### Kshitij / Spring Fest 2027 (IIT Kharagpur)
 <!-- tags: stage=ug,pg,phd; field=any; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
-> **Dates:** `~Jan 2027` (Spring Fest 2025 was Jan 24–27; Kshitij is usually the previous weekend) | **Location:** IIT Kharagpur | **Access:** Open
+> **Dates:** `~Jan 15–17, 2027` (Kshitij, reported but not yet on ktj.in); Spring Fest usually follows about a week later | **Location:** IIT Kharagpur | **Access:** Open
 
 **What it is:** IIT Kharagpur's tech fest (Kshitij) and cultural fest (Spring Fest).
 **Apply:** [ktj.in](https://ktj.in/) · [springfest.in](https://springfest.in/)
@@ -294,10 +270,10 @@ The Indian Symposium on Machine Learning is a friendly first research event: sel
 
 ### Tryst / Techkriti / Cognizance / Apogee 2027
 <!-- tags: stage=hs,ug,pg,phd; field=cs,ai,ee,mech; region=india; funding=free; citizenship=any; gates=; format=in-person -->
-> **Dates:** `~Mar 2027`. Tryst (IIT Delhi), Techkriti (IIT Kanpur), Cognizance (IIT Roorkee) and Apogee (BITS Pilani) usually run in March | **Location:** Delhi / Kanpur / Roorkee / Pilani | **Access:** Open
+> **Dates:** **Jan 28–31, 2027** (Techkriti, IIT Kanpur), **Jan 29–31** (Tryst, IIT Delhi), **Mar 12–14** (Cognizance, IIT Roorkee), `~Mar–Apr 2027` (Apogee, BITS Pilani, not announced) | **Location:** Delhi / Kanpur / Roorkee / Pilani | **Access:** Open
 
 **What it is:** Tech fests at four campuses: coding and robotics competitions, hackathons, workshops and talks.
-**Apply:** [tryst-iitd.org](https://tryst-iitd.org/) · [techkriti.org](https://techkriti.org/) · [cognizance.org.in](https://www.cognizance.org.in/) · [bits-apogee.org](https://bits-apogee.org/)
+**Apply:** [tryst-iitdelhi.org](https://tryst-iitdelhi.org/) · [techkriti.org](https://techkriti.org/) · [cognizance.org.in](https://www.cognizance.org.in/) · [bits-apogee.org](https://bits-apogee.org/)
 
 ---
 
@@ -307,6 +283,166 @@ The Indian Symposium on Machine Learning is a friendly first research event: sel
 
 **What it is:** Long-running ICT/IoT/fintech/smart-cities expo with Smart Future Cities.
 **Apply:** [convergenceindia.org](https://www.convergenceindia.org/)
+
+---
+
+### India International Science Festival 2026
+<!-- tags: stage=hs,ug,pg,phd,grad; field=physics,bio,chem,math,ee,cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Jan 11–14, 2027** (the 12th edition, still named 2026) | **Location:** Pune | **Access:** Registration on the festival site
+
+| Field | Details |
+|-------|---------|
+| Cost | Not published yet |
+| Student angle | Science and technology hackathon, Young Scientists Conclave, student and scientist interaction sessions, spread over 17 venues including IISER, NCL and NCCS. Travel and stay are not offered on the page. |
+| Visa | None |
+| Register | Register Now on the festival site |
+
+**What it is:** The Government of India's yearly science festival, run this time by the Department of Biotechnology and VIBHA.
+**Apply:** [iisf2026.in/en](https://iisf2026.in/en)
+
+---
+
+### Kerala Literature Festival 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,media,any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Jan 21–24, 2027** | **Location:** Kozhikode Beach | **Access:** Free entry; paid student delegate pass
+
+| Field | Details |
+|-------|---------|
+| Cost | Free to attend; Student Delegate ₹899 early bird (₹1,199 regular) |
+| Student angle | Four days of authors, journalists and public talks at no cost; the delegate pass is the paid extra. |
+| Visa | None |
+| Register | Delegate registration online |
+
+**What it is:** A very large open-air literature festival on the beach, run by the DC Kizhakemuri Foundation.
+**Apply:** [keralaliteraturefestival.com/delegate-registration](https://keralaliteraturefestival.com/delegate-registration)
+
+---
+
+### Hyderabad Literary Festival 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,media,edu; region=india; funding=free; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Jan 22–24, 2027** | **Location:** Sattva Knowledge City, Hyderabad | **Access:** Open, free
+
+| Field | Details |
+|-------|---------|
+| Cost | Free |
+| Student angle | Talks, readings and performances across several Indian languages, open to any student. |
+| Visa | None |
+| Register | See the FAQ page |
+
+**What it is:** Hyderabad's yearly literature and ideas festival.
+**Apply:** [hydlitfest.org/faq](https://hydlitfest.org/faq/)
+
+---
+
+### Pune International Film Festival 2027
+<!-- tags: stage=ug,pg,phd,grad; field=media,design,humanities; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Jan 14–21, 2027** (25th edition) | **Location:** Pune | **Access:** Delegate registration, age 18+
+
+| Field | Details |
+|-------|---------|
+| Cost | ₹800 delegate fee; delegate cards collected from **Jan 4, 2027** |
+| Student angle | A week of world and Indian cinema for the price of a few tickets; useful for film students building a viewing list and meeting filmmakers. |
+| Visa | None |
+| Register | Online delegate registration |
+
+**What it is:** Maharashtra's state-backed international film festival.
+**Apply:** [piffindia.com/rules-and-regulations.php](https://www.piffindia.com/rules-and-regulations.php)
+
+---
+
+### Alcheringa 2027 (IIT Guwahati)
+<!-- tags: stage=ug,pg,phd; field=any; region=india; funding=unpaid; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Dates:** ~**Feb 4–7, 2027** | **Location:** IIT Guwahati | **Access:** College registration
+
+| Field | Details |
+|-------|---------|
+| Cost | Pass and accommodation fees are set on the registration site |
+| Student angle | Competitions in music, dance, drama, fashion and more that draw colleges from across India, especially the north-east. |
+| Visa | None |
+| Register | Registration portal |
+
+**What it is:** IIT Guwahati's annual cultural festival.
+**Apply:** [registrations.alcheringa.co.in](https://registrations.alcheringa.co.in/)
+
+---
+
+### Elan and nVision 2027 (IIT Hyderabad)
+<!-- tags: stage=ug,pg,phd; field=cs,ai,ee,mech,design; region=india; funding=unpaid; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Dates:** **Jan 8–10, 2027** | **Location:** IIT Hyderabad | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Cost | Varies by event |
+| Student angle | Combined cultural (Elan) and technical (nVision) fest, with coding, robotics, design and performance contests. |
+| Visa | None |
+| Register | On the fest site |
+
+**What it is:** IIT Hyderabad's annual techno-cultural festival.
+**Apply:** [elannvision.org](https://elannvision.org/)
+
+---
+
+### E-Summit IIT Roorkee 2027
+<!-- tags: stage=ug,pg,phd,grad; field=business,cs,ai; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Jan 29–31, 2027** | **Location:** IIT Roorkee | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Cost | Pass fee on the summit site |
+| Student angle | Pitch competitions, founder talks and startup internship fair run by the institute's entrepreneurship cell. |
+| Visa | None |
+| Register | On the summit site |
+
+**What it is:** IIT Roorkee's entrepreneurship summit.
+**Apply:** [esummit.in](https://esummit.in/)
+
+---
+
+### Pune Design Festival 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=design; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Feb 12–13, 2027** | **Location:** Pune International Centre | **Access:** Registration (not yet open)
+
+| Field | Details |
+|-------|---------|
+| Cost | Student tickets exist; prices not published |
+| Student angle | Talks, masterclasses and a student design competition, run by the Association of Designers of India. |
+| Visa | None |
+| Register | Watch the ticket page |
+
+**What it is:** A two-day design conference by the ADI Pune Chapter.
+**Apply:** [punedesignfestival.com/ticket](https://www.punedesignfestival.com/ticket)
+
+---
+
+### India Design ID Delhi 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=design,civil; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Feb 18–21, 2027** | **Location:** NSIC Okhla, New Delhi (venue as in past editions, check) | **Access:** Ticketed
+
+| Field | Details |
+|-------|---------|
+| Cost | Not published on the home page |
+| Student angle | A walk through current Indian interior, furniture and product design; worth it if you are building a design portfolio or looking for studios to intern with. |
+| Visa | None |
+| Register | See the Visit page |
+
+**What it is:** A yearly design fair for interiors, furniture and objects.
+**Apply:** [indiadesignid.com](https://indiadesignid.com/)
+
+---
+
+### Grace Hopper Celebration India 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,ai,ee; region=india; funding=unpaid; citizenship=any; gates=women-only; format=in-person -->
+> **Dates:** **Jan 20–22, 2027** | **Location:** KTPO, Bengaluru | **Access:** Ticketed; registration closed **Dec 10, 2026**; next `~Dec 2027`
+
+| Field | Details |
+|-------|---------|
+| Cost | Early career pass about ₹3,540 (⚠️ Unverified: price is from a listing site, not the official page) |
+| Student angle | Day 1 has a programme for under-25s. A free hackathon (teams of 1 to 4, students and people with up to 12 years of experience) has its finale on Jan 20; check whether it still takes teams. |
+| Visa | None |
+| Register | On the GHCI site |
+
+**What it is:** AnitaB.org India's conference for women in computing, with a large hiring presence.
+**Apply:** [ghci.anitabindia.org](https://ghci.anitabindia.org/)
 
 ---
 
@@ -332,18 +468,18 @@ The Indian Symposium on Machine Learning is a friendly first research event: sel
 
 ### KubeCon + CloudNativeCon India 2027
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** `~2027 (TBA)`; the 2026 edition (Jun 18–19, Mumbai) has passed | **Location:** India (city TBA) | **Access:** Ticketed (academic rate)
+> **Dates:** **Sep 9–10, 2027**, as part of Open Nexus India | **Location:** Bengaluru | **Access:** Ticketed (academic rate)
 
-The India edition of the Cloud Native Computing Foundation's Kubernetes conference, and the cheapest KubeCon to attend from India: no visa, and an academic rate for students. Full entry: [tech-global.md](tech-global.md#kubecon--cloudnativecon-india-2027).
+The India edition of the Cloud Native Computing Foundation's Kubernetes conference, now sharing two days with Open Source Summit, PyTorch Conference, AGNTSummit and ONE Summit. It is the cheapest KubeCon to attend from India: no visa, and an academic rate for students. Full entry: [tech-global.md](tech-global.md#kubecon--cloudnativecon-india-2027).
 
 ---
 
 ### Open Source Summit India 2027
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** `~Jun 2027 (TBA)`; 2026 was Jun 16–17, co-located with KubeCon India | **Location:** India (city TBA) | **Access:** Ticketed; LF Diversity & Need scholarship
+> **Dates:** **Sep 9–10, 2027**, as part of Open Nexus India | **Location:** Bengaluru | **Access:** Ticketed; LF Diversity & Need scholarship
 
 **What it is:** The Linux Foundation's conference for open-source developers and maintainers.
-**Apply:** [events.linuxfoundation.org/open-source-summit-india](https://events.linuxfoundation.org/open-source-summit-india/)
+**Apply:** [events.linuxfoundation.org/open-nexus-india](https://events.linuxfoundation.org/open-nexus-india/)
 
 ---
 
@@ -387,6 +523,22 @@ The India edition of the Cloud Native Computing Foundation's Kubernetes conferen
 
 **What it is:** Four-day outdoor festival of independent music in the Ziro valley, with camping on site.
 **Apply:** [zirofestival.com](https://www.zirofestival.com/)
+
+---
+
+### SPIC MACAY International Convention 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,design,any; region=india; funding=free; citizenship=any; gates=; format=in-person -->
+> **Dates:** **May 24–30, 2027** (one official page says May 25–31; check before booking) | **Location:** IIT Delhi | **Access:** Online registration
+
+| Field | Details |
+|-------|---------|
+| Cost | No registration fee; stay, food and local travel covered. You pay your travel to Delhi. |
+| Student angle | A week of classical music and dance concerts, workshops with senior artists and heritage walks. School students (grades 6 to 12) come through their school in groups; volunteers register individually. |
+| Visa | None |
+| Register | On the convention site |
+
+**What it is:** SPIC MACAY's yearly residential gathering for young people and Indian classical arts.
+**Apply:** [intcon.spicmacay.org](https://intcon.spicmacay.org/)
 
 ---
 
@@ -520,6 +672,41 @@ The India edition of the Cloud Native Computing Foundation's Kubernetes conferen
 
 ---
 
+### Techfest 2027 (IIT Bombay)
+<!-- tags: stage=ug,pg,phd; field=cs,ai,ee,mech; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Dates:** `~Dec 2027` (the 2026 edition was Dec 16–18) | **Location:** IIT Bombay, Powai | **Access:** Open (register; hostel stay available)
+
+**What it is:** IIT Bombay's science and technology fest, with robotics competitions, hackathons, workshops, exhibitions and lectures.
+**Apply:** [techfest.org](https://techfest.org/)
+
+---
+
+### Sunburn Festival 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 2027` (the 2026 edition was Dec 18–19) | **Location:** Mahalaxmi Racecourse, Mumbai | **Access:** Ticketed (from ~₹3,500)
+
+**What it is:** Electronic dance music festival; it moved from Goa to Mumbai in 2025.
+**Apply:** [sunburn.in](https://www.sunburn.in/)
+
+---
+
+### Serendipity Arts Festival 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,design; region=india; funding=free; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 2027` (the 2026 edition was Dec 13–20) | **Location:** Panaji, Goa | **Access:** **Free**
+
+**What it is:** Free multi-disciplinary arts festival across Panaji: theatre, dance, visual arts, food. Student residencies/volunteering available. Serendipity Arts also launches a London festival, Jun 19–27, 2027, in South Kensington (serendipityarts.org).
+**Apply:** [serendipityartsfestival.com](https://www.serendipityartsfestival.com/)
+
+---
+
+### IndoML 2027
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 2027` (the 2026 edition was Dec 18–20 in Kolkata) | **Location:** India (city TBA) | **Access:** Regular registration was ₹15,000 in 2026; students attend through two forums
+
+The Indian Symposium on Machine Learning is a friendly first research event: selected students present posters, meet mentors and get help with fees and travel. In 2026 the graduate forum closed Aug 31 and the undergraduate one Sep 15, so look from July. Full entry: [research-conferences.md](research-conferences.md#indoml-2027).
+
+---
+
 ## Recurring & community
 
 ### BSides Mumbai / Bangalore / Delhi
@@ -562,7 +749,7 @@ The India edition of the Cloud Native Computing Foundation's Kubernetes conferen
 
 Open to students from any college (register online; many offer hostel accommodation). **Why go:** hackathons and robotics/coding competitions with real prize money, hands-on workshops, guest lectures by founders and researchers, industry stalls that recruit interns, and pro-nights.
 
-These have their own entries above: [Thomso](#thomso-2027-iit-roorkee), [Oasis](#oasis-2027-bits-pilani), [Techfest](#techfest-2026-iit-bombay), [Mood Indigo](#mood-indigo-2026-iit-bombay), [Kshitij / Spring Fest](#kshitij--spring-fest-2027-iit-kharagpur), [Shaastra / Saarang](#shaastra--saarang-2027-iit-madras) and [Tryst / Techkriti / Cognizance / Apogee](#tryst--techkriti--cognizance--apogee-2027). A few more:
+These have their own entries above: [Thomso](#thomso-2027-iit-roorkee), [Oasis](#oasis-2027-bits-pilani), [Techfest](#techfest-2027-iit-bombay), [Mood Indigo](#mood-indigo-2026-iit-bombay), [Kshitij / Spring Fest](#kshitij--spring-fest-2027-iit-kharagpur), [Shaastra / Saarang](#shaastra--saarang-2027-iit-madras) and [Tryst / Techkriti / Cognizance / Apogee](#tryst--techkriti--cognizance--apogee-2027). A few more:
 
 | Fest | Institute | Type | When |
 |------|-----------|------|------|

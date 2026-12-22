@@ -27,6 +27,13 @@ eq('hide nomination', names({ nogate: ['nomination'] }), ['A', 'B', 'C']);
 eq('verified only (D is unverified and closed)', names({ verified: true, closed: true }), ['A', 'B', 'C', 'E']);
 eq('search tokens', names({ q: 'google step' }), ['A']);
 eq('sort name', names({ sort: 'name' }), ['A', 'B', 'C', 'E']);
+{
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  const at = (d) => new Date(now.getFullYear(), now.getMonth(), now.getDate() + d);
+  const s = [mk({ name: 'later', start: at(9), date: at(30) }), mk({ name: 'rolling', kind: 'rolling', start: null, date: null }),
+    mk({ name: 'overdue', start: at(-9), date: at(20) }), mk({ name: 'overdue, sooner', start: at(-2), date: at(5) })];
+  eq('sort by start: overdue first by deadline, undated last', F.sortItems(s, { ...F.DEFAULT, sort: 'start' }).map((o) => o.name), ['overdue, sooner', 'overdue', 'later', 'rolling']);
+}
 const counts = F.facetCounts(items, { ...F.DEFAULT, stage: ['phd'] }, [['tech', 'Tech']]);
 eq('facet counts ignore own facet (stage)', counts.stage, { hs: 1, ug: 3, pg: 1, phd: 1, grad: 0 });
 eq('facet counts respect other facets (region given stage=phd)', counts.region.europe, 1);

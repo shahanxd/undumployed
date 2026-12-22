@@ -329,6 +329,8 @@ a.row-title:focus-visible { outline: none; }
   transition: opacity .22s var(--ease), transform .28s var(--ease);
 }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+.toast.has-action.is-on { pointer-events: auto; }
+.toast button { margin-left: 10px; padding: 2px 4px; border: 0; background: none; color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
 /* When you save something: the game's quiet notice that a choice was made. */
 .toast.is-choice {
   left: var(--gutter); right: auto; top: calc(var(--topbar-h) + 14px); bottom: auto;

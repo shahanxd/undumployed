@@ -42,10 +42,10 @@
 | [Open Source Summit Europe 2027](#open-source-summit-europe-2027) | **Sep 20–22, 2027** | Glasgow, UK | Ticketed | LF scholarships |
 | [Tokyo Game Show 2027](#tokyo-game-show-2027) | `~Sep 2027 (TBA)` | Chiba, Japan | Trade + public | Cheap public tickets |
 | [CppCon 2027](#cppcon-2027) | `~Sep 2027 (TBA)` | Aurora, USA | Ticketed | Student volunteer program |
-| [Grace Hopper Celebration 2027](#grace-hopper-celebration-2027) | `~Sep/Oct 2027 (TBA)` | USA (TBA) | Ticketed | GHC scholarships open ~Mar–May |
+| [Grace Hopper Celebration 2027](#grace-hopper-celebration-2027) | ⚠️ Unverified: not announced | USA (TBA) | Ticketed | India edition is on in January |
 | [OpenAI DevDay 2027](#openai-devday-2027) | `~Oct 2027 (TBA)` | San Francisco, USA | Application-based | Livestreamed |
 | [KubeCon + CloudNativeCon NA 2027](#kubecon--cloudnativecon-na-2027) | **Nov 8–11, 2027** | New Orleans, USA | Ticketed | Academic pricing + scholarship |
-| [KubeCon + CloudNativeCon India 2027](#kubecon--cloudnativecon-india-2027) | `~2027 (TBA)` | India | Ticketed | Academic pricing; no visa |
+| [KubeCon + CloudNativeCon India 2027](#kubecon--cloudnativecon-india-2027) | **Sep 9–10, 2027** | Bengaluru | Ticketed | Academic pricing; no visa |
 
 | [TOKEN2049 Singapore 2027](#token2049-singapore-2027) | `~Oct 2027 (TBA)` | Singapore | Ticketed (expensive) | Side events are free; volunteer program |
 | [TechCrunch Disrupt 2027](#techcrunch-disrupt-2027) | `~Oct 2027 (TBA)` | San Francisco, USA | Ticketed | Student pass tier |
@@ -61,6 +61,14 @@
 | [NeurIPS 2027](#neurips-2027) | `~Dec 2027 (TBA)` | Europe (city TBA) | Registration | Financial aid + volunteering (opens ~summer) |
 | [GITEX Global 2027](#gitex-global-2027) | **Dec 6–9, 2027** | Dubai, UAE | Trade/ticketed | Student passes historically via universities |
 | [Open Source Summit Japan 2027](#open-source-summit-japan-2027) | **Dec 6–8, 2027** | Tokyo, Japan | Ticketed | LF travel fund + scholarship (announced ~summer) |
+| [FOSSASIA Summit 2027](#fossasia-summit-2027) | **Mar 7–9, 2027** | Bangkok, Thailand | Ticketed; free community day and virtual pass | THB 500 student ticket |
+| [EuroLLVM Developers' Meeting 2027](#eurollvm-developers-meeting-2027) | **Apr 26–28, 2027** | Porto, Portugal | Registration; LLVM Foundation student travel grants | Travel grants, apply by Jan 17 |
+| [PyTorch Conference Europe 2027](#pytorch-conference-europe-2027) | **Apr 8–9, 2027** | Amsterdam | Ticketed; registration scholarship and travel fund | Free pass and travel fund |
+| [WeAreDevelopers World Congress 2027](#wearedevelopers-world-congress-2027) | ⚠️ Unverified: Jul 14–16, 2027 | Berlin | Ticketed | €120 student pass |
+| [JuliaCon 2027](#juliacon-2027) | **Aug 9–14, 2027** | TalTech, Tallinn, Estonia | Ticketed | Scientific computing talks |
+| [DebConf27](#debconf27) | **Sep 5–11, 2027** | Asahikawa, Japan | Registration; travel, food and stay bursaries | Travel and stay bursaries |
+| [Wikimania 2027](#wikimania-2027) | **Aug 18–21, 2027** | Santiago, Chile | Registration; scholarships | Full scholarships (2027 closed) |
+| [KubeCon + CloudNativeCon Japan 2027](#kubecon--cloudnativecon-japan-2027) | **Aug 25–26, 2027** | Yokohama, Japan | Ticketed; Linux Foundation scholarships open later | Watch for scholarships |
 ---
 
 ## Oct–Dec 2026
@@ -217,6 +225,22 @@
 
 **What it is:** European KubeCon. Same value as NA with easier visa.
 **Apply:** [events.linuxfoundation.org/kubecon-cloudnativecon-europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/)
+
+---
+
+### FOSSASIA Summit 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,ai,ee; region=southeast-asia; funding=unpaid; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Mar 7–9, 2027** | **Location:** Bangkok, Thailand | **Access:** Ticketed; free community day and virtual pass
+
+| Field | Details |
+|-------|---------|
+| Cost | Student ticket THB 500 (subject to availability); individual THB 1,500 until Feb 14; Community Day on Mar 7 and virtual pass free |
+| Student angle | One of the cheapest international open source conferences to reach from India. |
+| Visa | Thai visa rules for Indians change often; check before booking |
+| Register | Tickets on the summit site |
+
+**What it is:** Asia's long-running open source conference, covering AI, cloud, hardware and the web.
+**Apply:** [summit.fossasia.org](https://summit.fossasia.org/)
 
 ---
 
@@ -394,6 +418,38 @@
 
 ---
 
+### EuroLLVM Developers' Meeting 2027
+<!-- tags: stage=ug,pg,phd; field=cs,ee; region=europe; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Dates:** **Apr 26–28, 2027**; student travel grant applications close **Jan 17, 2027** (AoE) | **Location:** Porto, Portugal | **Access:** Registration; LLVM Foundation student travel grants
+
+| Field | Details |
+|-------|---------|
+| Cost | Grants can cover ticket, hotel and flights |
+| Student angle | Full-time undergraduate and graduate students can apply for a travel grant, with results around Feb 5. A strong opening if you have contributed to LLVM, Clang or MLIR. |
+| Visa | Schengen |
+| Register | Grant form linked from the announcement |
+
+**What it is:** The European meeting of the LLVM compiler community.
+**Apply:** [discourse.llvm.org/t/2027-eurollvm-call-for-talk-proposals-workshops-and-student-travel-grants/93190](https://discourse.llvm.org/t/2027-eurollvm-call-for-talk-proposals-workshops-and-student-travel-grants/93190)
+
+---
+
+### PyTorch Conference Europe 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=ai,cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Apr 8–9, 2027** | **Location:** Amsterdam | **Access:** Ticketed; registration scholarship and travel fund
+
+| Field | Details |
+|-------|---------|
+| Cost | Registration scholarship is a free pass only. Travel fund requests close **Mar 4, 2027**; scholarship applications **Mar 17, 2027** |
+| Student angle | Ask for travel funding first, then the pass. The foundation says it gets about a thousand funding requests a year. |
+| Visa | Schengen |
+| Register | Linux Foundation scholarship forms |
+
+**What it is:** The PyTorch Foundation's European conference.
+**Apply:** [events.linuxfoundation.org/pytorch-conference-europe/attend/scholarships-travel-funding](https://events.linuxfoundation.org/pytorch-conference-europe/attend/scholarships-travel-funding)
+
+---
+
 ## Jul–Sep 2027
 
 ### Black Hat USA 2027
@@ -544,15 +600,95 @@
 
 ### Grace Hopper Celebration 2027
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=north-america; funding=unpaid; citizenship=any; gates=women-only; format=in-person -->
-> **Dates:** `~Sep/Oct 2027 (TBA)` | **Location:** USA (TBA) | **Access:** Ticketed
+> **Dates:** ⚠️ Unverified: no 2027 US edition announced. AnitaB.org cancelled the 2026 one | **Location:** USA (TBA) | **Access:** Ticketed
 
 | Field | Details |
 |-------|---------|
-| Student angle | GHC Scholarships (registration + travel + hotel) typically open ~Mar and close ~May; fill the interest form now |
+| Student angle | If it returns, GHC Scholarships (registration + travel + hotel) have usually opened ~Mar and closed ~May. The India edition is going ahead: see [Grace Hopper Celebration India](india.md#grace-hopper-celebration-india-2027) |
 | Visa | US B1/B2 |
 
 **What it is:** The largest gathering of women in computing. The career fair is the main draw.
 **Apply:** [ghc.anitab.org](https://ghc.anitab.org/)
+
+---
+
+### WeAreDevelopers World Congress 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,ai; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** ⚠️ Unverified: Jul 14–16, 2027 (the page mixes 2026 and 2027 material) | **Location:** Berlin | **Access:** Ticketed
+
+| Field | Details |
+|-------|---------|
+| Cost | Student pass €120 (standard pass from €519 early bird) |
+| Student angle | A very large developer expo with many hiring booths; the student pass is the only price that makes sense for students. |
+| Visa | Schengen |
+| Register | On the congress page |
+
+**What it is:** A large European developer conference.
+**Apply:** [wearedevelopers.com/world-congress](https://www.wearedevelopers.com/world-congress)
+
+---
+
+### JuliaCon 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs,math,physics; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Aug 9–14, 2027** | **Location:** TalTech, Tallinn, Estonia | **Access:** Ticketed
+
+| Field | Details |
+|-------|---------|
+| Cost | Ticket prices and financial aid not yet published |
+| Student angle | Good for students doing scientific computing; talks are welcome from students. |
+| Visa | Schengen |
+| Register | juliacon.org |
+
+**What it is:** The yearly conference of the Julia programming language.
+**Apply:** [juliacon.org/2027](https://juliacon.org/2027)
+
+---
+
+### DebConf27
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=east-asia; funding=stipend; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Sep 5–11, 2027** (DebCamp Aug 29–Sep 4) | **Location:** Asahikawa, Japan | **Access:** Registration; travel, food and stay bursaries
+
+| Field | Details |
+|-------|---------|
+| Cost | Bursaries can cover travel, accommodation and food. ⚠️ Unverified: registration opens Feb 15 and bursary applications close May 1, 2027 (wiki page marked under construction) |
+| Student angle | One of the few conferences that regularly pays for new open source contributors to come. Start contributing to Debian now. |
+| Visa | Japan visa |
+| Register | Registration opens on the DebConf site |
+
+**What it is:** The annual conference of the Debian project.
+**Apply:** [debconf27.debconf.org](https://debconf27.debconf.org/)
+
+---
+
+### Wikimania 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=any,media; region=global; funding=full; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Aug 18–21, 2027** | **Location:** Santiago, Chile | **Access:** Registration; scholarships
+
+| Field | Details |
+|-------|---------|
+| Cost | Scholarship round closed **Nov 4, 2026**; next round `~Sep 2027` for 2028 |
+| Student angle | Scholarships go to active Wikimedia contributors, including students. Editing Indian language Wikipedia is a realistic way to qualify for a later year. |
+| Visa | Chile visa |
+| Register | Wikimania wiki |
+
+**What it is:** The annual conference of the Wikipedia and Wikimedia movement.
+**Apply:** [wikimania.wikimedia.org/wiki/2027:Scholarships](https://wikimania.wikimedia.org/wiki/2027:Scholarships)
+
+---
+
+### KubeCon + CloudNativeCon Japan 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=east-asia; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Aug 25–26, 2027** | **Location:** Yokohama, Japan | **Access:** Ticketed; Linux Foundation scholarships open later
+
+| Field | Details |
+|-------|---------|
+| Cost | Ticket prices not yet published |
+| Student angle | An Asian KubeCon alternative to the US and Europe editions; watch for the scholarship and travel fund pages. |
+| Visa | Japan visa |
+| Register | Event page |
+
+**What it is:** The Japan edition of the Kubernetes and cloud native conference.
+**Apply:** [events.linuxfoundation.org/kubecon-cloudnativecon-japan](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/)
 
 ---
 
@@ -588,7 +724,7 @@
 
 ### KubeCon + CloudNativeCon India 2027
 <!-- tags: stage=hs,ug,pg,phd,grad; field=cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** `~2027 (TBA)`; the 2026 edition was Jun 18–19 in Mumbai (passed) | **Location:** India | **Access:** Ticketed
+> **Dates:** **Sep 9–10, 2027**, as part of Open Nexus India | **Location:** Bengaluru | **Access:** Ticketed
 
 | Field | Details |
 |-------|---------|
@@ -596,7 +732,7 @@
 | Visa | None for Indians |
 
 **What it is:** The India edition of KubeCon + CloudNativeCon, the Cloud Native Computing Foundation's conference on Kubernetes and cloud-native tools, and the cheapest KubeCon to attend from India.
-**Apply:** [events.linuxfoundation.org/kubecon-cloudnativecon-india](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/)
+**Apply:** [events.linuxfoundation.org/open-nexus-india](https://events.linuxfoundation.org/open-nexus-india/)
 
 ---
 

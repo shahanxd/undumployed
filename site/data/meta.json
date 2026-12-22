@@ -1,13 +1,13 @@
 {
-"builtOn": "2026-12-14",
-"lastVerified": "November 2026",
+"builtOn": "2026-12-21",
+"lastVerified": "December 2026",
 "counts": {
-"opportunities": 576,
-"events": 171,
-"perks": 94,
+"opportunities": 763,
+"events": 212,
+"perks": 103,
 "inferredTags": 0,
-"unverified": 53,
-"drops": 6
+"unverified": 69,
+"drops": 15
 },
 "categories": [
 {
@@ -200,6 +200,94 @@
 "one-off"
 ]
 },
+"needs": {
+"nomination": {
+"days": 42,
+"label": "a nomination from your college",
+"step": "Ask your college to nominate you"
+},
+"professor": {
+"days": 42,
+"label": "a professor who agrees to take you",
+"step": "Email professors you’d like to work with"
+},
+"language": {
+"days": 56,
+"label": "a language test score",
+"step": "Book and take the language test"
+},
+"exam": {
+"days": 70,
+"label": "a GRE, GMAT or SAT score",
+"step": "Book and take the exam"
+},
+"proposal": {
+"days": 35,
+"label": "a project or research proposal",
+"step": "Draft the proposal"
+},
+"letters": {
+"days": 28,
+"label": "recommendation letters",
+"step": "Ask for recommendation letters"
+},
+"portfolio": {
+"days": 28,
+"label": "a portfolio",
+"step": "Put your portfolio together"
+},
+"contribution": {
+"days": 28,
+"label": "a few contributions first",
+"step": "Pick a project and make a first contribution"
+},
+"statement": {
+"days": 21,
+"label": "a statement or essays",
+"step": "Write the statement or essays"
+},
+"practice": {
+"days": 21,
+"label": "practice for the test or contest",
+"step": "Practise past questions"
+},
+"deck": {
+"days": 21,
+"label": "a pitch deck",
+"step": "Build the pitch deck"
+},
+"team": {
+"days": 14,
+"label": "a team",
+"step": "Find your team"
+},
+"noc": {
+"days": 14,
+"label": "a no-objection letter from your college",
+"step": "Request the no-objection letter (NOC)"
+},
+"video": {
+"days": 10,
+"label": "a short video",
+"step": "Record the video"
+},
+"documents": {
+"days": 14,
+"label": "certificates and marksheets",
+"step": "Collect certificates and marksheets"
+},
+"cv": {
+"days": 10,
+"label": "an up-to-date CV",
+"step": "Update your CV"
+},
+"form": {
+"days": 5,
+"label": "the application form",
+"step": "Fill in the form"
+}
+},
+"labs": 22,
 "guides": [
 {
 "file": "guides/timeline-by-year.md",
@@ -240,7 +328,7 @@
 ],
 "aliases": {
 "competitions/case-business-and-research.md#enactus": "communities/ambassador-programs.md#enactus",
-"events/india.md#indoml-2026": "events/research-conferences.md#indoml-2026",
+"events/india.md#indoml-2027": "events/research-conferences.md#indoml-2027",
 "events/india.md#kubecon--cloudnativecon-india-2027": "events/tech-global.md#kubecon--cloudnativecon-india-2027",
 "events/tech-global.md#neurips-2027": "events/research-conferences.md#neurips-2027",
 "fellowships/research-and-networking.md#fulbright-nehru-doctoral-research-fellowships-cross-ref": "fellowships/study-abroad.md#fulbright-nehru-doctoral-research-fellowships",

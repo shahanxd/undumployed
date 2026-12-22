@@ -25,6 +25,7 @@
 | [Open Source Promotion Plan (OSPP)](#open-source-promotion-plan-ospp) | `~May–Jun 2027` (2026 apps closed Jun 22) | ✅ ¥3,500–10,000 by tier | students 18+, global | UG / PG / PhD |
 | [FOSS United Grants + FOSS Hack](#foss-united-grants--foss-hack) | Grants: `Rolling` (being overhauled) · FOSS Hack: `~Feb 2027` | ✅ ₹ grants / ₹ prizes | Indian FOSS builders | UG / PG / PhD |
 | [ML Collective](#ml-collective) | `Rolling` | ❌ Unpaid | independent ML researchers | UG / PG / PhD |
+| [FOSSEE Summer Fellowship (IIT Bombay)](#fossee-summer-fellowship-iit-bombay) | ⚠️ Unverified: Next `~Mar 2027` | ❌ Honorarium not guaranteed | Indian students; screening task | UG / PG |
 
 ---
 
@@ -364,6 +365,26 @@
 **Reality check:** Nobody assigns you a project; you bring one. Best used to get a co-author and a workshop paper before applying to research internships (see [`internships/research-global.md`](../internships/research-global.md)).
 
 **Apply:** [mlcollective.org](https://mlcollective.org/)
+
+---
+
+### FOSSEE Summer Fellowship (IIT Bombay)
+<!-- tags: stage=ug,pg; field=cs,ee,mech,math; region=india,remote; funding=unpaid; citizenship=any; format=hybrid -->
+> **Type:** Open-source fellowship | **Location:** IIT Bombay or remote | **Funded:** ❌ Not guaranteed
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: 2027 not announced. 2025 took submissions Mar 11 to Apr 9 |
+| Duration | About 2 months, May to July |
+| Who | Students who complete the screening task for a chosen FLOSS project |
+| Stipend | The 2025 page says an honorarium "may" be paid depending on work quality; do not count on it |
+| Stage | UG / PG |
+
+**What it is:** Contribute to open-source tools such as Scilab and simulation software with IIT Bombay mentors, and get a certificate.
+
+**Reality check:** The screening task decides it, not CGPA. Treat it as unpaid.
+
+**Apply:** [fossee.in/fellowship](https://fossee.in/fellowship)
 
 ---
 

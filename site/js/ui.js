@@ -93,6 +93,19 @@ export function whenFor(o) {
   return w;
 }
 
+/** The same column when a list is ordered by when to start: the start date, with the deadline under it. */
+export function startFor(o) {
+  if (!o.start) return whenFor(o);
+  const exact = o.kind === 'exact';
+  const late = exact ? o.startDays <= 0 : o.startDays <= -30;
+  const closes = exact ? `closes ${fmtDay(o.date)}` : `closes ~${monthShort(o.date)}`;
+  return {
+    main: o.tight ? 'Tight' : late ? 'Start now' : exact ? fmtDay(o.start) : `~${monthShort(o.start)} ${o.start.getFullYear()}`,
+    sub: closes,
+    cls: late ? (exact && o.days <= 7 ? 'is-urgent' : 'is-soon') : exact ? '' : 'is-approx',
+  };
+}
+
 // ------------------------------------------------------------------ rows
 function saveButton(id, name) {
   const on = isSaved(id);
@@ -100,15 +113,15 @@ function saveButton(id, name) {
 }
 
 /** One opportunity as a list row. `params` carries the page state so closing the detail returns to it. */
-export function oppRow(o, params) {
-  const w = whenFor(o);
+export function oppRow(o, params, { byStart = false, tag = '' } = {}) {
+  const w = byStart ? startFor(o) : whenFor(o);
   const cat = CAT_SHORT[o.category] || o.categoryLabel;
   const place = placeFor(o);
   const meta = [cat, place && !cat.toLowerCase().includes(place.toLowerCase()) ? place : '', moneyShort(o)].filter(Boolean).join(' · ');
   return `<li class="row ${w.cls}">
   <div class="row-when"><span class="when-main">${esc(w.main)}</span><span class="when-sub">${esc(w.sub)}</span></div>
   <div class="row-body"><a class="row-title" href="${esc(urlFor('o', params, o.anchor))}">${esc(o.name)}</a><p class="row-meta">${esc(meta)}</p></div>
-  <div class="row-end">${o.drop ? '<span class="row-tag row-drop" title="One-off: this edition isn’t expected to come round again">Drop</span>' : ''}${saveButton(o.id, o.name)}</div>
+  <div class="row-end">${tag ? `<span class="row-tag">${esc(tag)}</span>` : ''}${o.drop ? '<span class="row-tag row-drop" title="One-off: this edition isn’t expected to come round again">Drop</span>' : ''}${saveButton(o.id, o.name)}</div>
 </li>`;
 }
 
@@ -141,15 +154,17 @@ export function syncSaveButtons(id, on) {
 
 // ------------------------------------------------------------------ toast
 let toastTimer = 0;
-export function toast(message, { choice = false, spoken = '' } = {}) {
+export function toast(message, { choice = false, spoken = '', action = null } = {}) {
   const t = document.getElementById('toast');
   clearTimeout(toastTimer);
   t.classList.remove('is-on');
   t.classList.toggle('is-choice', choice);
+  t.classList.toggle('has-action', !!action);
   const sr = spoken ? `<span class="sr-only">${esc(spoken)} </span>` : '';
-  t.innerHTML = choice ? `${fly('toast-fly')}${sr}<span>${esc(message)}</span>` : `${sr}${esc(message)}`;
+  t.innerHTML = choice ? `${fly('toast-fly')}${sr}<span>${esc(message)}</span>` : `${sr}${esc(message)}${action ? ` <button type="button">${esc(action[0])}</button>` : ''}`;
+  if (action) t.querySelector('button').addEventListener('click', () => { t.classList.remove('is-on'); action[1](); });
   requestAnimationFrame(() => t.classList.add('is-on'));
-  toastTimer = setTimeout(() => t.classList.remove('is-on'), choice ? 3200 : 2400);
+  toastTimer = setTimeout(() => t.classList.remove('is-on'), action ? 5200 : choice ? 3200 : 2400);
 }
 
 // ------------------------------------------------------------------ states

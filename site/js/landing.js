@@ -1,18 +1,14 @@
 // Home: the bay, one sentence to find what fits, what's closing soon, the whole index, and the bay again to end on.
 import { wireSparks, lightDedication } from './sparks.js';
-import { db, loadAll, loadPostings } from './data.js';
+import { db, loadAll, loadPostings, loadLists } from './data.js';
 import { esc, icon, oppRow, stateHtml, loadingHtml } from './ui.js';
-import { urlFor, go } from './state.js';
+import { urlFor, go, getMe, setMe } from './state.js';
+import { sentenceHtml, wireSentence, readSentence } from './me.js';
+import { forYou } from './plan.js';
+import { coversHtml } from './lists.js';
 import { mountHero } from './hero.js';
 import { postingRow, localRoles } from './hiring.js';
 
-const STAGE_WORDS = [['hs', 'in school'], ['ug', 'an undergrad'], ['pg', 'doing a master’s'], ['phd', 'doing a PhD'], ['grad', 'out of college']];
-const FIELD_WORDS = [
-  ['', 'anything'], ['cs', 'software'], ['ai', 'AI and data'], ['ee', 'electronics'], ['mech', 'mechanical and aero'],
-  ['civil', 'civil and architecture'], ['physics', 'physics'], ['math', 'maths'], ['chem', 'chemistry'], ['bio', 'biology'],
-  ['med', 'medicine and health'], ['design', 'design'], ['business', 'business and finance'], ['econ', 'economics'],
-  ['policy', 'policy and social science'], ['law', 'law'], ['humanities', 'the humanities'], ['media', 'media and film'], ['edu', 'teaching'],
-];
 const INDEX = [
   ['Internships', [['research-india', 'Research in India'], ['research-global', 'Research abroad'], ['tech', 'Tech companies'], ['finance', 'Finance, quant and consulting'], ['govt-nontech', 'Government, policy and non-tech']]],
   ['Fellowships and scholarships', [['study-abroad', 'Study abroad'], ['fellowship-india', 'In India'], ['research-fellowship', 'Research grants, forums and travel']]],
@@ -36,25 +32,6 @@ const hero = `
   </div>
 </section>`;
 
-/** Selects that are only as wide as the chosen option (native in newer browsers, measured elsewhere).
-    Returns a function that re-measures, or null when the browser does it itself. */
-function autosize(select) {
-  if (window.CSS && CSS.supports('field-sizing', 'content')) return null;
-  const fit = () => {
-    const cs = getComputedStyle(select);
-    const probe = document.createElement('span');
-    probe.style.cssText = `position:absolute;visibility:hidden;white-space:pre;font:${cs.font};letter-spacing:${cs.letterSpacing}`;
-    probe.textContent = select.options[select.selectedIndex]?.text || '';
-    document.body.appendChild(probe);
-    const w = probe.getBoundingClientRect().width;
-    probe.remove();
-    select.style.width = `calc(${Math.ceil(w)}px + 1.15em)`;
-  };
-  fit();
-  select.addEventListener('change', fit);
-  return fit;
-}
-
 function closingSoon() {
   const soon = db.opps.filter((o) => o.kind === 'exact' && o.days <= 45).sort((a, b) => a.date - b.date);
   if (soon.length >= 6) return soon.slice(0, 8);
@@ -65,6 +42,17 @@ function closingSoon() {
 function openDrops() {
   return db.opps.filter((o) => o.drop && o.kind !== 'closed')
     .sort((a, b) => (a.date || a.expiresDate) - (b.date || b.expiresDate));
+}
+
+/** Once you've said who you are: what to start on first. Until then, nothing. */
+function youHtml() {
+  const me = getMe();
+  if (!me) return '';
+  const items = forYou(me, 5);
+  const forget = '<button class="link-btn" type="button" data-forget>Forget me</button>';
+  if (!items.length) return `<p class="fit-note">Nothing with a confirmed date fits that right now. “Show me” has the rest. Remembered on this device only. ${forget}</p>`;
+  return `<ul class="list fit-list">${items.map((o) => oppRow(o, { from: 'home' }, { byStart: true })).join('')}</ul>
+  <p class="fit-note">What to start on first, with time for letters and essays. Remembered on this device only. ${forget}</p>`;
 }
 
 function restHtml() {
@@ -78,10 +66,9 @@ function restHtml() {
 <section class="fit container" aria-labelledby="fit-h">
   <div class="section-head"><h2 id="fit-h">Find what fits you</h2></div>
   <form class="fit-form" id="fit">
-    <p class="fit-line">I’m <span class="fit-pick"><select name="stage" aria-label="Where you are">${STAGE_WORDS.map(([v, l]) => `<option value="${v}"${v === 'ug' ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>${icon('i-down')}</span>
-    and I’m into <span class="fit-pick"><select name="field" aria-label="What you study">${FIELD_WORDS.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join('')}</select>${icon('i-down')}</span>.
-    <button class="fit-go" type="submit">Show me</button></p>
+    ${sentenceHtml('\n    <button class="fit-go" type="submit">Show me</button>')}
   </form>
+  <div id="fit-you">${youHtml()}</div>
 </section>
 
 ${drops.length ? `<section class="section container" aria-labelledby="drops-h">
@@ -97,6 +84,8 @@ ${drops.length ? `<section class="section container" aria-labelledby="drops-h">
   <ul class="list">${closingSoon().map((o) => oppRow(o, from)).join('')}</ul>
 </section>
 
+<section class="section container" id="lists-home" aria-labelledby="lists-h" hidden></section>
+
 <section class="section container" aria-labelledby="idx-h">
   <div class="section-head"><h2 id="idx-h">Everything in the list</h2></div>
   <div class="index">
@@ -106,6 +95,7 @@ ${drops.length ? `<section class="section container" aria-labelledby="drops-h">
       ${link('/events', 'Events, conferences and fests', db.events.length)}
       ${link('/perks', 'Free tools and discounts', db.perks.length)}
       ${link('/guides', 'Guides for applying', guides)}
+      ${link('/list/labs-in-india', 'Labs in India to write to', db.meta.labs || '')}
     </ul></div>
   </div>
 </section>`;
@@ -195,19 +185,24 @@ export const landingPage = {
     wireSparks(coda);
     teardown.push(lightDedication(coda));
     const form = rest.querySelector('#fit');
-    const fits = [...form.querySelectorAll('select')].map(autosize).filter(Boolean);
-    if (fits.length) {
-      const refit = () => fits.forEach((fn) => fn());
-      window.addEventListener('resize', refit);
-      if (document.fonts) document.fonts.ready.then(refit);
-      teardown.push(() => window.removeEventListener('resize', refit));
-    }
+    const you = rest.querySelector('#fit-you');
+    const showYou = () => { you.innerHTML = youHtml(); };
+    teardown.push(wireSentence(form, showYou));
+    you.addEventListener('click', (e) => { if (e.target.closest('[data-forget]')) { setMe(null); showYou(); } });
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      const p = { stage: form.stage.value };
-      if (form.field.value) p.field = form.field.value;
-      go(urlFor('browse', p));
+      const me = readSentence(form);
+      setMe(me);
+      go(urlFor('browse', me.field ? me : { stage: me.stage }));
     });
+    loadLists().then((d) => {
+      const box = rest.querySelector('#lists-home');
+      if (!box) return;
+      box.innerHTML = `<div class="section-head"><h2 id="lists-h">Shortlists</h2><a class="more-link" href="/lists">All of them ${icon('i-arrow')}</a></div>
+  <p class="section-note">A few good ones for where you are. Swipe, save, send to a friend.</p>
+  <ul class="covers">${coversHtml(d)}</ul>`;
+      box.hidden = false;
+    }).catch(() => {});
   },
   update() {},
   unmount() { teardown.forEach((fn) => fn()); teardown = []; },

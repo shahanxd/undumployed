@@ -396,16 +396,40 @@
 "unverified": true
 },
 {
-"id": "perk-google-ai-pro-for-students-india",
-"name": "Google AI Pro for students (India)",
-"section": "AI tools",
-"what": "The ₹1,950/mo plan for free: Gemini app with the Pro models, Veo video, Deep Research, NotebookLM with higher limits, Gemini in Gmail/Docs, 2 TB storage",
-"requirement": "College student in India, 18+, verify eligibility, add a valid payment method (charged only if you don't cancel after the free period). Also open to students whose 2025 trial ended",
-"duration": "Offer page says redeem until Dec 31, 2026; free for 1 year. ⚠️ The page we could read (Dec 2026) describes the offer for US students and lists the US$19.99 price; the India edition and ₹ price were not re-confirmed, so check the page from an Indian connection before relying on it",
+"id": "perk-raycast-pro-students",
+"name": "Raycast Pro (students)",
+"section": "Dev & cloud",
+"what": "50% off Raycast Pro (not the Advanced AI add-on)",
+"requirement": "Student verification through an application form",
+"duration": "While verified",
 "india": "✅",
-"url": "https://gemini.google/students/",
-"linkText": "gemini.google/students",
-"unverified": true
+"url": "https://www.raycast.com/faq",
+"linkText": "raycast.com",
+"unverified": false
+},
+{
+"id": "perk-modal-academic-credits",
+"name": "Modal academic credits",
+"section": "Dev & cloud",
+"what": "Up to US$20k in GPU and compute credits",
+"requirement": "Grad students, postdocs and faculty working on conference submissions; not open to undergraduates",
+"duration": "Per grant",
+"india": "✅",
+"url": "https://modal.com/academics",
+"linkText": "modal.com",
+"unverified": false
+},
+{
+"id": "perk-google-ai-plus-for-students-india",
+"name": "Google AI Plus for students (India)",
+"section": "AI tools",
+"what": "One year free: Gemini app with higher limits, video generation, study notebooks and 400 GB storage. (It was Google AI Pro with 2 TB until 2026)",
+"requirement": "University student in India, 18+, verify eligibility, add a valid payment method",
+"duration": "Redeem by Dec 31, 2026; free for 1 year, then ₹399/month unless you cancel",
+"india": "✅",
+"url": "https://gemini.google/in/students/?hl=en-IN",
+"linkText": "gemini.google/in/students",
+"unverified": false
 },
 {
 "id": "perk-github-copilot-student",
@@ -495,7 +519,7 @@
 "id": "perk-notebooklm",
 "name": "NotebookLM",
 "section": "AI tools",
-"what": "Free; higher limits with Google AI Pro above",
+"what": "Free; higher limits with Google AI Plus above",
 "requirement": "Google account",
 "duration": "Ongoing",
 "india": "✅",
@@ -537,6 +561,18 @@
 "india": "✅",
 "url": "https://huggingface.co/learn",
 "linkText": "huggingface.co/learn",
+"unverified": false
+},
+{
+"id": "perk-zed-for-students",
+"name": "Zed for Students",
+"section": "AI tools",
+"what": "US$10 a month of AI credits and unlimited edit predictions",
+"requirement": "18+, enrolled at an accredited university, university email, GitHub account older than 30 days",
+"duration": "1 year",
+"india": "✅",
+"url": "https://zed.dev/education",
+"linkText": "zed.dev",
 "unverified": false
 },
 {
@@ -999,12 +1035,60 @@
 "id": "perk-google-one-students",
 "name": "Google One (students)",
 "section": "Software & media",
-"what": "The Google AI Pro offer above includes 2 TB",
+"what": "The Google AI Plus offer above includes 400 GB",
 "requirement": "See AI tools",
 "duration": "Free period",
 "india": "✅",
-"url": "https://gemini.google/students/",
-"linkText": "gemini.google/students",
+"url": "https://gemini.google/in/students/?hl=en-IN",
+"linkText": "gemini.google/in/students",
+"unverified": false
+},
+{
+"id": "perk-adobe-express-premium-via-airtel",
+"name": "Adobe Express Premium via Airtel",
+"section": "Software & media",
+"what": "12 months of Express Premium free, no card needed",
+"requirement": "Any Airtel customer (not only students); claim by Jan 28, 2027",
+"duration": "12 months",
+"india": "✅",
+"url": "https://helpx.adobe.com/in/express/web/adobe-express-subscription/adobe-express-premium-with-airtel.html",
+"linkText": "helpx.adobe.com",
+"unverified": false
+},
+{
+"id": "perk-ansys-student",
+"name": "Ansys Student",
+"section": "Software & media",
+"what": "Free simulation suite (Mechanical, Fluent, CFX, Discovery and more) with model size limits",
+"requirement": "School email, checked by SheerID; educational use only",
+"duration": "Renewable 12 month licence; current build runs to Mar 31, 2027",
+"india": "✅",
+"url": "https://ansys.synopsys.com/academic/students/ansys-student",
+"linkText": "ansys.com",
+"unverified": false
+},
+{
+"id": "perk-lucid-for-education",
+"name": "Lucid for Education",
+"section": "Software & media",
+"what": "Free Lucidchart and Lucidspark for diagrams and whiteboards",
+"requirement": "Email address from your school or college",
+"duration": "While enrolled",
+"india": "✅",
+"url": "https://help.lucid.co/hc/en-us/articles/360049831771-Sign-up-for-a-free-Educational-account",
+"linkText": "help.lucid.co",
+"unverified": false
+},
+{
+"id": "perk-obsidian-education-discount",
+"name": "Obsidian education discount",
+"section": "Software & media",
+"what": "40% off Sync and Publish (the app itself is already free)",
+"requirement": "School email, or student ID sent to support",
+"duration": "While eligible",
+"india": "✅",
+"url": "https://obsidian.md/help/discounts",
+"linkText": "obsidian.md",
 "unverified": false
 },
 {
@@ -1125,6 +1209,30 @@
 "india": "✅",
 "url": "https://gdg.community.dev/",
 "linkText": "gdg.community.dev",
+"unverified": false
+},
+{
+"id": "perk-akasa-air-student-fare",
+"name": "Akasa Air student fare",
+"section": "Travel & life",
+"what": "7% off the Saver base fare and 10 kg extra check-in baggage",
+"requirement": "Age 12 to 28, student at an Indian institution",
+"duration": "Per booking",
+"india": "✅",
+"url": "https://www.akasaair.com/special-fares/student-discount",
+"linkText": "akasaair.com",
+"unverified": false
+},
+{
+"id": "perk-spicejet-student-fare",
+"name": "SpiceJet student fare",
+"section": "Travel & life",
+"what": "Up to 10% off the base fare on direct domestic flights, 25 kg total baggage",
+"requirement": "Age 12+, student at an Indian institution",
+"duration": "Per booking",
+"india": "✅",
+"url": "https://corporate.spicejet.com/studentdiscountlanding.aspx",
+"linkText": "spicejet.com",
 "unverified": false
 }
 ]

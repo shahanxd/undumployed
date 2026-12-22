@@ -284,6 +284,61 @@ def infer_citizenship(text: str) -> str:
     return "any"
 
 
+# ---------------------------------------------------------------- what applying takes
+# How long each part of an application takes before you can submit. `days` counts back from the deadline.
+# The site turns these into a "start by" date and the steps on the Saved page, so keep the words short.
+NEEDS = {
+    "nomination": {"days": 42, "label": "a nomination from your college", "step": "Ask your college to nominate you"},
+    "professor": {"days": 42, "label": "a professor who agrees to take you", "step": "Email professors you’d like to work with"},
+    "language": {"days": 56, "label": "a language test score", "step": "Book and take the language test"},
+    "exam": {"days": 70, "label": "a GRE, GMAT or SAT score", "step": "Book and take the exam"},
+    "proposal": {"days": 35, "label": "a project or research proposal", "step": "Draft the proposal"},
+    "letters": {"days": 28, "label": "recommendation letters", "step": "Ask for recommendation letters"},
+    "portfolio": {"days": 28, "label": "a portfolio", "step": "Put your portfolio together"},
+    "contribution": {"days": 28, "label": "a few contributions first", "step": "Pick a project and make a first contribution"},
+    "statement": {"days": 21, "label": "a statement or essays", "step": "Write the statement or essays"},
+    "practice": {"days": 21, "label": "practice for the test or contest", "step": "Practise past questions"},
+    "deck": {"days": 21, "label": "a pitch deck", "step": "Build the pitch deck"},
+    "team": {"days": 14, "label": "a team", "step": "Find your team"},
+    "noc": {"days": 14, "label": "a no-objection letter from your college", "step": "Request the no-objection letter (NOC)"},
+    "video": {"days": 10, "label": "a short video", "step": "Record the video"},
+    "documents": {"days": 14, "label": "certificates and marksheets", "step": "Collect certificates and marksheets"},
+    "cv": {"days": 10, "label": "an up-to-date CV", "step": "Update your CV"},
+    "form": {"days": 5, "label": "the application form", "step": "Fill in the form"},
+}
+NEED_PATTERNS = {
+    "language": re.compile(r"\b(IELTS|TOEFL|Duolingo|language (test|certificate|score))\b"),
+    "exam": re.compile(r"\b(GRE|GMAT|SAT)\b(?! subject)"),
+    "proposal": re.compile(r"(research|project|study) (proposal|plan)|\bproposal\b", re.I),
+    "letters": re.compile(r"recommendation letter|letters? of (recommendation|support|reference)|reference letter|\breferees?\b|\bLORs?\b|\b(two|three|2|3) (references|recommendations|letters)\b|\brecommenders?\b", re.I),
+    "portfolio": re.compile(r"(design|your|a|strong|work|github|writing) portfolio\b|portfolio (required|link|review|matters|of work)", re.I),
+    "statement": re.compile(r"statement of purpose|\bSOP\b|motivation letter|motivation statement|personal statement|\bessays?\b|cover letter|research statement", re.I),
+    "practice": re.compile(r"online (test|assessment)|entrance (test|exam)|written (test|exam)|aptitude test|coding (test|round|assessment)", re.I),
+    "deck": re.compile(r"pitch deck", re.I),
+    "video": re.compile(r"(short|one-minute|1-minute|2-minute|intro|pitch) video|video (pitch|essay|application)", re.I),
+    "documents": re.compile(r"transcripts?\b|marksheets?|income certificate|caste certificate", re.I),
+}
+NEED_GATES = {"nomination": "nomination", "faculty-first": "professor", "noc": "noc", "team": "team"}
+# when an entry doesn't spell it out: what programs of this kind usually ask for
+NEED_USUAL = {
+    "research-india": ["statement", "cv"], "research-global": ["letters", "statement"], "tech": ["cv", "practice"],
+    "finance": ["cv", "practice"], "govt-nontech": ["cv", "documents"], "open-source": ["contribution"],
+    "study-abroad": ["letters", "statement"], "fellowship-india": ["documents"], "research-fellowship": ["statement"],
+    "startup": ["form"], "hackathon": ["form"], "cp": ["practice"], "case-research": ["form"], "ambassador": ["form"], "insider": ["form"],
+}
+NOT_NEEDED_RE = re.compile(r"\b(no|without|not? (need|require)\w*|don[’']t need|never need)\b[^.;,]{0,60}", re.I)
+
+
+def application_needs(text: str, gates: list[str], cat: str) -> tuple[list[str], bool]:
+    """(what it takes, whether that's only what such programs usually take)."""
+    text = NOT_NEEDED_RE.sub(" ", text)
+    found = {k for k, rx in NEED_PATTERNS.items() if rx.search(text)} | {NEED_GATES[g] for g in gates if g in NEED_GATES}
+    usual = not found
+    if usual or cat == "study-abroad":  # degree scholarships ask for letters and a statement even when the entry skips it
+        found |= set(NEED_USUAL.get(cat, ["form"]))
+    return sorted(found, key=lambda k: (-NEEDS[k]["days"], k)), usual
+
+
 # ---------------------------------------------------------------- parsing
 def at_a_glance_rows(text: str) -> dict[str, list[str]]:
     rows = {}
@@ -408,6 +463,7 @@ def build_opportunities():
                 "format": (tags or {}).get("format") or ("remote" if "remote" in header.get("location", "").lower() else "in-person"),
             }
             is_note = row is None and "Deadline" not in table
+            needs, needs_usual = application_needs(" ".join([what, reality, who, *table.values()]), facets["gates"] or [], cat)
             items.append({
                 "id": f"{rel}#{anchor}",
                 "name": strip_md(heading),
@@ -432,7 +488,8 @@ def build_opportunities():
                 "stageText": strip_md(stage_cell),
                 "what": what,
                 "reality": reality,
-                "prep": sections.get("Prep steps", "") or sections.get("Prep", ""),
+                "needs": needs,
+                "needsUsual": needs_usual,
                 "applyUrl": apply_urls[0] if apply_urls else "",
                 "sourceUrl": f"https://github.com/{{repo}}/blob/master/{rel}#{anchor}",
                 "table": {k: v for k, v in table.items() if k not in ("Deadline",)},
@@ -564,6 +621,28 @@ def build_perks():
     return items
 
 
+LAB_ROW_RE = re.compile(r"^\|\s*\[([^\]]+)\]\((https?://[^)\s]+)\)\s*\|(.*)\|\s*$")
+
+
+def build_lists(opps: list[dict]) -> dict:
+    """Shortlists (guides/shortlists.json, picks by entry anchor) and the labs page (internships/labs-india.md)."""
+    lists = json.loads((ROOT / "guides" / "shortlists.json").read_text(encoding="utf-8"))
+    known = {o["anchor"] for o in opps if not o["isNote"]}
+    for l in lists:
+        missing = [a for a, _ in l["picks"] if a not in known]
+        if missing:
+            sys.exit(f"guides/shortlists.json: {l['slug']} points at entries that don't exist: {', '.join(missing)}")
+    labs, area = [], ""
+    for line in (ROOT / "internships" / "labs-india.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            area = line[3:].strip()
+        m = LAB_ROW_RE.match(line)
+        if m:
+            where, works, how = [strip_md(c) for c in split_cells(m.group(3))]
+            labs.append({"name": m.group(1), "url": m.group(2), "area": area, "where": where, "works": works, "how": how})
+    return {"lists": lists, "labs": labs}
+
+
 def guides_meta():
     out = []
     for rel in GUIDES:
@@ -595,7 +674,7 @@ def main():
     guides = guides_meta()
     meta = {
         "builtOn": TODAY.isoformat(),
-        "lastVerified": "November 2026",
+        "lastVerified": "December 2026",
         "counts": {"opportunities": len(opps), "events": len(events), "perks": len(perks),
                    "inferredTags": sum(1 for o in opps if o["tagsInferred"]),
                    "unverified": sum(1 for o in opps if o["unverified"]),
@@ -603,6 +682,8 @@ def main():
         "categories": [{"id": c, "label": l, "group": g, "file": f} for f, (c, l, g) in CATEGORIES.items()],
         "eventKinds": [{"id": k, "label": l, "file": f} for f, (k, l) in EVENT_FILES.items()],
         "vocab": VOCAB,
+        "needs": NEEDS,
+        "labs": len(build_lists(opps)["labs"]),
         "guides": guides,
         "aliases": dict(sorted(ALIASES.items())),
     }
@@ -610,6 +691,7 @@ def main():
     ok &= dump("opportunities.json", opps, check)
     ok &= dump("events.json", events, check)
     ok &= dump("perks.json", perks, check)
+    ok &= dump("lists.json", build_lists(opps), check)
     if check:
         # meta carries the build date; compare everything but that
         target = OUT / "meta.json"

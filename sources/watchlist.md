@@ -28,6 +28,15 @@ Checked on the 1st and 15th of each month (the scout's instructions are in [scou
 | [AISafety.com training](https://aisafety.com/training) | AI-safety courses, camps and fellowships | Good for one-off cohorts. |
 | [80,000 Hours job board](https://jobs.80000hours.org/) | Fellowships and research programs with funding | Filter for "fellowship" and "internship". |
 
+## Fellowships, scholarships and contests
+
+| Source | What turns up there | Notes |
+|--------|---------------------|-------|
+| [Opportunities for Youth](https://opportunitiesforyouth.org/) | Fully funded fellowships, forums and youth programs, worldwide | The most leads of any board in the December sweep. Dates are often copied from elsewhere, so read the official page. |
+| [Opportunity Desk](https://opportunitydesk.org/) | Fellowships, grants, essay contests and conferences | Same caution. Many are for African or US applicants only. |
+| [ContestWatchers](https://www.contestwatchers.com/) | Design, film, writing and photography contests | Check for entry fees and age limits. |
+| [IndiaBioscience](https://indiabioscience.org/) | Life-science internships, schools and grants in India | Few, but well checked. |
+
 ## Accounts to watch on X
 
 Labs and companies announce one-offs here first, often two or three weeks before anything else lists them: [@kaggle](https://x.com/kaggle), [@googlegemma](https://x.com/googlegemma), [@huggingface](https://x.com/huggingface), [@cohere](https://x.com/cohere), [@Lexsi_labs](https://x.com/Lexsi_labs), [@MLHacks](https://x.com/MLHacks), [@devfolio](https://x.com/devfolio), [@lablabai](https://x.com/lablabai), [@ETHGlobal](https://x.com/ETHGlobal), [@apartresearch](https://x.com/apartresearch).

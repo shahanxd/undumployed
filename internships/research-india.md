@@ -14,7 +14,7 @@
 | [HRI Prayagraj: Visiting Students Programme (Physics)](#hri-prayagraj-visiting-students-programme-physics) | **Oct 31, 2026** (Jan–Apr visit) · **Feb 28, 2027** (May–Aug visit) | ✅ Stipend + 3AC fare + hostel | Final-yr BSc / last 2 yrs BTech / MSc | UG / PG |
 | [IAS–INSA–NASI Summer Research Fellowship](#iasinsanasi-summer-research-fellowship-srfp) | Next: ~Nov 2027 | ✅ Stipend + train fare | UG/PG in any science/eng, 65%+ | UG / PG |
 | [NCBS / inStem Bengaluru: summer research](#ncbs--instem-bengaluru-summer-research) | Next: ~Nov 2027 | ✅ Via SRFP / lab funds | UG/PG life sciences | UG / PG |
-| [ICTS Bengaluru: S. N. Bhatt Summer Fellowship](#icts-bengaluru-s-n-bhatt-summer-fellowship) | **Dec 15, 2026** (referees **Dec 31**) | ✅ Stipend + accommodation | 3rd yr+ UG, MSc; physics/maths | UG / PG |
+| [ICTS Bengaluru: S. N. Bhatt Summer Fellowship](#icts-bengaluru-s-n-bhatt-summer-fellowship) | Next: `~Dec 2027` (2027 round closed Dec 15) | ✅ Stipend + accommodation | 3rd yr+ UG, MSc; physics/maths | UG / PG |
 | [JNCASR: Summer Research Fellowship](#jncasr-summer-research-fellowship-srfp) | **Jan 15, 2027** (portal open since Dec 2) | ✅ ₹12,500/mo + travel support | UG/PG sci/eng/pharma/med, 65%+ | UG / PG |
 | [JNCASR: North-East Summer Research Fellowship (NE-SRF)](#jncasr-north-east-summer-research-fellowship-ne-srf) | **Jan 15, 2027** | ✅ ₹25,000 consolidated, paid on completion | UG/PG students domiciled in the eight NE states | UG / PG |
 | [TIFR Hyderabad: VSRP](#tifr-hyderabad-vsrp) | `~Jan 31, 2027` | ✅ ₹9,000/mo + travel + free hostel | Final-yr BSc, pre-final/final MSc/BTech | UG / PG |
@@ -65,11 +65,39 @@
 | [Vidhi Centre for Legal Policy: Internships](#vidhi-centre-for-legal-policy-internships) | `Rolling` (apply ≥2 months ahead) | ⚠️ Stipend not stated | Law / humanities / public-policy students | UG / PG |
 | [Economics & policy think tanks (NCAER, ICRIER, CPR, Takshashila)](#economics--policy-think-tanks-ncaer-icrier-cpr-takshashila) | `Rolling` (ICRIER open; others none listed) | ⚠️ Varies | Econ/policy UG/PG | UG / PG |
 | [IIT (BHU) Varanasi: Summer Internship](#iit-bhu-varanasi-summer-internship) | ⚠️ Unverified: `~Mar–Apr 2027`; faculty-first (email in Jan–Feb) | ⚠️ Varies by grant | UG/PG | UG / PG |
-| [CSIR-NAL Bengaluru](#csir-nal-bengaluru) | ⚠️ Unverified: `Rolling` | ⚠️ Varies | Final-yr BTech; MTech/MSc project work | UG / PG |
+| [CSIR-NAL Bengaluru](#csir-nal-bengaluru) | `Rolling` | ⚠️ Varies | Final-yr BTech; MTech/MSc project work | UG / PG |
 | [IIIT Hyderabad: research centre internships](#iiit-hyderabad-research-centre-internships) | ⚠️ Unverified: faculty-first, `Rolling` | ⚠️ Varies | UG/PG CS/EE | UG / PG |
 | [TCS Research & Innovation: Intern](#tcs-research--innovation-intern) | ⚠️ Unverified: `Rolling` | ✅ Paid | Final-yr BE/BTech, MS/MTech, PhD (CS-first) | UG / PG / PhD |
 | [Samsung PRISM](#samsung-prism) | ⚠️ Unverified: college-tied, no public deadline | ✅ Prize money (per worklet) | UG/PG teams at partner colleges | UG / PG |
 | [IIT Bombay: Research Internship Award (semester-long)](#iit-bombay-research-internship-award-semester-long) | Next: `~Aug–Sep 2027` | ✅ ₹15,000/mo × 4–6 months | 3rd/4th-yr UG, top 20% | UG |
+| [JNCASR: Project Oriented Biology and Chemistry Education (POBE / POCE)](#jncasr-project-oriented-biology-and-chemistry-education-pobe--poce) | **Jan 30, 2027** (opens Dec 30) | ✅ ₹12,500/mo + 3AC fare | 1st-yr BSc (not integrated BS-MS) | UG |
+| [ICMR / DHR Short Term Studentship (STS)](#icmr--dhr-short-term-studentship-sts) | Next: ~May–Jun 2027 | ✅ ₹60,000 in 3 instalments | 1st and 2nd year MBBS / BDS | UG |
+| [NFI Abhijit Sen Rural Internship](#nfi-abhijit-sen-rural-internship) | **Dec 31, 2026** | ✅ ₹20,000 + travel, food, stay | UG/PG at Indian colleges | UG / PG |
+| [Chennai Mathematical Institute: Computer Science Internship](#chennai-mathematical-institute-computer-science-internship) | **Jan 31, 2027** | ✅ Fellowship + campus stay | 2nd-yr+ UG with programming | UG / PG |
+| [CSIR-IICB Kolkata: Summer Internship](#csir-iicb-kolkata-summer-internship) | **Jan 31, 2027** | ❌ No stipend listed; no fee | UG (4-yr) / PG life & chemical sciences, 65%+ | UG / PG |
+| [S. N. Bose National Centre: Summer Research Programme](#s-n-bose-national-centre-summer-research-programme) | ~Mar 31, 2027 | ✅ ₹12,500/mo + 3AC fare | MSc, 4th-yr BSc, 4th/5th-yr Int. MSc | UG / PG |
+| [Saha Institute (SINP): Summer Students' Programme](#saha-institute-sinp-summer-students-programme) | ~Mar 21, 2027 | ✅ ~₹9,000/mo + fare + free hostel | 1st-yr MSc; 3rd-yr-done BTech/MBBS/BPharm | UG / PG |
+| [Institute of Physics Bhubaneswar: Summer Students' Visiting Programme](#institute-of-physics-bhubaneswar-summer-students-visiting-programme) | ⚠️ Unverified: ~Mar 15, 2027 | ✅ Fellowship (amount not stated) | 1st-yr MSc / 4th-yr Int. MSc, physics | UG / PG |
+| [IUAC Delhi: Summer Programme for BSc Physics](#iuac-delhi-summer-programme-for-bsc-physics) | ~Apr 2027 | ✅ Free board & stay + 3AC fare | 2nd/3rd-yr BSc or Int. MSc physics | UG |
+| [Indian Institute of Geomagnetism: Summer Training](#indian-institute-of-geomagnetism-summer-training) | ~Feb 15, 2027 | ✅ Free stay (if available) + sleeper fare | 1st-yr MSc physics / earth sciences | PG |
+| [Institute for Plasma Research: Summer School Programme](#institute-for-plasma-research-summer-school-programme) | ~Feb 28, 2027 | ✅ ₹10,500 + 3AC fare | MSc Physics / BE-BTech finishing 2027 | UG / PG |
+| [Bose Institute Kolkata: Summer Internship Programme](#bose-institute-kolkata-summer-internship-programme) | ~Mar 20, 2027 | ❌ No fellowship or stay | Master's; some final-yr Bachelor's, 75%/60% | UG / PG |
+| [IITM Pune: Summer Internship (atmosphere and climate)](#iitm-pune-summer-internship-atmosphere-and-climate) | ~Apr 5, 2027 | ⚠️ Stipend not stated | Master's students | PG |
+| [NCPOR Goa: Summer and Winter Internship](#ncpor-goa-summer-and-winter-internship) | ~Feb 28, 2027 | ❌ No stipend or stay | 4th-yr UG, 3rd-yr+ Int. Master's, graduates | UG / PG |
+| [CSIR-NGRI Hyderabad: Geoscience Internship](#csir-ngri-hyderabad-geoscience-internship) | ⚠️ Unverified: ~Jan 2027 | ❌ Unpaid; free shared stay | PG geophysics / geology, 70%+ | PG |
+| [ARIES Nainital: Visiting Student Programme](#aries-nainital-visiting-student-programme) | `Rolling` (reviewed monthly) | ⚠️ Local hospitality; no stipend stated | BSc/BTech/Master's, faculty consent | UG / PG |
+| [IIST Thiruvananthapuram: Summer Internship](#iist-thiruvananthapuram-summer-internship) | ~Apr 2027 | ❌ No stipend | UG/PG at Indian institutions, CGPA 6.5+ | UG / PG |
+| [IIT Tirupati: Summer Internship](#iit-tirupati-summer-internship) | ~Mar 30, 2027 | ✅ Free stay; ₹5,000/mo for top 5 per dept | Pre-final UG/PG incl. BA/MA | UG / PG |
+| [IIT Dharwad: Summer Internship](#iit-dharwad-summer-internship) | ~Apr 12, 2027 | ✅ Free hostel & food; no stipend | UG/PG, CGPA 6.5 / 65%+ | UG / PG |
+| [IIT Goa: Summer Internship](#iit-goa-summer-internship) | ~Apr 13, 2027 | ✅ ₹5,000/mo (Track A) | UG/PG outside IIT Goa (no MTech) | UG / PG |
+| [NIT Rourkela: Summer Internship Programme](#nit-rourkela-summer-internship-programme) | ~Mar 16, 2027 | ❌ No stipend | BTech 4th sem+, MSc/MA/MBA 2nd sem+ | UG / PG |
+| [IIIT Vadodara: Research Internship for External Students](#iiit-vadodara-research-internship-for-external-students) | ~Apr 1, 2027 | ❌ No stipend; no fee | UG/PG past half their degree | UG / PG |
+| [BITS Goa Summer Research Program (BGSRP)](#bits-goa-summer-research-program-bgsrp) | Next: ~Mar 2027 | ❌ No stipend | Indian UG/PG, 60% / CGPA 6.5+ | UG / PG |
+| [IIM-PRIME: Indian Institute of Metals Research Internship](#iim-prime-indian-institute-of-metals-research-internship) | ~Mar 31, 2027 | ✅ Up to ₹15,000 | 2nd/3rd-yr UG metallurgy / materials / production, CGPA 8+ | UG |
+| [RRCAT Indore: Student Project Work](#rrcat-indore-student-project-work) | **May 15, 2027** (Jul–Dec projects) | ✅ ₹1,000/mo + rail fare | Final-yr BTech / MTech / MSc | UG / PG |
+| [CSIR-IGIB Delhi: Research Trainees and Interns](#csir-igib-delhi-research-trainees-and-interns) | `Rolling` (email a scientist) | ⚠️ Stipend not stated | Bachelor's / Master's students | UG / PG |
+| [Anthropological Survey of India: National Internship Programme](#anthropological-survey-of-india-national-internship-programme) | `Rolling` | ❌ No stipend; no fee | UG/PG/PhD in anthropology and allied fields | UG / PG |
+| [Prayoga Anveshana (school research programme)](#prayoga-anveshana-school-research-programme) | **Jan 15, 2027** | ✅ Free; some travel/stay support | Grades 8–12 (Grade 9–12 in 2027) | HS |
 
 ---
 
@@ -92,6 +120,66 @@
 **Reality check:** ~1,500–2,000 selected out of tens of thousands. The proposal must be specific to the guide's work. Generic "I love physics" write-ups are the main reason for rejection. If you are not selected, many host labs still take SRFP-style visitors on their own funds; the guide list is a good cold-email directory.
 
 **Apply:** [webjapps.ias.ac.in/fellowship2027](https://webjapps.ias.ac.in/fellowship2027/index.html) · [Instructions](https://webjapps.ias.ac.in/fellowship2027/application_instructions.jsp)
+
+---
+
+### ICMR / DHR Short Term Studentship (STS)
+<!-- tags: stage=ug; field=med; region=india; funding=stipend; citizenship=any; gates=faculty-first,enrolled-only; format=in-person -->
+> **Type:** Undergraduate medical research studentship | **Location:** Your own medical or dental college | **Funded:** ✅ ₹60,000 over the project
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~May–Jun 2027 (the 2026 call was dated Apr 21 and closed Jun 10, 2026 after an extension) |
+| Duration | Six months of research spread across study breaks over about three years |
+| Who | 1st and 2nd Professional year MBBS/BDS students at NMC or DCI recognised colleges in India (OCI, PIO and NRI students studying there can apply). 3rd and 4th years, interns and PG students cannot |
+| Stipend | ₹60,000: ₹15,000 when the concept note is selected, ₹15,000 after key research work, the rest on the final report |
+| Stage | UG |
+
+**What it is:** The government's research grant for medical undergraduates, now run by the Department of Health Research. You plan a small biomedical study with a faculty guide, carry it out in your breaks and submit a report.
+
+**Reality check:** Your guide has to be a regular full-time faculty member of your own college; residents and tutors do not count. Agree a topic with one by February, because the call window is short.
+
+**Apply:** [schemes.dhr.gov.in](https://schemes.dhr.gov.in/) · [STS FAQ](https://schemes.dhr.gov.in/uploads/advertisement/Revised_STS_FAQ_1.5.25.pdf)
+
+---
+
+### IIM-PRIME: Indian Institute of Metals Research Internship
+<!-- tags: stage=ug; field=mech; region=india; funding=stipend; citizenship=any; gates=faculty-first,enrolled-only; format=in-person -->
+> **Type:** Funded internship with an IIT/IISc mentor | **Location:** Any IIT or IISc | **Funded:** ✅ ₹7,500 to ₹15,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Mar 31, 2027 (every year by Mar 31; results Apr 15) |
+| Duration | 1 to 2 months, May to July |
+| Who | 2nd and 3rd-year UG students in metallurgy, materials or production engineering with CGPA 8+, who are (free) student members of the Indian Institute of Metals and have a written mentor confirmation from an IIT or IISc faculty member |
+| Stipend | ₹7,500 for 1 month, ₹10,000 for 1.5, ₹15,000 for 2, paid after the report. 100 students |
+| Stage | UG |
+
+**What it is:** A professional society pays a fellowship for a summer you arrange with an IIT or IISc professor. (IIM here means Indian Institute of Metals.)
+
+**Reality check:** Securing the mentor is the whole game, and you cannot hold another external fellowship for the same internship.
+
+**Apply:** [iim-india.net/prime-internship](https://www.iim-india.net/prime-internship)
+
+---
+
+### Prayoga Anveshana (school research programme)
+<!-- tags: stage=hs; field=chem,bio,physics; region=india; funding=free; citizenship=any; gates=nomination; format=hybrid -->
+> **Type:** School-student research programme | **Location:** Bengaluru + home | **Funded:** ✅ No fee; partial or full travel and stay support for eligible students
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 15, 2027** (screening test Jan 18–24, results Feb 10) |
+| Duration | On campus Apr 1 to Jun 11, 2027, then off-campus until Aug 22 |
+| Who | Students in Grades 9 to 12 in 2027, and those now in Grade 8 |
+| Stipend | None; free to join |
+| Stage | HS |
+
+**What it is:** Work on a live lab project with Prayoga scientists in areas like food safety, sensors, green chemistry, biomolecules and environment.
+
+**Reality check:** Ten weeks on campus on weekdays, so it needs your school's and family's backing. The application needs teacher, school and principal signatures, so start now.
+
+**Apply:** [prayoga.org.in/anveshana-2027](https://prayoga.org.in/anveshana-2027)
 
 ---
 
@@ -278,7 +366,7 @@
 ---
 
 ### IIT Hyderabad: SURE
-<!-- tags: stage=ug,pg; field=any; region=india; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+<!-- tags: stage=ug,pg; field=any; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
 > **Type:** Summer Undergraduate Research Exposure (portal) | **Location:** Sangareddy, Telangana | **Funded:** ✅ ₹7,500/month (₹15,000 for 2 months) + free hostel; mess charges yours
 
 | Field | Details |
@@ -537,6 +625,126 @@
 
 ---
 
+### IIT Tirupati: Summer Internship
+<!-- tags: stage=ug,pg; field=cs,ee,mech,civil,chem,physics,math,humanities; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (portal) | **Location:** Tirupati | **Funded:** ✅ Free accommodation; ₹5,000/month for the top 5 in each department
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Mar 30, 2027 (2026: Mar 2 to 30) |
+| Duration | 2 months, mid-May to mid-July |
+| Who | Pre-final year BE, BTech, BSc, MSc, BA, MA or equivalent students from any recognised university |
+| Stipend | Free accommodation; ₹5,000/month only for the top five per department. Registration is free |
+| Stage | UG / PG |
+
+**What it is:** An institute-wide call (about 90 places in 2026) across engineering, sciences and humanities and social sciences.
+
+**Reality check:** Most interns get the room but not the stipend.
+
+**Apply:** [iittp.ac.in interns](https://www.iittp.ac.in/Interns_and_Apprentice)
+
+---
+
+### IIT Dharwad: Summer Internship
+<!-- tags: stage=ug,pg; field=cs,ee,mech,civil,chem,physics,math,humanities; region=india; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (portal) | **Location:** Dharwad | **Funded:** ✅ Free accommodation and mess food, subject to availability
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Apr 12, 2027 (2026: announced Mar 30, closed Apr 12) |
+| Duration | 1 to 2 months, May to July |
+| Who | UG and PG students in science, technology, maths, humanities or allied streams at Indian institutions, CGPA 6.5 or 65%+ |
+| Stipend | No stipend or travel; free hostel and food |
+| Stage | UG / PG |
+
+**What it is:** Faculty projects across the institute, with a certificate for interns rated satisfactory or better.
+
+**Reality check:** No money changes hands, but free food and housing makes it cheaper than most unpaid IIT internships. The window is short.
+
+**Apply:** [iitdh.ac.in](https://www.iitdh.ac.in/)
+
+---
+
+### IIT Goa: Summer Internship
+<!-- tags: stage=ug,pg; field=cs,ee,mech,math,physics,humanities; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (two tracks) | **Location:** Goa | **Funded:** ✅ ₹5,000/month on funded Track A projects
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Apr 13, 2027 (2026 deadline: Apr 13) |
+| Duration | 6 to 8 weeks, mid-May to early July |
+| Who | BA, BSc, BTech, dual-degree, MA, MSc and MCA students from other institutions. MTech students and applicants residing outside India are not eligible |
+| Stipend | Track A ₹5,000/month for up to 2 months (23 projects in 2026); Track B varies. Hostel charged |
+| Stage | UG / PG |
+
+**What it is:** A project list you apply against directly, split into institute-funded and other projects.
+
+**Reality check:** There were only 23 funded projects, and hostel charges come out of your pocket.
+
+**Apply:** [IIT Goa 2026 call](https://iitgoa.ac.in/summer-internships-2026-iit-goa)
+
+---
+
+### NIT Rourkela: Summer Internship Programme
+<!-- tags: stage=ug,pg; field=any; region=india; funding=unpaid; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Department internship (portal) | **Location:** Rourkela | **Funded:** ❌ No fellowship
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Mar 16, 2027 (2026 deadline: Mar 16; list announced Mar 23) |
+| Duration | About 2 months, mid-May to mid-July |
+| Who | BE/BTech students who have sat 4th semester exams; BArch and integrated students after 6th; MSc, MA and MBA after 2nd |
+| Stipend | None; hostel and food about ₹7,500/month |
+| Stage | UG / PG |
+
+**What it is:** One of the few NITs with a central external-student portal, with most departments offering places.
+
+**Reality check:** No late joining or early leaving, and you budget for hostel and mess.
+
+**Apply:** [eapplication.nitrkl.ac.in/internship](https://eapplication.nitrkl.ac.in/internship)
+
+---
+
+### IIIT Vadodara: Research Internship for External Students
+<!-- tags: stage=ug,pg; field=cs,ai,ee; region=india; funding=unpaid; citizenship=any; gates=noc,enrolled-only; format=in-person -->
+> **Type:** Research internship | **Location:** Gandhinagar and Diu campuses | **Funded:** ❌ No stipend, no application or internship fee
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Apr 1, 2027 for summer (the page lists Apr 1; semester internships any time) |
+| Duration | Summer: minimum 8 weeks, May to July; or one semester |
+| Who | Students who have completed at least half their semesters and have read at least one research paper properly |
+| Stipend | None; hostel paid and subject to seats |
+| Stage | UG / PG |
+
+**What it is:** A plain online application for research with IIIT Vadodara faculty.
+
+**Reality check:** The research-paper requirement is real: be ready to discuss it.
+
+**Apply:** [iiitvadodara.ac.in/internship](https://iiitvadodara.ac.in/internship.php)
+
+---
+
+### BITS Goa Summer Research Program (BGSRP)
+<!-- tags: stage=ug,pg,grad; field=cs,ee,mech,chem,bio,physics,math,econ,humanities; region=india; funding=unpaid; citizenship=indian-only; gates=enrolled-only; format=in-person -->
+> **Type:** Summer research program | **Location:** BITS Pilani Goa campus | **Funded:** ❌ No financial support
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Mar 2027 (the 2027 dates are marked to be announced) |
+| Duration | To be announced (summer) |
+| Who | Indian citizens pursuing UG or PG, or within 6 months of finishing, with 60% or CGPA 6.5+. Engineering, sciences, humanities and social sciences, economics and finance |
+| Stipend | None; hostel about ₹8,000 to ₹9,000 and mess ₹175/day |
+| Stage | UG / PG |
+
+**What it is:** BITS Goa publishes a list of faculty projects that outside students apply to.
+
+**Reality check:** You pay for stay and food. INSPIRE fellows get preference; a recommendation letter is needed.
+
+**Apply:** [bits-pilani.ac.in/goa/bgsrp](https://www.bits-pilani.ac.in/goa/bgsrp)
+
+---
+
 ## IISc / IISERs / NISER
 
 ### IISc Bengaluru: faculty-first + department fellowships
@@ -729,7 +937,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 15, 2026**, 5 PM IST, with referee letters by **Dec 31, 2026** (postal applications must reach ICTS by Dec 21); applications are reviewed in January and results come in February |
+| Deadline | Next: `~Dec 2027`. The summer 2027 form closed Dec 15, 2026; if you applied, your two referee letters are due by **Dec 31, 2026**. Results come in February. |
 | Duration | Mid-May to mid-July |
 | Who | UG students of science, maths or engineering who will have finished 3rd or 4th year by May 2027; exceptional 2nd-years; Master's students who are not in their final year by May 2027 (clarified Oct 29, 2026). Indian and foreign nationals. Areas: physical and natural sciences (astrophysics, biological physics, statistical physics, fluids, string theory) and mathematical sciences (applied maths, CS, algebra and geometry, probability) |
 | Stipend | Stipend + on-campus accommodation (amount not stated on the call) |
@@ -737,7 +945,7 @@
 
 **What it is:** ICTS's flagship summer program for theoretical physics and maths; you work with faculty/postdocs and attend ICTS programs running concurrently.
 
-**Reality check:** One of the earliest deadlines of the season, and it is this week: the form closes Dec 15. Two referee letters are mandatory and are due Dec 31, so message your referees today.
+**Reality check:** One of the earliest deadlines of the season, so plan for it in November. Two referee letters are mandatory and close about two weeks after the form: if you applied this year, check that both of yours are in by Dec 31.
 
 **Apply:** [icts.res.in/academic/summer-research-program](https://www.icts.res.in/academic/summer-research-program)
 
@@ -963,6 +1171,266 @@
 
 ---
 
+### JNCASR: Project Oriented Biology and Chemistry Education (POBE / POCE)
+<!-- tags: stage=ug; field=bio,chem; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Three-summer research programme | **Location:** Bengaluru | **Funded:** ✅ ₹12,500/month + 3AC train fare
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 30, 2027** (online applications open Dec 30, 2026) |
+| Duration | Two months (POCE: 6 to 8 weeks) each summer for three summers |
+| Who | First-year students of a 3 or 4-year BSc. POBE wants a biology-centred course with PCM or computer science alongside; POCE prefers Chemistry and Physics as majors. Integrated BS-MS students are not eligible |
+| Stipend | ₹12,500/month for stay and boarding + 3AC express train fare; 10 to 15 places in each |
+| Stage | UG |
+
+**What it is:** JNCASR takes a small batch of first-year BSc students and brings them back for three summers of lab work in biology (POBE) or chemistry (POCE). POBE ends in a diploma, and strong performers have a route into the Centre's MS-PhD.
+
+**Reality check:** You only get one shot, in first year, and you are committing three summers. The POBE application button was still labelled 2026 when checked, so make sure the portal shows the 2027 round before filling it in.
+
+**Apply:** [jncasr.ac.in POBE](https://www.jncasr.ac.in/academic/fandeprogrammes/pobe) · [POCE](https://www.jncasr.ac.in/academic/fandeprogrammes/poce/)
+
+---
+
+### Chennai Mathematical Institute: Computer Science Internship
+<!-- tags: stage=ug,pg; field=cs,math; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Theory and CS research internship | **Location:** Siruseri, near Chennai | **Funded:** ✅ Fellowship and hostel
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 31, 2027** (summer 2027, Computer Science). Maths internships go through the Science Academies' fellowship, which closed Nov 30, 2026 |
+| Duration | At least one month, up to a semester |
+| Who | College students with a programming background, preferably some algorithms or automata theory; normally not before the end of 2nd year |
+| Stipend | Fellowship (amount not stated on the page) |
+| Stage | UG / PG |
+
+**What it is:** Work with CMI's computer science faculty, one of India's strongest groups in theoretical computer science. Apply through a short online form.
+
+**Reality check:** Theory-heavy: proofs matter more than app projects. There are no winter internships.
+
+**Apply:** [cmi.ac.in internships](https://www.cmi.ac.in//admissions/internships.php) · [CS form](http://www.cmi.ac.in/~csinternships/appform/form.html)
+
+---
+
+### S. N. Bose National Centre: Summer Research Programme
+<!-- tags: stage=ug,pg; field=physics,chem,math,bio; region=india; funding=stipend; citizenship=any; gates=faculty-first,noc,enrolled-only; format=in-person -->
+> **Type:** Summer research programme | **Location:** Kolkata | **Funded:** ✅ ₹12,500/month + 3AC fare
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Mar 31, 2027 (2026: advertised Mar 6, closed Mar 31) |
+| Duration | 8 weeks between May 1 and Jul 15 |
+| Who | 1st/2nd-year MSc, 4th-year BSc (4-year) or 4th/5th-year integrated MSc in physical, chemical, biological or mathematical sciences |
+| Stipend | ₹12,500/month (includes hostel costs) + return 3AC fare; on-campus room about ₹200/day if available |
+| Stage | UG / PG |
+
+**What it is:** A DST physics-and-materials institute where you do an eight-week project with a faculty member.
+
+**Reality check:** You must email a faculty member and get their consent before submitting the form, and attach an NOC from your college.
+
+**Apply:** [bose.res.in summer programme](https://www.bose.res.in/AcademicProgrammes/SRP.jsp)
+
+---
+
+### Saha Institute (SINP): Summer Students' Programme
+<!-- tags: stage=ug,pg; field=physics,bio,chem,med; region=india; funding=full; citizenship=indian-only; gates=enrolled-only; format=in-person -->
+> **Type:** Summer research programme | **Location:** Kolkata | **Funded:** ✅ Per diem + sleeper fare + free shared accommodation
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Mar 21, 2027 (2026 deadline: Mar 21) |
+| Duration | About 60 days, mid-May to mid-July |
+| Who | First-year MSc; BTech, MBBS or B.Pharm after 3rd year; integrated MSc/BS-MS after 3 years; BS (4-year). Indian nationals only. Physical Sciences and Biophysical Sciences streams |
+| Stipend | Per diem of roughly ₹9,000/month, round-trip sleeper fare, limited free hostel |
+| Stage | UG / PG |
+
+**What it is:** A DAE institute summer programme with no exam or interview: you are picked on marks and recommendation letters.
+
+**Reality check:** Marks are weighted by the ranking of your current institution, and a recommendation letter must be emailed separately. You need your own medical insurance.
+
+**Apply:** [saha.ac.in summer programme](https://www.saha.ac.in/web/summer-home)
+
+---
+
+### Institute of Physics Bhubaneswar: Summer Students' Visiting Programme
+<!-- tags: stage=ug,pg; field=physics; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Summer research programme | **Location:** Bhubaneswar | **Funded:** ✅ Fellowship
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: ~Mar 15, 2027 (the 2026 call ran May 18 to Jun 29; the deadline and year rule were read from a search summary, as the site would not load) |
+| Duration | About 6 weeks (2026: May 18 to Jun 29) |
+| Who | Students finishing the first year of a 2-year MSc or the fourth year of an integrated MSc |
+| Stipend | Fellowship paid to your bank account (amount not confirmed) |
+| Stage | UG / PG |
+
+**What it is:** A DAE institute where selected students take on a theory or experimental physics project and finish with a seminar and report.
+
+**Reality check:** You must be free for the whole programme. Check the new advertisement for the amount and hostel terms.
+
+**Apply:** [iopb.res.in](https://www.iopb.res.in/)
+
+---
+
+### IUAC Delhi: Summer Programme for BSc Physics
+<!-- tags: stage=ug; field=physics; region=india; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Summer project programme | **Location:** New Delhi | **Funded:** ✅ Free boarding and lodging + 3AC fare
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Apr 2027 (announced each year in March or April; the 2026 programme ran Jun 1 to 30) |
+| Duration | One month, June |
+| Who | 2nd or 3rd-year BSc (Physics / Applied Physics) or integrated MSc students at any Indian institution (the 2026 call also asked for 60%+ and allowed 4th-year BSc) |
+| Stipend | No cash stipend; free twin-sharing room, meals and 3AC fare |
+| Stage | UG |
+
+**What it is:** The Inter-University Accelerator Centre gives BSc students a month on a real experimental project in nuclear, atomic, materials or accelerator physics.
+
+**Reality check:** Built for university and college BSc students who rarely get lab access, so merit cut-offs are what decide it.
+
+**Apply:** [iuac.res.in summer programme](https://www.iuac.res.in/en/summer-training-programme)
+
+---
+
+### Indian Institute of Geomagnetism: Summer Training
+<!-- tags: stage=pg; field=physics; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Summer research training | **Location:** Navi Mumbai and IIG centres | **Funded:** ✅ Accommodation if available + sleeper fare
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Feb 15, 2027 (applications are invited every year from Jan 1 to Feb 15) |
+| Duration | 1 to 2 months, May to June |
+| Who | 1st-year MSc (or 2nd-year MSc Tech) in Physics, Atmospheric or Space Physics, Geophysics or Geology with a first class in the Bachelor's |
+| Stipend | No stipend; free accommodation if available, sleeper fare reimbursed after you finish |
+| Stage | PG |
+
+**What it is:** Short projects with faculty in geomagnetism, space physics and solid-earth science.
+
+**Reality check:** Besides the online form, a printed copy with marksheet and HoD recommendation has to be posted to the Registrar.
+
+**Apply:** [iigm.res.in summer training](https://iigm.res.in/careers/summer-training-programme)
+
+---
+
+### Institute for Plasma Research: Summer School Programme
+<!-- tags: stage=ug,pg; field=physics,mech,ee,cs; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Summer school with project | **Location:** Gandhinagar | **Funded:** ✅ ₹10,500 + 3AC fare
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Feb 28, 2027 (2026: opened Jan 19, advertised close Feb 28; the portal later showed Mar 6) |
+| Duration | 6 weeks, late May to early July |
+| Who | Students due to finish MSc (Physics) or BE/BTech (Mechanical, Electrical, ECE, Instrumentation, CS or IT) in the year of the programme |
+| Stipend | ₹10,500 for the whole period + 3AC fare; limited accommodation for outstation students |
+| Stage | UG / PG |
+
+**What it is:** Lectures on plasma science and nuclear fusion plus a short project with an IPR scientist.
+
+**Reality check:** It takes one specific graduating batch, so for 2027 you need to be finishing in 2028 if the 2026 pattern holds. Read the year rule in the new advert.
+
+**Apply:** [ipr.res.in](https://www.ipr.res.in/)
+
+---
+
+### Bose Institute Kolkata: Summer Internship Programme
+<!-- tags: stage=ug,pg; field=physics,chem,bio; region=india; funding=unpaid; citizenship=any; gates=noc,enrolled-only; format=in-person -->
+> **Type:** Summer lab training | **Location:** Kolkata | **Funded:** ❌ No fellowship, no accommodation
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Mar 20, 2027 (2026 deadline: Mar 20; results about Apr 10) |
+| Duration | 6 to 12 weeks between mid-April and mid-August |
+| Who | Master's and 4th-year+ integrated Master's students; final-year Bachelor's only with INSPIRE, KVPY, NTSE or similar awards. 75%+ in school exams and 60%+ in the Bachelor's |
+| Stipend | None |
+| Stage | UG / PG |
+
+**What it is:** One of India's oldest research institutes takes about 50 students into physics, chemistry and biology labs.
+
+**Reality check:** Unpaid with no housing, so it is realistic mainly if you can live in Kolkata.
+
+**Apply:** [jcbose.ac.in summer training](https://jcbose.ac.in/summer-training)
+
+---
+
+### IITM Pune: Summer Internship (atmosphere and climate)
+<!-- tags: stage=pg; field=physics,math,cs; region=india; funding=unpaid; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Summer research internship | **Location:** Pune | **Funded:** ⚠️ No stipend stated
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Apr 5, 2027 (2026 deadline: Apr 5) |
+| Duration | 2 to 3 months, about May to July |
+| Who | Master's students (MSc/MTech); earlier rounds asked for 60%+ from Class 10, an HoD letter and email consent from an IITM scientist |
+| Stipend | Not stated on the call |
+| Stage | PG |
+
+**What it is:** The Indian Institute of Tropical Meteorology, home of India's monsoon and climate modelling work, takes a small summer batch.
+
+**Reality check:** Seats are few (20 to 30 in past calls). Line up the scientist's consent well before the form opens.
+
+**Apply:** [tropmet.res.in forms and calls](https://tropmet.res.in/Useful%20Forms-20-Page)
+
+---
+
+### NCPOR Goa: Summer and Winter Internship
+<!-- tags: stage=ug,pg,grad; field=physics,chem,bio,civil; region=india; funding=unpaid; citizenship=any; gates=faculty-first; format=in-person -->
+> **Type:** Polar and ocean science internship | **Location:** Vasco da Gama, Goa | **Funded:** ❌ No stipend, no accommodation
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Feb 28, 2027 (summer form opens Jan 15 and closes Feb 28; winter Sep 15 to Nov 2) |
+| Duration | 2 to 12 months |
+| Who | Bachelor's or Master's degree holders in science or technology, 4th-year students of 4-year degrees and integrated Master's students from 3rd year. You need consent from an NCPOR scientist |
+| Stipend | None |
+| Stage | UG / PG |
+
+**What it is:** The national centre that runs India's Antarctic and Arctic research takes students for earth, ocean and atmosphere projects.
+
+**Reality check:** The form is not accepted without the scientist's consent letter, and you pay for your own stay in Goa.
+
+**Apply:** [ncpor.res.in internship](https://ncpor.res.in/pages/display/449-internship-and-dissertation)
+
+---
+
+### ARIES Nainital: Visiting Student Programme
+<!-- tags: stage=ug,pg,phd; field=physics,ee,mech,cs; region=india; funding=unpaid; citizenship=any; gates=faculty-first; format=in-person -->
+> **Type:** Astronomy and atmospheric science projects | **Location:** Nainital | **Funded:** ⚠️ Local hospitality, limited hostel
+
+| Field | Details |
+|-------|---------|
+| Deadline | `Rolling`: applications in by the 15th are reviewed that month; start date must be within two months |
+| Duration | Short internships or 4 to 10 month Master's theses |
+| Who | Bachelor's, Master's and engineering students with consent from an ARIES scientist or engineer. May to July slots go only to Science Academies and NIUS students |
+| Stipend | No stipend stated for direct applicants; hostel priority for students from far away |
+| Stage | UG / PG |
+
+**What it is:** Short projects and theses in astrophysics, atmospheric science and telescope instrumentation at the Nainital observatory.
+
+**Reality check:** Do not apply for a direct summer visit: May to July is reserved for Academy and NIUS fellows. Aim for winter or a semester.
+
+**Apply:** [aries.res.in visiting students](https://www.aries.res.in/opportunities/vsp)
+
+---
+
+### IIST Thiruvananthapuram: Summer Internship
+<!-- tags: stage=ug,pg; field=physics,math,cs,ee,mech,humanities; region=india; funding=unpaid; citizenship=any; gates=noc,enrolled-only; format=in-person -->
+> **Type:** Space institute internship | **Location:** Thiruvananthapuram | **Funded:** ❌ No stipend or travel
+
+| Field | Details |
+|-------|---------|
+| Deadline | ~Apr 2027 (topics are announced each March; apply on the portal) |
+| Duration | 1 to 2 months, June to July |
+| Who | Regular UG or PG students in science, engineering, maths, humanities or related fields with CGPA 6.5+ and an NOC |
+| Stipend | None; subsidised board and lodging if rooms are available |
+| Stage | UG / PG |
+
+**What it is:** ISRO's own institute posts faculty summer projects in avionics, aerospace, earth and space science, maths, physics and humanities. Separate year-round and PhD visiting schemes exist.
+
+**Reality check:** Selection is by the faculty member who posted the topic, so read the list as soon as it goes up.
+
+**Apply:** [iist.ac.in summer internship](https://www.iist.ac.in/summer-internship)
+
+---
+
 ## CSIR & government labs
 
 ### CSIR-CCMB: Summer Training Program
@@ -1031,7 +1499,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | ⚠️ Unverified: `Rolling`; NAL's Internship Programme page gives no dates or application process |
+| Deadline | `Rolling`: NAL's page (updated Dec 8, 2026) confirms the internship but gives no dates |
 | Duration | 2–6 months |
 | Who | Internship: final-year (IV-yr) BE/BTech in aerospace, mechanical, electrical, electronics, chemical or computer engg. Project work: MTech in those branches, or MSc in physics, chemistry, maths, computers, materials, ceramics, nanotech or polymer science |
 | Stipend | Depends on the division/project |
@@ -1062,6 +1530,86 @@
 **Reality check:** Highly bureaucratic and unpaid: apply months ahead, expect police verification, and know that seats per centre are small. Students whose professor already works with ISRO move fastest, and the RS/GIS route via IIRS/NRSC is the most research-like for geoscience students. Don't confuse this with ISRO's fully funded YUVIKA camp for Class 9 students ([fellowships/india.md](../fellowships/india.md#yuvika-isro)) or the ICRB Scientist/Engineer recruitment exam.
 
 **Apply:** [isro.gov.in/Internship.html](https://www.isro.gov.in/Internship.html) → centre websites (e.g. [iirs.gov.in](https://www.iirs.gov.in/), [vssc.gov.in](https://www.vssc.gov.in/), [ursc.gov.in](https://www.ursc.gov.in/))
+
+---
+
+### CSIR-IICB Kolkata: Summer Internship
+<!-- tags: stage=ug,pg; field=bio,chem,med; region=india; funding=unpaid; citizenship=any; gates=enrolled-only,noc; format=in-person -->
+> **Type:** Lab internship / dissertation | **Location:** Kolkata | **Funded:** ❌ No stipend listed, no fee, no accommodation
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 31, 2027** (window Jan 1 to 31; the printed form and recommendation letter must also arrive by then) |
+| Duration | 2 months to 1 year, joining between May and December 2027 |
+| Who | 4-year UG (Honours with research), Master's, integrated, M.Pharm or M.Tech students in chemical or life sciences with 65%+ from Class 10 onwards. The internship must be a mandatory part of your curriculum |
+| Stipend | No stipend mentioned in the notification; no fee; no accommodation |
+| Stage | UG / PG |
+
+**What it is:** One of CSIR's main biology labs takes students into its biological and chemical science groups for internship or dissertation work.
+
+**Reality check:** If your course does not require an internship, you are not eligible. IICB's website mentions a ₹5,000 stipend for a separate summer page, but the 2027 notification does not, so do not count on it.
+
+**Apply:** [IICB 2027 notification](https://iicb.res.in/sites/default/files/news-events/Notification%20CSIR-IICB%20Summer%20Internship%20Program-UG%20PG.pdf)
+
+---
+
+### CSIR-NGRI Hyderabad: Geoscience Internship
+<!-- tags: stage=pg; field=physics; region=india; funding=free; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Summer internship / Master's dissertation | **Location:** Hyderabad | **Funded:** ❌ Unpaid, but free shared accommodation
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: ~Jan 2027 for summer (the official page lists three phases a year but the date table did not load) |
+| Duration | 6 to 8 weeks; dissertations 4 to 5 months (Jan–May or Jul–Nov) |
+| Who | Postgraduates in Geophysics, Geology or Earth Sciences in 2nd year or last semester with 70%+ |
+| Stipend | None; shared accommodation provided |
+| Stage | PG |
+
+**What it is:** India's national geophysics lab, with in-person internships and dissertation slots across seismology, groundwater, exploration and more.
+
+**Reality check:** Postgraduates only, and no online mode. Check the current dates on the NGRI student page early in January.
+
+**Apply:** [ngri.res.in students](https://www.ngri.res.in/cms/sac.html)
+
+---
+
+### RRCAT Indore: Student Project Work
+<!-- tags: stage=ug,pg; field=physics,mech,ee,cs; region=india; funding=stipend; citizenship=any; gates=nomination,enrolled-only; format=in-person -->
+> **Type:** Final-year project at a DAE lab | **Location:** Indore | **Funded:** ✅ ₹1,000/month + second-class rail fare
+
+| Field | Details |
+|-------|---------|
+| Deadline | **May 15, 2027** for July to December projects; Nov 15 for January to June |
+| Duration | 6 to 12 months |
+| Who | Final-year BTech/BE, MTech/ME or MSc students in any branch, forwarded by the head of your institution |
+| Stipend | ₹1,000/month and rail fare, only if you get no other scholarship or stipend |
+| Stage | UG / PG |
+
+**What it is:** Degree project at the accelerator and laser research centre of the Department of Atomic Energy.
+
+**Reality check:** Needs six months or more, so your college has to allow a full off-campus semester.
+
+**Apply:** [rrcat.gov.in project work](https://www.rrcat.gov.in/hrd/advt/project.html)
+
+---
+
+### CSIR-IGIB Delhi: Research Trainees and Interns
+<!-- tags: stage=ug,pg; field=bio,med,cs; region=india; funding=unpaid; citizenship=any; gates=faculty-first,enrolled-only; format=in-person -->
+> **Type:** Genomics lab training | **Location:** New Delhi | **Funded:** ⚠️ Stipend and fees not stated
+
+| Field | Details |
+|-------|---------|
+| Deadline | `Rolling` |
+| Duration | 2 months, or 6 to 12 month dissertations |
+| Who | Bachelor's and Master's students with a bonafide letter from their Head of Department |
+| Stipend | Not stated |
+| Stage | UG / PG |
+
+**What it is:** CSIR's genomics institute hosts more than 150 research trainees a year, including computational biology work.
+
+**Reality check:** There is no form: a short, specific email to one scientist with your CV and dates is the application.
+
+**Apply:** [igib.res.in/ResearchTrainee](https://www.igib.res.in/ResearchTrainee)
 
 ---
 
@@ -1280,3 +1828,46 @@ The research-heavy pick for law and public-policy students: 4–8 weeks of statu
 *[← Back to README](../README.md) | [All Deadlines](../deadlines.md) | [Research (Global) →](research-global.md)*
 
 *Last verified: December 2026 (partial sweep: rows with an official 2027 date were updated; the rest still carry last cycle's pattern; every entry fully re-checked in September 2026). Deadlines shift, so always confirm on the official site before applying.*
+
+---
+
+### NFI Abhijit Sen Rural Internship
+<!-- tags: stage=ug,pg; field=econ,policy,humanities,law,any; region=india; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Rural field research internship | **Location:** Delhi orientation + a rural site in India | **Funded:** ✅ ₹20,000 + travel, food and accommodation
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Dec 31, 2026**, 11:59 PM (Cohort V; interviews Feb 2027) |
+| Duration | About 50 days from May/June 2027: 5 to 7 day workshop, 30 days in the field, 15 days of writing |
+| Who | Undergraduate and postgraduate students at any Indian university or college; women and students from marginalised communities are encouraged |
+| Stipend | ₹20,000 paid after you submit the field report; NFI covers travel, food and accommodation |
+| Stage | UG / PG |
+
+**What it is:** The National Foundation for India places up to 100 students with grassroots organisations to study a rural question of their choice, with academic mentorship. Named after the economist Abhijit Sen.
+
+**Reality check:** The stipend only arrives after the report is accepted, and shortlisted students must attend an in-person interview.
+
+**Apply:** [nfi.org.in/internship](https://nfi.org.in/internship)
+
+---
+
+### Anthropological Survey of India: National Internship Programme
+<!-- tags: stage=ug,pg,phd,grad; field=humanities,policy,econ,bio; region=india; funding=unpaid; citizenship=any; format=in-person -->
+> **Type:** Government research internship | **Location:** AnSI offices | **Funded:** ❌ No stipend, no fee
+
+| Field | Details |
+|-------|---------|
+| Deadline | `Rolling` (email application) |
+| Duration | 15 days to 6 months or more |
+| Who | UG, PG and research students and early-career researchers in anthropology or allied subjects (sociology, history, archaeology, psychology, geography, social work, development studies, statistics and more) |
+| Stipend | None; a small stipend may be given for field-based project work |
+| Stage | UG / PG |
+
+**What it is:** The government's anthropology research body takes interns into its ongoing studies.
+
+**Reality check:** Treat it as unpaid. Selection depends on whether your interest matches work going on at the office you pick.
+
+**Apply:** [AnSI internship FAQ](https://ansi.gov.in/download?id=28&type=document)
+
+---
+

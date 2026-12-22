@@ -11,7 +11,7 @@
 | [ACM India Winter Schools 2026](#acm-india-summer--winter-schools) | Next: Summer Schools `~Mar–Apr 2027` (Winter 2026 closed Oct 5) | ❌ ₹177 to apply; ≤₹3,540 if selected (stay + meals); no travel support | Senior UG, master's, PhD in India | UG / PG / PhD |
 | [Lindau Nobel Laureate Meeting 2027 (Physiology/Medicine)](#lindau-nobel-laureate-meetings) | Next: ~Oct 2027 | ✅ Stay + meals; travel usually via partner/DST | Life-science students/postdocs under 35 | UG / PG / PhD |
 | [NeurIPS 2026 Financial Assistance](#neurips-financial-assistance) | Next: `~Sep–Oct 2027` (2026 closed Oct 6) | ✅ Registration + hotel | Students / junior postdocs, authors first | UG / PG / PhD |
-| [ACM-W Scholarships](#acm-w-scholarships-for-conference-attendance) | **Dec 15, 2026** (conferences Feb 1–Mar 31) · **Feb 15, 2027** · **Apr 15, 2027**, then the 15th of every even month | ✅ up to $1,200 | Women students in computing | UG / PG / PhD |
+| [ACM-W Scholarships](#acm-w-scholarships-for-conference-attendance) | **Feb 15, 2027** (conferences Apr 1–May 31) · **Apr 15, 2027**, then the 15th of every even month | ✅ up to $1,200 | Women students in computing | UG / PG / PhD |
 | [Jane Street Graduate Research Fellowship](#jane-street-graduate-research-fellowship) | Next: ~Nov 2027 | ✅ Tuition + $50k | PhD in CS/EE/math/physics/stats at a US/Canada/UK/Europe/Aus/NZ/Singapore university, ≥1 yr left | PhD |
 | [Humboldt Research Fellowship](#humboldt-research-fellowship-postdoc) | Rolling: opened Nov 15, 2026, closes once 800 applications are in | ✅ €3,000/mo | Postdoc ≤4 yrs after PhD | Postdoc |
 | [EMBO Postdoctoral Fellowship](#embo-postdoctoral-fellowships) | **Jan 22, 2027** (14:00 CET); rolling | ✅ Salary + relocation | PhD within 2 yrs, life sciences, must move country | Postdoc |
@@ -59,6 +59,22 @@
 | [ERA:AI Fellowship (Cambridge)](#era-fellowship-cambridge) | Next: not announced (Winter 2027 closed) | ✅ Stipend + meals + travel + visa | Any stage, AI safety/governance | UG / PG / PhD |
 | [NVIDIA Graduate Fellowship](#nvidia-graduate-fellowship) | Next: ~Oct 2027 | ✅ Up to $60k + paid internship | PhD after 1st year, CS/EE/robotics/AI | PhD |
 | [FLI PhD Fellowship (AI existential safety)](#fli-phd-fellowship-ai-existential-safety) | Paused; no fall 2026 round | ✅ Tuition + $40k (when running) | Incoming/current PhD | PhD |
+| [Yenching Global Symposium 2027](#yenching-global-symposium-2027) | **Jan 11, 2027** | ✅ Flights, stay and meals | Final-year UG or graduates born after May 1996 | UG / PG |
+| [ITU Secretary-General's Youth Advisory Board](#itu-secretary-generals-youth-advisory-board) | **Jan 15, 2027** | ✅ Funded Geneva trip | Aged 18–28 on Jun 1, 2027 | UG / PG |
+| [EU–India Young Leaders Exchange Programme](#euindia-young-leaders-exchange-programme) | Next: `~Nov 2027` | ✅ Flights, up to 2 nights per visit, daily allowance | Indians and EU citizens under 35 | PG |
+| [ASEF Young Leaders Summit](#asef-young-leaders-summit) | Next: `~Apr–May 2027` | ✅ Stay, meals, travel subsidy | 18–30, leading a youth or student group | UG / PG |
+| [FASPE Fellowships (professional ethics)](#faspe-fellowships-professional-ethics) | **Jan 3, 2027** | ✅ Fully funded | Graduate students and early-career professionals | PG |
+| [Merck Innovation Cup](#merck-innovation-cup) | ⚠️ Unverified: Jan 31, 2027 | ✅ Travel, stay, food; €25,000 team prize | PhD students, postdocs, advanced MBA | PG / PhD |
+| [NextGen@ICANN](#nextgenicann) | **May 16, 2027** (ICANN90, Asia Pacific) | ✅ Airfare, hotel, stipend | University students 18–30 in the meeting's region | UG / PG / PhD |
+| [ICANN Fellowship Program](#icann-fellowship-program) | **Apr 22, 2027** (ICANN90) | ✅ Travel support | 21+, interested in internet governance | PG / early career |
+| [APNIC Youth Fellowship](#apnic-youth-fellowship) | Next: `~Feb–Mar 2027` | ✅ Flights, hotel, cash allowance | Under 30, ICT students or graduates | UG / PG |
+| [Internet Society Fellowship](#internet-society-fellowship) | Next: `~Sep–Dec 2027` | ✅ Up to US$5,000 project stipend | Anyone who finishes the pre-training, passport needed | UG / PG |
+| [Wikimania Scholarships](#wikimania-scholarships) | Next: `~Sep–Nov 2027` | ✅ Flights, stay, per diem | 18+, active on Wikimedia projects | UG / PG |
+| [OHCHR Minorities Fellowship Programme](#ohchr-minorities-fellowship-programme) | **Jan 31, 2027** | ✅ Flight, insurance, stipend | Members of a minority community, with a nominating organisation | PG / early career |
+| [Explorers Club Rising Explorer Grant](#explorers-club-rising-explorer-grant) | Next: `~Aug 2027` | ✅ About US$2,000 | High school and UG, worldwide | HS / UG |
+| [Rufford Small Grants (conservation)](#rufford-small-grants-conservation) | `Rolling` | ✅ Up to £7,000 first grant | Master's, PhD or recent graduates in conservation | PG / PhD |
+| [Cambridge Digital Minds Fellowship](#cambridge-digital-minds-fellowship) | **Jan 31, 2027** | ✅ £1,000/week + relocation | 18+, students welcome | UG / PG / PhD |
+| [LawAI Summer Research Fellowship (EU law)](#lawai-summer-research-fellowship-eu-law) | **Jan 29, 2027** | ✅ £1,000/week + £7,000 relocation | Law students and legal researchers, any country | UG / PG / PhD |
 
 ---
 
@@ -137,6 +153,126 @@
 **Reality check:** Entry is a short application and a 3-minute pitch; local winners go to the Berlin finale. Judges reward a concrete breakthrough over a vague "platform".
 
 **Apply:** [falling-walls.com/lab](https://falling-walls.com/lab) · [DWIH New Delhi](https://www.dwih-newdelhi.org/en/)
+
+---
+
+### Yenching Global Symposium 2027
+<!-- tags: stage=ug,grad,pg; field=any; region=east-asia; funding=full; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Funded youth symposium | **Location:** Hainan, China | **Funded:** ✅ Round-trip travel, accommodation and meals
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 11, 2027** 23:59 China time (early bird **Dec 28, 2026**) |
+| Duration | Apr 15–18, 2027 |
+| Who | Born after May 1996; in the final year of a bachelor's or already holding one, any subject; strong English (test score needed if your degree was not taught in English); not a past delegate |
+| Stipend | Travel, stay and meals covered; visa costs are yours |
+| Stage | UG-final / PG / graduate |
+
+**What it is:** Peking University's Yenching Academy brings young delegates from around the world together for four days of panels, workshops and visits on China and its place in the world. It is separate from the Yenching master's scholarship and takes no tuition or fee.
+
+**Reality check:** The language bar is high for applicants whose degree was not taught in English (IELTS 7.0 or equivalent). Drafts are not saved on the form, so write your answers elsewhere first.
+
+**Apply:** [yenchingacademy.pku.edu.cn](https://yenchingacademy.pku.edu.cn/info/1040/5873.htm)
+
+---
+
+### ITU Secretary-General's Youth Advisory Board
+<!-- tags: stage=ug,pg,grad; field=cs,ai,policy; region=global; funding=stipend; citizenship=any; gates=age-limit; format=hybrid -->
+> **Type:** UN youth advisory board | **Location:** Remote, plus Geneva | **Funded:** ✅ Funded travel to Geneva in June 2027
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 15, 2027** 23:59 CET |
+| Duration | Two-year term |
+| Who | Aged 18–28 as of June 1, 2027, with an interest in digital technology and development; 12 places worldwide |
+| Stipend | No stipend listed; funded travel to Geneva for the board meeting, WSIS and the AI for Good youth summit |
+| Stage | UG / PG / graduate |
+
+**What it is:** Members of the UN's digital technology agency board advise the ITU Secretary-General on what young people need from digital policy. You meet through the year, prepare briefs, and travel to Geneva in June 2027.
+
+**Reality check:** Twelve seats for the whole world, so you need something concrete behind you: a community you run, research or policy work on digital access. Interest in tech alone will not be enough.
+
+**Apply:** [itu.int youth advisory board](https://www.itu.int/en/action/youth/Pages/itu-secretary-generals-youth-advisory-board.aspx)
+
+---
+
+### EU–India Young Leaders Exchange Programme
+<!-- tags: stage=grad,pg,phd; field=policy,law,econ,humanities; region=europe; funding=stipend; citizenship=any; gates=age-limit; format=hybrid -->
+> **Type:** Funded leadership exchange | **Location:** India, Brussels and online | **Funded:** ✅ Economy flights, short stays and daily allowances
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Nov 2027 (the 2026–27 call closed **Dec 11, 2026**) |
+| Duration | Jan–Jun 2027, with one visit in India and one in Brussels |
+| Who | Citizen of India or an EU state, under 35, early-career in policy, international relations, research or civic work, fluent English; a postgraduate degree and 3–5 years' experience are preferred, not required |
+| Stipend | Return flights, up to two nights in each city, allowances; visa fees are yours |
+| Stage | PG / early career |
+
+**What it is:** The EU Delegation to India picks 20 emerging leaders, half from India, for online sessions and one in-person exchange in each region. It is a networking and policy programme, not a degree or job.
+
+**Reality check:** With ten Indian places and a stated preference for people with some work behind them, a fresh undergraduate is unlikely to get in. The application includes a one-minute video.
+
+**Apply:** [eeas.europa.eu EU-India call](https://www.eeas.europa.eu/delegations/india/open-call-public-announcement-eu-india-young-leaders-exchange-programme-2026-27_en)
+
+---
+
+### ASEF Young Leaders Summit
+<!-- tags: stage=ug,pg,grad; field=any; region=global; funding=stipend; citizenship=any; gates=age-limit; format=hybrid -->
+> **Type:** Asia-Europe youth leadership programme | **Location:** Online, plus a host country | **Funded:** ✅ Accommodation, meals and travel subsidies for those selected to attend in person
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Apr–May 2027 (the 2026 call closed **May 12, 2026**) |
+| Duration | Online training, local action projects and a short summit (2026 ran Jun–Nov) |
+| Who | Citizens of Asia-Europe Meeting countries (India is one), aged 18–30, holding a leading role in a youth or student organisation, good English |
+| Stipend | No fee; in-person participants get accommodation, meals and travel subsidies |
+| Stage | UG / PG / early career |
+
+**What it is:** The Asia-Europe Foundation trains young organisers from both continents, who then run local events back home. In 2026, 40 participants were picked for an in-person week in Tromsø, Norway.
+
+**Reality check:** The in-person week is only for a slice of the cohort, and 'travel subsidy' may not be the whole airfare. A title in a club without anything you actually ran will not carry the application.
+
+**Apply:** [asef.org Young Leaders Summit](https://asef.org/programmes/asef-young-leaders-summit)
+
+---
+
+### FASPE Fellowships (professional ethics)
+<!-- tags: stage=pg,grad,phd; field=law,business,med,design,cs,media; region=europe; funding=full; citizenship=any; format=in-person -->
+> **Type:** Ethics fellowship | **Location:** Germany and Poland | **Funded:** ✅ Described by FASPE as fully funded
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 3, 2027** 11:59 PM ET (recommendations **Jan 10, 2027**) |
+| Duration | Two weeks (design and technology track: May 28 – Jun 11, 2027) |
+| Who | Graduate students in professional schools or early-career professionals, US and international. Tracks: law, business, design and technology, medical, clergy, journalism. Each track has its own rules |
+| Stipend | Programme costs covered; check the track page for what is included |
+| Stage | PG / early career |
+
+**What it is:** Fellows study how professionals in Nazi Germany made their choices, then use that to work through ethics questions in their own field today. It is a short, intense, travelling seminar.
+
+**Reality check:** Read your track's eligibility sheet before writing anything. Design and technology needs a graduate enrolment or a finished degree plus work, so a current undergraduate does not qualify.
+
+**Apply:** [faspe-ethics.org](https://faspe-ethics.org/how-to-apply)
+
+---
+
+### Merck Innovation Cup
+<!-- tags: stage=pg,phd; field=bio,chem,med,cs,business; region=europe; funding=full; citizenship=any; format=in-person -->
+> **Type:** Industry summer camp and contest | **Location:** Near Frankfurt, Germany | **Funded:** ✅ Travel, accommodation and food, plus a shared team prize
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: Jan 31, 2027 (the official page blocked a direct read; date taken from a search summary of it) |
+| Duration | Aug 14–20, 2027 |
+| Who | PhD students in life sciences, chemistry, pharmacy, data or computer science or engineering; postdocs; advanced or recent MBAs; not for healthcare professionals |
+| Stipend | Costs covered; winning team shares €25,000 |
+| Stage | PG (MBA) / PhD / postdoc |
+
+**What it is:** Teams of young scientists and business students build a research and business plan in a drug-discovery or related area with Merck mentors, then pitch it. The best plan wins the Cup.
+
+**Reality check:** It selects for a specific scientific strength that fits one of that year's topics, so tailor the application to a topic.
+
+**Apply:** [emdgroup.com Innovation Cup](https://www.emdgroup.com/en/research/open-innovation/innovation-cup.html)
 
 ---
 
@@ -440,6 +576,66 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 ---
 
+### OHCHR Minorities Fellowship Programme
+<!-- tags: stage=ug,pg,grad; field=law,policy,humanities; region=europe; funding=full; citizenship=any; gates=diversity,nomination; format=in-person -->
+> **Type:** UN human rights fellowship | **Location:** Geneva, Switzerland | **Funded:** ✅ Return ticket, health insurance and a living stipend
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 31, 2027** 23:59 Geneva time |
+| Duration | A few weeks in Geneva |
+| Who | You must yourself belong to a national, ethnic, religious or linguistic minority; no degree required if you have relevant experience; good English; a recommendation letter from a minority organisation or community |
+| Stipend | Flight, insurance and a stipend for modest accommodation and living costs |
+| Stage | Any |
+
+**What it is:** The UN human rights office trains minority rights defenders on the UN system and its mechanisms, so they can use it and teach others back home.
+
+**Reality check:** Without a recommendation from a minority-led organisation the application cannot be completed, so ask for it early. Indigenous applicants use the separate Indigenous Fellowship.
+
+**Apply:** [ohchr.org 2027 call](https://www.ohchr.org/en/about-us/fellowship-programmes/call-applications-ohchr-minorities-fellowship-program-2027)
+
+---
+
+### Explorers Club Rising Explorer Grant
+<!-- tags: stage=hs,ug; field=bio,physics,chem,humanities; region=global; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Student field research grant | **Location:** Your own field site | **Funded:** ✅ Field costs, about US$2,000 on average
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Aug 2027 (the 2027 field season closed **Aug 31, 2026**; reopens summer 2027) |
+| Duration | One field season |
+| Who | High school students, undergraduates or independent researchers at that level, any country |
+| Stipend | Travel, lodging, supplies and equipment for fieldwork |
+| Stage | HS / UG |
+
+**What it is:** Money for field research that you design and lead yourself, in ecology, archaeology, geology and other field sciences. Winners get an Explorers Club connection too.
+
+**Reality check:** A trip without a research question does not count. You need two letters of support, a budget and permits sorted, so find a mentor by June.
+
+**Apply:** [explorers.org Rising Explorer](https://www.explorers.org/grants/rising-explorer-grant/)
+
+---
+
+### Rufford Small Grants (conservation)
+<!-- tags: stage=pg,phd,grad; field=bio; region=india; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Conservation fieldwork grant | **Location:** Fieldwork in an eligible country (India included) | **Funded:** ✅ Fieldwork costs up to £7,000, with later follow-on grants
+
+| Field | Details |
+|-------|---------|
+| Deadline | No deadline; apply any time (one application per 12 months) |
+| Duration | Project length you propose |
+| Who | Early-career conservationists, mainly current or recent master's and PhD students; undergraduates are not funded; project must be in an eligible country |
+| Stipend | First grant up to £7,000; later stages up to £18,000 |
+| Stage | PG / PhD / graduate |
+
+**What it is:** A small, steady funder for pilot conservation projects on threatened species, habitats and human-wildlife conflict. Grantees can return for bigger rounds.
+
+**Reality check:** You need three referees and a clear conservation outcome. A rejection locks you out for a year, so send a finished proposal, not a draft.
+
+**Apply:** [apply.ruffordsmallgrants.org](https://apply.ruffordsmallgrants.org/)
+
+---
+
 ## Travel grants for conferences
 
 ### ANRF International Travel Support (ITS)
@@ -594,7 +790,7 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 | Field | Details |
 |-------|---------|
-| Deadline | Six deadlines a year, on the 15th of every even month, each covering conferences held about 2-4 months later: **Dec 15, 2026** (Feb 1-Mar 31 conferences), **Feb 15, 2027** (Apr 1-May 31), **Apr 15, 2027** (Jun 1-Jul 31) |
+| Deadline | Six deadlines a year, on the 15th of every even month, each covering conferences held about 2-4 months later: **Feb 15, 2027** (Apr 1-May 31 conferences), **Apr 15, 2027** (Jun 1-Jul 31). The Dec 15 round for Feb-Mar conferences has closed |
 | Who | Women students (UG or graduate) in computing, worldwide; conference must be within ~4 months of the deadline |
 | Stage | UG / PG / PhD |
 
@@ -649,6 +845,106 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 > **Type:** Internal travel support | **Funded:** ✅ Partial (₹50k–1.5L typical per trip at IITs/IISc; less elsewhere)
 
 Most IITs, IISc, IISERs, NITs, IIITs, DU, JNU and central universities have a student international travel fund (through the Dean of Academic Research / Institute Travel Committee). It often requires you to apply to ANRF ITS first and show the outcome. Ask your department office when the paper is accepted, not the week before travel. Many also fund one domestic conference per year. Central universities can use UGC/ICSSR allocations for humanities.
+
+---
+
+### NextGen@ICANN
+<!-- tags: stage=ug,pg,phd; field=cs,policy,law; region=australia; funding=full; citizenship=any; gates=age-limit,enrolled-only; format=in-person -->
+> **Type:** Funded conference programme | **Location:** Adelaide, Australia (ICANN90) | **Funded:** ✅ Economy flights, hotel and a stipend
+
+| Field | Details |
+|-------|---------|
+| Deadline | **May 16, 2027** 23:59 UTC (opens **Apr 5, 2027**) |
+| Duration | ICANN90: Oct 30 – Nov 4, 2027, plus online preparation |
+| Who | Undergraduate, master's or PhD students aged 18–30, living and studying in the region of the meeting (Asia Pacific for this round, so India counts) |
+| Stipend | Airfare, hotel and a stipend; visa and insurance are yours |
+| Stage | UG / PG / PhD |
+
+**What it is:** ICANN runs the internet's naming system. NextGen students take short courses, attend a public meeting and give a 5 to 10 minute talk on their own project.
+
+**Reality check:** The Asia Pacific round comes up only when a meeting is in the region, so this April window is the one to hit. ICANN89 (Vancouver, closing Jan 15) is for North American students only.
+
+**Apply:** [icann.org NextGen](https://www.icann.org/en/nextgen/how-to-apply)
+
+---
+
+### ICANN Fellowship Program
+<!-- tags: stage=ug,pg,phd,grad; field=cs,policy,law; region=australia; funding=stipend; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Funded conference fellowship | **Location:** Adelaide, Australia (ICANN90) | **Funded:** ✅ Travel assistance to the meeting
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Apr 22, 2027** 23:59 UTC (opens **Mar 22, 2027**) |
+| Duration | ICANN90: Oct 30 – Nov 4, 2027 |
+| Who | At least 21, from any region or sector, with an interest in ICANN's policy, domain name or security work; mandatory ICANN Learn courses first |
+| Stipend | Travel assistance to attend |
+| Stage | UG / PG / PhD / professional |
+
+**What it is:** The adult counterpart to NextGen: fellows are mentored through a public ICANN meeting and pointed towards working groups afterwards.
+
+**Reality check:** Finish the required ICANN Learn course before the window opens. Applicants who can show they already follow an ICANN topic stand out.
+
+**Apply:** [icann.org Fellowship](https://www.icann.org/en/fellowship/how-to-apply)
+
+---
+
+### APNIC Youth Fellowship
+<!-- tags: stage=ug,pg,grad; field=cs,ee,policy; region=southeast-asia; funding=full; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Funded networking conference fellowship | **Location:** Asia Pacific (host city changes) | **Funded:** ✅ Return airfare, twin-share hotel, AUD 100–150 allowance and registration
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Feb–Mar 2027 (2026 ran **Feb 27 – Mar 13, 2026**) |
+| Duration | Online learning plus the APNIC conference week |
+| Who | Under 30; studying or graduated in an ICT course; citizen of and living in an emerging or developing economy in the APNIC region |
+| Stipend | Flights, hotel with breakfast, small cash allowance, conference registration |
+| Stage | UG / PG / graduate |
+
+**What it is:** APNIC manages internet addresses for Asia Pacific. Youth fellows get project-based training and attend its conference with engineers and policy people.
+
+**Reality check:** It leans technical and wants to see you have joined some networking or internet governance discussion already, even at college or national level.
+
+**Apply:** [apnic.net fellowship](https://www.apnic.net/community/fellowship)
+
+---
+
+### Internet Society Fellowship
+<!-- tags: stage=ug,pg,grad; field=cs,policy,law; region=global; funding=stipend; citizenship=any; format=hybrid -->
+> **Type:** Internet policy and community fellowship | **Location:** Remote, plus events | **Funded:** ✅ Project costs up to US$5,000, training and mentoring
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Sep–Dec 2027 (for 2027: training enrolment closed **Nov 22, 2026**, applications **Dec 18, 2026**) |
+| Duration | About 10 months, from 4 hours a week |
+| Who | Open to anyone who completes the pre-fellowship training and submits a local project plan; good English, internet access and a valid passport |
+| Stipend | Up to US$5,000 for direct project costs, not salary |
+| Stage | UG / PG / professional |
+
+**What it is:** The Internet Society folded its youth ambassador, early career and IGF programmes into one fellowship with three tracks and 90 places. Fellows train, run a local project and take part in relevant events.
+
+**Reality check:** You cannot apply cold: the pre-training comes first and takes about two and a half months, so start in September.
+
+**Apply:** [internetsociety.org/fellowship](https://www.internetsociety.org/fellowship)
+
+---
+
+### Wikimania Scholarships
+<!-- tags: stage=ug,pg,phd,grad; field=any; region=global; funding=full; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Conference travel scholarship | **Location:** Changes every year (2027: Santiago, Chile) | **Funded:** ✅ Flights, accommodation, registration, daily allowance and limited insurance
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Sep–Nov 2027 (2027 scholarships closed **Nov 4, 2026**) |
+| Duration | Wikimania 2027: Aug 18–21, plus a pre-conference day |
+| Who | At least 18 and able to show contributions: editing, translating, tools, organising events or running a Wikimedia group |
+| Stipend | Travel, stay, per diem |
+| Stage | UG / PG / any |
+
+**What it is:** Wikimedia's yearly conference brings editors, developers and organisers together, and the foundation flies a few hundred of them in (about 330 planned for 2027).
+
+**Reality check:** It rewards a real track record. A year of steady edits or a campus Wikipedia activity counts far more than an account made before the deadline.
+
+**Apply:** [wikimania.wikimedia.org](https://wikimania.wikimedia.org/wiki/2027:Scholarships)
 
 ---
 
@@ -869,6 +1165,46 @@ Most IITs, IISc, IISERs, NITs, IIITs, DU, JNU and central universities have a st
 **Reality check:** Very selective; MATS, SPAR and LASR alumni are the typical intake. Anthropic doesn't run a student internship, so this is the way in; ignore listings for an "Anthropic internship India".
 
 **Apply:** [AI Safety & Security posting](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) · [ML Systems & RL posting](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) · [Economics & Policy posting](https://job-boards.greenhouse.io/anthropic/jobs/5183053008) (applications and interviews are run by Anthropic's partner Constellation, through a form linked from each posting) · [alignment.anthropic.com](https://alignment.anthropic.com/)
+
+---
+
+### Cambridge Digital Minds Fellowship
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs,humanities,policy,law; region=uk; funding=full; citizenship=any; format=hybrid -->
+> **Type:** Research fellowship | **Location:** Cambridge, UK (remote possible) | **Funded:** ✅ £1,000 a week, plus £6,000 relocation support if you move
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 31, 2027** (decisions by **Mar 15, 2027**) |
+| Duration | 12 weeks, May 17 – Aug 8, 2027 |
+| Who | 18 or older, any degree or none; applicants from anywhere except countries under UK sanctions |
+| Stipend | £1,000 a week (pro rata part time); remote fellows attend the last week with travel and stay covered |
+| Stage | UG / PG / PhD |
+
+**What it is:** Mentored research on AI systems that have, or seem to have, minds, covering consciousness, moral status and how society should respond. Philosophers, scientists and policy people all fit.
+
+**Reality check:** Most fellows have some research experience in a related field. A focused writing sample on one of these questions will help more than general interest in AI safety.
+
+**Apply:** [digitalminds.cam/fellowship](https://digitalminds.cam/fellowship)
+
+---
+
+### LawAI Summer Research Fellowship (EU law)
+<!-- tags: stage=ug,pg,phd,grad; field=law,policy,ai; region=uk; funding=full; citizenship=any; format=in-person -->
+> **Type:** AI law research fellowship | **Location:** Cambridge, UK | **Funded:** ✅ £1,000 a week, plus £7,000 (taxable) if you relocate for the whole fellowship
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 29, 2027** |
+| Duration | Jun 28 – Sep 3, 2027 |
+| Who | A background in law (degree, training or legal research); EU law experience helps but is not required; all countries and experience levels |
+| Stipend | £1,000 a week, plus £7,000 towards relocation if you move to Cambridge, UK for the 10 weeks |
+| Stage | UG (law) / PG / PhD |
+
+**What it is:** Ten weeks of supervised research with the Institute for Law & AI on how EU law applies to AI. Fellows are generally expected in Cambridge.
+
+**Reality check:** A law background is the gate. Its US summer fellowship (same deadline) expects US legal study, so this EU track is the realistic one from India.
+
+**Apply:** [law-ai.org/srf-eu](https://law-ai.org/srf-eu/)
 
 ---
 

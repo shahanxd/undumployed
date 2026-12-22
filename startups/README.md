@@ -12,7 +12,7 @@
 | **Smart, no idea, want co-founders** | [Entrepreneur First Bangalore](#entrepreneur-first-ef-bangalore) (Jan 4), [Antler India](#antler-india-residency), [SPC India](#south-park-commons-india) | [Afore Founders-in-Residence](#afore-founders-in-residence), YC [Startup School + co-founder matching](#yc-startup-school-and-co-founder-matching) |
 | **Need small money to build a side project** | [Emergent Ventures](#emergent-ventures) (incl. EV India), [Z Fellows](#z-fellows), [Magnificent Grants](#magnificent-grants) | [Manifund](#manifund), [Rainmatter](#rainmatter-zerodha) |
 | **Just graduated, want a salary to try a startup** | [NIDHI-EIR](#nidhi-eir) (₹30k/month), [Social Alpha EiR](#social-alpha-eir-fellowship) (₹60k/month) | [BIRAC BIG](#birac-big-biotechnology-ignition-grant) if biotech |
-| **High schooler / under 20** | [Non-Trivial](#non-trivial-fellowship) (Dec 15), [Emergent Ventures](#emergent-ventures) (funds 13-year-olds), [Masason Foundation](#masason-foundation) | [Thiel Fellowship](#thiel-fellowship) once you have proof of work |
+| **High schooler / under 20** | [Non-Trivial](#non-trivial-fellowship) (Jan 4), [Emergent Ventures](#emergent-ventures) (funds 13-year-olds), [Masason Foundation](#masason-foundation) | [Thiel Fellowship](#thiel-fellowship) once you have proof of work |
 | **Want an internship at a hot startup, not to found one** | [Kleiner Perkins Fellows](#kleiner-perkins-fellows) (Jan 31), [Peak XV Future Founders Fellowship](#peak-xv-future-founders-fellowship), [Polaris](#polaris-fellowship) | [8VC Fellowship](#8vc-fellowship) |
 | **Already incorporated, want credits + mentors, no equity** | [Microsoft for Startups Founders Hub](#microsoft-for-startups-founders-hub), [AWS Activate](#aws-activate), [NVIDIA Inception](#nvidia-inception) | [Google for Startups Accelerator: India](#google-for-startups-accelerator-india) |
 | **Social / climate / health enterprise** | [Hult Prize](#hult-prize), [Tata Social Enterprise Challenge](#tata-social-enterprise-challenge), [Villgro](#villgro) | [Social Alpha](#social-alpha-eir-fellowship), [Rainmatter Foundation](#rainmatter-zerodha) |
@@ -24,12 +24,12 @@ Cross-refs: hackathon-style competitions live in [hackathons/README.md](../hacka
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
-| [Entrepreneur First (EF) Bangalore](#entrepreneur-first-ef-bangalore) | **Jan 4, 2027** (Winter round 3 of 4) · AI Infra track: **Dec 14, 2026** (round 1 of 2) · cohort starts Feb 2027 | ✅ Stipend + investment | outliers, no idea needed | UG-final / PG / PhD |
+| [Entrepreneur First (EF) Bangalore](#entrepreneur-first-ef-bangalore) | **Jan 4, 2027** (Winter, last round) · **Jan 11** (Summer, round 1 of 3) · **Jan 20** (AI Infra, last round) | ✅ Stipend + investment | outliers, no idea needed | UG-final / PG / PhD |
 | [EO GSEA (Global Student Entrepreneur Awards)](#eo-gsea-global-student-entrepreneur-awards) | **Oct 15, 2026** to **Jan 15, 2027**, by India city | ✅ $100k prize pool | student business owners, 18–30 | UG / PG |
 | [Y Combinator (YC)](#y-combinator-yc) | **Feb 15, 2027**, 8pm PT (Spring 2027; next **Apr 26**, **Jul 26**, **Nov 8**) | ✅ $500k investment | any startup, any country | UG / PG / PhD |
-| [Non-Trivial Fellowship](#non-trivial-fellowship) | **Dec 15, 2026** priority · **Jan 4, 2027** final | ✅ $10k scholarships + project grants | ages 14–20, pre-university | HS / gap year |
+| [Non-Trivial Fellowship](#non-trivial-fellowship) | **Jan 4, 2027** (final deadline) | ✅ $10k scholarships + project grants | ages 14–20, pre-university | HS / gap year |
 | [Kleiner Perkins Fellows](#kleiner-perkins-fellows) | **Jan 31, 2027** | ✅ Paid summer | students, eng/design/product, in-person SF | UG / PG |
-| [Empresario (IIT Kharagpur)](#empresario-iit-kharagpur) | Pitch deck **Dec 15, 2026** (initial screening closed Dec 7; Unstop lists later dates) · finale `~Mar 13, 2027` | ✅ Prizes (₹50L listed), mentoring, incubation | students to working professionals, worldwide | UG / PG / any |
+| [Empresario (IIT Kharagpur)](#empresario-iit-kharagpur) | Next: `~Dec 2027` (2027 pitch decks closed Dec 15) · finale `~Mar 13, 2027` | ✅ Prizes (₹50L listed), mentoring, incubation | students to working professionals, worldwide | UG / PG / any |
 | [Speedrun (a16z)](#speedrun-a16z) | Rolling: SR008 closed Nov 1; later applications go to the next cohort | ✅ Up to $1M | very early startups, SF | UG+ / any |
 | [Hult Prize](#hult-prize) | Qualifier submissions **Feb 28, 2027** (11:59 pm GMT) · local rounds earlier · Nationals Apr–May · Finals Sep 2027 | ✅ $1M investment (for 10% equity) | teams of 2–4 enrolled students, 18+ | UG / PG / PhD |
 | [Lee Kuan Yew Global Business Plan Competition](#lee-kuan-yew-global-business-plan-competition) | **Mar 31, 2027** (early bird **Jan 31, 2027**) | ✅ S$2.5M+ prize pool, finalists flown to Singapore | deep-tech urban/sustainability startups, one founder a student or recent grad | UG / PG / PhD |
@@ -86,6 +86,12 @@ Cross-refs: hackathon-style competitions live in [hackathons/README.md](../hacka
 | [Startup World Cup](#startup-world-cup) | ⚠️ Unverified: India regional dates vary yearly | ✅ $1M investment prize | startups with traction | any |
 | [MeitY Startup Hub: TIDE 2.0, SAMRIDH, GENESIS](#meity-startup-hub-tide-20-samridh-genesis) | Via incubators, no central deadline | ✅ ₹4L–₹1Cr | tech startups via MeitY-approved incubators | any |
 | [IN-SPACe Seed Fund](#in-space-seed-fund) | Per call; last call closed Mar 20, 2026, next not announced | ✅ Up to ₹1Cr grant | DPIIT startups / MSEs in space tech | any |
+| [beVisioneers: The Mercedes-Benz Fellowship](#bevisioneers-the-mercedes-benz-fellowship) | **Jan 31, 2027** | ✅ Stipend, project scholarships, summits | 18–28 with an environmental project, India eligible | HS(18+) / UG / PG |
+| [MIT Solve Global Challenges](#mit-solve-global-challenges) | Next: `~Sep–Nov 2027` | ✅ $10k award + prizes (over $1M pool) | Teams with a tech solution at prototype stage or later | any |
+| [Westerwelle Young Founders Programme](#westerwelle-young-founders-programme) | Next: `~Jan 2027` | ✅ Mentoring; Berlin trip for top 10 | Founders from emerging markets | any |
+| [Samsung Solve for Tomorrow (India)](#samsung-solve-for-tomorrow-india) | Next: `~May–Jul 2027` | ✅ Top 4 share ₹2 crore incubation | Ages 14–22, solo or team, India | HS / UG |
+| [Red Bull Basement](#red-bull-basement) | Next: `~Jan–Apr 2027` | ✅ $100k equity-free for global winner | 18+, solo or pair | UG / PG |
+| [Inflection Grants](#inflection-grants) | `Rolling` | ✅ US$2,000 | Under 25 | HS / UG / PG |
 
 ---
 
@@ -97,7 +103,7 @@ Cross-refs: hackathon-style competitions live in [hackathons/README.md](../hacka
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Jan 4, 2027** to be considered for the third of four selection rounds of the Winter 2027 Bangalore program (earlier rounds have passed; apply early, since later rounds fill). A separate **AI Infra** Bangalore track had its first of two rounds on **Dec 14, 2026**. EF pays an INR 3,60,000 talent investment on joining (10% TDS), not equity-linked. |
+| Deadline | Three Bangalore programs are open. **Winter 2027** (starts Feb): **Jan 4, 2027** is the last selection round. **Summer 2027** (starts May): **Jan 11, 2027** for the first of three rounds. **AI Infra 2027** (starts Feb): **Jan 20, 2027** is the last round. EF pays an INR 3,60,000 talent investment on joining (10% TDS), not equity-linked. |
 | Duration | Winter 27 cohort starts Feb 2027; full-time, in person; 14 weeks in Bangalore, then the last 3 months in San Francisco |
 | Who | Exceptional individuals: strong researchers, engineers, ex-founders, top competitive programmers. No idea, no co-founder, no company required. Final-year students who can go full-time at start are fine. |
 | Stipend | Monthly grant during FORM (previously ~₹3.6L over the phase, but confirm the current figure on the portal); investment up to ~$250k on company formation |
@@ -439,6 +445,26 @@ Equity-free money to build full time, for founders 22 or under with no universit
 **Reality check:** The $1M is an investment, not a grant; regionals are run by local partners of variable quality.
 
 **Apply:** [startupworldcup.io](https://www.startupworldcup.io/)
+
+---
+
+### Westerwelle Young Founders Programme
+<!-- tags: stage=ug,pg,grad; field=business,any; region=europe; funding=free; citizenship=any; format=hybrid -->
+> **Type:** Founder fellowship | **Location:** Remote, plus Berlin | **Funded:** ✅ Free mentoring; five-day Berlin conference paid for the top 10
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: applications open ~Jan 2027 (the official page gives no closing date yet) |
+| Duration | Six months |
+| Who | Young entrepreneurs from emerging markets who are already running a venture |
+| Stipend | No stipend; Berlin conference covered for the top 10 |
+| Stage | any |
+
+**What it is:** A German foundation pairs 50 founders with mentors, peer groups and investor introductions for six months.
+
+**Reality check:** It is for a business that already exists, not an idea. Only ten of the fifty go to Berlin.
+
+**Apply:** [westerwelle-foundation.com](https://westerwelle-foundation.com/programmes/young-founders-program/)
 
 ---
 
@@ -903,6 +929,46 @@ A paid six-month residency that puts 10 student builders inside Bengaluru startu
 
 ---
 
+### beVisioneers: The Mercedes-Benz Fellowship
+<!-- tags: stage=ug,pg,grad; field=any; region=india; funding=stipend; citizenship=any; gates=age-limit; format=hybrid -->
+> **Type:** Environmental venture fellowship | **Location:** India and online, with summits | **Funded:** ✅ Cost-of-living stipend (after milestones for some), project scholarships, covered summit travel
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 31, 2027** 23:59 CET |
+| Duration | Two years, part time |
+| Who | Aged 18–28 on the closing date, living in an eligible country (India is one) for most of each year, good English, an environmental problem you want to act on |
+| Stipend | No fee; project scholarships (up to €15,000 on one part of the FAQ, €2,000–20,000 on another) |
+| Stage | UG / PG / early career |
+
+**What it is:** Training, venture coaching and mentoring to turn an environmental idea or prototype into a working project. Cohort 5 takes about 250 fellows worldwide.
+
+**Reality check:** It asks for about two years of real effort on one project in India. Team members apply one by one, and the stipend is not automatic for everyone.
+
+**Apply:** [bevisioneers.world](https://bevisioneers.world/fellowship)
+
+---
+
+### MIT Solve Global Challenges
+<!-- tags: stage=ug,pg,phd,grad; field=any; region=global; funding=prize; citizenship=any; format=hybrid -->
+> **Type:** Social-impact challenge | **Location:** Online, with events in the US | **Funded:** ✅ $10,000 for every selected team, plus sponsor prizes
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Sep–Nov 2027 (2027 challenges closed **Nov 6, 2026**) |
+| Duration | About nine months of support |
+| Who | Open worldwide to innovators and organisations; solutions must be at prototype stage or later (ideas alone are not reviewed) |
+| Stipend | Average about $40,000 per selected team, including sponsor prizes |
+| Stage | any |
+
+**What it is:** Yearly challenges in climate, health, learning and economic prosperity. Selected teams get money, mentoring and access to MIT's network.
+
+**Reality check:** Student teams compete against established social enterprises. Apply once you have a prototype and users, not a slide deck.
+
+**Apply:** [solve.mit.edu](https://solve.mit.edu/challenges/2027-global-climate-challenge)
+
+---
+
 ## Student startup competitions
 
 ### Hult Prize
@@ -1021,7 +1087,7 @@ Built for students aged 18–30 who already run a business with revenue or inves
 
 | Field | Details |
 |-------|---------|
-| Deadline | Empresario 2027 (held with KGP FORGE Demo Day): initial screening questionnaire Dec 1–7, 2026; pitch deck **Dec 8–15, 2026** on the official timeline (Unstop's listing shows the screening to Dec 13 and the deck to Dec 21, so confirm which applies); mentorship to Mar 13; grand finale `~Mar 13, 2027` at IIT Kharagpur Research Park, Kolkata. The page calls its stage dates indicative. |
+| Deadline | Next: `~Dec 2027`. For the 2027 edition (held with KGP FORGE Demo Day), the screening form ran Dec 1–7 and pitch decks closed Dec 15, 2026 on the official timeline; Unstop's listing shows Dec 21 for the deck, so check there if you missed it. Mentorship runs to Mar 13; grand finale `~Mar 13, 2027` at IIT Kharagpur Research Park, Kolkata. The page calls its dates indicative. |
 | Who | Undergraduate and postgraduate students, aspiring entrepreneurs and early-stage startups from across India, including working professionals; teams of 1–6 |
 | Stage | UG / PG / any |
 
@@ -1033,6 +1099,46 @@ Built for students aged 18–30 who already run a business with revenue or inves
 
 ---
 
+### Samsung Solve for Tomorrow (India)
+<!-- tags: stage=hs,ug; field=any; region=india; funding=prize; citizenship=any; gates=age-limit; format=hybrid -->
+> **Type:** Youth innovation competition | **Location:** India (finale at IIT Delhi incubator) | **Funded:** ✅ Grants for winners and top 20, mentoring at FITT IIT Delhi
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~May–Jul 2027 (2026 ran **May 7 – Jul 3, 2026**) |
+| Duration | About six months |
+| Who | Aged 14–22, individuals or teams; four themes covering AI for daily life, health and education, environment, and sport and tech |
+| Stipend | Four winning teams share ₹2 crore in incubation grants; top 20 teams get ₹20 lakh and phones |
+| Stage | HS / UG |
+
+**What it is:** Samsung and IIT Delhi run workshops and mentoring for young people building tech solutions to real problems, with grants at the end.
+
+**Reality check:** Entries came from 648 cities in 2026, so a working prototype and proof that you talked to real users matter.
+
+**Apply:** [samsung.com/in/solvefortomorrow](https://www.samsung.com/in/solvefortomorrow/)
+
+---
+
+### Red Bull Basement
+<!-- tags: stage=ug,pg,grad; field=any; region=global; funding=prize; citizenship=any; gates=age-limit; format=hybrid -->
+> **Type:** Global idea competition | **Location:** India national round, world final in the US | **Funded:** ✅ World winner gets $100,000 equity-free and cloud credits
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Jan–Apr 2027 (2026 rounds closed around March) |
+| Duration | A few months |
+| Who | 18 or older, living in a participating country, alone or in a pair; a tech or AI idea, no coding needed |
+| Stipend | National winners go to the world final; global winner gets $100,000 and $25,000 in Azure credits |
+| Stage | UG / PG / any |
+
+**What it is:** You pitch an idea, get AI tools and mentoring to build a first version, and compete nationally before the world final.
+
+**Reality check:** More than 100,000 people applied worldwide in 2026, so treat it as a fun push to build, not a funding plan.
+
+**Apply:** [redbull.com Basement](https://www.redbull.com/int-en/event-series/basement)
+
+---
+
 ## Builder fellowships and grants
 
 ### Non-Trivial Fellowship
@@ -1041,7 +1147,7 @@ Built for students aged 18–30 who already run a business with revenue or inves
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 15, 2026** priority · **Jan 4, 2027** final (for 2027 programs) |
+| Deadline | **Jan 4, 2027** is the final deadline for 2027 programs (the priority date, Dec 15, has passed) |
 | Who | Ages 14–20, not yet started university, anywhere on earth |
 | Stage | HS / gap year |
 
@@ -1130,6 +1236,26 @@ No money for your startup, but for founders aged 18–27 it's a network that ope
 **Reality check:** Rounds are irregular and open for only a few weeks; the form wants a specific plan and budget, and past grantees skew toward research, tooling and policy projects rather than startups.
 
 **Apply:** [astralcodexten.com](https://www.astralcodexten.com/)
+
+---
+
+### Inflection Grants
+<!-- tags: stage=hs,ug,pg,grad; field=any; region=global; funding=stipend; citizenship=any; gates=age-limit; format=remote -->
+> **Type:** Small no-strings grant | **Location:** Remote | **Funded:** ✅ US$2,000 for your project
+
+| Field | Details |
+|-------|---------|
+| Deadline | Rolling |
+| Duration | One-off grant |
+| Who | Under 25, with a project, idea or personal turning point that $2,000 would change |
+| Stipend | US$2,000, plus community and possible follow-on funding |
+| Stage | HS / UG / PG |
+
+**What it is:** A small grant from the Edge City community for unusual early projects, with check-ins and invitations to its pop-up villages.
+
+**Reality check:** The page does not spell out country rules, so write to grants@edgecity.live if you are unsure. Say exactly what the money buys.
+
+**Apply:** [inflectiongrants.com](https://www.inflectiongrants.com/)
 
 ---
 

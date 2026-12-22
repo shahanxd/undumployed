@@ -12,7 +12,7 @@ The ten highest-value perks, sorted by how quickly you can claim them.
 
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
-| [Google AI Pro: free for Indian students](#ai-tools) | **Redeem by Dec 31, 2026** | ✅ Free 12 months (~₹23,000 value) | Indian college students 18+ | UG / PG / PhD |
+| [Google AI Plus: free for Indian students](#ai-tools) | **Redeem by Dec 31, 2026** | ✅ Free 12 months (₹399/mo after) | Indian university students 18+ | UG / PG / PhD |
 | [GitHub Student Developer Pack](#inside-the-github-student-developer-pack) | `Rolling` | ✅ Free (US$ thousands in partner credits) | Verified students 13+ | HS / UG / PG / PhD |
 | [GitHub Copilot Student](#dev--cloud) | `Rolling` | ✅ Free | GSDP-verified students | HS / UG / PG |
 | [JetBrains: all IDEs free](#dev--cloud) | `Rolling` | ✅ Free, renew yearly | University email / ISIC / GSDP | UG / PG / PhD |
@@ -62,6 +62,8 @@ The ten highest-value perks, sorted by how quickly you can claim them.
 | **Cursor** | Free tier; the 2025 "free year of Pro for students" is **no longer advertised**. The students page now says to look out for promotions at campus events; Campus Leads get 6 months Ultra |  |  | ⚠️ changed | [cursor.com/students](https://cursor.com/students) |
 | **Replit / Lovable / Bolt / Windsurf** | No verified standing student discount as of Sept 2026 |  |  | ⚠️ |  |
 | **Heroku** | The GitHub pack page now lists a US$13/month credit for 24 months. The old free tier and 2022 student credits are gone; confirm in the pack before relying on it | GSDP |  | ⚠️ back via pack | Inside pack |
+| **Raycast Pro (students)** | 50% off Raycast Pro (not the Advanced AI add-on) | Student verification through an application form | While verified | ✅ | [raycast.com](https://www.raycast.com/faq) |
+| **Modal academic credits** | Up to US$20k in GPU and compute credits | Grad students, postdocs and faculty working on conference submissions; not open to undergraduates | Per grant | ✅ no country limit stated | [modal.com](https://modal.com/academics) |
 
 ---
 
@@ -95,7 +97,7 @@ Also in the pack (page read Dec 2026): 1Password (2 years free), Boot.dev (3 mon
 
 | Perk | What you get | Requirement | How long | India | Link |
 |------|--------------|-------------|----------|-------|------|
-| **Google AI Pro for students (India)** | The ₹1,950/mo plan for free: Gemini app with the Pro models, Veo video, Deep Research, NotebookLM with higher limits, Gemini in Gmail/Docs, 2 TB storage | College student in India, 18+, verify eligibility, add a valid payment method (charged only if you don't cancel after the free period). Also open to students whose 2025 trial ended | Offer page says redeem until **Dec 31, 2026**; free for 1 year. ⚠️ The page we could read (Dec 2026) describes the offer for US students and lists the US$19.99 price; the India edition and ₹ price were not re-confirmed, so check the page from an Indian connection before relying on it | ✅ | [gemini.google/students](https://gemini.google/students/) |
+| **Google AI Plus for students (India)** | One year free: Gemini app with higher limits, video generation, study notebooks and 400 GB storage. (It was Google AI Pro with 2 TB until 2026) | University student in India, 18+, verify eligibility, add a valid payment method | Redeem by **Dec 31, 2026**; free for 1 year, then ₹399/month unless you cancel | ✅ | [gemini.google/in/students](https://gemini.google/in/students/?hl=en-IN) |
 | **GitHub Copilot Student** | See Dev & cloud | GSDP | While verified | ✅ | [github.com/education/students](https://github.com/education/students) |
 | **Microsoft Copilot (free tier) + M365 via Student Ambassadors** | Copilot app free; Ambassadors get Microsoft 365 with Copilot features | Microsoft account / ambassador registration | Ongoing | ✅ | [studentambassadors.com](https://studentambassadors.com) |
 | **JetBrains AI (in-IDE)** | Included quota with the free student IDE licence | JetBrains student licence | While licensed | ✅ | [jetbrains.com/ai](https://www.jetbrains.com/ai/) |
@@ -103,10 +105,11 @@ Also in the pack (page read Dec 2026): 1Password (2 years free), Boot.dev (3 mon
 | **Anthropic API credits via Claude Builder Clubs** | Ambassadors distribute API credits to club members; institution-wide Claude for Education is a campus purchase, not an individual discount | Join a Claude Builder Club on your campus | Per program year | ✅ (if your campus has a club) | [claude.com/programs/campus](https://claude.com/programs/campus) |
 | **ChatGPT for students** | No standing student discount for Plus in India. Free tier + ChatGPT Go (₹399/mo) are the options; the Nov 2025 "ChatGPT Go free for 12 months in India" promotion was time-limited ⚠️ check if a new one is live |  |  | ⚠️ | [chatgpt.com/students](https://chatgpt.com/students) |
 | **Perplexity Pro** | US-university free-year offer expired Dec 2024; the students page now offers Comet with *discounted* Pro. Airtel's 12-month free Pro offer (Airtel Thanks app) is the India route ⚠️ check it's still live | Student email (discount) / Airtel number | Varies | ⚠️ | [perplexity.ai/students](https://www.perplexity.ai/students) |
-| **NotebookLM** | Free; higher limits with Google AI Pro above | Google account | Ongoing | ✅ | [notebooklm.google](https://notebooklm.google/) |
+| **NotebookLM** | Free; higher limits with Google AI Plus above | Google account | Ongoing | ✅ | [notebooklm.google](https://notebooklm.google/) |
 | **Kaggle** | Free GPU/TPU quota (~30 hrs/week GPU) | Kaggle account, phone-verified | Ongoing | ✅ | [kaggle.com](https://www.kaggle.com/) |
 | **Google Colab** | Free GPU runtime; Colab Pro is paid | Google account | Ongoing | ✅ | [colab.research.google.com](https://colab.research.google.com/) |
 | **Hugging Face** | Free model hosting, Spaces, and the free NLP/LLM/Agents courses | Account | Ongoing | ✅ | [huggingface.co/learn](https://huggingface.co/learn) |
+| **Zed for Students** | US$10 a month of AI credits and unlimited edit predictions | 18+, enrolled at an accredited university, university email, GitHub account older than 30 days | 1 year | ✅ | [zed.dev](https://zed.dev/education) |
 
 ---
 
@@ -159,7 +162,11 @@ Also in the pack (page read Dec 2026): 1Password (2 years free), Boot.dev (3 mon
 | **Amazon Prime Youth offer** | Cashback on Prime for 18–24-year-olds (historically 50% cashback up to a cap) ⚠️ check the current offer in the app | Age verification, 18–24 | Per membership | ⚠️ | Amazon app → Prime → Youth Offer |
 | **Nothing Student discount** | Discount via student-verification partners ⚠️ India terms unconfirmed | Student verification |  | ⚠️ | [in.nothing.tech](https://in.nothing.tech/) |
 | **Bitwarden** | Free tier is full-featured (no student plan needed) | None | Ongoing | ✅ | [bitwarden.com](https://bitwarden.com/) |
-| **Google One (students)** | The Google AI Pro offer above includes 2 TB | See AI tools | Free period | ✅ | [gemini.google/students](https://gemini.google/students/) |
+| **Google One (students)** | The Google AI Plus offer above includes 400 GB | See AI tools | Free period | ✅ | [gemini.google/in/students](https://gemini.google/in/students/?hl=en-IN) |
+| **Adobe Express Premium via Airtel** | 12 months of Express Premium free, no card needed | Any Airtel customer (not only students); claim by **Jan 28, 2027** | 12 months | ✅ | [helpx.adobe.com](https://helpx.adobe.com/in/express/web/adobe-express-subscription/adobe-express-premium-with-airtel.html) |
+| **Ansys Student** | Free simulation suite (Mechanical, Fluent, CFX, Discovery and more) with model size limits | School email, checked by SheerID; educational use only | Renewable 12 month licence; current build runs to Mar 31, 2027 | ✅ | [ansys.com](https://ansys.synopsys.com/academic/students/ansys-student) |
+| **Lucid for Education** | Free Lucidchart and Lucidspark for diagrams and whiteboards | Email address from your school or college | While enrolled | ✅ | [help.lucid.co](https://help.lucid.co/hc/en-us/articles/360049831771-Sign-up-for-a-free-Educational-account) |
+| **Obsidian education discount** | 40% off Sync and Publish (the app itself is already free) | School email, or student ID sent to support | While eligible | ✅ | [obsidian.md](https://obsidian.md/help/discounts) |
 
 ---
 
@@ -177,6 +184,8 @@ Also in the pack (page read Dec 2026): 1Password (2 years free), Boot.dev (3 mon
 | **ASI monuments & national museums** | Indian-citizen rates (₹35–50 at most ASI sites); many museums free or discounted for students with ID; free entry on certain days (e.g. World Heritage Day, Apr 18; Museum Day, May 18) | Aadhaar / student ID | Per visit | ✅ | [asi.payumoney.com](https://asi.payumoney.com/) |
 | **Hack Club stickers & hardware** | Free stickers to any teen worldwide; hardware grants for shipped projects | 13–18 | Ongoing | ✅ | [hackclub.com](https://hackclub.com/) |
 | **Google I/O Extended, DevFest, AWS Community Day** | Free registration to the big developer conferences in Delhi/Bengaluru | Register early | Annual | ✅ | [gdg.community.dev](https://gdg.community.dev/) |
+| **Akasa Air student fare** | 7% off the Saver base fare and 10 kg extra check-in baggage | Age 12 to 28, student at an Indian institution | Per booking | ✅ | [akasaair.com](https://www.akasaair.com/special-fares/student-discount) |
+| **SpiceJet student fare** | Up to 10% off the base fare on direct domestic flights, 25 kg total baggage | Age 12+, student at an Indian institution | Per booking | ✅ | [spicejet.com](https://corporate.spicejet.com/studentdiscountlanding.aspx) |
 
 ---
 
@@ -196,4 +205,4 @@ Also in the pack (page read Dec 2026): 1Password (2 years free), Boot.dev (3 mon
 
 ---
 
-*Last verified: September 2026; GitHub pack, JetBrains, Notion, Figma, Azure and Google AI Pro rechecked Dec 14, 2026. Deadlines shift, so always confirm on the official site before applying.*
+*Last verified: September 2026; GitHub pack, JetBrains, Notion, Figma, and Azure rechecked Dec 14, 2026; Google AI Plus rechecked Dec 21, 2026. Deadlines shift, so always confirm on the official site before applying.*

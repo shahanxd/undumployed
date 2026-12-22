@@ -1,8 +1,11 @@
 // The detail panel for one opportunity or event.
-import { db, fmtDays, fmtDate } from './data.js';
+import { db, fmtDays, fmtDate, fmtMonth } from './data.js';
 import { esc, icon, inline, block, plain, CAT_SHORT, toast, copyText } from './ui.js';
-import { isSaved, parseUrl, urlFor, replaceUrl, reducedMotion } from './state.js';
-import { icsForDeadlines, download } from './ics.js';
+import { isSaved, parseUrl, urlFor, replaceUrl, reducedMotion, getMe } from './state.js';
+import { googleEvent, downloadDates } from './cal.js';
+import { bindMenu } from './menus.js';
+import { fitOf } from './plan.js';
+import { sentenceHtml, wireSentence, meWords } from './me.js';
 import { REPO_URL } from './config.js';
 
 const drawer = document.getElementById('drawer');
@@ -24,6 +27,36 @@ function deadlineHint(o) {
   return 'This round is done, or the next one isn’t announced yet.';
 }
 
+/** What people search for, in the tab title. Same words as opp_title in scripts/build_pages.py. */
+const MONEY_WORD = { internship: 'stipend', 'open-source': 'stipend', fellowship: 'funding', startup: 'funding', competition: 'prizes', community: 'perks' };
+const oppTitle = (o) => `${o.name} · ${o.deadlineDate && o.deadlineKind !== 'rolling' ? `${o.deadlineDate.slice(0, 4)} ` : ''}deadline, ${MONEY_WORD[o.group] || 'funding'}, who can apply`;
+
+/** When to begin, and what the time is for. Our estimate, and it says so. */
+function startFact(o) {
+  if (!o.start || o.days < 0) return null;
+  const wants = o.needs.filter((n) => n !== 'form').map((n) => db.meta.needs[n].label);
+  if (!wants.length) return null;
+  const when = o.tight ? 'Now, and it’ll be tight' : o.startDays <= 0 ? 'Now' : o.kind === 'exact' ? fmtDate(o.start) : `Around ${fmtMonth(o.start)}`;
+  const list = wants.length < 2 ? wants[0] : `${wants.slice(0, -1).join(', ')} and ${wants[wants.length - 1]}`;
+  return ['Start by', `${esc(when)}<span class="hint">${o.needsUsual ? 'Our estimate. Programs like this usually want' : 'Our estimate, so there’s time for'} ${esc(list)}.</span>`];
+}
+
+function fitHtml(o) {
+  const me = getMe();
+  if (!me) return `<div class="d-fit"><div class="fit-form">${sentenceHtml()}</div><p class="d-fit-note">Change that to you, and we’ll say whether this one fits. It stays on this device.</p></div>`;
+  const { fits, no, check } = fitOf(o, me);
+  const verdict = fits
+    ? `<strong class="is-yes">Looks open to you</strong> as someone who’s ${esc(meWords(me))}.${check ? ` Worth knowing: ${esc(check)}.` : ''}`
+    : `<strong>Probably not for you:</strong> ${esc(no)}.`;
+  return `<div class="d-fit"><p>${verdict} <button class="link-btn" type="button" data-me>Not you?</button></p></div>`;
+}
+let unwireFit = null;
+function wireFit() {
+  unwireFit?.(); unwireFit = null;
+  const box = drawer.querySelector('.d-fit');
+  if (box?.querySelector('select')) unwireFit = wireSentence(box, () => { box.outerHTML = fitHtml(current.item); });
+}
+
 const bar = `<div class="d-bar"><span class="d-grab" aria-hidden="true"></span><button class="icon-btn" type="button" data-close aria-label="Close">${icon('i-close')}</button></div>`;
 const foot = (src, name) => `<div class="d-foot"><span>Checked by hand in ${esc(db.meta.lastVerified)}</span><a href="${esc(src)}" target="_blank" rel="noopener">See the source</a><a href="${esc(issueUrl(name))}" target="_blank" rel="noopener">Something wrong? Tell us</a></div>`;
 
@@ -34,6 +67,7 @@ function oppHtml(o) {
   const extra = Object.entries(o.table || {}).filter(([k, v]) => !SKIP.has(k) && plain(v));
   const facts = [
     ['Deadline', `${inline(o.deadline)}<span class="hint">${esc(deadlineHint(o))}</span>${o.drop && o.expiresDate ? `<span class="hint">A one-off: this edition isn’t expected to come round again. It’s over on ${esc(fmtDate(o.expiresDate))}.</span>` : ''}${o.unverified ? '<span class="hint is-warn">We couldn’t confirm this on the official site this round, so double-check before you plan around it.</span>' : ''}`],
+    startFact(o),
     o.who && ['Who', inline(o.who)],
     money && ['Money', inline(money)],
     o.duration && ['Duration', inline(o.duration)],
@@ -44,16 +78,18 @@ function oppHtml(o) {
 <div class="d-inner">
   <p class="d-kicker">${esc(CAT_SHORT[o.category] || o.categoryLabel)}${o.drop ? ' · One-off drop' : ''}</p>
   <h2 class="d-title" id="drawer-title" tabindex="-1">${esc(o.name)}</h2>
-  ${o.type || o.location ? `<p class="d-sub">${esc([plain(o.type), plain(o.location)].filter(Boolean).join(' · '))}</p>` : ''}  <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+  ${o.type || o.location ? `<p class="d-sub">${esc([plain(o.type), plain(o.location)].filter(Boolean).join(' · '))}</p>` : ''}
+  ${fitHtml(o)}
+  <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
   <div class="d-actions">
     ${o.applyUrl ? `<a class="btn btn-primary" href="${esc(o.applyUrl)}" target="_blank" rel="noopener">Official page ${icon('i-out')}</a>` : ''}
     <button class="btn" type="button" data-save="${esc(o.id)}" data-name="${esc(o.name)}" aria-pressed="${saved}">${icon(saved ? 'i-mark-on' : 'i-mark')}<span>${saved ? 'Saved' : 'Save'}</span></button>
-    ${o.kind === 'exact' ? `<button class="btn" type="button" data-ics>${icon('i-cal')}<span>Add to calendar</span></button>` : ''}
+    ${o.kind === 'exact' ? `<button class="btn" type="button" id="d-cal">${icon('i-cal')}<span>Add to calendar</span></button>
+    <div class="menu cal-menu" id="d-cal-menu" role="group" aria-label="Add to calendar"><a class="opt" href="${esc(googleEvent(o))}" target="_blank" rel="noopener"><span>Google Calendar</span></a><button class="opt" type="button" data-ics><span>Apple Calendar, Outlook or another</span></button></div>` : ''}
     <button class="btn btn-quiet" type="button" data-copy>${icon('i-link')}<span>Copy link</span></button>
   </div>
   ${o.what ? `<div class="d-section"><h3>What it is</h3>${block(o.what)}</div>` : ''}
   ${o.reality ? `<div class="note"><h3>Reality check</h3>${block(o.reality)}</div>` : ''}
-  ${o.prep ? `<div class="d-section"><h3>How to prepare</h3>${block(o.prep)}</div>` : ''}
   ${foot(o.sourceUrl, o.name)}
 </div>`;
 }
@@ -103,7 +139,10 @@ export function openOpportunity(id, didPush) {
   pushed = didPush;
   drawer.innerHTML = oppHtml(o);
   show();
-  document.title = `${o.name} · undumployed`;
+  wireFit();
+  const cal = drawer.querySelector('#d-cal');
+  if (cal) bindMenu(cal, drawer.querySelector('#d-cal-menu'));
+  document.title = oppTitle(o);
   return true;
 }
 export function openEvent(id, didPush) {
@@ -113,7 +152,7 @@ export function openEvent(id, didPush) {
   pushed = didPush;
   drawer.innerHTML = eventHtml(e);
   show();
-  document.title = `${e.name} · undumployed`;
+  document.title = `${e.name} · dates, cost, what students get`;
   return true;
 }
 export const isOpen = () => !drawer.hidden;
@@ -134,8 +173,9 @@ export function requestClose() {
   if (route !== 'o' && route !== 'e') { closeDrawer(); return; }
   if (pushed) { history.back(); return; }
   const base = params.get('from') || (route === 'e' ? 'events' : 'browse');
-  params.delete('from');
-  replaceUrl(urlFor(base, params));
+  const list = params.get('list') || ''; // a shortlist's address carries its name
+  params.delete('from'); params.delete('list');
+  replaceUrl(urlFor(base, params, base === 'list' ? list : ''));
 }
 
 /** A clean link to what's open: no page state, just the entry. */
@@ -148,9 +188,14 @@ drawer.addEventListener('click', async (e) => {
   const t = e.target;
   if (t.closest('[data-close]')) { requestClose(); return; }
   if (t.closest('[data-ics]') && current?.type === 'o') {
-    const o = current.item;
-    download(`${o.name.replace(/[^a-z0-9]+/gi, '-').toLowerCase().replace(/^-|-$/g, '')}.ics`, icsForDeadlines([o], o.name));
-    toast('Calendar file downloaded, with reminders a week and a day before.');
+    downloadDates([current.item], `${current.item.anchor}.ics`, current.item.name);
+    return;
+  }
+  if (t.closest('[data-me]')) {
+    const box = drawer.querySelector('.d-fit');
+    box.innerHTML = `<div class="fit-form">${sentenceHtml()}</div>`;
+    wireFit();
+    box.querySelector('select').focus();
     return;
   }
   if (t.closest('[data-copy]')) {
@@ -191,7 +236,7 @@ drawer.addEventListener('pointercancel', endDrag);
 drawer.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') { e.preventDefault(); requestClose(); return; }
   if (e.key !== 'Tab') return;
-  const items = [...drawer.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')].filter((el) => el.offsetParent !== null);
+  const items = [...drawer.querySelectorAll('a[href], button:not([disabled]), select, [tabindex]:not([tabindex="-1"])')].filter((el) => el.offsetParent !== null);
   if (!items.length) return;
   const first = items[0], last = items[items.length - 1];
   if (e.shiftKey && (document.activeElement === first || document.activeElement === drawer.querySelector('#drawer-title'))) { e.preventDefault(); last.focus(); }

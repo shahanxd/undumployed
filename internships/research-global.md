@@ -17,7 +17,7 @@
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
 | [MPIA Summer Internship (Heidelberg)](#mpia-summer-internship-heidelberg) | **Jan 14, 2027** | ✅ ~€1,000/mo net + travel | UG / MSc worldwide, astronomy | UG / PG |
-| [Purdue SURF](#purdue-surf) | **Dec 15, 2026** (international, J-1) · priority **Jan 15, 2027** | ✅ $6,500 stipend | UG, incl. international institutions | UG |
+| [Purdue SURF](#purdue-surf) | Next: `~Dec 2027` for students abroad (closed Dec 15) · already in the US: **Jan 15, 2027** | ✅ $6,500 stipend | UG, incl. international institutions | UG |
 | [Rockefeller University SURF](#rockefeller-university-surf) | **Feb 1, 2027** | ✅ $6,500 + free housing | sophomore / junior, life or physical sci | UG |
 | [Tsinghua Global Research Program](#tsinghua-global-research-program) | **Jan 20 to Mar 31, 2027** | ❌ Fees waived, no stipend | UG / grad outside mainland China, faculty-first | UG / PG |
 | [OIST Research Internship](#oist-research-internship) | Next: `~Apr 15, 2027` for Fall 2027 (Spring closed Oct 15) | ✅ Full | final-2-yr UG / MSc, STEM | UG / PG |
@@ -34,16 +34,16 @@
 | [Cohere Labs Scholars](#cohere-labs-scholars-program) | Next: ~Sep 2027 (for a Jan 2028 start) | ✅ Paid, remote | any, ML curiosity | UG / PG / PhD |
 | [SPAR](#spar) | **Dec 16, 2026 to Jan 13, 2027** (Spring 2027 round) | ❌ Unpaid (expenses covered), remote | HS 13+ to professionals, worldwide | HS / UG / PG / PhD |
 | [Viterbi-IUSSTF](#viterbi-iusstf-usc) | Next: not announced (IUSSTF: no call for summer 2027) | ✅ Full | Indian 3rd-yr EE/CS, CGPA 8.5+ | UG / PG |
-| [ETH Zurich SSRF](#eth-zurich-ssrf) | **Dec 16, 2026** (13:00 CET) | ✅ CHF 4,000 + travel | UG / MSc CS-adjacent | UG / PG |
+| [ETH Zurich SSRF](#eth-zurich-ssrf) | Next: `~Dec 2027` (2027 round closed Dec 16) | ✅ CHF 4,000 + travel | UG / MSc CS-adjacent | UG / PG |
 | [UTRIP: UTokyo](#utrip-university-of-tokyo) | **Dec 25, 2026** (17:00 JST) | ✅ Free housing + one-time allowance (¥140,000 for Asia) | 2nd-yr+ UG natural sci | UG |
 | [NUS SoC Summer Research](#nus-soc-summer-research-internship) | `~mid-Jan 2027` | ✅ S$500/wk | UG / MSc computing | UG / PG |
 | [Perimeter PSI START](#perimeter-psi-start) | **Jan 17, 2027** (opens mid-Dec) | ✅ Paid | pre-grad physics | UG |
 | [PSI Summer Student](#psi-summer-student-programme) | **Jan 31, 2027** (opens mid-Dec) | ✅ Stipend | 3rd-yr+ physics/eng/IT; non-EU needs a PSI–university agreement | UG / PG |
 | [CERN Summer Student](#cern-summer-student-programme) | **Jan 21, 2027** (23:59 Geneva) | ✅ CHF 94/day + travel | 3rd-yr+ physics/CS/eng/math | UG / PG |
 | [CERN openlab](#cern-openlab-summer-student) | **Jan 21, 2027** (23:59 Geneva) | ✅ CHF 94/day + travel | 3rd-yr+ CS/math/eng/physics | UG / PG |
-| [NIMS Internship](#nims-internship) | `~Dec 2026–Jan 2027` (call opens Dec for ~1 month; faculty-first) | ✅ ¥2,560/day + housing | UG / MSc / PhD, materials | UG / PG / PhD |
+| [NIMS Internship](#nims-internship) | `~Late Jan 2027` (call opens end of Dec for ~1 month; faculty-first) | ✅ ¥2,560/day + housing | UG / MSc / PhD, materials | UG / PG / PhD |
 | [GSI/FAIR Summer Student](#gsifair-summer-student-program) | `~Jan 31, 2027` (opens Dec) | ✅ Daily allowance + housing | UG (3 yrs done) / MSc physics | UG / PG |
-| [Kupcinet-Getz (Weizmann)](#kupcinet-getz-weizmann) | **Jan 20, 2027** (opens Dec 20) | ✅ Full | UG / MSc sci, GPA 3.6+ | UG / PG |
+| [Kupcinet-Getz (Weizmann)](#kupcinet-getz-weizmann) | **Jan 20, 2027** (open now) | ✅ Full | UG / MSc sci, GPA 3.6+ | UG / PG |
 | [NTU Global Connect](#ntu-global-connect-programme) | `~Feb 15, 2027` | ✅ SGD 5,000 + housing | UG / MSc (by research), any country | UG / PG |
 | [DESY Summer Student](#desy-summer-student-programme) | `~Jan 31, 2027` (opens ~mid-Dec) | ✅ €28.50/day + hostel | UG physics / computing | UG |
 | [CUHK SURP](#cuhk-surp) | `~mid-Feb 2027` | ❌ Fee-paying (~US$2,700 incl. housing) | overseas UG, any field | UG |
@@ -59,7 +59,7 @@
 | [Max Planck Institutes](#max-planck-institutes) | `Rolling` (faculty-first); CS portal **Nov 1, 2026** | ✅ Varies | UG / MSc | UG / PG |
 | [KAIST](#kaist) | `Rolling` (apply 3+ months ahead, faculty-first) | ⚠️ Fees: US$350 + tuition | UG / MSc, TOEFL 80+ | UG / PG |
 | [RIKEN Student Programs](#riken-student-programs) | `Rolling` (institution request); IPA calls Apr & Sep | ⚠️ Varies (IPA funded) | UG / MSc / PhD | UG / PG / PhD |
-| [Hong Kong faculty-first (HKU / PolyU / CityU)](#hong-kong-faculty-first-hku--polyu--cityu) | `Rolling`; HKU Summer Research `~Feb 9, 2027` | ⚠️ Varies | UG / MSc; PhD via PolyU RSAP | UG / PG / PhD |
+| [Hong Kong faculty-first (HKU / PolyU / CityU)](#hong-kong-faculty-first-hku--polyu--cityu) | `Rolling`; HKU Summer Research opens **Jan 4**, closes `~Feb 9, 2027` | ⚠️ Varies | UG / MSc; PhD via PolyU RSAP | UG / PG / PhD |
 | [Canada faculty-first (UofT / UBC / Waterloo / McGill)](#canada-faculty-first-uoft--ubc--waterloo--mcgill) | `Rolling` | ⚠️ Varies | UG / MSc | UG / PG |
 | [Australia faculty-first (ANU / UNSW / Melbourne)](#australia-faculty-first-anu--unsw--melbourne) | `Rolling` (ANU FRT: Next `~Aug–Sep 2027`) | ⚠️ Varies | UG / MSc | UG / PG |
 | [Anthropic Fellows](#anthropic-fellows-program) | Rolling: open now for the Jan 2027 cohort | ✅ $3,850/week + ~$15k/mo compute | needs US/UK/Canada work rights | PG / PhD / professionals |
@@ -68,6 +68,33 @@
 | [IRIS@NUS](#irisnus) | Next: `~Jul–Aug 2027` | ✅ Full | UG / MSc any field | UG / PG |
 | [Mitacs Globalink](#mitacs-globalink) | Next: `~Aug–Sep 2027` | ✅ Full | Indian B.E/B.Tech at listed colleges (not IITs for 2027), 70%+ | UG |
 | [ERA:AI Fellowship](#eraai-fellowship) | Next: not announced (Winter 2027, starts Jan 18, closed) | ✅ Stipend + meals + travel + visa | any career stage, AI safety/governance | UG / PG / PhD |
+| [Vienna BioCenter Summer School](#vienna-biocenter-summer-school) | **Jan 11, 2027** | ✅ ~€820/mo net + housing + travel | Life-science UG (2+ yrs done) / 1st-yr MSc | UG / PG |
+| [ESO Summer Research Programme](#eso-summer-research-programme) | **Jan 31, 2027** | ✅ Flights + stipend | STEM UG (2+ yrs) / master's, no PhD | UG / PG |
+| [HZDR Summer Student Program](#hzdr-summer-student-program) | **Jan 24, 2027** | ✅ ~€1,440 + room + travel | Senior UG / master's in science, eng, medicine | UG / PG |
+| [ASTRON/JIVE Summer Research Programme](#astronjive-summer-research-programme) | **Jan 24, 2027** | ✅ €190/wk + housing + travel | MSc astronomy, physics, CS or similar | PG |
+| [John Innes Centre International Undergraduate Summer School](#john-innes-centre-international-undergraduate-summer-school) | **Jan 15, 2027** | ✅ £250/wk + free housing | UG (not 1st year), sciences and maths | UG |
+| [ISTA Scientific Internships](#ista-scientific-internships) | Rolling | ✅ min €1,583/mo gross | Bachelor's/master's students and graduates, science, CS, maths | UG / PG |
+| [MPIDR Summer Incubator Program](#mpidr-summer-incubator-program) | **Jan 4, 2027** | ✅ Living-cost grant | Master's / PhD in data or population science | PG / PhD |
+| [Max Planck Infection Biology International Summer Internship](#max-planck-infection-biology-international-summer-internship) | Next: `~Nov 2027` | ✅ €1,400 + travel + housing | Bachelor's/master's facing real barriers | UG / PG |
+| [Peggy Guggenheim Collection Fellowship](#peggy-guggenheim-collection-fellowship) | Next: `~Sep 2027` | ✅ €1,000 per month | Students/recent grads in art, art history, museum studies | UG / PG / Grad |
+| [IIASA Young Scientists Summer Program (YSSP)](#iiasa-young-scientists-summer-program-yssp) | **Jan 10, 2027** | ⚠️ Depends on your country's IIASA member body | PhD students | PhD |
+| [ITLOS Internship (law of the sea)](#itlos-internship-law-of-the-sea) | **Dec 31, 2026** (Jul–Sep 2027) | ⚠️ Unpaid; allowance only with Trust Fund award | 3+ yrs university, law, IR, media, library | UG / PG / Grad |
+| [WTO Internship Programme](#wto-internship-programme) | Rolling (each posting has its own date) | ✅ CHF 60/day | Master's (1+ yr done), PhD, recent postgrads | PG / PhD / Grad |
+| [IAEA Internship Programme](#iaea-internship-programme) | Rolling | ✅ €1,450/mo | 3+ yrs university, or within 1 yr of a degree | UG / PG / PhD / Grad |
+| [Santa Fe Institute Undergraduate Complexity Research](#santa-fe-institute-undergraduate-complexity-research) | **Jan 13, 2027** | ✅ $7,000 + housing + meals + travel | UG in science, social science or maths | UG |
+| [Stowers Summer Scholars](#stowers-summer-scholars) | `~Jan 16, 2027` | ✅ $5,000 salary | UG (1+ yr done), science or engineering | UG |
+| [Getty Graduate Internships](#getty-graduate-internships) | Next: `~Sep 2027` | ✅ $52,500 for 12 months | Master's/PhD students and recent grads, art, conservation, museums | PG / PhD / Grad |
+| [NIG-INTERN (National Institute of Genetics, Japan)](#nig-intern-national-institute-of-genetics-japan) | **Jan 4, 2027** | ✅ Airfare up to ¥200,000 (partly self-funded) | Pre-final-year UG / 1st-yr master's | UG / PG |
+| [Green Climate Fund Internship](#green-climate-fund-internship) | `~early Jan 2027` | ✅ $1,600/mo + airfare + insurance | Master's/PhD students or recent grads | PG / PhD / Grad |
+| [AIIB Global Internship Program](#aiib-global-internship-program) | `~Feb 2027` | ✅ $90 per workday + flight | Master's/PhD students | PG / PhD |
+| [Technion Summer Research Program](#technion-summer-research-program) | **Feb 22, 2027** | ✅ Housing + insurance (no airfare) | UG with 2+ yrs, 80%+ | UG |
+| [MBZUAI Global Research Internship Program (MGRIP)](#mbzuai-global-research-internship-program-mgrip) | ⚠️ Unverified: ~Feb 28, 2027 | ✅ Fully funded + stipend | Penultimate-year UG / master's, AI and STEM | UG / PG |
+| [Pivotal Research Fellowship](#pivotal-research-fellowship) | Next: `~mid 2027` | ✅ £15,000–£18,000 + housing + travel | Anyone 18+, AI safety, governance, biosecurity | UG / PG / PhD / Grad |
+| [Astra Fellowship](#astra-fellowship) | Next: `~Aug–Sep 2027` | ✅ $8,400/mo | AI safety research and strategy, students to professionals | UG / PG / PhD / Grad |
+| [IAPS AI Policy Fellowship](#iaps-ai-policy-fellowship) | Next: not announced | ✅ $18,000 for 3 months (remote possible) | Early career and professionals, AI policy | PG / PhD / Grad |
+| [MARS (Cambridge AI Safety Hub)](#mars-cambridge-ai-safety-hub) | Next: `~early 2027` | ✅ Free; travel + housing for kick-off week | Part-time AI safety research in teams | UG / PG / PhD / Grad |
+| [CBAI Summer Research Fellowship in AI Safety](#cbai-summer-research-fellowship-in-ai-safety) | Next: `~early 2027` | ✅ $12,500 + housing + meals | UG to postdoc, technical or governance | UG / PG / PhD / Grad |
+| [GovAI Summer Fellowship](#govai-summer-fellowship) | Next: `~Oct 2027` | ✅ £14,000 + travel (London) | AI governance, early career to experienced | UG / PG / PhD / Grad |
 
 ---
 
@@ -139,7 +166,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 16, 2026**, 13:00 CET (window Nov 1 to Dec 16; decisions by end of February 2027) |
+| Deadline | Next: `~Dec 2027` (window usually Nov 1 to mid-Dec). The summer 2027 round closed Dec 16, 2026; decisions come by the end of February 2027 |
 | Duration | 2 months, Jul 2 to Aug 27, 2027 (about 20 fellows) |
 | Who | Bachelor's/Master's in CS or adjacent (EE, maths, physics); ≥2 years completed by start; graduating no earlier than the year after the fellowship; available for the full 2 months |
 | Stipend | CHF 4,000 for housing/living + travel + visa |
@@ -339,7 +366,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Jan 31, 2027** 23:59 (UTC+2); applications open Jan 7, 2027; projects listed mid-Dec 2026; interviews Feb; decisions 2nd week of March |
+| Deadline | **Jan 31, 2027** 23:59 (UTC+2); applications open Jan 7, 2027; the projects are already listed; interviews Feb; decisions 2nd week of March |
 | Duration | 12 weeks, Jun–Aug 2027 (flexible by group) |
 | Who | Bachelor's, Master's (exceptionally doctoral) students worldwide; CS, maths, physics, EE, data science, neuroscience etc. depending on listed projects |
 | Stipend | Salaried: €2,000+/month scaled by years of study + paid leave + travel bonus |
@@ -410,6 +437,266 @@
 **Reality check:** One PDF with CV, transcripts and recommendation letters is needed, and letters are checked at the second stage, so ask referees in early December. Strong prior astronomy, physics or coding work counts for more than grades. The bachelor's rule on enrolment and degree date can rule out final-year students who graduate in May or June.
 
 **Apply:** [mpia.de/en/careers/internships/summer](https://www.mpia.de/en/careers/internships/summer)
+
+---
+
+### Vienna BioCenter Summer School
+<!-- tags: stage=ug,pg; field=bio,chem,med; region=europe; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (life sciences) | **Location:** Vienna, Austria | **Funded:** ✅ Stipend + housing + travel + visa costs
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 11, 2027**, 23:00 CET (opened Nov 17, 2026; decisions Mar 1) |
+| Duration | 9 weeks, Jul 1 to Aug 31, 2027 |
+| Who | At least 2 full years of university done by Jun 30, 2027 and still enrolled. The page names year 3 or 4 of an Indian BTech or BS. Open Program has no country restriction; no PhD students |
+| Stipend | About €820/month net, student housing, Vienna transport card, travel to and from Vienna, visa costs. No application fee |
+| Stage | UG / PG |
+
+**What it is:** A lab project at one of the institutes on the Vienna BioCenter campus (IMP, IMBA, GMI, Max Perutz Labs and others), with a mentor, seminars and a closing symposium. A second track, Talents for Future, is a 3-month version for disadvantaged students from a set list of countries.
+
+**Reality check:** Veterinary, pharmacy, agriculture, food science and medical engineering degrees do not qualify for the Open Program. You rank up to three group leaders, so check the participating labs list first.
+
+**Apply:** [training.vbc.ac.at/how-to-apply](https://training.vbc.ac.at/how-to-apply/)
+
+---
+
+### ESO Summer Research Programme
+<!-- tags: stage=ug,pg; field=physics,math,cs; region=europe; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (astronomy) | **Location:** Garching (near Munich), Germany | **Funded:** ✅ Economy travel paid in advance + stipend for housing and food
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 31, 2027**, 23:59 CET (opened Dec 7, 2026; results late March) |
+| Duration | 6 weeks, Jun 28 to Aug 6, 2027 |
+| Who | University students in any STEM degree who have completed at least two years by Jun 30, 2027 and have not started a PhD. Any nationality |
+| Stipend | ESO books and pays your travel and arranges a shared apartment; you pay rent (about €15 to €60 a night) out of a modest stipend |
+| Stage | UG / PG |
+
+**What it is:** A research project with astronomers at European Southern Observatory headquarters. Separate project adverts on the ESO recruitment portal list what each one needs.
+
+**Reality check:** Priority goes to citizens of ESO member states, Chile and Australia, so an Indian passport starts behind even though you are eligible. Your reference letter is due on the same day as the application.
+
+**Apply:** [eso.org SummerResearch2027](https://www.eso.org/sci/meetings/2027/SummerResearch2027.html)
+
+---
+
+### HZDR Summer Student Program
+<!-- tags: stage=ug,pg; field=physics,chem,bio,med,cs,ee,mech; region=europe; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (Helmholtz centre) | **Location:** Dresden, Germany | **Funded:** ✅ Stipend + guesthouse room + travel reimbursement
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 24, 2027**, 22:00 CET (opened Nov 2, 2026; answers by end of March) |
+| Duration | 8 weeks between July and September 2027 (core period Jul 26 to Aug 27) |
+| Who | Enrolled students from anywhere with at least 3 years of university study completed by Sep 30, 2027, and still enrolled (or admitted to further study) after the summer. PhD students not eligible |
+| Stipend | About €1,440 for the full 8 weeks, a single room at the TU Dresden guesthouse, a public transport ticket, and travel reimbursed up to €600 from outside the EU |
+| Stage | UG / PG |
+
+**What it is:** A summer in a research team at Helmholtz-Zentrum Dresden-Rossendorf, working on projects in physics, chemistry, life sciences, medicine or engineering, with lectures and lab tours.
+
+**Reality check:** The three-year rule is applied strictly: you must have started university no later than October 2024. A final-year BTech whose enrolment ends before September 2027 is not eligible.
+
+**Apply:** [hzdr.de/summer](https://www.hzdr.de/db/Cms?pNid=2914)
+
+---
+
+### ASTRON/JIVE Summer Research Programme
+<!-- tags: stage=pg; field=physics,cs,ee; region=europe; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (radio astronomy) | **Location:** Dwingeloo, Netherlands | **Funded:** ✅ Accommodation + weekly stipend + full travel reimbursement
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 24, 2027**, 23:59 CET, as given in the job posting; confirm on the ASTRON page before you plan around it. Short online interviews in early February |
+| Duration | 10 to 12 weeks from about mid-June 2027 |
+| Who | MSc-level students in astronomy, physics, computer science or comparable fields. Proof of student status and one contact at your university who can act as referee |
+| Stipend | €190 a week for up to three months, accommodation near the observatory, full travel reimbursement |
+| Stage | PG |
+
+**What it is:** Up to 7 grants to work with staff at the Netherlands Institute for Radio Astronomy and JIVE. Six projects are in astronomy and one in engineering or instrumentation.
+
+**Reality check:** Seven places in total. Bachelor's students are not the target, and Dwingeloo is a village next to a national park where you get around by bicycle.
+
+**Apply:** [astron.nl/education/summer-research-programme](https://www.astron.nl/education/summer-research-programme)
+
+---
+
+### John Innes Centre International Undergraduate Summer School
+<!-- tags: stage=ug; field=bio,chem,physics,math; region=europe; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (plant and microbial science) | **Location:** Norwich, UK | **Funded:** ✅ Bursary + free accommodation
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 15, 2027**, midnight GMT (references by Jan 25; results by Mar 8) |
+| Duration | 8 weeks, Jun 28 to Aug 20, 2027 |
+| Who | Undergraduates at universities in the UK or abroad in physical, earth, chemical, mathematical or biological sciences. First-years, medical students, graduates and final-years already committed to a PhD are excluded |
+| Stipend | £250 a week and free accommodation. The programme page does not promise travel or visa costs |
+| Stage | UG |
+
+**What it is:** A research placement at the John Innes Centre, The Sainsbury Laboratory or the Earlham Institute, with weekly training in science communication, programming and presenting.
+
+**Reality check:** Preference goes to people on track for a first or 2:1 equivalent who are considering a PhD. Plan your own flight and visa money, and get your referee ready before Jan 25.
+
+**Apply:** [jic.ac.uk summer school](https://jic.ac.uk/training-careers/summer-schools/international-undergraduate)
+
+---
+
+### ISTA Scientific Internships
+<!-- tags: stage=ug,pg,grad; field=cs,ai,math,physics,chem,bio; region=europe; funding=stipend; citizenship=any; gates=faculty-first; format=in-person -->
+> **Type:** Paid research internship, year-round | **Location:** Klosterneuburg (near Vienna), Austria | **Funded:** ✅ Employment contract, at least €1,583 gross/month
+
+| Field | Details |
+|-------|---------|
+| Deadline | Rolling (no central deadline; apply about 4 months before your start date) |
+| Duration | 2 months to 1 year |
+| Who | Students or graduates of a bachelor's or master's in natural sciences, computer science, maths or related, from any country |
+| Stipend | Minimum €1,583 gross a month under an employment contract. No application fee. You cannot be funded or employed elsewhere at the same time |
+| Stage | UG / PG |
+
+**What it is:** The Institute of Science and Technology Austria takes interns into its research groups all year. You contact a group, and if they want you, you register in the portal. The separate summer ISTernship is paused for 2026 and 2027.
+
+**Reality check:** There is no central call, so nothing happens until a group leader says yes. Register at least 2 months before you start; ISTA advises applying 4 months ahead.
+
+**Apply:** [phd.pages.ista.ac.at/scientific-internships](https://phd.pages.ista.ac.at/scientific-internships/)
+
+---
+
+### MPIDR Summer Incubator Program
+<!-- tags: stage=pg,phd; field=cs,math,econ,humanities; region=europe; funding=stipend; citizenship=any; gates=enrolled-only,team; format=in-person -->
+> **Type:** Summer research visit (computational demography) | **Location:** Rostock, Germany | **Funded:** ✅ Maintenance grant for living costs
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 4, 2027**, 23:59 CET (notifications in March) |
+| Duration | Jun 1 to Aug 20, 2027 |
+| Who | Enrolled master's or doctoral students, with your supervisor's approval. 2027 topics: digitalisation, migration and segregation; and kinship dynamics |
+| Stipend | A monthly maintenance grant meant to cover living costs in Rostock. No tuition. The FAQ does not promise international travel or free housing |
+| Stage | PG / PhD |
+
+**What it is:** Small teams at the Max Planck Institute for Demographic Research spend the summer on one shared data science project with mentors.
+
+**Reality check:** Social science and data skills both count, so apply with the topic you can actually code for. Ask the organisers about visa and flight costs before you accept.
+
+**Apply:** [incubator.demogr.mpg.de](https://incubator.demogr.mpg.de/)
+
+---
+
+### Max Planck Infection Biology International Summer Internship
+<!-- tags: stage=ug,pg; field=bio,med,chem; region=europe; funding=full; citizenship=any; gates=diversity,enrolled-only; format=in-person -->
+> **Type:** Research internship (infection biology) | **Location:** Berlin, Germany | **Funded:** ✅ Stipend + travel + accommodation
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Nov 2027` (2027 round closed Nov 27, 2026) |
+| Duration | 3 months, September to November |
+| Who | International bachelor's and master's students enrolled at a university, especially those held back by personal, financial, regional or social constraints |
+| Stipend | €1,400 stipend for living costs, plus travel compensation and accommodation near the institute |
+| Stage | UG / PG |
+
+**What it is:** A three-month placement at the Max Planck Institute for Infection Biology. The 2027 round closed on Nov 27, 2026.
+
+**Reality check:** It is aimed at students with limited access to research, so say plainly what has been in your way. It falls in the autumn term, which clashes with most Indian semesters.
+
+**Apply:** [mpiib-berlin.mpg.de/2158071/mpiib-isi1](https://www.mpiib-berlin.mpg.de/2158071/mpiib-isi1)
+
+---
+
+### Peggy Guggenheim Collection Fellowship
+<!-- tags: stage=ug,pg,grad; field=humanities,design; region=europe; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Museum fellowship | **Location:** Venice, Italy | **Funded:** ✅ €1,000, €2,000 or €3,000 for one to three months
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027` for early 2028 placements (the 2027 deadlines were Sep 20 and Nov 29, 2026) |
+| Duration | 1, 2 or 3 months, January to December |
+| Who | Current university students, or graduates within 12 months of the deadline, with a background in art, art history, museum studies or related fields. Other experience is welcomed |
+| Stipend | €1,000 per month of fellowship |
+| Stage | UG / PG / Grad |
+
+**What it is:** You work on site at the museum on the Grand Canal. International applicants apply directly through the museum's online portal.
+
+**Reality check:** Venice is expensive and €1,000 a month will not cover all of it. The May to December 2027 deadline passed on Nov 29, 2026, so plan for 2028 placements.
+
+**Apply:** [guggenheim-venice.it fellowship](https://www.guggenheim-venice.it/en/learn/international-fellowship-program/join-us-1)
+
+---
+
+### IIASA Young Scientists Summer Program (YSSP)
+<!-- tags: stage=phd; field=math,econ,policy,cs,civil,bio; region=europe; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Summer research programme (systems analysis, sustainability) | **Location:** Laxenburg, Austria | **Funded:** ⚠️ Funding varies by member country; check before applying
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 10, 2027**, 23:00 CET |
+| Duration | 3 months, Jun 1 to Aug 28 |
+| Who | Enrolled PhD students from anywhere, ideally one to two years from finishing, with a research proposal that fits IIASA's programmes |
+| Stipend | ⚠️ Unverified: support usually comes through your country's IIASA member organisation and places are limited. India is a member (TIFAC). Ask IIASA what is on offer for 2027 |
+| Stage | PhD |
+
+**What it is:** About 50 PhD researchers spend three months on their own proposal with an IIASA mentor, on climate, population, energy and related systems questions.
+
+**Reality check:** The proposal is the application: it has to connect your thesis to a named IIASA programme. Do not assume a stipend until it is in your offer.
+
+**Apply:** [iiasa.ac.at/early-career/yssp](https://iiasa.ac.at/early-career/yssp)
+
+---
+
+### ITLOS Internship (law of the sea)
+<!-- tags: stage=ug,pg,grad; field=law,policy,humanities,media; region=europe; funding=unpaid; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Internship at an international court | **Location:** Hamburg, Germany | **Funded:** ⚠️ No pay; monthly allowance for some developing-country nationals
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Dec 31, 2026** for July to September 2027 · Mar 31, 2027 for October to December 2027 |
+| Duration | Quarterly intakes |
+| Who | At least three years of university completed; current student or graduated within 12 months; normally 32 or younger; English or French |
+| Stipend | No remuneration. Nationals of countries on the OECD DAC list (India is on it), normally resident there, can ask for a Trust Fund monthly allowance for living costs. Visa is your cost |
+| Stage | UG / PG / Grad |
+
+**What it is:** About 20 interns a year work in the Legal Office, library, linguistic services or press office of the International Tribunal for the Law of the Sea.
+
+**Reality check:** Tick the funding request in the application form; late funding requests are not considered. Without the award you pay for everything in Hamburg.
+
+**Apply:** [itlos.org internship programme](https://www.itlos.org/en/main/the-registry/training/internship-programme)
+
+---
+
+### WTO Internship Programme
+<!-- tags: stage=pg,phd,grad; field=econ,law,policy,business; region=europe; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Paid internship | **Location:** Geneva, Switzerland | **Funded:** ✅ CHF 60 a day, including weekends
+
+| Field | Details |
+|-------|---------|
+| Deadline | `Rolling`: each division posts its own internships with its own closing date on the WTO jobs site, and several for 2027 close in December |
+| Duration | Set in your offer |
+| Who | Nationals of WTO members (India is one) with an undergraduate degree who are in a master's with at least one year done, in a PhD after a master's, or finished a postgraduate degree within two years |
+| Stipend | CHF 60 per calendar day. No travel costs; you buy your own Swiss health insurance |
+| Stage | PG / PhD / Grad |
+
+**What it is:** Internships in the World Trade Organization Secretariat on trade economics, law and related work.
+
+**Reality check:** CHF 60 a day is tight for Geneva, and there is no airfare. A few places for a very large pool, so name the trade topic you have actually studied.
+
+**Apply:** [wto.org internships](https://www.wto.org/english/thewto_e/vacan_e/iypp_e.htm)
+
+---
+
+### IAEA Internship Programme
+<!-- tags: stage=ug,pg,phd,grad; field=physics,ee,mech,chem,law,policy,cs,any; region=europe; funding=stipend; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Paid internship (UN system) | **Location:** Vienna and other IAEA duty stations | **Funded:** ✅ €1,450 a month
+
+| Field | Details |
+|-------|---------|
+| Deadline | Rolling |
+| Duration | Usually 3 months to 1 year |
+| Who | At least 20; three years of full-time study completed, or within one year of a bachelor's, master's or PhD; working English; a field relevant to the Agency; no earlier IAEA internship |
+| Stipend | €1,450 a month. Travel and visa costs are yours |
+| Stage | UG / PG / PhD / Grad |
+
+**What it is:** Internships with the International Atomic Energy Agency, in technical departments and also in law, communications, IT and administration.
+
+**Reality check:** It is not only for nuclear engineers, but your discipline has to be on the Agency's list. You pay your own flight to Vienna.
+
+**Apply:** [iaea.org internships](https://www.iaea.org/about/employment/internships)
 
 ---
 
@@ -541,7 +828,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 15, 2026** for international students needing a J-1 visa · priority **Jan 15, 2027** (rolling after) |
+| Deadline | Next: `~Dec 2027` for international students who need a J-1 visa (the 2027 date was Dec 15, 2026). Students already in the US: priority **Jan 15, 2027**, rolling after |
 | Duration | 10 weeks, Jun 7 to Jul 30, 2027 (remote week from May 31) |
 | Who | Undergraduates at Purdue, other US institutions and international institutions |
 | Stipend | $6,500, paid bi-weekly |
@@ -572,6 +859,66 @@
 **Reality check:** About 25 places, drawn from a very large pool, so strong research experience and two research-focused recommendation letters matter. The page does not mention flights or visa help, so plan for the J-1 process and travel costs yourself.
 
 **Apply:** [rockefeller.edu/education-and-training/surf/application-information](https://www.rockefeller.edu/education-and-training/surf/application-information)
+
+---
+
+### Santa Fe Institute Undergraduate Complexity Research
+<!-- tags: stage=ug; field=math,physics,bio,cs,econ,humanities; region=north-america; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (complexity science) | **Location:** Santa Fe, USA | **Funded:** ✅ Stipend + housing + meals + travel support
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 13, 2027**, 4 PM MST |
+| Duration | 10 weeks, May 30 to Aug 7, 2027 |
+| Who | Current undergraduates with at least one more term after August. Students enrolled outside the US can apply, and SFI says it can sponsor a short-term J-1 visa for eligible participants |
+| Stipend | $7,000, plus free housing and meals and travel support |
+| Stage | UG |
+
+**What it is:** You work with Santa Fe Institute researchers on your own project across physics, biology, social science and computing.
+
+**Reality check:** Final-year students who graduate before August are out. Programming or solid quantitative skills help, and it starts in late May, before some Indian exams end.
+
+**Apply:** [santafe.edu UCR](https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research)
+
+---
+
+### Stowers Summer Scholars
+<!-- tags: stage=ug; field=bio,chem,physics,cs,math; region=north-america; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (biomedical) | **Location:** Kansas City, USA | **Funded:** ✅ $5,000 salary
+
+| Field | Details |
+|-------|---------|
+| Deadline | `~Jan 16, 2027`: the official page shows both Jan 16 and Jan 17, so aim for the 16th. Applications are read as they arrive |
+| Duration | Jun 7 to Jul 30, 2027 |
+| Who | At least one year of undergraduate study done, 18 or older, studying or just finished in biology, chemistry, physics, computing, engineering, maths or related. Domestic and international students. Not for those starting a master's, MD or PhD in Fall 2027 |
+| Stipend | $5,000 salary (from the programme FAQ) |
+| Stage | UG |
+
+**What it is:** Eight weeks in a lab at the Stowers Institute for Medical Research. Accepted international students work with Stowers on the visa.
+
+**Reality check:** Applications are read on a rolling basis and need several long written answers, so do not leave it to mid-January.
+
+**Apply:** [stowers.org/gradschool/summer-scholars](https://www.stowers.org/gradschool/summer-scholars)
+
+---
+
+### Getty Graduate Internships
+<!-- tags: stage=pg,phd,grad; field=humanities,design,media; region=north-america; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** 12-month paid museum internship | **Location:** Los Angeles, USA | **Funded:** ✅ $52,500 + $1,500 relocation + $3,000 research travel
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027` (the 2027-28 round has closed) |
+| Duration | 12 months, September to August |
+| Who | Students of any nationality in a relevant graduate programme, or with a relevant graduate degree completed recently (for 2027-28, on or after Jan 1, 2024) |
+| Stipend | $52,500, plus $1,500 relocation and up to $3,000 research travel. Health plan available; housing not provided |
+| Stage | PG / PhD / Grad |
+
+**What it is:** Full-time placements at the Getty Museum, Research Institute, Conservation Institute, Foundation or publications.
+
+**Reality check:** You apply to specific posted placements, so your thesis area needs to match one. Non-US citizens should read the visa section before applying.
+
+**Apply:** [getty.edu/projects/graduate-internships](https://www.getty.edu/projects/graduate-internships)
 
 ---
 
@@ -703,7 +1050,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `Rolling` for direct lab visits. HKU Summer Research Programme: `~Feb 9, 2027` (2026 window: Jan 9 to Feb 9, 2026). HKU CDS Research Internship (CS/AI): `~May 2027` (2026 deadline: May 31). PolyU RSAP-Incoming (PhD only): **Oct 26, 2026** for attachments starting Jan–Sep 2027 |
+| Deadline | `Rolling` for direct lab visits. HKU Summer Research Programme: opens **Jan 4, 2027** (10am Hong Kong time) and closes `~Feb 2027` (the 2026 round closed Feb 9). HKU CDS Research Internship (CS/AI): `~May 2027` (2026 deadline: May 31). PolyU RSAP-Incoming (PhD only): next `~Oct 2027` (2026 closed Oct 26) |
 | Duration | HKU Summer Research: 10 weeks, Jun–Aug · HKU CDS: ~6 weeks, Jul–Aug · PolyU RSAP: 3–12 months · direct visits: 2–6 months |
 | Who | HKU Summer Research: Year 3–4 UG with CGPA 3.6+ (or equivalent), or Master's students with a first-class Bachelor's · HKU CDS: Year 2–3 CS/AI/data-science UG · PolyU RSAP: PhD students at universities outside mainland China, Macau and Taiwan · direct visits: UG / MSc |
 | Stipend | HKU Summer Research: HK$10,000 on completion + airfare up to HK$5,000 + campus housing up to HK$5,000 (reimbursed); HK$300 application fee · HKU CDS: ~HK$19,600 total · PolyU RSAP: HK$400/day (max HK$72,000) · direct visits: set by the professor's grant (HK$8,000–12,000/month typical when paid) |
@@ -713,7 +1060,7 @@
 
 **Reality check:** For UG/MSc students the HKU Summer Research Programme is the structured route: fixed dates, set funding, and top performers may get a conditional HKU Presidential PhD Scholarship offer. Direct lab visits are only worth it with a warm intro; otherwise use HKUST IVISP. Apply for the Hong Kong visa as soon as you're admitted (8–10 weeks).
 
-**Apply:** [HKU Summer Research Programme](https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026) · [HKU CDS Research Internship](https://www.cds.hku.hk/rintern/) · [PolyU RSAP-Incoming](https://www.polyu.edu.hk/gs/prospective-students/rsap_incoming/) · direct email to faculty at [hku.hk](https://www.hku.hk) · [polyu.edu.hk](https://www.polyu.edu.hk) · [cityu.edu.hk](https://www.cityu.edu.hk)
+**Apply:** [HKU Summer Research Programme](https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2027) · [HKU CDS Research Internship](https://www.cds.hku.hk/rintern/) · [PolyU RSAP-Incoming](https://www.polyu.edu.hk/gs/prospective-students/rsap_incoming/) · direct email to faculty at [hku.hk](https://www.hku.hk) · [polyu.edu.hk](https://www.polyu.edu.hk) · [cityu.edu.hk](https://www.cityu.edu.hk)
 
 ---
 
@@ -803,7 +1150,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 2026–Jan 2027`: NIMS says the next round opens in December 2026 for about one month, with exact dates to be posted on its site; your host researcher submits the application. Off-cycle visits are possible if a researcher agrees |
+| Deadline | `~Late Jan 2027`: NIMS says the call for 2027 opens around the end of December and runs for about one month, with exact dates to be posted on its site. Your host researcher submits the application, not you. Off-cycle visits are possible if a researcher agrees |
 | Duration | Up to 90 days (longer only by arrangement with the host); stays run April–March, so summer 2027 falls under the Dec 2026 call |
 | Who | Current UG, Master's or PhD students (must stay enrolled throughout) in materials science, nanotech, energy materials, computational materials; your university needs no agreement with NIMS |
 | Stipend | ¥2,560/day + accommodation paid, only if you stay in NIMS-arranged housing; flights generally self-funded (the 2026 call covered them for undergraduates). Support is not guaranteed for every intern |
@@ -897,6 +1244,66 @@
 
 ---
 
+### NIG-INTERN (National Institute of Genetics, Japan)
+<!-- tags: stage=ug,pg; field=bio,cs,med; region=east-asia; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Summer internship (genetics) | **Location:** Mishima, Japan | **Funded:** ⚠️ Partial: airfare and insurance only
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 4, 2027**, noon JST (results by end of February) |
+| Duration | Jun 14 to Jul 23, 2027 |
+| Who | Pre-final-year students living outside Japan (3rd year of a 4-year degree, 4th of 5, 1st of a 2-year master's). Any nationality. No PhD students |
+| Stipend | Return airfare up to ¥200,000 and travel insurance. You pay the guest house (about ¥70,000 for 39 nights), domestic travel and food |
+| Stage | UG / PG |
+
+**What it is:** Six weeks in a lab at Japan's National Institute of Genetics, ending with a talk on your results.
+
+**Reality check:** This is not fully funded: budget for the room, food and local travel. Two recommendation letters must be uploaded by the same deadline, and the institute is closed Dec 29 to Jan 3.
+
+**Apply:** [nig.ac.jp/en/students/nig-intern](https://www.nig.ac.jp/en/students/nig-intern)
+
+---
+
+### Green Climate Fund Internship
+<!-- tags: stage=pg,phd,grad; field=econ,law,policy,business,civil,media; region=east-asia; funding=full; citizenship=any; format=in-person -->
+> **Type:** Paid internship (climate finance) | **Location:** Songdo, South Korea | **Funded:** ✅ Stipend + round-trip airfare + health insurance + visa support
+
+| Field | Details |
+|-------|---------|
+| Deadline | `~early Jan 2027`: recruitment runs December to early January; check each posting's date |
+| Duration | 6 months, extendable by 6; usually from July |
+| Who | Enrolled in a master's or PhD before the internship, or a recent graduate, in a field related to the Fund's work; strong English. All nationalities, with developing-country applicants encouraged |
+| Stipend | $1,600 a month, worldwide health insurance, round-trip airfare for international recruits |
+| Stage | PG / PhD / Grad |
+
+**What it is:** Six months at the headquarters of the UN climate fund, working with its programme, legal, finance and communications teams.
+
+**Reality check:** Each team posts its own opening with its own closing date, some before the New Year. Apply to the specific posting, not the programme page.
+
+**Apply:** [greenclimate.fund internship programme](https://www.greenclimate.fund/about/careers/internship-programme)
+
+---
+
+### AIIB Global Internship Program
+<!-- tags: stage=pg,phd; field=econ,law,business,civil,policy; region=east-asia; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Paid internship (development bank) | **Location:** Beijing, China | **Funded:** ✅ $90 a workday + round-trip flight for in-person interns at HQ
+
+| Field | Details |
+|-------|---------|
+| Deadline | `~Feb 2027`: AIIB accepts applications December to February |
+| Duration | Starts May or June |
+| Who | Full-time master's or doctoral students, or graduates in the same year. Economics, finance, law, engineering, environment and related fields preferred. Any nationality |
+| Stipend | $90 per workday, plus a round-trip flight to Beijing for eligible in-person interns |
+| Stage | PG / PhD |
+
+**What it is:** Project work at the Asian Infrastructure Investment Bank, where India is a major shareholder.
+
+**Reality check:** Undergraduates cannot apply. The window is short and runs December to February, with offers in April.
+
+**Apply:** [jobs.aiib.org Global Internship Program](https://jobs.aiib.org/go/Global-Internship-Program/9829601)
+
+---
+
 ## Middle East
 
 ### KAUST VSRP
@@ -925,8 +1332,8 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Jan 20, 2027** (applications open Dec 20, 2026; results in March) |
-| Duration | 8 weeks, Jun 16 to Aug 12, 2027 |
+| Deadline | **Jan 20, 2027** (applications opened Dec 20, 2026; results in March) |
+| Duration | 8 weeks, Jun 15 to Aug 10, 2027 |
 | Who | Bachelor's/Master's (not PhD) in physical sciences, chemistry, life sciences, maths or CS; ≥1 year completed; recent graduates welcome; **GPA ≥3.6/4** in major courses; fluent English |
 | Stipend | US$1,100 in two instalments + ≤$400 flight subsidy + free dorm + medical insurance + partial meals |
 | Stage | UG / PG |
@@ -936,6 +1343,46 @@
 **Reality check:** Highly competitive (1,100 alumni over 50+ years, so cohorts are tiny). Israel travel advisories and flight availability change fast; check the situation before accepting. GPA 3.6 is strictly enforced.
 
 **Apply:** [weizmann.ac.il → Kupcinet-Getz](https://www.weizmann.ac.il/wsos/admissions/kupcinet-getz-international-summer-school/about-program-0)
+
+---
+
+### Technion Summer Research Program
+<!-- tags: stage=ug; field=cs,ee,mech,civil,physics,chem,bio,math; region=middle-east; funding=stipend; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (STEM) | **Location:** Haifa, Israel | **Funded:** ✅ Housing scholarship + lab costs + health insurance
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Feb 22, 2027** (results by end of April) |
+| Duration | Jun 29 to Jul 29, 2027 |
+| Who | International undergraduates who have completed at least two years, with GPA 80% (3.0/4.0) or above; some faculties ask for specific background |
+| Stipend | Scholarship covers dormitory or Technion-arranged housing; health insurance and lab costs covered. No stipend or airfare listed |
+| Stage | UG |
+
+**What it is:** A month on a research project in a Technion lab, with a social programme.
+
+**Reality check:** Your flight and most food are on you. Check the current travel advice and Israeli visa timing for Indian passports before you commit.
+
+**Apply:** [int.technion.ac.il summer research](https://int.technion.ac.il/programs/summer-research-program-in-science-and-engineering/)
+
+---
+
+### MBZUAI Global Research Internship Program (MGRIP)
+<!-- tags: stage=ug,pg; field=cs,ai,math,ee; region=middle-east; funding=full; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Type:** Research internship (AI) | **Location:** Abu Dhabi, UAE | **Funded:** ✅ Flights, visa, housing, insurance and stipend
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: other sites say Jan 1 to Feb 28, 2027, so check the official page |
+| Duration | 4 weeks (third-party listings say Jun 7 to Jul 2, 2027) |
+| Who | Undergraduate and master's students worldwide. ⚠️ Unverified from third-party listings: penultimate year, CGPA 3.5/4 or equivalent, English test or medium-of-instruction letter |
+| Stipend | Stipend (amount not published), accommodation, health insurance, visa, airfare and airport transfers |
+| Stage | UG / PG |
+
+**What it is:** Formerly UGRIP. You pick three of the listed faculty projects in machine learning, vision, NLP, robotics or computational biology.
+
+**Reality check:** Project preferences cannot be changed after you submit, so read the list first. Confirm the dates on the portal, which third-party listings say opens Jan 1.
+
+**Apply:** [mbzuai.ac.ae MGRIP](https://mbzuai.ac.ae/academics/pathway-programs/mbzuai-global-research-internship-program)
 
 ---
 
@@ -1040,6 +1487,126 @@ A rare paid route into AI safety for people trained in maths, physics, philosoph
 > **Type:** Paid Research Fellowship (AI safety & security, ML systems & RL, economics & policy) | **Location:** Berkeley or London workspace, or remote within the US, UK or Canada | **Funded:** ✅ US$3,850 / £2,310 / C$4,300 a week + ~$15k/month compute
 
 Four months of full-time, mentored research with Anthropic, open to Indian students only if they already have work rights in the US, UK or Canada, because Anthropic doesn't sponsor fellows' visas. Full entry: [research-and-networking.md](../fellowships/research-and-networking.md#anthropic-fellows-program).
+
+---
+
+### Pivotal Research Fellowship
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs,policy,bio,humanities; region=uk; funding=full; citizenship=any; format=in-person -->
+> **Type:** Research fellowship | **Location:** London, UK | **Funded:** ✅ Stipend + London housing allowance + travel + compute
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~mid 2027` |
+| Duration | 15 weeks, twice a year |
+| Who | Anyone 18 or older; fellows have come from ML, philosophy, policy, physics and biology. Visa sponsorship may be possible but is not guaranteed |
+| Stipend | £15,000 (£18,000 for senior fellows), travel to London, £1,800 a month housing if you live elsewhere, compute |
+| Stage | UG / PG / PhD / Grad |
+
+**What it is:** A mentored research project at the London Initiative for Safe AI. The January to April 2027 round has closed.
+
+**Reality check:** It is full-time for 15 weeks, so a student needs a free term or a gap. Sort out the UK visa question at the offer stage.
+
+**Apply:** [pivotal-research.org fellowship](https://www.pivotal-research.org/fellowships/ai-safety-fellowship)
+
+---
+
+### Astra Fellowship
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs,policy; region=north-america; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Research fellowship | **Location:** Berkeley, USA | **Funded:** ✅ $8,400 a month + compute budget
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Aug–Sep 2027` (last window closed Sep 26, 2026) |
+| Duration | About 5 to 6 months |
+| Who | Open to applicants without prior AI safety experience. The programme offers visa support to international applicants |
+| Stipend | $8,400 a month |
+| Stage | UG / PG / PhD / Grad |
+
+**What it is:** Constellation pairs fellows with senior mentors on empirical safety research or strategy and governance work. The last window ran Aug 28 to Sep 26, 2026; register interest for the next cohort.
+
+**Reality check:** Months of full-time work in Berkeley means leaving coursework, and a US visa from India can take longer than the gap between offer and start.
+
+**Apply:** [constellation.org/programs/astra](https://constellation.org/programs/astra)
+
+---
+
+### IAPS AI Policy Fellowship
+<!-- tags: stage=pg,phd,grad; field=ai,policy,law,cs; region=remote; funding=stipend; citizenship=any; format=hybrid -->
+> **Type:** Policy research fellowship | **Location:** Remote, Washington DC or London | **Funded:** ✅ $18,000 (Fellow) or $24,000 (Senior Fellow); +$3,000 on the DC or London track
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: not announced (Spring 2027 applications closed) |
+| Duration | 3 months (Spring 2027: Feb 22 to May 14) |
+| Who | Professionals and early-career people from varied backgrounds. Remote fellows are hired in many countries; the DC track needs existing US work rights and no visas are provided |
+| Stipend | $18,000 or $24,000 for the three months |
+| Stage | PG / PhD / Grad |
+
+**What it is:** The Institute for AI Policy and Strategy mentors fellows on a policy research project. All fellows must attend an opening two weeks in DC.
+
+**Reality check:** The compulsory DC opening means an Indian remote fellow still needs a US visit visa. Email to check that they can hire in India.
+
+**Apply:** [iaps.ai/fellowship](https://www.iaps.ai/fellowship)
+
+---
+
+### MARS (Cambridge AI Safety Hub)
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs,math,policy,law; region=uk; funding=unpaid; citizenship=any; format=hybrid -->
+> **Type:** Part-time research mentorship | **Location:** One week in the UK, then remote | **Funded:** ✅ No fee; travel, accommodation and meals for the in-person week. No stipend
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~early 2027` (fellow applications not open yet) |
+| Duration | Kick-off week, then a remote research phase |
+| Who | Backgrounds in ML, CS, maths, physics, security, law, policy or international relations are typical but not required. At least 12 hours a week |
+| Stipend | No stipend. Compute, research management and the kick-off week costs are covered |
+| Stage | UG / PG / PhD / Grad |
+
+**What it is:** Teams of 2 to 4 work with mentors from labs and policy groups towards a published output. The next round is planned for April 2027, or June or July 2027.
+
+**Reality check:** You need a UK visa for the kick-off week and 12 or more hours every week on top of classes. Register interest to hear when fellow applications open.
+
+**Apply:** [caish.org/mars](https://caish.org/mars)
+
+---
+
+### CBAI Summer Research Fellowship in AI Safety
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs,policy; region=north-america; funding=full; citizenship=any; format=in-person -->
+> **Type:** Research fellowship | **Location:** Cambridge, Massachusetts, USA | **Funded:** ✅ Stipend + housing for those relocating + weekday meals
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~early 2027` (summer 2027 applications not open yet) |
+| Duration | 10 weeks in summer 2027 |
+| Who | Undergraduate, master's, PhD, postdoc and recent graduates. CBAI says it will be able to sponsor J-1 visas for the summer cycle (not for other cycles) |
+| Stipend | $12,500 over ten weeks |
+| Stage | UG / PG / PhD / Grad |
+
+**What it is:** Mentored AI safety research from an office in Harvard Square, run by the Cambridge Boston Alignment Initiative.
+
+**Reality check:** Summer is the only cycle open to someone without US work rights. Fill in the notify form now because the dates are not published.
+
+**Apply:** [cbai.ai/ais-research-fellowship](https://www.cbai.ai/ais-research-fellowship)
+
+---
+
+### GovAI Summer Fellowship
+<!-- tags: stage=ug,pg,phd,grad; field=policy,law,econ,ai,humanities; region=uk; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Policy research fellowship | **Location:** London, UK | **Funded:** ✅ Salary + travel to London + weekday lunches
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Oct 2027` (Summer 2027 round closed) |
+| Duration | 3 months, Jun to Aug |
+| Who | Early-career people and experienced professionals. The separate DC track needs US work rights |
+| Stipend | £14,000 salary for the London fellowship (2027 figure) |
+| Stage | UG / PG / PhD / Grad |
+
+**What it is:** The Centre for the Governance of AI hosts fellows on an AI policy research or applied track. The Summer 2027 round has closed.
+
+**Reality check:** Selection leans on writing and policy reasoning, so have a short, finished piece on an AI governance question. Ask about UK visa support before applying.
+
+**Apply:** [governance.ai UK Summer Fellowship](https://www.governance.ai/post/uk-summer-fellowship-2027-research-track)
 
 ---
 

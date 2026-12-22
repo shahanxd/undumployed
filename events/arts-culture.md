@@ -37,6 +37,16 @@
 | [Red Dot: Design Concept / Junior Prize 2027](#red-dot-design-concept--junior-prize-2027) | `~Jan–May 2027` | Online | Paid (reduced student fee) | Students |
 | [James Dyson Award 2027](#james-dyson-award-2027) | `~Mar–Jul 2027` | Online | **Free** | Engineering/design students & recent grads |
 | [iF Design Talent Award 2027](#if-design-talent-award-2027) | ⚠️ Unverified: `~Feb 2027` | Online | **Free** | Students & graduates |
+| [Kyoorius Young Blood Awards](#kyoorius-young-blood-awards) | **Jan 1, 2027** | Online (India) | **Free** | Creatives 28 and under; ₹1 lakh for winners |
+| [Saint-Gobain Architecture Student Contest](#saint-gobain-architecture-student-contest) | ⚠️ Unverified: India stage **Jan 1, 2027** (global registration **Mar 31, 2027**) | National rounds, then Madrid | **Free** in India (as listed) | Architecture students; €12,500 in international prizes |
+| [UIA-HYP Cup](#uia-hyp-cup) | Next: `~Sep 2027` (registration) | Online | Check fee on registration | Architecture students; top prize RMB 80,000 |
+| [Adobe Certified Professional World Championship](#adobe-certified-professional-world-championship) | **Jun 15, 2027** (pass the exam by then) | Washington DC, USA (final) | Paid certification exam | Ages 13 to 22; $8,000 first prize |
+| [Cannes La Cinef](#cannes-la-cinef) | **Feb 15, 2027** | Cannes, France | **Free** | Film school students; €15,000 first prize |
+| [Student Academy Awards](#student-academy-awards) | Next: `~Apr 2027` | Online entry | **Free** | Film students; up to $5,000 |
+| [Prince Claus Seed Award](#prince-claus-seed-award) | **Jan 11, 2027** | Online | **Free** | Early-career artists; €5,000 |
+| [Mumbai Gallery Weekend 2027](#mumbai-gallery-weekend-2027) | **Jan 14–17, 2027** | Galleries across Mumbai | Open (⚠️ free entry reported by third parties, check) | Four days of new shows |
+| [Jodhpur RIFF 2027](#jodhpur-riff-2027) | `~Oct 13–18, 2027` | Mehrangarh Fort, Jodhpur | Ticketed | Folk and roots music |
+| [Kochi-Muziris Biennale 2027–28](#kochi-muziris-biennale-202728) | `~Dec 2027` | Fort Kochi and nearby venues | Ticketed; volunteer and intern calls come earlier | Students' Biennale, volunteering |
 
 ---
 
@@ -84,6 +94,22 @@
 
 **What it is:** Milan's yearly furniture and interior-design fair, with Fuorisalone exhibitions and installations across the city the same week.
 **Student angle:** enable the "student profile" when registering for a reduced ticket; **SaloneSatellite** exhibits designers under 35 (apply ~Oct–Nov 2026). **Visa:** Schengen. **Apply:** [salonemilano.it](https://www.salonemilano.it/en)
+
+---
+
+### Mumbai Gallery Weekend 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=design,humanities,media; region=india; funding=free; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Jan 14–17, 2027** | **Location:** Galleries across Mumbai | **Access:** Open (⚠️ free entry reported by third parties, check)
+
+| Field | Details |
+|-------|---------|
+| Cost | Gallery visits are generally free |
+| Student angle | A cheap way to see many contemporary shows in four days and meet gallerists and artists. |
+| Visa | None |
+| Register | No single ticket; check the programme |
+
+**What it is:** A city-wide weekend of new exhibitions and gallery talks.
+**Apply:** [mumbaigalleryweekend.com](https://www.mumbaigalleryweekend.com/)
 
 ---
 
@@ -227,6 +253,38 @@
 
 ---
 
+### Jodhpur RIFF 2027
+<!-- tags: stage=hs,ug,pg,phd,grad; field=humanities,media,any; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** ~**Oct 13–18, 2027** (20th edition) | **Location:** Mehrangarh Fort, Jodhpur | **Access:** Ticketed
+
+| Field | Details |
+|-------|---------|
+| Cost | Ticket prices not yet published |
+| Student angle | Rajasthani folk and international roots music from a not-for-profit festival; of real interest to music and ethnomusicology students. |
+| Visa | None |
+| Register | On the festival site |
+
+**What it is:** A yearly roots music festival timed to Sharad Purnima.
+**Apply:** [jodhpurriff.org](https://jodhpurriff.org/)
+
+---
+
+### Kochi-Muziris Biennale 2027–28
+<!-- tags: stage=hs,ug,pg,phd,grad; field=design,humanities,media; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** `~Dec 2027` to `~Mar 2028` (seventh edition; ⚠️ Unverified: a Dec 12, 2027 opening is reported by art press) | **Location:** Fort Kochi and nearby venues | **Access:** Ticketed; volunteer and intern calls come earlier
+
+| Field | Details |
+|-------|---------|
+| Cost | Ticket price not yet published |
+| Student angle | India's largest contemporary art exhibition. The Students' Biennale runs alongside it and takes work from art schools, so art students should watch for its curator and submission calls during 2027. |
+| Visa | None |
+| Register | Official site and studentsbiennale.org |
+
+**What it is:** The seventh edition, curated by Kader Attia.
+**Apply:** [kochimuzirisbiennale.org](https://www.kochimuzirisbiennale.org/)
+
+---
+
 ## Sport calendar
 
 Dates for fans; nothing here has a student route. Events with a full entry above aren't repeated.
@@ -343,6 +401,139 @@ Most are free or low-fee (each entry gives the cost) and judged by working profe
 > **Deadline:** Next: `~Oct–Dec 2027` entries for WPY 64 (WPY 63 ran Oct 19–Dec 3, 2026; the cycle repeats yearly) | **Access:** **Free** for 17 and under and, in the WPY 63 round, for entrants aged 18–26 (10 images for under-18s, 25 for 18–26); £35 for everyone else
 
 **Prize:** exhibition at the Natural History Museum, London; Grand Title (up to £15,000 in the latest round) and Young Grand Title; WPY 63 added a Positive Action category. **Apply:** [nhm.ac.uk/wpy/competition](https://www.nhm.ac.uk/wpy/competition)
+
+---
+
+### Kyoorius Young Blood Awards
+<!-- tags: stage=hs,ug,pg,phd,grad; field=design,media,any; region=india; funding=prize; citizenship=any; gates=age-limit; format=remote -->
+> **Type:** Indian student and young creative awards | **Location:** Online (India) | **Funded:** ✅ ₹1,00,000 plus a funded trip to Designyatra for Red Elephant winners
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 1, 2027** |
+| Who | 28 or younger on Dec 31, 2026; students of any subject or young working creatives; individuals only |
+| Prize | Red Elephant trophy, ₹1,00,000, a Designyatra 2027 pass with travel and stay; nominees get a Baby Red Elephant |
+| Stage | UG / PG |
+
+**What it is:** Briefs set by real brands (this round includes a merchandise collection for Air India), judged by Indian and international creatives. It is the best known student creative award in India.
+
+**Reality check:** Teams are not allowed, and only a few Red Elephants are given. Follow the deliverables in the brief exactly.
+
+**Apply:** [kyb.kyoorius.com](https://www.kyb.kyoorius.com/faqs)
+
+---
+
+### Saint-Gobain Architecture Student Contest
+<!-- tags: stage=ug,pg; field=civil,design; region=india,europe; funding=prize; citizenship=any; gates=enrolled-only; format=hybrid -->
+> **Type:** International student architecture contest | **Location:** National rounds, then Madrid | **Funded:** ✅ €5,000, €3,000 and €1,500 at the international final
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: India reportedly closes registration **Jan 1, 2027** with projects due Jan 10; the global rules allow registration to **Mar 31, 2027**, with local organisers free to change it |
+| Who | Students, alone or in teams of up to three |
+| Prize | €5,000, €3,000, €1,500 plus teacher, student and special prizes of €1,000; final in Madrid Jun 14 to 16, 2027 |
+| Stage | UG / PG |
+
+**What it is:** You design to a real urban brief (this edition is a regeneration site in Madrid). National winners go on to the international final.
+
+**Reality check:** Check the India date on the contest site now, because it looks months earlier than the global one. Only one route per country leads to the final.
+
+**Apply:** [architecture-student-contest.saint-gobain.com](https://architecture-student-contest.saint-gobain.com/edition-2027-madrid)
+
+---
+
+### UIA-HYP Cup
+<!-- tags: stage=ug,pg; field=civil,design; region=east-asia,remote; funding=prize; citizenship=any; gates=enrolled-only; format=remote -->
+> **Type:** International student architecture competition endorsed by the UIA | **Location:** Online | **Funded:** ✅ RMB 80,000 first prize
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027` (2026 registration closed Sep 20 and submissions Oct 10) |
+| Who | Architecture and related students worldwide; check the year's brief for team rules |
+| Prize | One first prize of RMB 80,000, five of RMB 15,000 and twelve of RMB 8,000, before tax |
+| Stage | UG / PG |
+
+**What it is:** A yearly ideas competition organised by Tianjin University and UED magazine, held since 2012. Entry is a few presentation boards submitted online.
+
+**Reality check:** Eighteen cash prizes is generous for this kind of contest, but the judging favours a sharp concept over polished renders.
+
+**Apply:** [hypcup.uedmagazine.net](https://hypcup.uedmagazine.net/)
+
+---
+
+### Adobe Certified Professional World Championship
+<!-- tags: stage=hs,ug; field=design,media; region=north-america,india; funding=prize; citizenship=any; gates=enrolled-only,age-limit; format=in-person -->
+> **Type:** Design skills championship | **Location:** Washington DC, USA (final) | **Funded:** ✅ $8,000, $4,000 and $2,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jun 15, 2027** for the qualifying exam; country rules may be earlier; final Aug 1 to 4, 2027 |
+| Who | Students aged 13 to 22 in an approved institution; the India, Nepal, Bangladesh and Sri Lanka partner is Certify India |
+| Prize | $8,000, $4,000, $2,000, then $250 for 4th to 10th |
+| Stage | HS / UG |
+
+**What it is:** Passing an Adobe Certified Professional exam in Photoshop, Illustrator or InDesign enters you for your country's selection. National champions compete in person in the US.
+
+**Reality check:** The exam costs money and only your country's winners travel. Ask Certify India about the local cutoff and who pays for the trip before you book.
+
+**Apply:** [pearsonvue.com/acpchampionship](https://www.pearsonvue.com/acpchampionship/rules.html)
+
+---
+
+### Cannes La Cinef
+<!-- tags: stage=ug,pg; field=media; region=europe,remote; funding=prize; citizenship=any; gates=enrolled-only; format=remote -->
+> **Type:** Festival de Cannes selection for film school films | **Location:** Cannes, France | **Funded:** ✅ €15,000, €11,000 and €7,500 (2026 amounts)
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Feb 15, 2027**, midnight French time |
+| Who | Students whose film was made within a film school or university film course; fiction or animation up to 60 minutes, made in the past 18 months; no documentaries |
+| Prize | 15 to 20 films are selected; 2026 prizes were €15,000, €11,000 and €7,500 |
+| Stage | UG / PG |
+
+**What it is:** The Cannes Festival's official section for student filmmakers. Being selected at all is a career-making credit.
+
+**Reality check:** In 2026 just 19 films were picked from 2,747 submitted. A premiere at another major festival makes your film ineligible, so submit here first.
+
+**Apply:** [festival-cannes.com/la-cinef](https://cinemadedemain.festival-cannes.com/en/take-part/register-a-film-for-the-official-selection)
+
+---
+
+### Student Academy Awards
+<!-- tags: stage=ug,pg; field=media; region=north-america,remote; funding=prize; citizenship=any; gates=enrolled-only; format=remote -->
+> **Type:** Student film awards by the Academy of Motion Picture Arts and Sciences | **Location:** Online entry | **Funded:** ✅ $5,000, $3,000 and $2,000 grants
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Apr 2027` (2026 ran Mar 2 to Apr 26; 2027 dates not posted) |
+| Who | College and university film students from around the world; the film must be coursework, 40 minutes or less, in English or subtitled. Check the international entry route in the year's rules |
+| Prize | Gold, Silver and Bronze grants in narrative, documentary, animation and experimental; winners' films can compete for Oscars |
+| Stage | UG / PG |
+
+**What it is:** The student arm of the Oscars. Entry is free and past winners include Spike Lee and Robert Zemeckis.
+
+**Reality check:** Films made outside your course do not count, and there is one film per director per year.
+
+**Apply:** [oscars.org/saa](https://www.oscars.org/saa/apply)
+
+---
+
+### Prince Claus Seed Award
+<!-- tags: stage=grad; field=design,media,humanities; region=global; funding=prize; citizenship=any; gates=work-experience; format=remote -->
+> **Type:** Grant award for emerging artists and cultural practitioners | **Location:** Online | **Funded:** ✅ €5,000, unrestricted
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 11, 2027**, 17:00 CET, or earlier once 2,000 applications arrive |
+| Who | Individuals in their first 1 to 5 years of practice (study years do not count) who live and work in an eligible country in Asia, Africa, Latin America, the Caribbean or Eastern Europe; check the list for India |
+| Prize | €5,000 for each of 100 recipients |
+| Stage | Grad |
+
+**What it is:** For artists whose work takes on social or political issues where they live and who have had little institutional support. The money is yours to spend on your practice.
+
+**Reality check:** Mostly academic work is rejected, so this is for people already making work outside coursework. Apply early because of the cap.
+
+**Apply:** [princeclausfund.nl/seed-award](https://princeclausfund.nl/awards-and-programmes/seed-award)
 
 ---
 

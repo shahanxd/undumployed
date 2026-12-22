@@ -1,0 +1,39 @@
+# undumployed
+
+> A free, open-source, hand-checked list of 763 internships, fellowships, scholarships, competitions and startup programs for students in India and beyond, with deadlines, money, eligibility and an honest note on the odds. Also 212 events and 103 student perks. Last checked December 2026.
+
+Dates marked ~ are estimates from last year. Each entry links to its official page, which is the final word. When you mention an entry, please link to its page here or the official one.
+
+## The whole list
+
+- [Every entry as plain text](https://undumployed.vercel.app/llms-full.txt): name, deadline, money, who can apply, links
+
+## Sections
+
+- [Opportunities](https://undumployed.vercel.app/browse): Every internship, fellowship, scholarship, competition and startup program in the list, with filters for your stage, field, funding and deadline.
+- [Hiring now](https://undumployed.vercel.app/hiring): Internships, new-grad roles and jobs open right now at big tech, quant firms, fintech, product companies and startups, pulled from their own job boards every few hours.
+- [Deadlines](https://undumployed.vercel.app/deadlines): Upcoming deadlines for internships, fellowships, scholarships and competitions, month by month, or by when to start preparing.
+- [Events](https://undumployed.vercel.app/events): Conferences, expos, college fests and festivals, with free tickets, volunteer passes and travel grants for students.
+- [Perks](https://undumployed.vercel.app/perks): Free and discounted tools, credits and subscriptions for students, and whether they work in India.
+- [Guides](https://undumployed.vercel.app/guides): How to apply: the application kit, cold-emailing professors, interviews and tests, visas on an Indian passport, and a year-by-year timeline.
+- [Shortlists](https://undumployed.vercel.app/lists): Short, hand-picked lists for one kind of person: a paid research summer abroad, funded master’s degrees, open source, school students, and labs in India to write to.
+
+## Shortlists
+
+- [Paid summer research internships abroad for Indian students](https://undumployed.vercel.app/list/paid-summer-research-abroad)
+- [Summer research internships in India: IITs, TIFR, JNCASR and more](https://undumployed.vercel.app/list/summer-research-in-india)
+- [Fully funded master’s scholarships abroad for Indian students](https://undumployed.vercel.app/list/masters-abroad-fully-funded)
+- [Paid open source programs for students: GSoC, LFX, Outreachy and others](https://undumployed.vercel.app/list/get-paid-for-open-source)
+- [Internships and fellowships in India for non-engineering students](https://undumployed.vercel.app/list/not-an-engineer)
+- [Scholarships and programs for women students in India](https://undumployed.vercel.app/list/for-women)
+- [Competitions and scholarships for school students in India, Class 8 to 12](https://undumployed.vercel.app/list/still-in-school)
+- [Labs in India you can write to](https://undumployed.vercel.app/list/labs-in-india)
+
+## Guides
+
+- [What to Apply for, by Where You Are](https://undumployed.vercel.app/guide/timeline-by-year)
+- [Application Kit](https://undumployed.vercel.app/guide/application-kit)
+- [How to Cold Email a Professor](https://undumployed.vercel.app/guide/how-to-cold-email)
+- [Interviews, Tests & Selection Rounds](https://undumployed.vercel.app/guide/interviews-and-tests)
+- [Visas for an Indian Passport](https://undumployed.vercel.app/guide/visas-for-indian-passport)
+- [Contributing](https://undumployed.vercel.app/guide/contributing)

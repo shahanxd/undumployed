@@ -1,8 +1,9 @@
 // Guides: a short list, and a comfortable reader with an outline for the long ones.
-import { db } from './data.js';
+import { db, loadLists } from './data.js';
 import { esc, icon, stateHtml, loadingHtml, toast, copyText } from './ui.js';
 import { renderMarkdown, fetchGuide } from './md.js';
 import { REPO_URL, BRANCH } from './config.js';
+import { coversHtml } from './lists.js';
 
 const ORDER = ['timeline-by-year', 'application-kit', 'how-to-cold-email', 'interviews-and-tests', 'visas-for-indian-passport', 'contributing'];
 
@@ -14,7 +15,10 @@ export const guidesPage = {
 <section class="page container">
   <div class="page-head"><h1>Guides</h1><p>The parts of applying nobody explains: what to apply for each year, how to write to a professor, what interviews actually ask, and how visas work on an Indian passport.</p></div>
   <ul class="guide-list">${guides.map((g) => `<li><a href="/guide/${esc(g.slug)}"><div class="t">${esc(g.title)}</div>${g.description ? `<div class="d">${esc(g.description)}</div>` : ''}</a></li>`).join('')}</ul>
+  <div id="g-lists"></div>
 </section>`;
+    const box = main.querySelector('#g-lists');
+    loadLists().then((d) => { box.innerHTML = `<div class="list-head"><h2>Shortlists</h2></div><ul class="covers">${coversHtml(d)}</ul>`; }).catch(() => {});
   },
   update() {},
 };

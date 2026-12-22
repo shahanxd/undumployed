@@ -47,6 +47,10 @@
 <link rel="modulepreload" href="/js/drawer.js">
 <link rel="modulepreload" href="/js/ics.js">
 <link rel="modulepreload" href="/js/sparks.js">
+<link rel="modulepreload" href="/js/me.js">
+<link rel="modulepreload" href="/js/plan.js">
+<link rel="modulepreload" href="/js/cal.js">
+<link rel="modulepreload" href="/js/lists.js">
 <script>
   // Pick the theme before first paint so there is no flash: saved choice, else the system setting.
   (function () {
@@ -74,6 +78,7 @@
   html[data-home][data-theme="storm"] { background: #0d1626 url("data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASogABIAPu1qq08ppiOiMBgIATAdiUAVHoFV0xgD08iTy1ZIvvJyqAAA/qiqQuVgEOE03HN2vSBIS1d3biLMeWn8JjOuynVmkfCp3KbncGN79ncxpNicXqmnuFquaRH83LJAZdivVjvOdsNsE7k5RQMSwILTHOi1U7Xi4i23+b2kAnZmQHJTEzwWHMs2ay2d8LVTe/z3wYtQriyq9iyzEAAA") 100% 30%/cover no-repeat fixed; }
   html[data-home] body { background: transparent; }
 </style>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Contributing","description":"Type: Research Internship | Location: City, Country | Funded: ✅ CHF 2,900/month + travel","url":"https://undumployed.vercel.app/guide/contributing","author":{"@type":"Organization","name":"undumployed","url":"https://undumployed.vercel.app"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"undumployed","item":"https://undumployed.vercel.app/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://undumployed.vercel.app/guides"},{"@type":"ListItem","position":3,"name":"Contributing","item":"https://undumployed.vercel.app/guide/contributing"}]}]}</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -159,7 +164,79 @@
   </div>
 </header>
 
-<main id="main" class="main" tabindex="-1"><article class="seo-copy container"><h1>Contributing</h1><p>Type: Research Internship | Location: City, Country | Funded: ✅ CHF 2,900/month + travel</p></article></main>
+<main id="main" class="main" tabindex="-1"><article class="seo-copy container"><h1>Contributing</h1>
+<p>Every verified addition or correction helps someone not miss a deadline. Thank you.</p>
+<h2>What we want</h2>
+<ul>
+<li><strong>New opportunities</strong> that aren&#x27;t listed: internships, fellowships, scholarships, competitions, open-source programs, events, communities, student perks.</li>
+<li><strong>Deadline corrections</strong> when a cycle opens or a date moves.</li>
+<li><strong>Dead links</strong> replaced with the current official page.</li>
+<li><strong>Reality checks</strong>: if your experience contradicts what an entry says, fix it.</li>
+<li><strong>Removals</strong> of programs that are discontinued or no longer open to students.</li>
+</ul>
+<h2>What we don&#x27;t want</h2>
+<ul>
+<li>Affiliate, referral, or tracking links of any kind.</li>
+<li>Anything you haven&#x27;t verified on the <strong>official</strong> site in the last 30 days.</li>
+<li>Links to aggregators (Unstop, Internshala, Buddy4Study, etc.) in place of the official page. They&#x27;re fine as &quot;sources to watch&quot; in guides, never as an entry&#x27;s apply link.</li>
+<li>Paid &quot;certificate internships&quot;, coaching companies, or courses dressed up as opportunities.</li>
+<li>Vague entries with no deadline, no eligibility, and no funding info.</li>
+</ul>
+<h2>Repo layout</h2>
+<table><tr><th>Folder</th><th>What goes there</th></tr><tr><td><code>internships/</code></td><td>Paid or funded work + research placements. Split by research-india, research-global, tech-companies, finance-quant-consulting, government-and-non-tech.</td></tr><tr><td><code>open-source/</code></td><td>Paid open-source programs (GSoC, LFX, Outreachy, MLH, …).</td></tr><tr><td><code>fellowships/</code></td><td>Scholarships and fellowships: study-abroad, india, research-and-networking (forums, PhD fellowships, travel grants, summer schools).</td></tr><tr><td><code>startups/</code></td><td>Accelerators, talent investors, grants, government startup schemes.</td></tr><tr><td><code>hackathons/</code></td><td>Hackathons only.</td></tr><tr><td><code>competitions/</code></td><td>Competitive programming, case/business, science &amp; research competitions, olympiads.</td></tr><tr><td><code>events/</code></td><td>Conferences, expos, festivals, college fests. Split by tech-global, research-conferences, india, arts-culture.</td></tr><tr><td><code>communities/</code></td><td>Student ambassador programs and brand insider/beta programs.</td></tr><tr><td><code>student-perks/</code></td><td>Free or discounted tools, credits, subscriptions, travel.</td></tr><tr><td><code>guides/</code></td><td>How-to material: application kit, cold email, visas, timeline by year, interviews.</td></tr><tr><td><code>deadlines.md</code></td><td>The master calendar, built from every file&#x27;s At-a-glance table by <code>scripts/build_deadlines.py</code>. Don&#x27;t edit it by hand; rerun the script.</td></tr><tr><td><code>internships/labs-india.md</code></td><td>Labs in India that take interns. One row per lab, linked to the page where the lab itself says so. The site shows it at <code>/list/labs-in-india</code>.</td></tr><tr><td><code>guides/shortlists.json</code></td><td>The site&#x27;s shortlists: a name, a search title, and up to eight picks, each an entry&#x27;s anchor and one honest line. Dates and money come from the entry.</td></tr><tr><td><code>drops.md</code></td><td>One-off opportunities, built from every entry tagged <code>edition=one-off</code> by <code>scripts/build_drops.py</code>. Don&#x27;t edit it by hand either.</td></tr><tr><td><code>sources/</code></td><td>Where we look for new entries, drops above all. Sources, never apply links.</td></tr></table>
+<p>If something fits two places, put the full entry in one file and a short cross-reference in the other. Keep the cross-reference&#x27;s <code>###</code> heading and tag line, add a sentence on why it matters there, and end with <code>Full entry: [file.md](../path/file.md#anchor).</code> in exactly that form. The website reads it, shows the program once, and lists it under both categories.</p>
+<h2>Entry format</h2>
+<p>Every opportunity file has an <strong>At a glance</strong> table at the top and full entries below. Add a row to the table <strong>and</strong> a full entry.</p>
+<p><strong>At a glance row:</strong></p>
+<pre>| [Program Name](#program-name) | **Oct 15, 2026** | ✅ Stipend | 3rd-year UG, CS/EE | UG |</pre>
+<p>Deadline cell conventions: exact dates in bold (<code>**Oct 15, 2026**</code>), approximate windows with a tilde (<code>~Jan 2027</code>), <code>Rolling</code>, or <code>Next: ~Mar 2027</code> for a cycle that has passed. If unverified, use <code>⚠️ Unverified: ~Mar 2027</code>.</p>
+<p><strong>Full entry:</strong></p>
+<pre>### Program Name
+&gt; **Type:** Research Internship | **Location:** City, Country | **Funded:** ✅ CHF 2,900/month + travel
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 25, 2027** (opens ~Nov 2026) |
+| Duration | 8–13 weeks, Jun–Aug 2027 |
+| Who | Concrete eligibility: year, field, citizenship, CGPA gates, age limits |
+| Stipend | Amount + what&#x27;s covered |
+| Stage | UG / PG / PhD |
+
+**What it is:** 2–4 sentences. What you actually do, what you get, why it matters.
+
+**Reality check:** 1–3 sentences. Who realistically gets in, what trips people up, hidden gates (nomination, NOC, visa, faculty-first).
+
+**Apply:** [domain.tld/path](https://full-official-url)
+
+---</pre>
+<p><strong>The reality check is mandatory.</strong> It&#x27;s what makes this repo more useful than a list of links.</p>
+<p><strong>Tag line (for the website&#x27;s filters).</strong> Right under the <code>### heading</code>, add one HTML comment (it&#x27;s invisible on GitHub):</p>
+<pre>### Program Name
+</pre>
+<p>Values to use for each key. <code>stage</code>: hs, ug, pg, phd, grad · <code>field</code>: cs, ai, ee, mech, civil, physics, math, chem, bio, med, design, business, econ, policy, law, humanities, media, edu, any · <code>region</code>: india, remote, europe, uk, north-america, east-asia, southeast-asia, middle-east, australia, global · <code>funding</code>: full, stipend, prize, free, unpaid, loan · <code>citizenship</code>: any, indian-only · <code>gates</code> (optional, comma-separated): nomination, faculty-first, campus-only, women-only, diversity, noc, team, age-limit, work-experience, enrolled-only, invite-only · <code>format</code>: in-person, remote, hybrid · <code>edition</code> (optional): one-off, for <a href="#drops-one-off-opportunities">drops</a>, with <code>expires=YYYY-MM-DD</code>. If you skip the tag line, the site guesses from the text and labels the entry &quot;tags inferred&quot;.</p>
+<p>Events use a slightly different block (dates, location, access, cost, student angle, visa). Copy an existing one.</p>
+<h2>Drops: one-off opportunities</h2>
+<p>Most of this list is programs that come back every year. A <strong>drop</strong> is one that won&#x27;t: a hackathon a lab runs once, a sponsored sprint, a first cohort, a one-time summit. They&#x27;re announced two or three weeks ahead, often only on X, LinkedIn or Luma, and gone a month later. They&#x27;re listed in <a href="https://github.com/shahanxd/undumployed/blob/master/drops.md">drops.md</a> and in their normal category.</p>
+<p><strong>The quality bar.</strong> A drop gets in only if it meets all four hard rules and at least two signals.</p>
+<table><tr><th>Hard rules (all four)</th><th>Signals (at least two)</th></tr><tr><td>Free to enter</td><td>Run or backed by a known lab, company, university, MLH or a credible foundation</td></tr><tr><td>Official page with dates and eligibility</td><td>Prize pool of $5,000 / ₹2 lakh or more</td></tr><tr><td>Students in India can take part (online, or travel covered)</td><td>Travel, compute credits, interviews or a PPI</td></tr><tr><td>A named organiser</td><td>Mentors or judges from organisations you&#x27;d recognise</td></tr><tr><td></td><td>The organiser has run something like it well before</td></tr></table>
+<p>Leave out college-club events with no outside sponsor, &quot;certificate&quot; hackathons, anything that charges to enter, and anything that only exists on an aggregator. A social post is a fine lead, but the apply link must be the organiser&#x27;s own page.</p>
+<p><strong>How to add one.</strong> Write a normal entry (At-a-glance row + full entry) in the right file, under that file&#x27;s <code>## Drops: one-off &amp; limited editions</code> section, the first section after the At-a-glance table (create it if the file doesn&#x27;t have one, and add it to the file&#x27;s <strong>Jump to</strong> line). Add two keys to the tag line:</p>
+<pre></pre>
+<p><code>expires</code> is the last day it matters: the event&#x27;s last day, or the final deadline if that&#x27;s later. Then run <code>python scripts/build_drops.py</code>. The site hides a drop once it expires, <code>drops.md</code> shows it under &quot;Recently ended&quot; for 60 days, and the entry is removed at the next sweep.</p>
+<h2>How to submit</h2>
+<ol>
+<li>Fork, branch, edit the relevant file.</li>
+<li>Open a PR with a title like <code>Add: KAUST VSRP</code> or <code>Fix: EPFL deadline → Nov 15</code>.</li>
+<li>Paste the official URL you verified against in the PR body.</li>
+<li>Maintainers review and merge. Small fixes are usually merged same week.</li>
+</ol>
+<p>Not comfortable with git? Open an issue using the <strong>New opportunity</strong>, <strong>Spotted a drop</strong> or <strong>Fix an entry</strong> template and someone will add it.</p>
+<h2>Maintenance cycle</h2>
+<p>Deadlines cluster in three waves. Before each one, someone sweeps the repo:</p>
+<table><tr><th>Sweep</th><th>When</th><th>What to check</th></tr><tr><td>Autumn</td><td>late Aug</td><td>Big Tech intern windows, fellowships closing Oct–Jan, EF/YC batches, GSoC-adjacent prep</td></tr><tr><td>Winter</td><td>early Dec</td><td>IIT/IISc summer programs, CERN/ETH/EPFL, Erasmus, Inlaks/JN Tata, spring hackathons</td></tr><tr><td>Spring</td><td>early Mar</td><td>GSoC, summer schools, Reliance/Aditya Birla scholarships, YIF/TFI/LAMP, events for the year</td></tr></table>
+<p>During a sweep: update the At-a-glance tables, remove drops that have expired, run <code>python scripts/build_deadlines.py</code>, <code>python scripts/build_drops.py</code> and <code>python scripts/build_site_data.py</code>, bump the &quot;Last verified&quot; line in each file, and log it in <code>CHANGELOG.md</code>. <code>build_site_data.py</code> also writes each entry&#x27;s page under <code>site/o/</code>, the shortlist pages, <code>llms.txt</code> and the sitemap. To add a company to <a href="https://github.com/shahanxd/undumployed/blob/master/internships/hiring-now.md">Hiring now</a>, add a row there; the job runs by itself. CI fails a PR if the generated files are stale or an internal link is broken; a monthly Action checks external links and opens an issue if anything breaks. The website deploys itself from <code>master</code>.</p>
+<h2>Questions</h2>
+<p>Open an issue. If a program has messy eligibility that doesn&#x27;t fit the format, describe it plainly in the entry rather than forcing it into the table.</p></article></main>
 
 <footer class="footer">
   <div class="container footer-inner">

@@ -2,6 +2,26 @@
 
 All notable changes to this collection. Dates are when the sweep was done.
 
+## 2026-12-21: Deep sweep, across every board
+
+- **228 new entries**, the biggest addition so far: 187 opportunities and 41 events, plus 9 student perks. About 50 opportunity boards were read by script, some 4,200 leads were cut down to the ones not already here, and each entry was then written from the organiser's own page where it could be read. Anything that couldn't be confirmed says so.
+- **Closing in the next month:** NFI's rural internship and Tata Capital Pankh (Dec 31), Jane Street's Bridge and INSIGHT London (Jan 3), Max Planck demographic research in Rostock (Jan 4), Yenching Global Symposium (Jan 11, flights covered), Vienna BioCenter Summer School (Jan 11), Santa Fe Institute (Jan 13, $7,000 with housing), KTH's India scholarship (Jan 15).
+- **Research in India** gained 28 entries, including CMI, S. N. Bose Centre, IUAC, NCPOR, Bose Institute, IIT Tirupati, IIT Goa and BITS Goa. **Study abroad** gained 29, including UCL's Global Master's Scholarship (five places kept for India) and ENS de Lyon.
+- **Law, writing, film and engineering students** have far more to enter: six moot courts, writing prizes, student film awards and vehicle-design contests.
+- About 20 entries whose deadlines passed or changed this week have their next dates, and five events that finished rolled to 2027. Entrepreneur First and Jane Street opened new rounds.
+- Corrected: Google's free plan for Indian students is now AI Plus with 400 GB (redeem by Dec 31); KubeCon India and Open Source Summit India are now one event, Open Nexus India (Sep 9–10, Bengaluru); picoCTF is now CyLab Prime CTF (Mar 10–17); Tryst and Techkriti moved to January.
+- **Hiring now** watches 80 more companies, 342 in all, including LinkedIn, Samsung, Cisco, Visa, Red Hat, AlphaGrep and S&P Global. Companies on Workday are read a few at a time so that a busy server no longer leaves some of them empty for weeks.
+
+## 2026-12-14: When to start, what fits you, and shortlists
+
+- **When to start.** Every dated entry now has a start-by date, counted back from the deadline by the slowest thing it asks for (four weeks for recommendation letters, three for a statement). It's an estimate and says so. Sort opportunities by it, or switch the Deadlines page to it.
+- **What fits you.** Change "I'm an undergrad and I'm into software" once and the site remembers: the home page shows what to start on first, Opportunities gets a "Fits me" button, and each entry says whether it looks open to you. It stays in your browser. There's no account and nothing is sent anywhere.
+- **Calendar, without signing in.** Add one deadline to Google Calendar, or follow a calendar of your saved list, your stage and field, or everything. Dates we change should change there too. The feed is `api/calendar.js`.
+- **Saved is now a plan.** It works out what to do next across everything you've saved, and shared work shows up once: one "Ask for recommendation letters" for five programs. Tick things off, or take the whole list to another device with a link.
+- **Shortlists.** Seven short lists as cards you can swipe, save, send or download as pictures, plus 22 [labs in India](internships/labs-india.md) whose own site says how they take interns.
+- **Easier to find.** Search engines and AI assistants can now read every page without running the site: full text, structured data, `llms.txt`, dated sitemap entries, and a ping to IndexNow when pages change.
+- IIT Hyderabad's SURE is tagged as a stipend, not fully funded: interns pay their own mess charges.
+
 ## 2026-12-14: December sweep
 
 - 32 deadlines that had passed were rolled to their next cycle (`Next: ~Mon 2027`). Recurring programs stay listed.

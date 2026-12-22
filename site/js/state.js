@@ -76,7 +76,51 @@ export function addSaved(ids) {
 export function clearSaved() { setSaved([]); emit(); }
 
 // Saving in one tab shows up in the others.
-window.addEventListener('storage', (e) => { if (e.key === SAVED_KEY) emit(); });
+window.addEventListener('storage', (e) => { if (e.key === SAVED_KEY || e.key === DONE_KEY) emit(); });
+
+// ------------------------------------------------------------------ you, and what you've finished
+// Both stay in this browser. There's no account, and nothing here is ever sent anywhere.
+const ME_KEY = 'undumployed:me';
+const DONE_KEY = 'undumployed:done';
+const held = {}; // when storage is blocked, the visit still works
+function read(key, fallback) {
+  if (!storageOk) return held[key] ?? fallback;
+  try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
+}
+function write(key, value) {
+  held[key] = value;
+  if (!storageOk) return;
+  try { if (value === null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify(value)); } catch { /* kept for this visit */ }
+}
+/** { stage: 'ug', field: 'cs' } or null. field is '' when anything goes. */
+export function getMe() { const m = read(ME_KEY, null); return m && typeof m.stage === 'string' ? { stage: m.stage, field: m.field || '' } : null; }
+export function setMe(me) { write(ME_KEY, me); window.dispatchEvent(new Event('mechange')); }
+
+/** Finished steps, as "entry-address|step". */
+export function getDone() { const d = read(DONE_KEY, []); return new Set(Array.isArray(d) ? d : []); }
+export function setDone(keys, on) {
+  const d = getDone();
+  for (const k of keys) { if (on) d.add(k); else d.delete(k); }
+  write(DONE_KEY, [...d]);
+  emit();
+}
+
+// A link that carries everything to another device. It sits after the #, which browsers never send to the server.
+export function packLink() {
+  const json = JSON.stringify({ s: getSaved(), m: getMe(), d: [...getDone()] });
+  const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(json))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  return `${location.origin}/saved#take=${b64}`;
+}
+export function unpack(hash) {
+  const m = /^#take=([\w-]+)$/.exec(hash || '');
+  if (!m) return null;
+  try {
+    const bytes = Uint8Array.from(atob(m[1].replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
+    const v = JSON.parse(new TextDecoder().decode(bytes));
+    const strings = (a) => (Array.isArray(a) ? a.filter((x) => typeof x === 'string') : []);
+    return { saved: strings(v.s), me: v.m && typeof v.m.stage === 'string' ? v.m : null, done: strings(v.d) };
+  } catch { return null; }
+}
 
 // ------------------------------------------------------------------ theme
 export function getTheme() { return document.documentElement.getAttribute('data-theme') || 'golden'; }

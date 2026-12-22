@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "paid-summer-research-abroad",
+    "name": "A summer abroad, paid",
+    "title": "Paid summer research internships abroad for Indian students",
+    "sub": "Labs that pay you to come, and take students enrolled in India.",
+    "mood": "dusk",
+    "picks": [
+      ["cern-summer-student-programme", "Around 300 places. You need six finished semesters and two referees, so ask them this week."],
+      ["vienna-biocenter-summer-school", "Life sciences. Their page names third and fourth-year Indian BTech students, and they pay your visa costs too."],
+      ["perimeter-psi-start", "For people who like their physics on paper. About 30 places."],
+      ["kupcinet-getz-weizmann", "Very small cohorts in the natural sciences. Check travel advice before you accept."],
+      ["desy-summer-student-programme", "Quieter than CERN, with a free hostel and similar lectures."],
+      ["aalto-asci-summer-research", "An actual salary in Finland. Apply to named projects, not to the school."],
+      ["oist-research-internship", "Okinawa, for four to six months. Plan it around a semester, not a summer."],
+      ["santa-fe-institute-undergraduate-complexity-research", "$7,000 with housing and meals, for people who like maths and messy systems. Final-years graduating before August can’t go."]
+    ]
+  },
+  {
+    "slug": "summer-research-in-india",
+    "name": "A research summer in India",
+    "title": "Summer research internships in India: IITs, TIFR, JNCASR and more",
+    "sub": "Programs with an open form. You don’t need to know a professor first.",
+    "mood": "night",
+    "picks": [
+      ["jncasr-summer-research-fellowship-srfp", "₹12,500 a month. The small fee keeps casual applicants away, which helps your odds."],
+      ["tifr-hyderabad-vsrp", "Closes early, at the end of January. Sort out referees in December."],
+      ["iit-kanpur-surge", "A CGPA around 8 is typical. Read the offer carefully, because one category is self-funded."],
+      ["iit-gandhinagar-srip", "Every discipline. Pick projects that match what you’ve studied, and say so."],
+      ["iit-roorkee-spark", "CS and AI projects are packed. Civil, earth sciences and materials are easier to get."],
+      ["iit-hyderabad-sure", "Your college has to sign a letter in their format, so start with that."],
+      ["iit-kharagpur-grishma", "Up to ₹22,000 a month, and it opens in April, after the others have replied."],
+      ["iit-bombay-trust-lab-summer-internship", "For security people. Small, and less crowded than the big names."]
+    ]
+  },
+  {
+    "slug": "masters-abroad-fully-funded",
+    "name": "A master’s, paid for",
+    "title": "Fully funded master’s scholarships abroad for Indian students",
+    "sub": "Tuition and living costs, not a discount. Each has a catch worth knowing early.",
+    "mood": "dusk",
+    "picks": [
+      ["gates-cambridge-scholarship", "Departments shortlist on academics first. About 1 to 2 in 100 get it."],
+      ["weidenfeld-hoffmann-scholarships-oxford", "Rewards people with a clear plan for what they’ll do back home."],
+      ["erasmus-mundus-joint-masters", "Two or more countries in one degree. You can apply to three programmes."],
+      ["stipendium-hungaricum-hungary", "Two applications, and people forget the second one. Both count."],
+      ["inlaks-shivdasani-scholarship", "Up to $120,000, but not for business, computer science or most engineering."],
+      ["gks-global-korea-scholarship", "Embassy or university track. You only get to use one, so choose before you start."],
+      ["mext-scholarship-japan", "You’ll need a Japanese professor’s yes, so start emailing in May."],
+      ["knight-hennessy-scholars", "Stanford. You have to win the department’s admission separately."]
+    ]
+  },
+  {
+    "slug": "get-paid-for-open-source",
+    "name": "Get paid to write open source",
+    "title": "Paid open source programs for students: GSoC, LFX, Outreachy and others",
+    "sub": "Remote, paid, and open to students in India. All of them reward showing up early.",
+    "mood": "storm",
+    "picks": [
+      ["google-summer-of-code-gsoc", "Turning up in March without a merged pull request almost never works. Start now."],
+      ["lfx-mentorship", "Apply to three to five projects, not one. The warm-up task is the test."],
+      ["outreachy", "$7,000. The first essay is the real gate, so don’t rush it."],
+      ["summer-of-bitcoin", "You don’t have to care about trading. There’s a design track too."],
+      ["igalia-coding-experience", "Tiny intake, and you’d be working on real browsers."],
+      ["open-source-promotion-plan-ospp", "Hundreds of projects, less talked about here. It overlaps with GSoC, so choose."]
+    ]
+  },
+  {
+    "slug": "not-an-engineer",
+    "name": "Not an engineer? Good",
+    "title": "Internships and fellowships in India for non-engineering students",
+    "sub": "Policy, law, economics, teaching, newsrooms.",
+    "mood": "dusk",
+    "picks": [
+      ["yenching-global-symposium-2027", "A few days in Beijing with flights covered. Any subject, final year onwards."],
+      ["young-india-fellowship", "Any degree. It’s a paid diploma with scholarships, so check what you’d owe."],
+      ["teach-for-india-fellowship", "Two years of full-time teaching, with a salary. It’s hard, and they say so."],
+      ["gandhi-fellowship", "Two years working inside district administrations, mostly rural. For people who mean it."],
+      ["mospi-national-internship-in-official-statistics-nios", "₹10,000 a month, chosen on marks and the office you pick."],
+      ["mea-internship-programme", "The foreign ministry. Merit lists are by state, so small towns have a real shot."],
+      ["j-pal-south-asia-ra--summer-interns", "For people who like fieldwork and spreadsheets equally."],
+      ["law-firms-cam-azb-sam-trilegal-khaitan", "Apply six to twelve months ahead. Tier-2 firms are more open and teach as much."]
+    ]
+  },
+  {
+    "slug": "for-women",
+    "name": "For women",
+    "title": "Scholarships and programs for women students in India",
+    "sub": "Scholarships, conference money and first steps in tech and finance.",
+    "mood": "night",
+    "picks": [
+      ["aicte-pragati-and-saksham-scholarships", "₹50,000 a year. Your college has to verify it, so apply and then chase them."],
+      ["azim-premji-scholarship", "₹30,000 a year if you went to a government school. It isn’t about marks."],
+      ["outreachy", "A paid remote internship in open source. Take your time over the essays."],
+      ["jane-street-insight-wise-focus-bridge", "A few days inside a trading firm, with travel and stay covered. Small cohorts."],
+      ["acm-w-scholarships-for-conference-attendance", "Up to $1,200 to attend a computing conference."],
+      ["british-council-women-in-stem-scholarships", "A full master’s in the UK. Wait until India is on this year’s list."],
+      ["talentsprint-we-google", "First-years only, with a fee waiver and ₹1 lakh."],
+      ["kotak-kanya-scholarship", "Up to ₹1.5 lakh a year until you graduate. 75% in Class 12."]
+    ]
+  },
+  {
+    "slug": "still-in-school",
+    "name": "Still in school?",
+    "title": "Competitions and scholarships for school students in India, Class 8 to 12",
+    "sub": "You don’t have to wait for college.",
+    "mood": "storm",
+    "picks": [
+      ["olympiad-pathway-hbcse", "Easy to register for, hard to clear. Class 9 is the right time to begin."],
+      ["indian-computing-olympiad-zco--zio--inoi", "If you already like coding puzzles, this is the ladder to climb."],
+      ["diamond-challenge", "A business idea with two to four friends, all aged 14 to 18."],
+      ["nss-gerard-k-oneill-space-settlement-contest", "Design a place for people to live in space. On paper, any team size."],
+      ["non-trivial-fellowship", "Pick a problem that matters and get help working on it. Ages 14 to 20."],
+      ["iris-national-fair-india", "A real experiment beats a fancy app here. Winners go to ISEF."],
+      ["yuvika-isro", "Two weeks with ISRO. Only for Class 9."],
+      ["vidyadhan-scholarship", "Money for Class 11 and 12 and then your degree, if family income is low."]
+    ]
+  }
+]

@@ -25,8 +25,8 @@
 | [Gates Cambridge](#gates-cambridge-scholarship) | **Jan 6, 2027** (courses with the later funding deadline; the **Dec 8, 2026** round has closed) | ✅ Full | PhD / master's, any country | PG / PhD |
 | [Harding Distinguished Scholars (Cambridge)](#harding-distinguished-postgraduate-scholars-cambridge) | **Jan 6, 2027** (PhD courses with the later funding deadline; the **Dec 8, 2026** round has closed) | ✅ Full | PhD, any field | PhD |
 | [Cambridge Trust / Nehru Trust](#cambridge-trust--jawaharlal-nehru-memorial-scholarships) | **Jan 6, 2027** (courses with the later funding deadline; the **Dec 8, 2026** round has closed) | ✅ Full / partial | Master's & PhD; Nehru = Indian PhD | PG / PhD |
-| [EPFL Excellence Fellowship](#epfl-masters-excellence-fellowships) | **Dec 15, 2026** | ✅ CHF 10k/sem | Master's, top results | PG |
-| [MBZUAI](#mbzuai-full-scholarship-abu-dhabi) | **Dec 15, 2026** (5 PM GST, most programmes) · **Jan 22, 2027** (Computational Biology) | ✅ PhD funded; MSc only with an assistantship / merit award | MSc / PhD in AI | PG / PhD |
+| [EPFL Excellence Fellowship](#epfl-masters-excellence-fellowships) | Next: `~Dec 2027` (2027 entry closed Dec 15) | ✅ CHF 10k/sem | Master's, top results | PG |
+| [MBZUAI](#mbzuai-full-scholarship-abu-dhabi) | **Jan 22, 2027** (Computational Biology only; the other programmes closed Dec 15, next `~Dec 2027`) | ✅ PhD funded; MSc only with an assistantship / merit award | MSc / PhD in AI | PG / PhD |
 | [Weidenfeld-Hoffmann (Oxford)](#weidenfeld-hoffmann-scholarships-oxford) | Your course's Dec or Jan deadline (e.g. **Jan 6, 2027** for the Saïd MBA/MFE; some courses closed Dec 1-2) | ✅ Full | Master's, leadership, developing countries | PG |
 | [Reach Oxford](#reach-oxford-scholarship) | **Jan 26, 2027** (needs an Oxford offer; UCAS by Oct 15, 2026) | ✅ Full | UG, OECD-DAC aid countries incl. India | HS |
 | [Heinrich Böll Foundation](#heinrich-böll-foundation-scholarship) | **Jan 15–Mar 1, 2027** (spring) · **Jul 15–Sep 1, 2027** (fall) | ✅ €992–1,300/mo | Master's / PhD in Germany, DAC countries | PG / PhD |
@@ -37,12 +37,12 @@
 | [DAAD Research Grants (Doctoral)](#daad-research-grants-doctoral-programmes-in-germany) | Next: ~Nov 2027 | ✅ €1,300/mo | PhD in Germany | PhD |
 | [Erasmus Mundus Joint Masters](#erasmus-mundus-joint-masters) | `~Dec 2026–Feb 2027` (per programme; many still open) | ✅ €1,400/mo + tuition | Any bachelor's graduate | PG |
 | [Hong Kong UG entrance scholarships](#hong-kong-undergraduate-entrance-scholarships) | `~Jan 2027` (with admission; most rounds close Dec–Jan) | ✅ Full–partial | Class 12, top scores | HS |
-| [SINGA (A*STAR)](#singa-singapore-international-graduate-award) | `~Dec 1, 2026` (Aug 2027 intake) / `~Jun 1, 2027` (Jan 2028) | ✅ S$2,700–3,200/mo | PhD, STEM | PhD |
+| [SINGA (A*STAR)](#singa-singapore-international-graduate-award) | `~Jun 1, 2027` (Jan 2028 intake, A*STAR and NTU only) | ✅ S$2,700–3,200/mo | PhD, STEM | PhD |
 | [Yale World Fellows](#yale-world-fellows) | Next: `~Dec 2027` (2027 program closed **Dec 2, 2026**) | ✅ Full + stipend | Mid-career, 5–25 yrs exp | PG |
 | [NUS / NTU Research Scholarships](#nus--ntu-research-scholarships) | NTU **Jan 31, 2027** (most schools; Dec 31 for RSIS and LKCMedicine, Nov 15 for arts, humanities, social sciences, communication) · NUS by faculty, many closed Nov-Dec 2026 · `~May–Jun 2027` (Jan 2028) | ✅ S$2,200–3,000/mo + tuition | PhD, STEM & others | PhD |
 | [Clarendon (Oxford)](#clarendon-fund-oxford) | `~Dec 2026–Jan 2027` (your course's Dec or Jan deadline: many close Jan 6-27, 2027; some Dec 1-2 courses have closed) | ✅ Full | Any Oxford master's / DPhil | PG / PhD |
 | [Felix Scholarship](#felix-scholarship-oxford--reading--soas) | Oxford: your course's Dec/Jan deadline · Reading `~Jan 28, 2027` · SOAS `~Feb 26, 2027` | ✅ Full | Indian citizen, financial need, under 30 | PG / PhD |
-| [Oxford-Pershing Square (1+1 MBA)](#oxford-pershing-square-graduate-scholarships) | `~Dec 2026–Jan 2027` (master's course deadline) | ✅ Full | 1+1 MBA, social impact | PG |
+| [Oxford-Pershing Square (1+1 MBA)](#oxford-pershing-square-graduate-scholarships) | `~Jan 6, 2027` (check your master's course date too) | ✅ Full | 1+1 MBA, social impact | PG |
 | [Commonwealth Shared](#commonwealth-shared-scholarships) | Next: `~Oct–Dec 2027` (2027-28 round closed **Dec 10, 2026**) | ✅ Full | Indian citizen, dev-related master's | PG |
 | [Eiffel Excellence (France)](#eiffel-excellence-scholarship-france) | **Jan 6, 2027** (institutions submit to Campus France; ask your French school for its internal date) | ✅ €1,181–1,400/mo | Master's ≤29 / PhD ≤35 | PG / PhD |
 | [KAUST Fellowship](#kaust-fellowship-saudi-arabia) | `~Jan 3, 2027` (Fall 2027 Round 2; KAUST says dates are tentative) | ✅ Full + $20–30k/yr | MS / PhD, STEM | PG / PhD |
@@ -76,6 +76,35 @@
 | [Schwarzman Scholars](#schwarzman-scholars) | Next: `~Apr–Sep 2027` (Class of 2028-29) | ✅ Full | 18–28, any field, bachelor's | PG |
 | [Rhodes Scholarship (India)](#rhodes-scholarship-india) | Next: `~Jun–Jul 2027` (2026 closed Jul 23) | ✅ Full | Indian citizen, 18–23 (≤27 w/ late UG) | PG |
 | [Fulbright-Nehru Doctoral Research](#fulbright-nehru-doctoral-research-fellowships) | Next: `~Jul 1, 2027` (for 2028-29) | ✅ Full | Registered PhD in India | PhD |
+| [National Overseas Scholarship (SC and ST students)](#national-overseas-scholarship-sc-and-st-students) | Next: ~May 2027 | ✅ Tuition + US$15,400/yr | Indian SC, ST and some other groups, income capped | PG / PhD |
+| [Czech Government Scholarships for Indians](#czech-government-scholarships-for-indians) | **Jan 29, 2027** | ✅ CZK 12,000–13,000/mo | Indian students, graduates, PhD candidates | UG / PG |
+| [TaiwanICDF Higher Education Scholarship](#taiwanicdf-higher-education-scholarship) | **Mar 15, 2027** | ✅ Tuition, housing, NT$18–20k/mo, airfare | Indians for master's / PhD | PG / PhD |
+| [CAS-ANSO Scholarship (China)](#cas-anso-scholarship-china) | **Feb 28, 2027** | ✅ Tuition + CNY 3,000–7,000/mo | Non-Chinese, master's / PhD in science and tech | PG / PhD |
+| [Ertegun Scholarship (Oxford Humanities)](#ertegun-scholarship-oxford-humanities) | `~Jan 2027` | ✅ Fees + £21,805/yr | Humanities master's / DPhil, any nationality | PG / PhD |
+| [McCall MacBain Scholarships (McGill)](#mccall-macbain-scholarships-mcgill) | Next: ~Aug 2027 | ✅ Full | Master's applicants to McGill, about 30 or younger | PG |
+| [Aalto University Excellence Scholarship](#aalto-university-excellence-scholarship) | **Jan 5, 2027** | ✅ Tuition waiver | Non-EU/EEA master's applicants | PG |
+| [University of Helsinki Master's Scholarships](#university-of-helsinki-masters-scholarships) | **Jan 19, 2027** | ✅ 50–100% tuition | Non-EU/EEA master's applicants | PG |
+| [KTH Scholarship and KTH India Scholarship](#kth-scholarship-and-kth-india-scholarship) | **Jan 15, 2027** | ✅ Tuition | Fee-paying master's applicants | PG |
+| [Uppsala University Global Scholarship](#uppsala-university-global-scholarship) | **Feb 1, 2027** | ✅ Full tuition | Non-EU/EEA master's applicants | PG |
+| [Leiden University Excellence Scholarship (LExS)](#leiden-university-excellence-scholarship-lexs) | Next: ~Dec 2027 | ✅ €10,000–19,000 off tuition | Non-EEA master's applicants | PG |
+| [TU Delft Justus & Louise van Effen Scholarship](#tu-delft-justus--louise-van-effen-scholarship) | Next: ~Dec 2027 | ✅ Full | Top international MSc applicants | PG |
+| [University of Twente Scholarship (UTS)](#university-of-twente-scholarship-uts) | **Apr 1, 2027** | ✅ €3,000–22,000 | Non-EU/EEA master's, India eligible | PG |
+| [Maastricht NL-High Potential Scholarship](#maastricht-nl-high-potential-scholarship) | Next: ~Dec 2027 | ✅ Full | Non-EU master's, 35 or younger | PG |
+| [Université Paris-Saclay International Master's Scholarships](#université-paris-saclay-international-masters-scholarships) | `~Mar 2027` | ✅ €10,000/yr | Foreign master's applicants under 30, new to France | PG |
+| [ENS de Lyon Ampère Excellence Scholarships](#ens-de-lyon-ampère-excellence-scholarships) | **Jan 22, 2027** | ✅ €1,000/mo | International master's applicants | PG |
+| [Émile Boutmy Scholarship (Sciences Po)](#émile-boutmy-scholarship-sciences-po) | **Jan 13, 2027** (undergraduate) | ✅ Part or full tuition | Non-EU first-time applicants | UG / PG |
+| [Politecnico di Milano Merit Scholarships](#politecnico-di-milano-merit-scholarships) | Next: ~Dec 2027 | ✅ Tuition + up to €10,000/yr | International MSc applicants | PG |
+| [Padua International Excellence Scholarships](#padua-international-excellence-scholarships) | `~Mar 2027` | ✅ €8,000/yr + tuition | International bachelor's / master's applicants | UG / PG |
+| [Geneva Graduate Institute Financial Aid](#geneva-graduate-institute-financial-aid) | **Jan 14, 2027** | ✅ Up to CHF 20,000/yr | Master's and PhD in international affairs | PG / PhD |
+| [University of Lausanne (UNIL) Master's Scholarship](#university-of-lausanne-unil-masters-scholarship) | Next: ~Nov 2027 | ✅ CHF 1,600/mo | Graduates of foreign universities | PG |
+| [Think Big Scholarships (University of Bristol)](#think-big-scholarships-university-of-bristol) | **Mar 19, 2027** | ✅ £3,000–26,000 | Overseas UG and master's applicants | UG / PG |
+| [UCL Global Master's Scholarship](#ucl-global-masters-scholarship) | **May 6, 2027** | ✅ £15,000 | Overseas master's, lower-income; India places | PG |
+| [UCD Global Excellence Scholarship](#ucd-global-excellence-scholarship) | **Feb 28, 2027** (master's) · **Mar 31, 2027** (UG) | ✅ 50% or 100% tuition | International offer holders | UG / PG |
+| [NUS / NTU Science & Technology Undergraduate Scholarship](#nus--ntu-science--technology-undergraduate-scholarship) | `~Feb 2027` (with admission) | ✅ Full | Asian citizens, computing, engineering, science | UG |
+| [Duke Kunshan University Full Scholarship](#duke-kunshan-university-full-scholarship) | **Jan 4, 2027** | ✅ Full | Class 12, high financial need | UG |
+| [UBC International Scholars Program](#ubc-international-scholars-program) | Next: ~Nov 2027 | ✅ Need-based, up to full | Class 12, school-nominated, financial need | UG |
+| [Quad Fellowship](#quad-fellowship) | ⚠️ Unverified: next dates not announced | ✅ US$40,000 (last published) | Indians in STEM master's / PhD in the US or Japan | PG / PhD |
+| [AAUW International Fellowships (women)](#aauw-international-fellowships-women) | Next: ~Sep 2027 | ✅ US$20,000–25,000 | Non-US women, STEM master's / doctorate | PG / PhD |
 
 ---
 
@@ -281,6 +310,26 @@
 
 ---
 
+### Quad Fellowship
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai,ee,mech,civil,physics,math,chem,bio; region=global; funding=prize; citizenship=any; format=in-person -->
+> **Type:** STEM graduate fellowship backed by the Quad governments | **Location:** US and Japan universities | **Funded:** ✅ One-time US$40,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: the official apply page still shows only the closed 2025-26 round. Sign up for updates before planning around it |
+| Duration | Graduate programme |
+| Who | Citizens or permanent residents of India, the US, Japan, Australia or ASEAN, applying to or enrolled in eligible STEM master's or PhD programmes (the FAQ describes US study; Japan was added in 2025) |
+| Stipend | US$40,000 towards academic expenses, can be combined with other awards |
+| Stage | PG / PhD |
+
+**What it is:** Run by IIE, with a cohort programme on science and society alongside the money.
+
+**Reality check:** You need to have applied to an eligible graduate programme by the time you apply, so this is not a way to choose a university first.
+
+**Apply:** [quadfellowship.org](https://www.quadfellowship.org/apply)
+
+---
+
 ## UK
 
 ### Commonwealth Master's & PhD Scholarships
@@ -389,7 +438,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 2026–Jan 2027` (your partner master's course deadline; separate 1+1 MBA and scholarship indication) |
+| Deadline | `~Jan 6, 2027` for the MBA side (check it on the Saïd page), plus your partner master's course deadline, which can be in December or January. You also mark the 1+1 MBA and the scholarship on the form |
 | Duration | 2 years |
 | Who | Applicants to Oxford's 1+1 MBA who want to tackle a large-scale social problem; any nationality |
 | Stipend | Full fees for both degrees + living stipend |
@@ -523,6 +572,66 @@
 
 ---
 
+### Ertegun Scholarship (Oxford Humanities)
+<!-- tags: stage=pg,phd; field=humanities; region=uk; funding=full; citizenship=any; format=in-person -->
+> **Type:** Full scholarship for Oxford humanities degrees | **Location:** Oxford, UK | **Funded:** ✅ Course fees + £21,805/yr (2026-27 rate)
+
+| Field | Details |
+|-------|---------|
+| Deadline | `~Jan 2027`: your course's early January deadline, even if the course itself closes later (a few area studies courses differ) |
+| Duration | Full fee period of the course |
+| Who | New applicants to eligible full-time Oxford courses in literature, history, languages, philosophy, classics, music, theology and related fields; any nationality |
+| Stipend | All course fees plus a living grant, and a study space at Ertegun House |
+| Stage | PG / PhD |
+
+**What it is:** Up to about 15 awards a year. You select it in the Oxford application and upload a short supporting statement.
+
+**Reality check:** The programme itself reports a success rate of about 1.5% for master's applicants. Without the supporting statement the application is not reviewed.
+
+**Apply:** [ertegun.ox.ac.uk](https://www.ertegun.ox.ac.uk/scholarships)
+
+---
+
+### Think Big Scholarships (University of Bristol)
+<!-- tags: stage=hs,pg; field=any; region=uk; funding=prize; citizenship=any; format=in-person -->
+> **Type:** University tuition scholarship | **Location:** Bristol, UK | **Funded:** ✅ £6,500–13,000 (UG) or £3,000–26,000 (PG)
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Mar 19, 2027**, 1pm UK (you need an application ID and an offer by then) |
+| Duration | Up to 4 years (UG), first year (PG) |
+| Who | Overseas fee-status applicants to eligible bachelor's and full-time master's |
+| Stipend | A tuition discount, not living money |
+| Stage | UG / PG |
+
+**What it is:** One form considers you for the central award and the faculty and donor awards. Outcomes come in early May.
+
+**Reality check:** An application without a Bristol offer by the closing date is withdrawn, so apply for the course early.
+
+**Apply:** [bristol.ac.uk](https://www.bristol.ac.uk/international/fees-finance/scholarships)
+
+---
+
+### UCL Global Master's Scholarship
+<!-- tags: stage=pg; field=any; region=uk; funding=prize; citizenship=any; format=in-person -->
+> **Type:** Need-based master's scholarship | **Location:** London, UK | **Funded:** ✅ £15,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | **May 6, 2027**, 5pm UK (complete admission application first; offer needed by May 22) |
+| Duration | One year (split over two for two-year courses) |
+| Who | Overseas fee payers from lower-income households applying for a full-time taught master's |
+| Stipend | £15,000, one off |
+| Stage | PG |
+
+**What it is:** Up to 85 awards for 2027/28, five of them reserved for students from India.
+
+**Reality check:** It is judged on financial need, and £15,000 covers only part of London fees and rent.
+
+**Apply:** [ucl.ac.uk](https://www.ucl.ac.uk/scholarships/UCL-global-masters-scholarship)
+
+---
+
 ## USA & Canada
 
 ### Fulbright-Nehru Doctoral Research Fellowships
@@ -562,6 +671,46 @@
 **Reality check:** Apply early (Dec–Jan) to the PhD program and ask the department if they nominate for OTS.
 
 **Apply:** Via each Ontario university's graduate school, e.g. [UofT OTS page](https://www.sgs.utoronto.ca/awards/ontario-trillium-scholarship/)
+
+---
+
+### McCall MacBain Scholarships (McGill)
+<!-- tags: stage=ug,pg,grad; field=any; region=north-america; funding=full; citizenship=any; gates=nomination,age-limit; format=in-person -->
+> **Type:** Leadership scholarship for a McGill master's or professional degree | **Location:** Montreal, Canada | **Funded:** ✅ Full scholarship; 10 reserved for international applicants
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Aug 2027 (the international deadline for 2027 entry was Aug 19, 2026) |
+| Duration | Length of the McGill programme |
+| Who | Final-year students, graduates of the last five years, or older graduates aged 30 or under. Most international applicants need their university to endorse them |
+| Stipend | Full scholarship; finalist awards of CAD 20,000 a year and regional awards also exist |
+| Stage | PG |
+
+**What it is:** A character and leadership scholarship with mentoring and a cohort programme. You apply for the scholarship about a year before the degree starts, then apply to McGill separately.
+
+**Reality check:** IIT Delhi, IIT Madras, Delhi University, St. Stephen's, Ashoka, Anna University and VIT are listed outreach universities. Everyone else has to get an endorsement from their institution, so ask early.
+
+**Apply:** [mccallmacbainscholars.org](https://mccallmacbainscholars.org/apply/)
+
+---
+
+### AAUW International Fellowships (women)
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai,ee,mech,civil,physics,math,chem,bio; region=global; funding=prize; citizenship=any; gates=women-only; format=in-person -->
+> **Type:** Fellowship for women in graduate STEM | **Location:** US or other accredited universities | **Funded:** ✅ US$20,000 (master's) or US$25,000 (doctorate)
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Sep 2027 (2027-28 ran Aug 17 to Sep 17, 2026) |
+| Duration | One academic year |
+| Who | Women who are not US citizens or permanent residents, with a bachelor's-equivalent degree, GPA 3.5/4, admitted or enrolled in a first master's or doctorate in STEM |
+| Stipend | Paid in two halves |
+| Stage | PG / PhD |
+
+**What it is:** A merit award you apply for in the September before the funded year, while your admissions are still coming in or during the degree.
+
+**Reality check:** The application closes before most January admission results, so read the admission rule and apply for programmes early.
+
+**Apply:** [aauw.org](https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/)
 
 ---
 
@@ -766,7 +915,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 15, 2026** (external applicants, via the master's application in IS-Academia) |
+| Deadline | Next: `~Dec 2027`. The deadline for 2027 entry was Dec 15, 2026 (external applicants, via the master's application in IS-Academia) |
 | Duration | Master's (renewal needs 50 ECTS + 5.0/6.0 average) |
 | Who | Remarkable academic results + extracurricular distinction; any nationality |
 | Stipend | CHF 10,000/semester (≈₹10 lakh); on-campus housing help |
@@ -936,6 +1085,346 @@
 
 ---
 
+### Czech Government Scholarships for Indians
+<!-- tags: stage=ug,pg,phd; field=any; region=europe; funding=stipend; citizenship=indian-only; format=in-person -->
+> **Type:** Government scholarship for a study or research stay | **Location:** Czech public universities | **Funded:** ✅ CZK 12,000–13,000/month, no tuition for the stay
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 29, 2027** (paper application must reach the Czech Embassy in New Delhi) |
+| Duration | Up to 10 months, academic year 2027-28 |
+| Who | Under the India–Czech bilateral agreement: university students, graduates and PhD candidates |
+| Stipend | CZK 12,000/month (graduate) or CZK 13,000 (postgraduate), subsidised dorm and meals, no visa fee. Airfare and insurance are not covered |
+| Stage | UG / PG |
+
+**What it is:** A funded stay of up to 10 months at a Czech public university for study or research. You apply on paper to the embassy first; shortlisted people are then sent the online link.
+
+**Reality check:** There are only three awards. It is a visiting stay, not a full degree, and originals must physically reach Delhi by the deadline.
+
+**Apply:** [mzv.gov.cz](https://mzv.gov.cz/newdelhi/en/pr/education/government_scholarships_for_indian_3.html)
+
+---
+
+### Aalto University Excellence Scholarship
+<!-- tags: stage=pg; field=cs,ai,ee,mech,civil,business,design,econ; region=europe; funding=prize; citizenship=any; format=in-person -->
+> **Type:** University tuition scholarship | **Location:** Espoo, Finland | **Funded:** ✅ Tuition fee waiver only
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 5, 2027** (master's application; documents by Jan 12) |
+| Duration | Master's programme |
+| Who | Non-EU/EEA applicants who pay tuition, applying for an Aalto master's |
+| Stipend | Tuition waiver. No living costs (Aalto puts these at €800 a month or more) |
+| Stage | PG |
+
+**What it is:** You answer yes to the scholarship question on the admission form; there is no other application. Results arrive with the admission decision on Mar 30.
+
+**Reality check:** Aalto calls the number very limited and some programmes give none. You cannot ask for it after the window closes.
+
+**Apply:** [aalto.fi](https://www.aalto.fi/en/admission-services/apply-to-masters-programmes)
+
+---
+
+### University of Helsinki Master's Scholarships
+<!-- tags: stage=pg; field=any; region=europe; funding=prize; citizenship=any; format=in-person -->
+> **Type:** University tuition scholarship | **Location:** Helsinki, Finland | **Funded:** ✅ 50% or 100% tuition waiver
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 19, 2027** (opens Jan 5; attachments by Jan 26) |
+| Duration | 2 years |
+| Who | Non-EU/EEA applicants to international master's programmes who pay tuition |
+| Stipend | Waiver of half or all of the €13,000–18,000 yearly fee. No living costs |
+| Stage | PG |
+
+**What it is:** You apply for the scholarship on the same form as the master's. The second year depends on full-time progress.
+
+**Reality check:** Most awards are the 50% waiver, so budget for half the fee plus living costs even if you win.
+
+**Apply:** [helsinki.fi](https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme)
+
+---
+
+### KTH Scholarship and KTH India Scholarship
+<!-- tags: stage=pg; field=cs,ai,ee,mech,civil,physics,math,design; region=europe; funding=prize; citizenship=any; format=in-person -->
+> **Type:** University tuition scholarships | **Location:** Stockholm, Sweden | **Funded:** ✅ Tuition for both years (KTH Scholarship)
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 15, 2027** (KTH Scholarship; opened Dec 1, 2026, results Apr 1) |
+| Duration | 1 or 2 years |
+| Who | Fee-paying students with a KTH master's as first priority who have paid the application fee. KTH also runs a separate India Scholarship |
+| Stipend | Tuition only; no living costs |
+| Stage | PG |
+
+**What it is:** The main scholarship covers tuition for two years if first-year results hold up. Check the India Scholarship page on the same site for its own terms.
+
+**Reality check:** It counts only for your first-priority programme, so rank carefully.
+
+**Apply:** [kth.se](https://www.kth.se/en/studies/master/admissions/scholarships/scholarship-opportunities-for-master-s-studies-1.860447)
+
+---
+
+### Uppsala University Global Scholarship
+<!-- tags: stage=pg; field=any; region=europe; funding=prize; citizenship=any; format=in-person -->
+> **Type:** University tuition scholarship | **Location:** Uppsala, Sweden | **Funded:** ✅ Full tuition
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Feb 1, 2027** (scholarship form opens Jan 16; apply for the programme by the national admissions deadline first) |
+| Duration | Master's programme |
+| Who | Citizens of countries outside the EU/EEA and Switzerland with a first-priority Uppsala master's |
+| Stipend | Full tuition. No living costs |
+| Stage | PG |
+
+**What it is:** A separate short scholarship application on top of your master's application at universityadmissions.se.
+
+**Reality check:** Uppsala says only about 2% of applicants get one.
+
+**Apply:** [uu.se](https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships)
+
+---
+
+### Leiden University Excellence Scholarship (LExS)
+<!-- tags: stage=pg; field=any; region=europe; funding=prize; citizenship=any; format=in-person -->
+> **Type:** University tuition scholarship | **Location:** Leiden, Netherlands | **Funded:** ✅ €10,000 to €19,000 of the tuition fee
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Dec 2027 (the 2027 entry deadline was Dec 1, 2026) |
+| Duration | Length of the programme |
+| Who | Non-EEA/EFTA passport holders starting most master's programmes in September |
+| Stipend | Five award levels, taken off tuition |
+| Stage | PG |
+
+**What it is:** You submit the master's application first, then the scholarship appears inside the same portal.
+
+**Reality check:** It takes up to 3 working days to submit an admission application, so starting in the last week can lock you out.
+
+**Apply:** [universiteitleiden.nl](https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs)
+
+---
+
+### TU Delft Justus & Louise van Effen Scholarship
+<!-- tags: stage=pg; field=cs,ai,ee,mech,civil,physics,math,design; region=europe; funding=full; citizenship=any; format=in-person -->
+> **Type:** Excellence scholarship for two-year MSc programmes | **Location:** Delft, Netherlands | **Funded:** ✅ Tuition + living contribution (€14,200 in 2026-27)
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Dec 2027 (the 2027 entry deadline was Dec 1, 2026) |
+| Duration | 2 years |
+| Who | International applicants admitted to a regular two-year MSc; roughly top 10% of their graduating class |
+| Stipend | Full tuition plus the yearly living amount set by Dutch immigration |
+| Stage | PG |
+
+**What it is:** 16 full scholarships across faculties. The scholarship form goes in with your MSc application, along with a reference and English score.
+
+**Reality check:** The English test has to be uploaded by the scholarship deadline, so sit IELTS or TOEFL by October. Year two needs 48 of 60 credits.
+
+**Apply:** [tudelft.nl](https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships)
+
+---
+
+### University of Twente Scholarship (UTS)
+<!-- tags: stage=pg; field=any; region=europe; funding=prize; citizenship=any; format=in-person -->
+> **Type:** University scholarship for MSc students | **Location:** Enschede, Netherlands | **Funded:** ✅ €3,000–22,000 for one year
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Apr 1, 2027**, 16:00 CET (form open since Oct 15, 2026; results early May) |
+| Duration | 1 year, with a second possible on two-year programmes |
+| Who | Excellent students from listed non-EU/EEA countries, India included, provisionally admitted to a qualifying UT master's |
+| Stipend | €3,000 to €22,000 |
+| Stage | PG |
+
+**What it is:** A separate scholarship form after you have your admission letter. The same page cycle also handles the €5,000 NL Scholarship at Twente.
+
+**Reality check:** Admission can take weeks, so apply for the programme well before April. You can hold only one UT scholarship.
+
+**Apply:** [utwente.nl](https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/application)
+
+---
+
+### Maastricht NL-High Potential Scholarship
+<!-- tags: stage=pg; field=any; region=europe; funding=full; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Full scholarship for participating master's programmes | **Location:** Maastricht, Netherlands | **Funded:** ✅ Tuition + €20,150 living (13 months) + insurance and visa
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Dec 2027 to have your master's file complete (for 2027 entry the file was due Dec 10, 2026 and the scholarship form Feb 1, 2027) |
+| Duration | 13 or 25 months |
+| Who | Non-EU/EEA, no older than 35 on Sep 1, GPA of at least 7.5/10 (75%) |
+| Stipend | Tuition, €20,150 or €38,750 living, €700 insurance, visa costs. No airfare |
+| Stage | PG |
+
+**What it is:** 18 full awards a year for listed master's programmes.
+
+**Reality check:** The real deadline is the admission file in early December, two months before the scholarship form closes. Maastricht says about 2% of applicants win.
+
+**Apply:** [maastrichtuniversity.nl](https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high)
+
+---
+
+### Université Paris-Saclay International Master's Scholarships
+<!-- tags: stage=pg; field=any; region=europe; funding=stipend; citizenship=any; gates=nomination,age-limit; format=in-person -->
+> **Type:** University master's scholarship | **Location:** Paris-Saclay, France | **Funded:** ✅ €10,000 a year + up to €900 travel and visa
+
+| Field | Details |
+|-------|---------|
+| Deadline | `~Mar 2027` (last year's course coordinators chose candidates by Mar 25, 2026; you must be admitted before that) |
+| Duration | 1 or 2 years |
+| Who | Foreign students under 30, never before enrolled in French higher education, admitted to a Saclay master's (CentraleSupélec and ENS Paris-Saclay included) |
+| Stipend | €1,000 a month, September to June, plus a travel and visa allowance |
+| Stage | PG |
+
+**What it is:** You do not apply directly at first. Programme coordinators pick from admitted students, who then get a link to the application.
+
+**Reality check:** Apply to the master's in the earliest round, because late admits cannot be picked. It cannot be combined with Eiffel.
+
+**Apply:** [universite-paris-saclay.fr](https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program-idex)
+
+---
+
+### ENS de Lyon Ampère Excellence Scholarships
+<!-- tags: stage=pg; field=physics,math,chem,bio,cs,humanities; region=europe; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Merit scholarship for a master's | **Location:** Lyon, France | **Funded:** ✅ €1,000 a month
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 22, 2027**, 11:59pm CET (opened Nov 30, 2026; results mid March). The application form is offline from Dec 18 to Jan 5, so draft your answers now |
+| Duration | One year, renewable for M2 |
+| Who | Non-European students with a foreign degree applying to most ENS de Lyon master's in sciences, arts and social sciences |
+| Stipend | €1,000 a month. Not a tuition or housing award |
+| Stage | PG |
+
+**What it is:** One online form covers the master's application and the scholarship, so this is a low-effort route into a strong French research school.
+
+**Reality check:** Use the ENS form, not Études en France. Some programmes are taught in French, so check the language before applying.
+
+**Apply:** [ens-lyon.fr](https://www.ens-lyon.fr/en/studies/admissions/application-masters-degrees-and-scholarships)
+
+---
+
+### Émile Boutmy Scholarship (Sciences Po)
+<!-- tags: stage=hs,pg; field=policy,econ,law,humanities; region=europe; funding=prize; citizenship=any; format=in-person -->
+> **Type:** Tuition scholarship | **Location:** France | **Funded:** ✅ Full or partial tuition exemption
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 13, 2027** for undergraduate applicants from foreign schools; master's rounds for 2027 closed (next ~Oct to Nov 2027) |
+| Duration | Length of the programme |
+| Who | Non-EU students applying to Sciences Po for the first time, whose household does not file taxes in the EU |
+| Stipend | Tuition exemption only; no living costs |
+| Stage | UG / PG |
+
+**What it is:** Sciences Po's own scholarship for social science students from outside Europe. It is decided along with admission.
+
+**Reality check:** One-year master's programmes and the journalism master's are excluded. Mark the scholarship request when you apply, since you cannot add it later.
+
+**Apply:** [sciencespo.fr](https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship)
+
+---
+
+### Politecnico di Milano Merit Scholarships
+<!-- tags: stage=pg; field=cs,ee,mech,civil,design; region=europe; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Merit scholarship for MSc students | **Location:** Milan and other campuses, Italy | **Funded:** ✅ Tuition waiver, some with €2,500–10,000 a year
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Dec 2027 (2027-28 form closed Dec 15, 2026; admission application had to be in first) |
+| Duration | Per academic year |
+| Who | International applicants to the first year of an English-taught MSc |
+| Stipend | 10 Platinum (€10,000) and 18 Gold (€8,000) awards in Milan, plus smaller and waiver-only awards at other campuses |
+| Stage | PG |
+
+**What it is:** A separate request inside the university portal after you apply for admission. Every tier waives tuition.
+
+**Reality check:** Applying in the early autumn admission round is the only way to be in the running, and it needs a valid English certificate.
+
+**Apply:** [polimi.it](https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships)
+
+---
+
+### Padua International Excellence Scholarships
+<!-- tags: stage=hs,pg; field=any; region=europe; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** University scholarship for English-taught degrees | **Location:** Padua, Italy | **Funded:** ✅ €8,000 a year + tuition waiver
+
+| Field | Details |
+|-------|---------|
+| Deadline | `~Mar 2027` for the remaining degree programmes. Results for open-access degrees starting in 2027-28 are already out, so read the current call before you plan around it |
+| Duration | Up to 3 years (bachelor's) or 2 (master's) |
+| Who | Non-Italians with a foreign school or degree qualification, not already living in Italy |
+| Stipend | €8,000 gross a year and no tuition; you pay only a small regional tax and stamp |
+| Stage | UG / PG |
+
+**What it is:** Up to 73 awards. You are considered through your admission application for an English-taught course.
+
+**Reality check:** In some courses awards can go in the first round, leaving nothing for later applicants. The first payment comes only after you arrive.
+
+**Apply:** [unipd.it](https://www.unipd.it/padua-international-excellence-scholarship-programme)
+
+---
+
+### Geneva Graduate Institute Financial Aid
+<!-- tags: stage=pg,phd; field=policy,econ,law,humanities; region=europe; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Scholarships and fee reductions | **Location:** Geneva, Switzerland | **Funded:** ✅ Up to CHF 20,000 a year; PhD offers come with four years of funding
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 14, 2027** (the only round where master's applicants can request aid) |
+| Duration | 2 years (master's), 4 years (PhD) |
+| Who | Any nationality; master's and PhD applicants in international relations, economics, law, history, anthropology and development |
+| Stipend | Full or partial scholarship up to CHF 20,000 and/or tuition reduction |
+| Stage | PG / PhD |
+
+**What it is:** Aid is requested on the admission form and judged on merit and need.
+
+**Reality check:** Later March and April rounds admit students but give no aid. CHF 20,000 does not cover all of Geneva's living costs.
+
+**Apply:** [graduateinstitute.ch](https://www.graduateinstitute.ch/fees-financial-aid)
+
+---
+
+### University of Lausanne (UNIL) Master's Scholarship
+<!-- tags: stage=pg; field=any; region=europe; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Excellence scholarship for a master's | **Location:** Lausanne, Switzerland | **Funded:** ✅ CHF 1,600 a month
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Nov 2027 (2027-28 closed Nov 1, 2026; the 2028-29 form opens in September 2027) |
+| Duration | Minimum length of the master's |
+| Who | Holders of a foreign bachelor's with outstanding results; some programmes are excluded |
+| Stipend | CHF 1,600 a month, which UNIL says is not full funding |
+| Stage | PG |
+
+**What it is:** About ten awards a year. The scholarship file also serves as your master's application.
+
+**Reality check:** You must apply almost a year ahead. Many courses need French, so check the language of your programme.
+
+**Apply:** [unil.ch](https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html)
+
+---
+
+### UCD Global Excellence Scholarship
+<!-- tags: stage=hs,pg; field=any; region=europe; funding=prize; citizenship=any; format=in-person -->
+> **Type:** University tuition scholarship | **Location:** Dublin, Ireland | **Funded:** ✅ 50% or 100% of tuition
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Feb 28, 2027** for taught master's applicants from India; **Mar 31, 2027** for Indian undergraduates |
+| Duration | Programme length, subject to grades |
+| Who | Non-EU fee payers holding an offer (conditional is fine) for an eligible full-time programme |
+| Stipend | Tuition only |
+| Stage | UG / PG |
+
+**What it is:** A separate application after you get your UCD offer, for undergraduate and taught master's courses starting in September.
+
+**Reality check:** Indian master's applicants have a month less than most of the world. It cannot be stacked with another tuition scholarship.
+
+**Apply:** [ucd.ie](https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships)
+
+---
+
 ## East Asia
 
 ### MEXT Scholarship (Japan)
@@ -1073,6 +1562,46 @@
 
 ---
 
+### TaiwanICDF Higher Education Scholarship
+<!-- tags: stage=pg,phd; field=any; region=east-asia; funding=full; citizenship=any; format=in-person -->
+> **Type:** Full scholarship at partner universities | **Location:** Taiwan | **Funded:** ✅ Tuition, dorm, NT$18,000 (master's) or NT$20,000 (PhD) a month, airfare
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Mar 15, 2027** (window opened Dec 1, 2026; some programmes' own admission deadlines are earlier) |
+| Duration | Up to 2 years (master's) or 4 years (PhD) |
+| Who | Nationals of the 52 listed countries, India included. Bachelor's places are only for Taiwan's diplomatic allies, so Indians apply for master's or PhD |
+| Stipend | Round-trip airfare, tuition, accommodation, insurance, textbooks and a monthly allowance |
+| Stage | PG / PhD |
+
+**What it is:** Run by Taiwan's international development fund for a fixed list of English-taught programmes in areas such as engineering, business, agriculture and public health. It is separate from the Taiwan MOE Scholarship.
+
+**Reality check:** You file two applications, one to TaiwanICDF and one to the university, and only the programmes in the 2027 catalogue count.
+
+**Apply:** [icdf.org.tw](https://www.icdf.org.tw/wSite/ct?ctNode=31566&mp=2&xItem=69338)
+
+---
+
+### CAS-ANSO Scholarship (China)
+<!-- tags: stage=pg,phd; field=cs,ai,ee,mech,civil,physics,math,chem,bio; region=east-asia; funding=full; citizenship=any; gates=age-limit; format=in-person -->
+> **Type:** Scholarship for a master's or PhD at USTC, UCAS and Chinese Academy of Sciences institutes | **Location:** China | **Funded:** ✅ Tuition waived + CNY 3,000 (master's) or 6,000–7,000 (PhD) a month
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Feb 28, 2027** (Beijing time, for applicants and referees) |
+| Duration | Up to 3 years (master's) or 4 years (PhD) |
+| Who | No Chinese citizenship; master's born on or after Jan 1, 1997; PhD born on or after Jan 1, 1992; English or Chinese |
+| Stipend | Tuition waiver, monthly stipend, health insurance, application fee waiver, one trip to China, visa allowance |
+| Stage | PG / PhD |
+
+**What it is:** Funds 100 to 200 master's and about 300 PhD students a year in the Chinese Academy of Sciences system. A version co-run with TWAS/UNESCO is aimed at PhD students from developing countries.
+
+**Reality check:** Apply to either USTC or UCAS, never both, or you are disqualified. Line up a supervisor before you submit.
+
+**Apply:** [anso.org.cn](https://www.anso.org.cn/Announcements/202611/t20261117_865081.html)
+
+---
+
 ## Singapore / HK / Middle East / Australia
 
 ### SINGA: Singapore International Graduate Award
@@ -1081,7 +1610,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Dec 1, 2026` (Aug 2027 intake) · `~Jun 1, 2027` (Jan 2028 intake); confirm on the SINGA page |
+| Deadline | `~Jun 1, 2027` for the January 2028 intake, open now at A*STAR and NTU only. The August intake (all partner universities) closed Dec 1, 2026; its next round is `~Jun–Dec 2027`. Confirm on the SINGA page |
 | Duration | Up to 4 years |
 | Who | International students with a bachelor's (first class/honours) or master's in science/engineering/biomedical/computing; TOEFL/IELTS/GRE optional but recommended |
 | Stage | PhD |
@@ -1156,7 +1685,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Dec 15, 2026** (5 PM GST) for Fall 2027 MSc / PhD; portal open since Sep 7, 2026 (Computational Biology from Sep 30; its deadline is **Jan 22, 2027**, and the fee-paying Master in Applied AI closes **Feb 28, 2027**). Decisions by Mar 31, 2027; accept by Apr 15, 2027 |
+| Deadline | **Jan 22, 2027** for Computational Biology, the main funded programme still open for Fall 2027. All other MSc and PhD programmes closed Dec 15, 2026 (next `~Dec 2027`; the portal opens in September). MSc Human-Computer Interaction and the fee-paying Master in Applied AI close **Feb 28, 2027**. Decisions by Mar 31, 2027; accept by Apr 15, 2027 |
 | Duration | MSc 2 yrs; PhD 4 yrs |
 | Who | STEM degree (CS, EE, maths, physics…): MSc needs a bachelor's with CGPA 3.0–3.5/4 by programme; PhD a bachelor's (3.5+) or master's (3.0+). GRE optional; IELTS 6.5 / TOEFL 90, or a university letter confirming an English-taught degree; online screening exam (maths, programming), then AED 200 fee |
 | Stipend | Funded international students: AED 15,500/month (MSc) · AED 17,500/month (PhD); an external scholarship normally replaces it |
@@ -1283,6 +1812,26 @@
 
 ---
 
+### National Overseas Scholarship (SC and ST students)
+<!-- tags: stage=pg,phd; field=any; region=global; funding=full; citizenship=indian-only; gates=age-limit,diversity; format=in-person -->
+> **Type:** Government of India scholarship for a master's or PhD abroad | **Location:** Any accredited foreign university | **Funded:** ✅ Tuition, US$15,400 a year (£9,900 in the UK), visa, insurance, airfare
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~May 2027. The 2026-27 ST window opened May 15, 2026; SC dates are posted on [nosmsje.gov.in](https://nosmsje.gov.in/) |
+| Duration | Length of the course (master's or PhD) |
+| Who | Two separate schemes. SC, denotified and nomadic tribes, landless labourers and traditional artisans: 125 awards, age 35 or less, family income up to ₹8 lakh, 60% marks, offer from a QS top 500. ST: 20 awards, income up to ₹6 lakh, offer from a QS top 1,000 |
+| Stipend | Tuition, US$15,400 or £9,900 maintenance a year, contingency about US$1,500, visa fee, medical insurance, air travel |
+| Stage | PG / PhD |
+
+**What it is:** The central government pays for a full master's or PhD abroad for students from these groups. ST applicants use [overseas.tribal.gov.in](https://overseas.tribal.gov.in/), everyone else uses the Social Justice portal.
+
+**Reality check:** The ranking rule decides it: get an offer from a highly ranked university first. SC selectees sign a bond with two sureties, so arrange those early.
+
+**Apply:** [socialjustice.gov.in](https://socialjustice.gov.in/public/ckeditor/upload/71651776927568.pdf)
+
+---
+
 ## Undergraduate full-funding routes (short)
 
 ### US need-blind, full-need universities
@@ -1395,6 +1944,66 @@
 ---
 
 **Not open to Indian citizens (don't waste time):** Marshall Scholarship (US only), Jardine Scholarship (HK/China/SE Asia only), Australia Awards (India not on the list), Commonwealth PhD Scholarships (least-developed and vulnerable Commonwealth countries only), NUS/NTU ASEAN scholarships, TaiwanICDF, Swedish Institute SISGP (India not on its country list), Mastercard Foundation Scholars (Africa).
+
+---
+
+### NUS / NTU Science & Technology Undergraduate Scholarship
+<!-- tags: stage=hs; field=cs,ai,ee,mech,civil,physics,math,chem,bio; region=southeast-asia; funding=full; citizenship=any; format=in-person -->
+> **Type:** Full undergraduate scholarship | **Location:** Singapore | **Funded:** ✅ Subsidised tuition + S$6,000/yr + housing allowance
+
+| Field | Details |
+|-------|---------|
+| Deadline | `~Feb 2027`: you are considered through your NUS or NTU admission application, so use that deadline |
+| Duration | Normal degree length |
+| Who | Citizens of Asian countries except Singapore with outstanding Class 12 results and strong activities |
+| Stipend | Tuition after the MOE Tuition Grant, S$6,000 a year, hostel allowance; NUS adds a computer allowance and travel |
+| Stage | UG |
+
+**What it is:** Both universities run their own version for computing, engineering and science undergraduates.
+
+**Reality check:** Taking the MOE Tuition Grant carries a work bond in Singapore after you graduate. Medicine and some majors are excluded.
+
+**Apply:** [nus.edu.sg](https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/science-technology-undergraduate-scholarship)
+
+---
+
+### Duke Kunshan University Full Scholarship
+<!-- tags: stage=hs; field=any; region=east-asia; funding=full; citizenship=any; format=in-person -->
+> **Type:** Full undergraduate scholarship at a Duke-partnered university | **Location:** Kunshan, China | **Funded:** ✅ Tuition, most living costs, airfare
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 4, 2027** (Common App, Regular Decision); CSS Profile Jan 15; scholarship form Feb 1 |
+| Duration | 4 years |
+| Who | International first-year applicants for Fall 2027 with low family income, top academics and leadership |
+| Stipend | Tuition, housing and meal support, insurance, books, airfare |
+| Stage | UG |
+
+**What it is:** An English-taught liberal arts degree with a Duke degree alongside Duke Kunshan's. Tick the need-based aid question on the Common App, then file the extra scholarship form.
+
+**Reality check:** There are only up to 3 full awards in the whole class, so apply elsewhere too.
+
+**Apply:** [admissions.dukekunshan.edu.cn](https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship)
+
+---
+
+### UBC International Scholars Program
+<!-- tags: stage=hs; field=any; region=north-america; funding=prize; citizenship=any; gates=nomination; format=in-person -->
+> **Type:** Need and merit award for undergraduates | **Location:** Vancouver or Okanagan, Canada | **Funded:** ✅ Meaningful aid based on financial need
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: ~Nov 2027 (the 2027 round closed Dec 2, 2026, after an extension) |
+| Duration | Undergraduate degree |
+| Who | International students entering straight from high school with leadership, community contribution and real financial need |
+| Stipend | Award sized to assessed need |
+| Stage | UG |
+
+**What it is:** You apply to UBC, ask your school to nominate you, then file the scholars application with essays and a referee.
+
+**Reality check:** Your school needs to nominate you and there is a limit per school. Applying here takes you out of UBC's merit-only entrance awards.
+
+**Apply:** [you.ubc.ca](https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars)
 
 ---
 

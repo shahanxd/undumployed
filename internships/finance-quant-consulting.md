@@ -11,12 +11,12 @@
 | Program | Deadline / Window | Funded | Who | Stage |
 |---------|-------------------|--------|-----|-------|
 | [Citi, Barclays, Deutsche Bank, BofA India](#citi-barclays-deutsche-bank-bofa-india) | Citi: rolling (Mumbai summer analyst roles posted Nov 12, 2026) · BofA next `~Aug–Sep 2027` | ✅ Paid | Penultimate year | UG / PG / MBA |
-| [Jane Street INSIGHT, WiSE, FOCUS, Bridge](#jane-street-insight-wise-focus-bridge) | FOCUS, Bridge, FTTP: `~Dec 2026–Jan 2027` · INSIGHT closed (next ~Oct 2027) | ✅ Fully covered | Women/gender-expansive, 1st–2nd years, HS grads | HS / UG / PG |
+| [Jane Street INSIGHT, WiSE, FOCUS, Bridge](#jane-street-insight-wise-focus-bridge) | **Jan 3, 2027** (Bridge, FTTP and INSIGHT London) · **Jan 31, 2027** (FTTP Hong Kong and New York) | ✅ Fully covered | Women/gender-expansive, 1st–2nd years, HS grads | HS / UG / PG |
 | [Squarepoint, Millennium, Point72: India tech offices](#squarepoint-millennium-point72-india-tech-offices) | Rolling (global reqs); India: no Bengaluru intern reqs posted · Point72 Academy next `~Jan–Jun 2027` | ✅ Paid | Pre-final CS; Point72 Academy = penultimate | UG / PG |
 | [Jane Street Internships (NY / London / HK)](#jane-street-internships-ny--london--hk) | `~Nov 2026`, rolling; summer 2027 open | ✅ Paid (~$20k+/month) | Any year; 2028 grads for summer | UG / PG / PhD |
-| [Goldman Sachs Summer Analyst India](#goldman-sachs-summer-analyst-india) | `~Oct–Nov 2026` · rolling since Jul 1; apply now | ✅ Paid | Penultimate year (2028 grads) | UG / PG / MBA |
+| [Goldman Sachs Summer Analyst India](#goldman-sachs-summer-analyst-india) | Next: `~Jul 2027` · 2027 roles rolling until filled, most went by Nov | ✅ Paid | Penultimate year (2028 grads) | UG / PG / MBA |
 | [UBS, Nomura, HSBC, Wells Fargo India](#ubs-nomura-hsbc-wells-fargo-india) | Next: ~Nov 2027 | ✅ Paid | Penultimate year; MBA | UG / PG / MBA |
-| [Tower Research Capital India](#tower-research-capital-india) | `~Aug–Nov 2026` campus + rolling | ✅ Paid | Pre-final year, IITs/top CS; PhD for research | UG / PG / PhD |
+| [Tower Research Capital India](#tower-research-capital-india) | Rolling (AI/ML intern, Gurugram) · campus next `~Aug–Nov 2027` | ✅ Paid | Pre-final year, IITs/top CS; PhD for research | UG / PG / PhD |
 | [D. E. Shaw India + Ascend Educare](#d-e-shaw-india--ascend-educare) | Ascend `~Jul 2027` · campus `~Aug–Nov 2027` | ✅ Paid | Pre-final year; Ascend = women | UG / PG |
 | [HRT, Citadel, Jump, Two Sigma: global (no India intern program)](#hrt-citadel-jump-two-sigma-global-no-india-intern-program) | `~Nov–Dec 2026`; rolling, open now | ✅ Paid + housing | 2028 grads; visa sponsored | UG / PG / PhD |
 | [McKinsey Business Analyst Intern](#mckinsey-business-analyst-intern) | `~Sep–Dec 2026` campus; off-campus rolling | ✅ Paid | Penultimate UG / MBA-1 | UG / PG / MBA |
@@ -42,7 +42,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `Rolling`: 2027 applications opened Jul 1, 2026; India roles typically close Oct–Nov as seats fill |
+| Deadline | Next: `~Jul 2027` for summer 2028. Applications for 2027 opened Jul 1, 2026 and are reviewed as they arrive; India roles usually fill by October or November, so check the careers site before spending time on one now |
 | Duration | 10 weeks, May–Jul 2027 |
 | Who | Penultimate year (graduating 2028): B.Tech/B.E./dual for Engineering; any discipline for non-tech divisions; MBA-1 for Global Banking & Markets |
 | Stipend | Paid; housing not provided |
@@ -50,7 +50,7 @@
 
 **What it is:** GS Bengaluru is one of the firm's largest offices worldwide; Engineering interns work on trading infra, risk, data platforms and Marquee. Non-tech interns rotate within a division. Return-offer rate is high (~70%+ reported).
 
-**Reality check:** HackerRank OA → Superday (2–3 interviews). Off-campus is open here: GS India explicitly takes direct applications. It's rolling, though, so apply early. Non-tech divisions hire overwhelmingly from IIM/top-commerce campuses.
+**Reality check:** HackerRank OA → Superday (2–3 interviews). Off-campus is open here: GS India explicitly takes direct applications. It's rolling, though, so apply early. There is also a [Goldman Sachs India Hackathon](https://www.goldmansachs.com/careers/students/programs-and-internships/india/hackathon) (⚠️ Unverified: colleges and dates come from third-party reports). Non-tech divisions hire overwhelmingly from IIM/top-commerce campuses.
 
 **Apply:** [goldmansachs.com/careers/students](https://www.goldmansachs.com/careers/students)
 
@@ -184,7 +184,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | 2027 sessions: **INSIGHT** Hong Kong (students enrolled in APAC, incl. India; Jan 3–10, 2027): **Nov 8, 2026**; New York: **Oct 25, 2026**; London (EMEA-enrolled): **Jan 3, 2027**. **FOCUS** London **Nov 8, 2026**, New York **Nov 15, 2026**. **Bridge** London (2029 grads): **Jan 3, 2027**. **FTTP** London **Jan 3, 2027**, New York **Jan 31, 2027**. Closed this cycle: the India FTTP session (Hong Kong, 1st-years at Indian universities; Mar 15, 2026), AMP (Mar 11) and WiSE (Jun 14; the open Hong Kong WiSE is only for Australia/NZ/Korea school-leavers); next `~Mar–Jun 2027`. IN FOCUS (UG/grad students facing barriers to STEM) runs in May 2027; applications re-open later |
+| Deadline | **Jan 3, 2027**: **Bridge** London (graduating 2029), **FTTP** London (1st-years), **INSIGHT** London. **Jan 31, 2027**: **FTTP** Hong Kong (Mar 21–24) and New York (Mar 21–25), both for 1st-years. **Feb 21, 2027**: **Bridge** New York. Last year Hong Kong also ran an FTTP session only for 1st-years at Indian universities (closed Mar 15, 2026); it isn't listed for 2027 yet, next `~Mar 2027`. Closed this cycle: FOCUS, INSIGHT New York and Hong Kong, SEE Hong Kong for Indian universities (closed Sep 27, 2026), and WiSE; next `~Jun–Nov 2027` |
 | Duration | 1–5 days |
 | Who | **INSIGHT**: women, transgender and gender-expansive students (UG/PG). **WiSE**: same, for students about to enter university. **FOCUS**: 1st-years facing barriers to STEM. **Bridge**: 1st–2nd-years. **FTTP**: 1st-years. **Preview**: any current university student. **AMP**: same-year high-school graduates (5-week summer) |
 | Stipend | Travel + stay covered |
@@ -244,7 +244,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Aug–Nov 2026`; India summer interns are hired via IIT/top-CS campus drives and campus-tagged reqs. Off-campus, Tower's careers board has a Gurugram **Intern: AI/ML** req open (`Rolling`; 6 months in-office from Jan 2027; bachelor's/master's/PhD, ongoing or completed). The internships page lists summer-2027 roles for NY/Chicago/London/Singapore/HK/Shanghai/Sydney |
+| Deadline | Off-campus: Tower's careers board has carried a Gurugram **Intern: AI/ML** req on a `Rolling` basis (6 months in-office from Jan 2027; bachelor's/master's/PhD, ongoing or completed). India summer interns are hired through campus drives at IITs and top CS colleges, next `~Aug–Nov 2027` |
 | Duration | 8–12 weeks summer 2027 |
 | Who | Pre-final year CS/EE/math with CP or systems depth; PhD track for researchers |
 | Stipend | Paid |

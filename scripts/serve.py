@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import functools
 import http.server
+import subprocess
 import sys
 from pathlib import Path
 
@@ -30,6 +31,18 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             page = SITE / (path.strip("/") + ".html")
             self.path = "/" + page.relative_to(SITE).as_posix() if page.is_file() else "/index.html"
         return super().send_head()
+
+    def do_GET(self):
+        # api/calendar.js is a Vercel function; here, node prints the same thing
+        path, _, query = self.path.partition("?")
+        if path != "/api/calendar":
+            return super().do_GET()
+        out = subprocess.run(["node", str(SITE.parent / "api" / "calendar.js"), query], capture_output=True)
+        self.send_response(200 if out.returncode == 0 else 500)
+        self.send_header("Content-Type", "text/calendar; charset=utf-8")
+        self.send_header("Content-Length", str(len(out.stdout)))
+        self.end_headers()
+        self.wfile.write(out.stdout)
 
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")

@@ -31,6 +31,14 @@
 | [IMC Prosperity 5](#imc-prosperity) | Next: `~Mar–Apr 2027` (registration opens `~Feb 2027`) | ✅ $50,000 pool | 18+, university teams (India eligible) | UG / PG |
 | [WorldQuant IQC 2027](#worldquant-international-quant-championship-iqc) | Next: `~Mar–May 2027` (Stage 1; 2026 ran Mar 17–May 18) | ✅ up to $20,000 + BRAIN consultancy | 18+, teams 1–4 same university | UG / PG / PhD |
 | [Amazon ML Challenge](#amazon-ml-challenge) | Next: `~Sep 2027` (2026 registration closed Sep 22; finale Oct 7) | ✅ Prize + PPI | students, India | UG / PG |
+| [CSAW CTF (India region)](#csaw-ctf-india-region) | Next: qualifier `~Sep 2027` | ✅ ₹50,000 top prize | UG/PG in India; teams of 1–4 from one university | UG / PG |
+| [InCTF (Amrita and Team bi0s)](#inctf-amrita-and-team-bi0s) | Next: `~mid-2027` (2026 finals were Aug 7–9) | ✅ ₹5 lakh pool | UG students (and some professionals), teams of 1–5 | UG |
+| [InCTF Junior](#inctf-junior) | Next: `~2027`, dates not published | ✅ Prizes + training | Indian school students, classes 7–12 | HS |
+| [Google CTF](#google-ctf) | Next: `~mid-2027` (2026 round was postponed) | ✅ $12,345 top prize (2025) | 18+, online | UG / PG / PhD |
+| [Hack The Box Cyber Apocalypse](#hack-the-box-cyber-apocalypse) | Next: `~mid-2027` (2026 ran Jul 24–29) | ✅ $130k pool, mostly in kind | anyone, teams of 1–30, free | HS / UG / PG |
+| [CyLab Prime CTF (formerly picoCTF)](#cylab-prime-ctf-formerly-picoctf) | **Mar 10–17, 2027** | ❌ Free (cash prizes US school teams only) | anyone 13+ | HS / UG |
+| [MIT Battlecode](#mit-battlecode) | **Jan 31, 2027** finals (starts Jan 4) · then yearly | ✅ $40k+ prizes | anyone; most prizes need a full-time student team of 1–4 | HS / UG / PG |
+| [Kaggle Santa](#kaggle-santa) | **Jan 21, 2027** (accept rules) · final **Jan 28** · then ~Nov yearly | ✅ $50k prizes | anyone on Kaggle | UG / PG / PhD |
 
 ---
 
@@ -112,6 +120,133 @@ ZCO (coding) or ZIO (pen-and-paper), `~Nov–Dec 2026` → INOI (Feb 6, 2027) �
 
 ---
 
+### CSAW CTF (India region)
+<!-- tags: stage=ug,pg; field=cs; region=india; funding=prize; citizenship=any; gates=enrolled-only; format=remote -->
+> **Type:** Student cybersecurity capture-the-flag by NYU, India finals with IIT Kanpur | **Location:** Online | **Funded:** ✅ India region: ₹50,000, ₹25,000, ₹10,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027`. 2026: online qualifier Sep 18–20, finals Nov 12–14 |
+| Who | Anyone can play the qualifier. India finals need every member to be a UG or PG student at the same university in India |
+| Stage | UG / PG |
+
+**What it is:** A 48-hour jeopardy CTF, then a 36-hour online final for the top 15 Indian teams.
+
+**Reality check:** No more than two teams per university can reach the India final, so your real rivals in round one are your own campus.
+
+**Apply:** [csaw.io/competition/capture-the-flag](https://csaw.io/competition/capture-the-flag)
+
+---
+
+### InCTF (Amrita and Team bi0s)
+<!-- tags: stage=ug; field=cs; region=india; funding=prize; citizenship=any; gates=; format=hybrid -->
+> **Type:** National ethical hacking championship | **Location:** Online rounds, finals in Bengaluru | **Funded:** ✅ ₹5 lakh pool, subject to change
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: registration date not published. 2026 finals were Aug 7–9 in Bengaluru |
+| Who | UG students in years 1–4 in computing, electronics and related fields, plus eligible industry professionals; 1–5 per team |
+| Fee | The rules say a non-refundable registration fee may apply |
+| Stage | UG |
+
+**What it is:** A months-long programme with training and contest rounds that ends in an on-site CTF, run since 2010 by one of India's best known CTF teams.
+
+**Reality check:** Beginner friendly to start, but the finals ban AI tools and remote help, so learn to solve without them. Check the fee before registering.
+
+**Apply:** [inctf.in](https://inctf.in/)
+
+---
+
+### InCTF Junior
+<!-- tags: stage=hs; field=cs; region=india; funding=prize; citizenship=indian-only; gates=age-limit; format=hybrid -->
+> **Type:** National school cybersecurity contest by Amrita and Team bi0s | **Location:** Online qualifiers, national finals | **Funded:** ✅ Prizes, certificates and online training for top finishers
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: dates not published on the site |
+| Who | Indian citizens, 19 or younger, not yet finished class 12 |
+| Stage | HS |
+
+**What it is:** Learning round and training first, then a capture-the-flag contest. Built for first-timers, with a separate view for experienced players.
+
+**Reality check:** Beginner-category prizes are only for beginners, so past CTF experience moves you into the open ranking. You may need Aadhaar or passport to claim.
+
+**Apply:** [junior.inctf.in](https://junior.inctf.in/)
+
+---
+
+### Google CTF
+<!-- tags: stage=ug,pg,phd,grad; field=cs; region=remote; funding=prize; citizenship=any; gates=age-limit; format=remote -->
+> **Type:** Google's security capture-the-flag | **Location:** Online qualifier; top 8 teams go to an on-site final | **Funded:** ✅ 2025: $12,345, $5,432 and $3,210 in the qualifier, more at the final
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jun 2027`. The 2025 qualifier ran Jun 27–29; the 2026 one was postponed, so confirm the date |
+| Who | 18 or older, not in Quebec or sanctioned regions; India is not excluded |
+| Stage | UG / PG / PhD |
+
+**What it is:** A 48-hour jeopardy CTF. The top 8 teams play Hackceler8, a live game-hacking final. Old challenges, including beginner ones, stay public for practice.
+
+**Reality check:** The money goes to elite teams. A student team gets practice and a few solves, which still reads well on a security CV.
+
+**Apply:** [capturetheflag.withgoogle.com](https://capturetheflag.withgoogle.com/)
+
+---
+
+### Hack The Box Cyber Apocalypse
+<!-- tags: stage=hs,ug,pg,grad; field=cs; region=remote; funding=prize; citizenship=any; gates=; format=remote -->
+> **Type:** Large annual online CTF | **Location:** Online | **Funded:** ✅ 2026: $130,000+ pool; 1st got $2,000 cash, 2nd $1,000, the rest mostly subscriptions, gear and swag
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~mid-2027`; 2027 dates not announced |
+| Who | Open worldwide, solo or teams up to 30 |
+| Stage | HS / UG / PG |
+
+**What it is:** Five days of challenges from very easy to insane across web, crypto, forensics, reversing and more.
+
+**Reality check:** The big pool figure is mostly training subscriptions. Play it for the easy and medium challenges and the write-ups.
+
+**Apply:** [hackthebox.com/events](https://www.hackthebox.com/events)
+
+---
+
+### CyLab Prime CTF (formerly picoCTF)
+<!-- tags: stage=hs,ug; field=cs; region=remote; funding=free; citizenship=any; gates=age-limit; format=remote -->
+> **Type:** Beginner CTF by Carnegie Mellon's CyLab | **Location:** Online | **Funded:** ❌ Indian players get a global scoreboard place, not cash
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Mar 10–17, 2027** (contest week). Sign-up date not announced; in 2026 it opened Feb 1 |
+| Who | Anyone 13 or older, under 18 with parental consent, teams up to 5 |
+| Stage | HS / UG |
+
+**What it is:** A free one-week capture-the-flag with challenges that start very simple. It ran as picoCTF until 2026, when the site became CyLab Security Academy; past problems stay open to practise.
+
+**Reality check:** It is a learning contest. The money is restricted to US middle and high school teams.
+
+**Apply:** [cylabacademy.org](https://cylabacademy.org/) (the new home of picoCTF)
+
+---
+
+### MIT Battlecode
+<!-- tags: stage=hs,ug,pg; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=; format=remote -->
+> **Type:** Month-long AI strategy programming competition | **Location:** Online, final at MIT and streamed | **Funded:** ✅ About $40,000; $10,000 for first in the final
+
+| Field | Details |
+|-------|---------|
+| Deadline | Competition starts **Jan 4, 2027**; final tournament **Jan 31, 2027**. Returns each January |
+| Who | Anyone can play and win sprint prizes. The qualifiers need full-time students, and the international qualifier needs at least one non-US member. Teams of 1–4 |
+| Stage | HS / UG / PG |
+
+**What it is:** You write a bot that controls a robot army in a strategy game MIT releases in early January, then climb through sprint and qualifying tournaments.
+
+**Reality check:** Teams need resumes uploaded for every member to qualify beyond sprints. Teams that iterate daily for the whole month do far better than late starters.
+
+**Apply:** [battlecode.org](https://battlecode.org/)
+
+---
+
 ## Annual company contests
 
 ### Meta Hacker Cup
@@ -183,6 +318,24 @@ ZCO (coding) or ZIO (pen-and-paper), `~Nov–Dec 2026` → INOI (Feb 6, 2027) �
 **Reality check:** For classic algorithm contests use Codeforces/AtCoder. Topcoder's live track is now Marathon Matches (heuristic optimisation, similar to AtCoder's AHC).
 
 **Apply:** [topcoder.com/marathon-match-tournament](https://www.topcoder.com/marathon-match-tournament)
+
+---
+
+### Kaggle Santa
+<!-- tags: stage=ug,pg,phd,grad; field=cs,math; region=remote; funding=prize; citizenship=any; gates=; format=remote -->
+> **Type:** Kaggle's yearly holiday optimisation competition | **Location:** Online | **Funded:** ✅ $50,000 including a $10,000 prize for holding first place longest
+
+| Field | Details |
+|-------|---------|
+| Deadline | Accept the rules by **Jan 21, 2027**; final **Jan 28, 2027**, 11:59 pm UTC. Next: `~Nov 2027` |
+| Who | Open Kaggle competition, free |
+| Stage | UG / PG / PhD |
+
+**What it is:** The 2026 puzzle asks for the shortest programs for 1,000 arithmetic puzzles. It rewards algorithms and persistence more than machine learning.
+
+**Reality check:** Public solutions lift everyone quickly, so a high rank needs your own improvements on top. Winners must publish a write-up.
+
+**Apply:** [kaggle.com/competitions/santa-2026](https://www.kaggle.com/competitions/santa-2026)
 
 ---
 

@@ -1,0 +1,461 @@
+{
+"lists": [
+{
+"slug": "paid-summer-research-abroad",
+"name": "A summer abroad, paid",
+"title": "Paid summer research internships abroad for Indian students",
+"sub": "Labs that pay you to come, and take students enrolled in India.",
+"mood": "dusk",
+"picks": [
+[
+"cern-summer-student-programme",
+"Around 300 places. You need six finished semesters and two referees, so ask them this week."
+],
+[
+"vienna-biocenter-summer-school",
+"Life sciences. Their page names third and fourth-year Indian BTech students, and they pay your visa costs too."
+],
+[
+"perimeter-psi-start",
+"For people who like their physics on paper. About 30 places."
+],
+[
+"kupcinet-getz-weizmann",
+"Very small cohorts in the natural sciences. Check travel advice before you accept."
+],
+[
+"desy-summer-student-programme",
+"Quieter than CERN, with a free hostel and similar lectures."
+],
+[
+"aalto-asci-summer-research",
+"An actual salary in Finland. Apply to named projects, not to the school."
+],
+[
+"oist-research-internship",
+"Okinawa, for four to six months. Plan it around a semester, not a summer."
+],
+[
+"santa-fe-institute-undergraduate-complexity-research",
+"$7,000 with housing and meals, for people who like maths and messy systems. Final-years graduating before August can’t go."
+]
+]
+},
+{
+"slug": "summer-research-in-india",
+"name": "A research summer in India",
+"title": "Summer research internships in India: IITs, TIFR, JNCASR and more",
+"sub": "Programs with an open form. You don’t need to know a professor first.",
+"mood": "night",
+"picks": [
+[
+"jncasr-summer-research-fellowship-srfp",
+"₹12,500 a month. The small fee keeps casual applicants away, which helps your odds."
+],
+[
+"tifr-hyderabad-vsrp",
+"Closes early, at the end of January. Sort out referees in December."
+],
+[
+"iit-kanpur-surge",
+"A CGPA around 8 is typical. Read the offer carefully, because one category is self-funded."
+],
+[
+"iit-gandhinagar-srip",
+"Every discipline. Pick projects that match what you’ve studied, and say so."
+],
+[
+"iit-roorkee-spark",
+"CS and AI projects are packed. Civil, earth sciences and materials are easier to get."
+],
+[
+"iit-hyderabad-sure",
+"Your college has to sign a letter in their format, so start with that."
+],
+[
+"iit-kharagpur-grishma",
+"Up to ₹22,000 a month, and it opens in April, after the others have replied."
+],
+[
+"iit-bombay-trust-lab-summer-internship",
+"For security people. Small, and less crowded than the big names."
+]
+]
+},
+{
+"slug": "masters-abroad-fully-funded",
+"name": "A master’s, paid for",
+"title": "Fully funded master’s scholarships abroad for Indian students",
+"sub": "Tuition and living costs, not a discount. Each has a catch worth knowing early.",
+"mood": "dusk",
+"picks": [
+[
+"gates-cambridge-scholarship",
+"Departments shortlist on academics first. About 1 to 2 in 100 get it."
+],
+[
+"weidenfeld-hoffmann-scholarships-oxford",
+"Rewards people with a clear plan for what they’ll do back home."
+],
+[
+"erasmus-mundus-joint-masters",
+"Two or more countries in one degree. You can apply to three programmes."
+],
+[
+"stipendium-hungaricum-hungary",
+"Two applications, and people forget the second one. Both count."
+],
+[
+"inlaks-shivdasani-scholarship",
+"Up to $120,000, but not for business, computer science or most engineering."
+],
+[
+"gks-global-korea-scholarship",
+"Embassy or university track. You only get to use one, so choose before you start."
+],
+[
+"mext-scholarship-japan",
+"You’ll need a Japanese professor’s yes, so start emailing in May."
+],
+[
+"knight-hennessy-scholars",
+"Stanford. You have to win the department’s admission separately."
+]
+]
+},
+{
+"slug": "get-paid-for-open-source",
+"name": "Get paid to write open source",
+"title": "Paid open source programs for students: GSoC, LFX, Outreachy and others",
+"sub": "Remote, paid, and open to students in India. All of them reward showing up early.",
+"mood": "storm",
+"picks": [
+[
+"google-summer-of-code-gsoc",
+"Turning up in March without a merged pull request almost never works. Start now."
+],
+[
+"lfx-mentorship",
+"Apply to three to five projects, not one. The warm-up task is the test."
+],
+[
+"outreachy",
+"$7,000. The first essay is the real gate, so don’t rush it."
+],
+[
+"summer-of-bitcoin",
+"You don’t have to care about trading. There’s a design track too."
+],
+[
+"igalia-coding-experience",
+"Tiny intake, and you’d be working on real browsers."
+],
+[
+"open-source-promotion-plan-ospp",
+"Hundreds of projects, less talked about here. It overlaps with GSoC, so choose."
+]
+]
+},
+{
+"slug": "not-an-engineer",
+"name": "Not an engineer? Good",
+"title": "Internships and fellowships in India for non-engineering students",
+"sub": "Policy, law, economics, teaching, newsrooms.",
+"mood": "dusk",
+"picks": [
+[
+"yenching-global-symposium-2027",
+"A few days in Beijing with flights covered. Any subject, final year onwards."
+],
+[
+"young-india-fellowship",
+"Any degree. It’s a paid diploma with scholarships, so check what you’d owe."
+],
+[
+"teach-for-india-fellowship",
+"Two years of full-time teaching, with a salary. It’s hard, and they say so."
+],
+[
+"gandhi-fellowship",
+"Two years working inside district administrations, mostly rural. For people who mean it."
+],
+[
+"mospi-national-internship-in-official-statistics-nios",
+"₹10,000 a month, chosen on marks and the office you pick."
+],
+[
+"mea-internship-programme",
+"The foreign ministry. Merit lists are by state, so small towns have a real shot."
+],
+[
+"j-pal-south-asia-ra--summer-interns",
+"For people who like fieldwork and spreadsheets equally."
+],
+[
+"law-firms-cam-azb-sam-trilegal-khaitan",
+"Apply six to twelve months ahead. Tier-2 firms are more open and teach as much."
+]
+]
+},
+{
+"slug": "for-women",
+"name": "For women",
+"title": "Scholarships and programs for women students in India",
+"sub": "Scholarships, conference money and first steps in tech and finance.",
+"mood": "night",
+"picks": [
+[
+"aicte-pragati-and-saksham-scholarships",
+"₹50,000 a year. Your college has to verify it, so apply and then chase them."
+],
+[
+"azim-premji-scholarship",
+"₹30,000 a year if you went to a government school. It isn’t about marks."
+],
+[
+"outreachy",
+"A paid remote internship in open source. Take your time over the essays."
+],
+[
+"jane-street-insight-wise-focus-bridge",
+"A few days inside a trading firm, with travel and stay covered. Small cohorts."
+],
+[
+"acm-w-scholarships-for-conference-attendance",
+"Up to $1,200 to attend a computing conference."
+],
+[
+"british-council-women-in-stem-scholarships",
+"A full master’s in the UK. Wait until India is on this year’s list."
+],
+[
+"talentsprint-we-google",
+"First-years only, with a fee waiver and ₹1 lakh."
+],
+[
+"kotak-kanya-scholarship",
+"Up to ₹1.5 lakh a year until you graduate. 75% in Class 12."
+]
+]
+},
+{
+"slug": "still-in-school",
+"name": "Still in school?",
+"title": "Competitions and scholarships for school students in India, Class 8 to 12",
+"sub": "You don’t have to wait for college.",
+"mood": "storm",
+"picks": [
+[
+"olympiad-pathway-hbcse",
+"Easy to register for, hard to clear. Class 9 is the right time to begin."
+],
+[
+"indian-computing-olympiad-zco--zio--inoi",
+"If you already like coding puzzles, this is the ladder to climb."
+],
+[
+"diamond-challenge",
+"A business idea with two to four friends, all aged 14 to 18."
+],
+[
+"nss-gerard-k-oneill-space-settlement-contest",
+"Design a place for people to live in space. On paper, any team size."
+],
+[
+"non-trivial-fellowship",
+"Pick a problem that matters and get help working on it. Ages 14 to 20."
+],
+[
+"iris-national-fair-india",
+"A real experiment beats a fancy app here. Winners go to ISEF."
+],
+[
+"yuvika-isro",
+"Two weeks with ISRO. Only for Class 9."
+],
+[
+"vidyadhan-scholarship",
+"Money for Class 11 and 12 and then your degree, if family income is low."
+]
+]
+}
+],
+"labs": [
+{
+"name": "Visual Computing Lab",
+"url": "https://visual-computing.in/openings",
+"area": "AI and software",
+"where": "IISc, Bengaluru",
+"works": "Computer vision and deep learning",
+"how": "Fill in the form on their page with a CV and statement. Six months or longer only, and you should have finished or nearly finished a BTech or MTech. They say emails may go unanswered."
+},
+{
+"name": "Distributed Systems Lab",
+"url": "https://dist-sys.ece.iisc.ac.in/openings",
+"area": "AI and software",
+"where": "IISc, Bengaluru",
+"works": "Networks and systems for AI",
+"how": "Use the form on their page, not email. At least 12 weeks in person, full time. They want to see systems code you've published."
+},
+{
+"name": "Spectrum Lab",
+"url": "https://spectrum.ee.iisc.ac.in/opportunities",
+"area": "AI and software",
+"where": "IISc, Bengaluru",
+"works": "Signal processing and imaging",
+"how": "Third-year bachelor's students can email a two-page CV for summer, two months minimum. They set you a task, and that decides it."
+},
+{
+"name": "Saṁbhāṣaṇa Research Group",
+"url": "https://ltrc.iiit.ac.in/sambhashana/join",
+"area": "AI and software",
+"where": "IIIT Hyderabad",
+"works": "NLP for Indian languages",
+"how": "A form, then an email with your CV. Students from other colleges are welcome. Some internships are funded, not all."
+},
+{
+"name": "Human-Machine Interaction Lab",
+"url": "https://hmi.iiitd.edu.in/join_us.html",
+"area": "AI and software",
+"where": "IIIT Delhi",
+"works": "Affective computing and social robots",
+"how": "Email a 2 to 3 page statement and CV, any time of year. They look for three finished years of university, or an exceptional profile."
+},
+{
+"name": "Sustainability Lab",
+"url": "https://sustainability-lab.github.io/join.html",
+"area": "AI and software",
+"where": "IIT Gandhinagar",
+"works": "AI for air quality, energy and health",
+"how": "Two doors: finish their selection task for a six-month internship, open all year, or come for summer through IIT Gandhinagar's SRIP."
+},
+{
+"name": "TiHAN",
+"url": "https://tihan.iith.ac.in/internship.html",
+"area": "Robots, chips and hardware",
+"where": "IIT Hyderabad",
+"works": "Drones and self-driving vehicles",
+"how": "Apply through the link on their page. Pays ₹8,000 a month to undergraduates and ₹12,000 to graduates, for at least a year."
+},
+{
+"name": "Human-Interactive Robotics Lab",
+"url": "https://hiro.cps.iisc.ac.in/contact",
+"area": "Robots, chips and hardware",
+"where": "IISc, Bengaluru",
+"works": "Robots that work with people",
+"how": "Email your interests and CV. At least two months in the lab, and most internships are self-funded. They also take students through the science academies' summer fellowship."
+},
+{
+"name": "NeuRonICS Lab",
+"url": "https://labs.dese.iisc.ac.in/neuronics/opportunities",
+"area": "Robots, chips and hardware",
+"where": "IISc, Bengaluru",
+"works": "Brain-inspired chips and edge AI",
+"how": "Email a CV with your area in the subject line. Five to six months minimum, in person, full time."
+},
+{
+"name": "Nanoelectronics and VLSI Lab",
+"url": "https://people.iitism.ac.in/~nanoelectronics/internships.html",
+"area": "Robots, chips and hardware",
+"where": "IIT (ISM) Dhanbad",
+"works": "FPGA design and AI hardware",
+"how": "Openings are listed on their page. In December 2026 that was two BTech places, open until filled, for 2 to 3 months. Email a CV, half a page on why, and any Verilog you've written."
+},
+{
+"name": "Semi-Conductor Laboratory",
+"url": "https://www.scl.gov.in/intern.html",
+"area": "Robots, chips and hardware",
+"where": "Mohali",
+"works": "Making chips, for the government",
+"how": "A letter from your college, posted by March 31 for summer or October 31 for January. No fee. BE, BTech, ME, MTech and MSc Chemistry students."
+},
+{
+"name": "Electrical Engineering labs",
+"url": "https://ee.iith.ac.in/Admissions/Research_Positions_Internships/Research-Positions-Internships.html",
+"area": "Robots, chips and hardware",
+"where": "IIT Hyderabad",
+"works": "Power, signals, chips and communication",
+"how": "Write to the professor whose work you like, with your CV and marks. The department says that's the most reliable way in."
+},
+{
+"name": "CSIR-IGIB research trainees",
+"url": "https://www.igib.res.in/ResearchTrainee",
+"area": "Life sciences",
+"where": "New Delhi",
+"works": "Genomics and human disease",
+"how": "More than 150 trainees a year, for two months or a 6 to 12 month dissertation. Email a scientist with your CV and a bonafide letter from your department."
+},
+{
+"name": "Sonawane Lab",
+"url": "https://sonawanelab.co.in/jointhelab.html",
+"area": "Life sciences",
+"where": "TIFR, Mumbai",
+"works": "How skin develops, in zebrafish",
+"how": "Undergraduates and graduates can email a CV and a short statement of interest."
+},
+{
+"name": "Sciurid Lab",
+"url": "https://sciuridlab.in/join",
+"area": "Life sciences",
+"where": "IISER Tirupati",
+"works": "Squirrels: ecology and behaviour",
+"how": "Email the research area you care about and what you've done so far."
+},
+{
+"name": "Senthil's NeuTran Lab",
+"url": "https://senthilneutranlab.github.io/join-us",
+"area": "Life sciences",
+"where": "NCCS, Pune",
+"works": "Protein clumping in brain disease",
+"how": "Undergraduates come through the science academies' summer fellowship. Master's students can email directly about a thesis project."
+},
+{
+"name": "Population Biology Lab",
+"url": "https://pbl.acads.iiserpune.ac.in/join-us",
+"area": "Life sciences",
+"where": "IISER Pune",
+"works": "Evolution and population dynamics",
+"how": "Outside students come through IISER Pune's summer programme, or the science academies' or JNCASR's summer fellowships. The professor suggests writing in November or December before that summer."
+},
+{
+"name": "School of Biology",
+"url": "https://biology.iisertvm.ac.in/academics/internships",
+"area": "Life sciences",
+"where": "IISER Thiruvananthapuram",
+"works": "Everything from cells to ecosystems",
+"how": "Through the summer visiting programme, or by asking a professor about summer and winter places."
+},
+{
+"name": "LAMP Lab",
+"url": "https://www.me.iitb.ac.in/~dmarla/openings.html",
+"area": "Materials and mechanics",
+"where": "IIT Bombay",
+"works": "Lasers for manufacturing",
+"how": "Email a CV, a one-page statement and transcripts, at least three months before you want to start. Two to six months, all year round."
+},
+{
+"name": "Stochastic Computational Modeling Lab",
+"url": "https://civil.iith.ac.in/news/paid-research-internship-at-stochastic-computational-modeling-scm-lab-iit-hyderabad-1",
+"area": "Materials and mechanics",
+"where": "IIT Hyderabad",
+"works": "Digital twins and structural health",
+"how": "Paid, for a semester or a year, on campus. Final-year BTech students with a GATE score, and MTech students. Rolling."
+},
+{
+"name": "NOMAD Lab",
+"url": "https://dasresearchlab-mrc.iisc.ac.in/opportunities",
+"area": "Materials and mechanics",
+"where": "IISc, Bengaluru",
+"works": "Thin films and quantum materials",
+"how": "Summer and winter internships for undergraduates and master's students. Write to the professor."
+},
+{
+"name": "JNCASR visiting students",
+"url": "https://www.jncasr.ac.in/vsp",
+"area": "Materials and mechanics",
+"where": "Bengaluru",
+"works": "Physics, chemistry, materials and biology",
+"how": "Find a professor who agrees, then send the form. A week to a few months. You pay ₹5,000, there's no stipend, and housing is up to you."
+}
+]
+}

@@ -3,13 +3,15 @@ import { db } from './data.js';
 import * as F from './filters.js';
 import { esc, icon, oppRow, stateHtml, CAT_SHORT } from './ui.js';
 import { bindMenu } from './menus.js';
-import { urlFor, replaceUrl } from './state.js';
+import { urlFor, replaceUrl, getMe, setMe } from './state.js';
+import { sentenceHtml, wireSentence, readSentence, meWords } from './me.js';
 
 const PAGE = 50;
 let f = { ...F.DEFAULT };
 let shown = PAGE;
 let root = null;
 let menus = [];
+let unwire = null;
 
 const GROUP_ORDER = F.GROUPS.map(([g]) => g);
 function catsOf(group) { return db.meta.categories.filter((c) => c.group === group).map((c) => c.id); }
@@ -52,6 +54,12 @@ function menuHtml(key) {
     default: return '';
   }
 }
+// "Fits me" is just your stage and field, filled in for you, so the link still works for anyone.
+const fitsMe = (me) => !!me && f.stage.length === 1 && f.stage[0] === me.stage && (me.field ? f.field.length === 1 && f.field[0] === me.field : !f.field.length);
+const applyMe = (me) => { f.stage = [me.stage]; f.field = me.field ? [me.field] : []; shown = PAGE; sync(); };
+const meMenuHtml = () => `<div class="me-menu"><div class="fit-form">${sentenceHtml()}</div><p class="menu-note">Kept on this device, with no account. It’s only used to match you to the list.</p></div>
+<div class="menu-foot"><button type="button" class="link-btn" data-me-forget>Forget me</button><button type="button" class="btn btn-s btn-primary" data-me-go>Show what fits</button></div>`;
+
 const FACETS = [['stage', 'Stage'], ['field', 'Field'], ['cat', 'Type'], ['region', 'Where'], ['fund', 'Money'], ['when', 'Deadline'], ['more', 'More']];
 
 function activeIn(key) {
@@ -91,6 +99,13 @@ function updateMenus(counts) {
     nEl.textContent = n === undefined ? '' : n;
     input.closest('.opt').classList.toggle('is-zero', n === 0 && !input.checked);
   });
+  const me = getMe();
+  const mine = fitsMe(me);
+  const meBtn = root.querySelector('#fits-me');
+  meBtn.classList.toggle('is-active', mine);
+  meBtn.querySelector('.fbtn-label').textContent = 'Fits me';
+  meBtn.title = mine ? `I’m ${meWords(me)}` : '';
+  root.querySelector('[data-me-forget]').hidden = !me;
   root.querySelector('[data-clear-all]').hidden = F.isEmpty(f) && !f.closed;
 }
 
@@ -120,7 +135,7 @@ function refresh() {
     return;
   }
   const params = F.toParams(f);
-  list.innerHTML = items.slice(0, shown).map((o) => oppRow(o, params)).join('');
+  list.innerHTML = items.slice(0, shown).map((o) => oppRow(o, params, { byStart: f.sort === 'start' })).join('');
   const left = items.length - shown;
   more.innerHTML = left > 0 ? `<button class="btn" type="button" data-more>Show ${Math.min(PAGE, left)} more</button>` : '';
 }
@@ -137,6 +152,7 @@ export const browsePage = {
     <div class="search-field">${icon('i-search')}<input id="bq" type="search" placeholder="Search by name, field, city…" autocomplete="off" spellcheck="false" enterkeyhint="search"><kbd class="kbd-hint" aria-hidden="true" title="Press / to search from anywhere">/</kbd><button class="search-clear" type="button" aria-label="Clear search" hidden>${icon('i-close', 'ico ico-s')}</button></div>
   </form>
   <div class="filterbar browse-bar" role="group" aria-label="Filters">
+    <button class="fbtn" type="button" id="fits-me"><span class="fbtn-label">Fits me</span>${icon('i-down')}</button><div class="menu" id="me-menu" role="group" aria-label="Fits me">${meMenuHtml()}</div>
     ${FACETS.map(([key, label]) => `<button class="fbtn" type="button" data-facet="${key}"><span class="fbtn-label">${label}</span>${icon('i-down')}</button><div class="menu${key === 'field' ? ' cols-2' : ''}" data-menu="${key}" role="group" aria-label="${label}">${menuHtml(key)}</div>`).join('')}
     <button class="link-btn" type="button" data-clear-all hidden>Clear all</button>
   </div>
@@ -148,6 +164,15 @@ export const browsePage = {
 </section>`;
     root = main;
     menus = FACETS.map(([key]) => bindMenu(main.querySelector(`[data-facet="${key}"]`), main.querySelector(`[data-menu="${key}"]`)));
+    const mePanel = main.querySelector('#me-menu');
+    const meMenu = bindMenu(main.querySelector('#fits-me'), mePanel);
+    menus.push(meMenu);
+    unwire = wireSentence(mePanel, (me, before) => { if (fitsMe(before)) applyMe(me); else refresh(); });
+    mePanel.querySelector('[data-me-go]').addEventListener('click', () => { setMe(readSentence(mePanel)); meMenu.close(); applyMe(getMe()); });
+    mePanel.querySelector('[data-me-forget]').addEventListener('click', () => {
+      if (fitsMe(getMe())) { f.stage = []; f.field = []; }
+      setMe(null); meMenu.close(); sync(); refresh();
+    });
     refresh();
 
     main.addEventListener('change', (e) => {
@@ -200,5 +225,5 @@ export const browsePage = {
   },
   update(params) { readFrom(params); refresh(); },
   focusSearch() { const q = root && root.querySelector('#bq'); if (q) { q.focus(); q.select(); } },
-  unmount() { menus.forEach((m) => m.close()); menus = []; root = null; },
+  unmount() { unwire?.(); unwire = null; menus.forEach((m) => m.close()); menus = []; root = null; },
 };

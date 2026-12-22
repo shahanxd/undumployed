@@ -8,8 +8,8 @@
 
 | Event | Dates | Location | Access | Student angle |
 |-------|-------|----------|--------|---------------|
-| [CODS 2026](#cods-2026) | **Dec 13–16, 2026** | DA-IICT, Gandhinagar, India | Registration | Student rate; author travel grants by Oct 9 |
-| [IndoML 2026](#indoml-2026) | **Dec 18–20, 2026** | IIT Kharagpur Kolkata campus, India | Regular ₹15,000; students via forums | Student forums closed; results by Oct 30 |
+| [CODS 2027](#cods-2027) | `~Dec 2027` | India (TBA) | Registration | Student rate; travel grants close `~Sep–Oct 2027` |
+| [IndoML 2027](#indoml-2027) | `~Dec 2027` | India (TBA) | Regular ₹15,000; students via forums | Student forums close `~Aug–Sep 2027` |
 | [ICON 2026](#icon-2026) | **Dec 20–23, 2026** | Guwahati, India | Registration | Student rate |
 | [ICVGIP 2026](#icvgip-2026) | **Dec 21–24, 2026** | IIT Kharagpur Research Park, Kolkata | Registration | Student fee includes accommodation |
 | [ACM India Annual Event 2027](#acm-india-annual-event-2027) | `~Feb 2027 (TBA)` | India | Free/low-cost | Open to students |
@@ -51,6 +51,18 @@
 | [ACM CCS 2027](#acm-ccs-2027) | `~Nov 15–19, 2027` | Atlanta, USA | Registration | Student travel grants |
 | [NeurIPS 2027](#neurips-2027) | `~Dec 2027 (TBA)` | Europe (city TBA) | Registration | FA + volunteer calls ~Aug–Oct |
 | [AGU27 Annual Meeting](#agu27-annual-meeting) | **Dec 13–17, 2027** | Washington DC + online | Registration | Abstracts Jun–Aug 2027; student travel grants |
+| [HRI 2027](#hri-2027) | **Mar 8–12, 2027** | Santa Clara, CA, USA | Student volunteer programme | Volunteer by Jan 15, fee waived |
+| [IEEE VR 2027](#ieee-vr-2027) | **Feb 27–Mar 3, 2027** | Melbourne, Australia | Student volunteer programme | Volunteer by Jan 9 |
+| [ASPLOS 2027](#asplos-2027) | **Apr 11–15, 2027** | Heraklion, Crete, Greece | Registration | Systems research |
+| [ICASSP 2027](#icassp-2027) | **May 16–21, 2027** | Toronto, Canada | Registration | SPS travel grants |
+| [ISMB/ECCB 2027](#ismbeccb-2027) | **Jul 18–22, 2027** | Copenhagen, Denmark | Registration; ISCB fellowships | ISCB fellowships |
+| [SIGIR 2027](#sigir-2027) | **Jul 19–24, 2027** | San Jose, USA | Registration; student travel grants | Travel grants for authors |
+| [IAU General Assembly 2027](#iau-general-assembly-2027) | **Aug 10–19, 2027** | Rome, Italy | Registration; IAU grants | Grants, apply by Jan 15 |
+| [Interspeech 2027](#interspeech-2027) | **Aug 29–Sep 2, 2027** | São Paulo, Brazil | Registration | Speech and language research |
+| [VLDB 2027](#vldb-2027) | **Aug 23–27, 2027** | Athens, Greece | Registration | Database research |
+| [IBRO World Congress 2027](#ibro-world-congress-2027) | **Sep 13–16, 2027** | Cape Town, South Africa | Registration; travel grants | Grants up to US$2,500 |
+| [MICCAI 2027](#miccai-2027) | **Sep 27–Oct 1, 2027** | Auckland, New Zealand | Registration; MICCAI grants | Registration and travel grants |
+| [UIST 2027](#uist-2027) | **Oct 26–29, 2027** | Vienna, Austria | Registration | Interface and hardware research |
 ---
 
 ## How student funding works
@@ -64,25 +76,25 @@
 
 ## Oct–Dec 2026
 
-### CODS 2026
+### CODS 2027
 <!-- tags: stage=hs,ug,pg,phd,grad; field=ai,cs; region=india; funding=unpaid; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 13–16, 2026 | **Location:** Dhirubhai Ambani Institute of ICT (DA-IICT), Gandhinagar, India | **Access:** Registration
+> **Dates:** `~Dec 2027` (the 2026 edition was Dec 13–16 at DA-IICT, Gandhinagar) | **Location:** India (city TBA) | **Access:** Registration
 
-**Student angle:** Student registration (non-author) ₹3,500 for ACM members, ₹5,000 otherwise, plus 18% GST. Travel grants up to ₹6,000, with optional shared stay: the round open to all students closed Sep 20; authors of accepted papers can apply until **Oct 9, 2026**.
+**Student angle:** In 2026, student registration was ₹3,500 for ACM members and ₹5,000 otherwise, plus GST. Travel grants of up to ₹6,000 closed on Sep 20 for all students and Oct 9 for authors, so look from August.
 
 **What it is:** ACM India's data science and data management conference (called CODS-COMAD 2018–2024), with a main track, an AI for Biology track and a Young Researchers' Symposium.
-**Apply:** [ikdd.acm.org/cods-2026](https://ikdd.acm.org/cods-2026/)
+**Apply:** [ikdd.acm.org/cods-2026](https://ikdd.acm.org/cods-2026/) (2027 site not up yet)
 
 ---
 
-### IndoML 2026
+### IndoML 2027
 <!-- tags: stage=ug,pg,phd,grad; field=ai,cs; region=india; funding=stipend; citizenship=any; gates=; format=in-person -->
-> **Dates:** Dec 18–20, 2026 | **Location:** IIT Kharagpur Kolkata Extension Centre (Research Park, Rajarhat), Kolkata, India | **Access:** Registration (application-based for students)
+> **Dates:** `~Dec 2027` (the 2026 edition was Dec 18–20 in Kolkata) | **Location:** India (city TBA) | **Access:** Registration (application-based for students)
 
 | Field | Details |
 |-------|---------|
-| Cost | Regular registration ₹15,000 (faculty, postdocs, industry). Students come in through the two forums below: ₹2,500 for the Graduate Forum, a discounted rate for the Undergraduate Forum |
-| Student angle | **Both forums have closed for 2026.** Undergraduate Forum (3rd/4th-year UG, 5th-year dual degree): applications closed Sep 15, results Oct 30; accepted posters get discounted registration + partial travel/funding support. Graduate Forum (MTech/MS/PhD students at Indian institutions working in AI/ML): applications closed Aug 31, results Oct 18; ₹2,500 fee, poster/spotlight slots, support toward registration, 3AC train travel (₹2,000–7,500 depending on where you travel from), meals and stay; ₹50,000 in prizes for the top 5 |
+| Cost | In 2026: ₹15,000 regular registration; ₹2,500 for the Graduate Forum and a discounted rate for the Undergraduate Forum |
+| Student angle | **Two student forums, next `~Aug–Sep 2027`.** In 2026 the Undergraduate Forum (3rd/4th-year UG, 5th-year dual degree) closed Sep 15; accepted posters got discounted registration and some travel support. The Graduate Forum (MTech/MS/PhD students at Indian institutions working in AI/ML) closed Aug 31, with poster and spotlight slots, 3AC train travel (₹2,000–7,500), meals, stay, and ₹50,000 in prizes for the top 5 |
 | Visa | None |
 
 **What it is:** The Indian Symposium on Machine Learning, with tutorials by top researchers, student poster sessions and career panels. The best entry-level ML research event in India.
@@ -222,6 +234,54 @@
 **What it is:** The top software engineering conference: research papers, SE in practice, new ideas, doctoral and student research competitions, and a long list of co-located workshops.
 **Reality check:** Volunteering covers the main conference only, not travel or hotel, so pair it with CAPS. India counts as lower-middle income on the World Bank list, which helps with CAPS, but slots are limited.
 **Apply:** [conf.researchr.org/home/icse-2027](https://conf.researchr.org/home/icse-2027)
+
+---
+
+### HRI 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai,mech,design,humanities; region=north-america; funding=unpaid; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Dates:** **Mar 8–12, 2027**; student volunteer applications close **Jan 15, 2027** (AoE) | **Location:** Santa Clara, CA, USA | **Access:** Student volunteer programme
+
+| Field | Details |
+|-------|---------|
+| Cost | Volunteers pay no registration or workshop fee; travel is not promised |
+| Student angle | About 40 places. Part are filled by random draw, so applicants without a paper still have a chance (about 15 to 20% were selected in past years). |
+| Visa | US B1/B2 |
+| Register | Volunteer form |
+
+**What it is:** The ACM/IEEE conference on human-robot interaction.
+**Apply:** [humanrobotinteraction.org/2027/student-volunteer](https://humanrobotinteraction.org/2027/student-volunteer)
+
+---
+
+### IEEE VR 2027
+<!-- tags: stage=ug,pg,phd; field=cs,design; region=australia; funding=unpaid; citizenship=any; gates=enrolled-only; format=in-person -->
+> **Dates:** **Feb 27–Mar 3, 2027**; student volunteer applications close **Jan 9, 2027** (AoE) | **Location:** Melbourne, Australia | **Access:** Student volunteer programme
+
+| Field | Details |
+|-------|---------|
+| Cost | Free registration for volunteers; travel is yours |
+| Student angle | About 25 to 30 hours of work. Open to full-time undergraduate and graduate students; decisions Jan 30. |
+| Visa | Australian visitor visa |
+| Register | Volunteer page |
+
+**What it is:** The IEEE conference on virtual reality and 3D user interfaces.
+**Apply:** [ieeevr.org/2027/contribute/student-volunteers](https://ieeevr.org/2027/contribute/student-volunteers)
+
+---
+
+### ASPLOS 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ee; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Apr 11–15, 2027** | **Location:** Heraklion, Crete, Greece | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Cost | Fees and grants not yet published |
+| Student angle | Watch for SIGARCH and SIGPLAN student travel support; useful for architecture, compilers and systems students. |
+| Visa | Schengen |
+| Register | Conference site |
+
+**What it is:** A top conference where computer architecture, programming languages and operating systems meet.
+**Apply:** [asplos-conference.org/asplos2027](https://www.asplos-conference.org/asplos2027)
 
 ---
 
@@ -369,6 +429,54 @@
 **What it is:** The ACM Web Conference (formerly WWW): research on the web, search, social, graph and web-scale AI, plus a PhD symposium, workshops, industry track and Web4All.
 **Reality check:** Travel funding is tied to a PhD Symposium submission or a paper, so it is for PhD students with something to present. Check the site for volunteer calls closer to May.
 **Apply:** [www2027.thewebconf.org](https://www2027.thewebconf.org/)
+
+---
+
+### ICASSP 2027
+<!-- tags: stage=ug,pg,phd,grad; field=ee,cs,ai; region=north-america; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **May 16–21, 2027** | **Location:** Toronto, Canada | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Cost | IEEE Signal Processing Society travel grants are typically up to US$750 or US$1,500, for students |
+| Student angle | Mainly for students presenting work; check the society travel grant page early for eligibility. |
+| Visa | Canada visitor visa |
+| Register | Conference site; grants at signalprocessingsociety.org/events/sps-travel-grants |
+
+**What it is:** The main IEEE conference on acoustics, speech and signal processing.
+**Apply:** [2027.ieeeicassp.org](https://2027.ieeeicassp.org/)
+
+---
+
+### ISMB/ECCB 2027
+<!-- tags: stage=ug,pg,phd,grad; field=bio,cs,ai,med; region=europe; funding=stipend; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Jul 18–22, 2027** | **Location:** Copenhagen, Denmark | **Access:** Registration; ISCB fellowships
+
+| Field | Details |
+|-------|---------|
+| Cost | ISCB offers travel and registration fellowships, with priority for students from low and middle income countries |
+| Student angle | Usually needs accepted work, so submit a talk or poster abstract first. |
+| Visa | Schengen |
+| Register | Conference fellowships page |
+
+**What it is:** The largest yearly conference in computational biology.
+**Apply:** [iscb.org/ismbeccb2027](https://www.iscb.org/ismbeccb2027)
+
+---
+
+### SIGIR 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=north-america; funding=unpaid; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Jul 19–24, 2027** | **Location:** San Jose, USA | **Access:** Registration; student travel grants
+
+| Field | Details |
+|-------|---------|
+| Cost | SIGIR student travel grants need SIGIR membership and an accepted paper or doctoral consortium place |
+| Student angle | The 50th anniversary edition, with named travel grants announced as planned. The organisers have said they are looking at remote options for people who cannot travel to the US. |
+| Visa | US B1/B2 |
+| Register | Conference site |
+
+**What it is:** The main conference on search and information retrieval.
+**Apply:** [sigir2027.org](https://sigir2027.org/)
 
 ---
 
@@ -595,9 +703,105 @@
 
 ---
 
+### IAU General Assembly 2027
+<!-- tags: stage=ug,pg,phd,grad; field=physics; region=europe; funding=stipend; citizenship=any; gates=; format=hybrid -->
+> **Dates:** **Aug 10–19, 2027**; grant and abstract deadline **Jan 15, 2027** (23:59 CET) | **Location:** Rome, Italy | **Access:** Registration; IAU grants
+
+| Field | Details |
+|-------|---------|
+| Cost | Reduced student fee €376 early (by Mar 5); online attendance has a free option. Grants can cover fee, travel and stay |
+| Student angle | Submit your abstract first, then apply for the grant. Competition is expected to be high. |
+| Visa | Schengen |
+| Register | iaurome2027.org |
+
+**What it is:** The world assembly of astronomers, held every three years.
+**Apply:** [iaurome2027.org/iau-grant](https://iaurome2027.org/iau-grant)
+
+---
+
+### Interspeech 2027
+<!-- tags: stage=ug,pg,phd,grad; field=ai,cs,ee,humanities; region=global; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Aug 29–Sep 2, 2027**; paper deadline `~Feb 2027` | **Location:** São Paulo, Brazil | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Cost | ISCA grants have covered registration and sometimes stay for students; ISCA cut grants in 2026, so check what 2027 offers |
+| Student angle | Speech and language students, including those working on Indian languages, are well placed to submit. |
+| Visa | Brazil visa |
+| Register | Conference site |
+
+**What it is:** The main conference on speech communication and technology.
+**Apply:** [interspeech2027.org](https://interspeech2027.org/)
+
+---
+
+### VLDB 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Aug 23–27, 2027** | **Location:** Athens, Greece | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Cost | Fees and student support not yet published |
+| Student angle | Research abstracts are now due on the 25th of the month before each full paper deadline, if you plan to submit. |
+| Visa | Schengen |
+| Register | vldb.org/2027 |
+
+**What it is:** One of the two main database research conferences.
+**Apply:** [vldb.org/2027](https://vldb.org/2027)
+
+---
+
+### IBRO World Congress 2027
+<!-- tags: stage=phd,grad; field=bio,med; region=global; funding=stipend; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Sep 13–16, 2027**; travel grant applications **Jan 11 to Mar 15, 2027** | **Location:** Cape Town, South Africa | **Access:** Registration; travel grants
+
+| Field | Details |
+|-------|---------|
+| Cost | Grants up to US$2,500 for registration, travel, visa, stay and meals; reduced fees for low and middle income countries |
+| Student angle | For PhD students and postdocs within five years, first author on a submitted abstract. Open to any country. |
+| Visa | South African visa |
+| Register | IBRO travel grant page |
+
+**What it is:** The world congress of neuroscience, held every four years.
+**Apply:** [ibroworldcongress.org/open-calls/travel-grants](https://ibroworldcongress.org/open-calls/travel-grants)
+
+---
+
+### MICCAI 2027
+<!-- tags: stage=ug,pg,phd,grad; field=ai,med,cs; region=australia; funding=stipend; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Sep 27–Oct 1, 2027**; paper deadline `~Feb 2027` | **Location:** Auckland, New Zealand | **Access:** Registration; MICCAI grants
+
+| Field | Details |
+|-------|---------|
+| Cost | MICCAI gives registration and travel grants (travel up to US$2,500), with priority for students and people from low and middle income countries |
+| Student angle | A realistic target for students doing medical imaging with a paper or a workshop submission. |
+| Visa | New Zealand visa |
+| Register | miccai.org grants page |
+
+**What it is:** The main conference on medical image computing and computer assisted intervention.
+**Apply:** [miccai.org/conference-awards/miccai-registration-and-travel-grants](https://miccai.org/conference-awards/miccai-registration-and-travel-grants)
+
+---
+
+### UIST 2027
+<!-- tags: stage=ug,pg,phd,grad; field=cs,design; region=europe; funding=unpaid; citizenship=any; gates=; format=in-person -->
+> **Dates:** **Oct 26–29, 2027**; abstracts `~Mar 31, 2027`, papers `~Apr 7, 2027` | **Location:** Vienna, Austria | **Access:** Registration
+
+| Field | Details |
+|-------|---------|
+| Cost | Fees and volunteer calls not yet published |
+| Student angle | Good for students who build interfaces and hardware prototypes; student volunteer and demo calls open later. |
+| Visa | Schengen |
+| Register | uist.acm.org/2027 |
+
+**What it is:** The main conference on user interface software and technology.
+**Apply:** [uist.acm.org/2027](https://uist.acm.org/2027)
+
+---
+
 ## India circuit
 
-Cheap, no visa, and where Indian faculty and labs actually recruit: [CODS 2026](#cods-2026) (Dec) · [IndoML 2026](#indoml-2026) (Dec) · [ICON 2026](#icon-2026) (Dec) · [ICVGIP 2026](#icvgip-2026) (Dec) · [ACM India Annual Event](#acm-india-annual-event-2027) (Feb) · [NCC 2027](#ncc-2027) (Feb/Mar). Also see [india.md](india.md) for KubeCon India, IndiaFOSS and PyCon India, which are developer rather than research events.
+Cheap, no visa, and where Indian faculty and labs actually recruit: [CODS 2027](#cods-2027) (Dec) · [IndoML 2027](#indoml-2027) (Dec) · [ICON 2026](#icon-2026) (Dec) · [ICVGIP 2026](#icvgip-2026) (Dec) · [ACM India Annual Event](#acm-india-annual-event-2027) (Feb) · [NCC 2027](#ncc-2027) (Feb/Mar). Also see [india.md](india.md) for KubeCon India, IndiaFOSS and PyCon India, which are developer rather than research events.
 
 ---
 

@@ -1,0 +1,31 @@
+name: Tell search engines what changed
+
+# When the sitemap changes, sends the changed addresses to IndexNow (Bing and others).
+on:
+  push:
+    branches: [master]
+    paths:
+      - site/sitemap.xml
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Give Vercel a moment to publish
+        run: sleep 120
+      - name: Send the changed addresses
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git show "$BEFORE:site/sitemap.xml" > /tmp/old.xml || true
+          python scripts/ping_indexnow.py /tmp/old.xml

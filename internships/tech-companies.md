@@ -17,7 +17,7 @@
 | [Google SWE Intern India (Summer 2027)](#google-swe-intern-india-summer-2027) | ⚠️ Unverified: `~Nov–Dec 2026` (no BS/MS SWE listing found by mid-Dec; PhD roles are up) | ✅ Paid | Pre-final year UG / 1st-yr PG | UG / PG |
 | [Salesforce, Oracle, Cisco, LinkedIn, Sprinklr: campus-cycle MNCs](#salesforce-oracle-cisco-linkedin-sprinklr-campus-cycle-mncs) | Next: ~Nov 2027 | ✅ Paid | Pre-final UG/PG | UG / PG |
 | [Walmart Global Tech & Target India](#walmart-global-tech--target-india) | CodeHers `~Feb 2027` · campus next `~Aug–Nov 2027` | ✅ Paid | Pre-final UG/PG | UG / PG |
-| [AMD, Arm & Micron India design centres](#amd-arm--micron-india-design-centres) | Arm India opens **Nov 2026**; AMD campus Aug–Nov | ✅ Paid | UG/PG ECE/EE/CS | UG / PG |
+| [AMD, Arm & Micron India design centres](#amd-arm--micron-india-design-centres) | AMD campus `~Jan–Mar 2027` (starts Jul/Aug) · Arm opens Jul and Nov | ✅ Paid | UG/PG ECE/EE/CS | UG / PG |
 | [Google STEP India](#google-step-india) | ⚠️ Unverified: no 2027 posting; STEP page removed from Google Careers (checked Dec 2026) | ✅ Paid | 2nd-year B.Tech (women / PwD focus) | UG |
 | [Consumer internet: Swiggy, Zomato, Zepto, Meesho](#consumer-internet-swiggy-zomato-zepto-meesho) | `~Sep–Jan 2027` (campus-led) | ✅ Paid | Pre-final/final UG, PG, MBA | UG / PG |
 | [Fintech: Razorpay, CRED, PhonePe, Groww, Navi](#fintech-razorpay-cred-phonepe-groww-navi) | `~Sep–Jan 2027` + rolling | ✅ Paid | Pre-final/final UG, PG, MBA | UG / PG |
@@ -40,6 +40,13 @@
 | [IBM Research India](#ibm-research-india) | `Rolling` | ✅ Paid | Mostly MS/PhD in CS/AI; some UG | UG / PG / PhD |
 | [OpenAI Residency](#openai-residency) | Next: `~Dec 2026` | ✅ $18.3k/month | Strong quant/STEM, relocate to SF | PG / PhD / early career |
 | [Flipkart GRiD (+ direct internships)](#flipkart-grid--direct-internships) | Next: `~Jun–Jul 2027` (GRiD 8.0 closed Jul 12, 2026) | ✅ Paid | Engineering students (GRiD 8.0 took 2027–2030 grads) | UG / PG / PhD |
+| [Cisco Women Internship Program (India)](#cisco-women-internship-program-india) | Next: `~Jan 2027` (via placement cell) | ✅ Paid | Women, 4th-semester engineering | UG |
+| [Cisco Ideathon](#cisco-ideathon) | Next: `~Jun 2027` (2026 closed Jun 12) | ✅ Paid internship / job offer | Final-year Networking Academy students | UG / PG |
+| [SAP Labs India STAR Program](#sap-labs-india-star-program) | `Rolling` (campus and SAP Careers) | ✅ Monthly stipend + sponsored degree | B.E./B.Tech/BCA/B.Sc/MBA grads with 70% | UG / PG |
+| [Amazon WoW India](#amazon-wow-india) | `Rolling` (yearly registration) | ❌ Free community, leads to openings | Women in B.Tech, MCA, M.Tech, dual degree | UG / PG |
+| [TI India WiSH](#ti-india-wish) | ⚠️ Unverified: Next `~Apr 2027` | ✅ Mentoring + internship shot | Women in 2nd-year UG or 1st-year master's | UG / PG |
+| [Google APM India](#google-apm-india) | ⚠️ Unverified: Next `~Oct 2027` | ✅ Paid | Final-year students and new grads; APM intern too | UG / PG |
+| [Google Apprenticeships India](#google-apprenticeships-india) | ⚠️ Unverified: Next `~Jul 2027` | ✅ Paid | Graduates with under 1 year of experience | UG / grad |
 
 ---
 
@@ -247,7 +254,7 @@ Google's research-track internship in India and the only student route into Goog
 
 **What it is:** Backend/distributed-systems and front-end interns on Rides, Eats and platform teams, each with a tech mentor and EM.
 
-**Reality check:** OA (HackerRank) → 2 rounds of DSA + low-level design. Bengaluru and Hyderabad only.
+**Reality check:** OA (HackerRank) → 2 rounds of DSA + low-level design. Bengaluru and Hyderabad only. Uber also runs [Uber She++](https://jobs.uber.com/en/teams/emerging-talent/sheplusplus), a free summit for early-career women and underserved groups that it calls a route into its internships; India is on the list, with no dates yet.
 
 **Apply:** [jobs.uber.com/en/teams/emerging-talent](https://jobs.uber.com/en/teams/emerging-talent/)
 
@@ -306,6 +313,126 @@ A research-track alternative to Big Tech SWE internships: paid, mostly for MS/Ph
 > **Type:** Scholarship with an Amazon internship pathway | **Location:** India | **Funded:** ✅ ₹50,000/yr until graduation + laptop
 
 For first-year women in CS/IT from families earning under ₹4L a year, this scholarship is also an early way into Amazon: scholars get a chance to interview for an 8-week Amazon internship after second year. Full entry: [india.md](../fellowships/india.md#amazon-future-engineer-scholarship).
+
+---
+
+### Cisco Women Internship Program (India)
+<!-- tags: stage=ug; field=cs,ee,any; region=india; funding=stipend; citizenship=any; gates=women-only,campus-only; format=in-person -->
+> **Type:** Summer internship | **Location:** Bengaluru | **Funded:** ✅ Paid
+
+| Field | Details |
+|-------|---------|
+| Deadline | Registration runs through your placement team in `~Jan 2027`; assessment and interviews in February |
+| Duration | 2 months, May to June |
+| Who | Women engineering students in their 4th semester, any branch, no active backlogs, no CGPA cut-off |
+| Stipend | Paid internship (the program page does not state the amount) |
+| Stage | UG |
+
+**What it is:** A two-month, in-person internship at Cisco's Bengaluru campus for second-year women engineers.
+
+**Reality check:** You register through your college placement team, so ask them in December whether Cisco is coming. There is no public apply-anytime form.
+
+**Apply:** [careers.cisco.com/global/en/india/cwip](https://careers.cisco.com/global/en/india/cwip)
+
+---
+
+### Cisco Ideathon
+<!-- tags: stage=ug,pg; field=cs,ee; region=india; funding=stipend; citizenship=any; gates=enrolled-only; format=hybrid -->
+> **Type:** Hiring challenge | **Location:** India | **Funded:** ✅ Internship or full-time offer
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jun 2027` (2026 registration was Jun 8 to 12) |
+| Duration | Challenge Jun to Aug; internship from Jan, up to June |
+| Who | Final-year Cisco Networking Academy students in India, CGPA 6 or above |
+| Stipend | Pay shared at offer time |
+| Stage | UG / PG |
+
+**What it is:** Online assessment, idea submission and interviews. Selected students get a full-time offer, or an internship with a pre-placement offer, in Cisco's Customer Experience and Digital Enterprise units.
+
+**Reality check:** The registration window was only five days in 2026, and you need to be a Networking Academy student, so enrol in a NetAcad course well before June.
+
+**Apply:** [careers.cisco.com/global/en/india/etr/ideathon](https://careers.cisco.com/global/en/india/etr/ideathon)
+
+---
+
+### SAP Labs India STAR Program
+<!-- tags: stage=ug,grad; field=cs,ai,business; region=india; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Work-and-study program | **Location:** India (SAP Labs) | **Funded:** ✅ Stipend and SAP-sponsored BITS Pilani M.Tech
+
+| Field | Details |
+|-------|---------|
+| Deadline | No window listed on the official page; watch SAP Careers or your placement cell |
+| Duration | 2 years (B.E./B.Tech entry) or 4 years (B.Sc/BCA entry) |
+| Who | M.Tech Software Engineering: B.E./B.Tech CS or IT with 70% and 60% in Class 10 and 12; B.Sc/BCA in CS, IT or AI&ML for the 4-year track. AI&ML track needs 70% in Class 10 and 12. There is also a STAR MBA track |
+| Stipend | Monthly stipend (amount not stated) |
+| Stage | UG / PG |
+
+**What it is:** You work at SAP Labs on real projects while doing a BITS Pilani work-integrated degree that SAP pays for. A permanent offer can follow based on performance.
+
+**Reality check:** This is the successor to Scholar@SAP. The marks cut-offs are strict and apply to school marks too.
+
+**Apply:** [jobs.sap.com STAR India](https://jobs.sap.com/en/students-and-graduates/students/star-program/star-india/)
+
+---
+
+### Amazon WoW India
+<!-- tags: stage=ug,pg; field=cs; region=india; funding=free; citizenship=any; gates=women-only,enrolled-only; format=remote -->
+> **Type:** Women-in-tech community | **Location:** Online | **Funded:** ❌ Free
+
+| Field | Details |
+|-------|---------|
+| Deadline | `Rolling`; no current dates on the official article |
+| Duration | Through your degree |
+| Who | Women in India in a 4-year B.Tech/BE, 2-year MCA or M.Tech/ME, or 5-year dual degree |
+| Stipend | None |
+| Stage | UG / PG |
+
+**What it is:** Amazon's network for women engineering students: interview prep sessions, workshops, chats with Amazon engineers and a chance to apply for open roles.
+
+**Reality check:** Joining is not an offer. Its use is early notice and prep for Amazon's intern hiring.
+
+**Apply:** [aboutamazon.in on Amazon WoW](https://www.aboutamazon.in/news/job-creation-investment/amazon-wow-connecting-women-in-technology)
+
+---
+
+### Google APM India
+<!-- tags: stage=ug,pg,grad; field=cs,business,design; region=india; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Associate Product Manager program | **Location:** Bengaluru | **Funded:** ✅ Paid
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: the 2027-start listing appears to have opened about Oct 30, 2026 and is no longer shown in India searches |
+| Duration | Full-time program; a summer APM intern role is listed separately |
+| Who | Final-year students or recent graduates, usually CS, engineering, maths or similar |
+| Stipend | Paid |
+| Stage | UG / PG |
+
+**What it is:** Google's entry route into product management, with a cohort, rotations and mentorship.
+
+**Reality check:** The window is short, often a few weeks in autumn. Product or tech internships and something you shipped count for a lot.
+
+**Apply:** [google.com/about/careers](https://www.google.com/about/careers/applications/jobs/results/101007950268506822-associate-product-manager-university-graduate-2027-start)
+
+---
+
+### Google Apprenticeships India
+<!-- tags: stage=grad; field=cs,business; region=india; funding=stipend; citizenship=any; format=in-person -->
+> **Type:** Apprenticeship | **Location:** Bengaluru, Hyderabad, Gurugram, Mumbai | **Funded:** ✅ Paid
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: the March 2027 intake listings (software, data analytics, project management, digital marketing) are no longer shown; expect the next around mid-2027 |
+| Duration | 12 months for software development; shorter or longer by track |
+| Who | Degree holders (or equivalent) not currently enrolled, with under 1 year of relevant experience |
+| Stipend | Paid, amount not published |
+| Stage | Graduates |
+
+**What it is:** A paid, in-office work-and-study year at Google with training and on-the-job work.
+
+**Reality check:** It is for people who have finished studying, and completing it does not guarantee a full-time job.
+
+**Apply:** [google.com/about/careers](https://www.google.com/about/careers/applications/jobs/results?q=apprenticeship&location=India)
 
 ---
 
@@ -448,6 +575,26 @@ For first-year women in CS/IT from families earning under ₹4L a year, this sch
 **Reality check:** Postings are rare and seats are few; without a Sony campus drive, an alumni referral is the realistic way in.
 
 **Apply:** [sony.co.in/careers](https://www.sony.co.in/electronics/careers) → Sony India Software Centre
+
+---
+
+### TI India WiSH
+<!-- tags: stage=ug,pg; field=ee,cs; region=india; funding=free; citizenship=any; gates=women-only,enrolled-only; format=hybrid -->
+> **Type:** Mentorship program | **Location:** Online + Bengaluru | **Funded:** ❌ Free
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: no 2027 window announced. The 2026 edition wrapped in July, so look in spring |
+| Duration | About a month, virtual and in-person |
+| Who | Women in the second year of a bachelor's or first year of a master's in engineering, in India |
+| Stipend | None stated; those who finish can apply for a TI internship |
+| Stage | UG / PG |
+
+**What it is:** Texas Instruments' Women in Semiconductors and Hardware program: mentoring, lab exercises, simulation projects and presentations.
+
+**Reality check:** Press coverage put 2026 at close to 2,600 applications, so a circuits project or strong analog and digital basics matter.
+
+**Apply:** [careers.ti.com TI India](https://careers.ti.com/about-us-ti-india/)
 
 ---
 

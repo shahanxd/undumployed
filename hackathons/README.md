@@ -23,8 +23,8 @@
 | [Junction (Helsinki)](#junction-helsinki) | Next: apps `~Sep–Oct 2027` (2026 closed Oct 25; event Nov 13–15) | ✅ Travel grants (2026 round closed Sep 6) | anyone, mostly 18+ | UG / PG |
 | [ETHGlobal](#ethglobal) | ETHGlobal Cannes **Apr 14–16, 2027** · New York **Jun 14–16** · Tokyo **Aug 23–25** · Lisbon **Oct 14–16** · online hackathons year-round | ✅ Prizes ($100k+ pools) | builders, 18+ | UG / PG / PhD |
 | [NASA Space Apps 2026](#nasa-space-apps-challenge) | Next: `~Oct–Nov 2027` (2026 ran Nov 14–15; Global Winners announced Jan 26, 2027) | ❌ Free; global award = invitation to NASA | anyone, India local events | HS / UG / PG |
-| [UofTHacks 2027](#uofthacks) | Event **Jan 15–17, 2027** (14th edition; applications closed `~Nov 29, 2026`) | ❌ No travel | students | UG |
-| [nwHacks 2027](#nwhacks-ubc) | Event **Jan 16–17, 2027** · apps close `~Dec 19, 2026` | ❌ No travel | students | UG |
+| [UofTHacks 2027](#uofthacks) | Next: `~Nov 2027` (2027 applications closed) · event **Jan 15–17, 2027** | ❌ No travel | students | UG |
+| [nwHacks 2027](#nwhacks-ubc) | Next: `~Nov–Dec 2027` (2027 applications closed ~Dec 19) · event **Jan 16–17, 2027** | ❌ No travel | students | UG |
 | [LA Hacks 27](#la-hacks) | Event `~Apr 16–18, 2027` (official page says mid-April, Pauley Pavilion; applications not open yet) | ❌ No travel | students | UG |
 | [Smart India Hackathon 2026](#smart-india-hackathon-sih) | Next: `~Aug–Oct 2027` (SIH 2026 ideas closed Oct 9; finale ~Dec 2026) | ✅ ₹1 lakh/PS (typical) | Indian college + school teams via institution | HS / UG / PG |
 | [PennApps XXVII](#pennapps) | Next: ~Nov 2027 | ❌ Limited travel | college students | UG / PG |
@@ -32,7 +32,7 @@
 | [MIT Reality Hack](#mit-reality-hack) | Next: ~Nov 2027 | ❌ No travel (free entry) | students + professionals, XR | UG / PG |
 | [TreeHacks 2027](#treehacks-stanford) | Apps open (closing date not posted; expect `~Dec–Jan`) · event **Feb 12–14, 2027** | ✅ Flights (capped) + food | enrolled college students worldwide | UG / PG |
 | [Microsoft Imagine Cup 2027](#microsoft-imagine-cup) | **Feb 28, 2027** (11:59 pm CST) · expert review Mar 1–12 · World Championship May–Jun | ✅ Champion $250k cash + $1M credits | startups; student-led ones can enter the Student Startup category | UG / PG |
-| [IIT fest hackathons](#iit-fest-hackathons) | Techfest `~Dec 16–18, 2026` · Shaastra **Jan 2–6, 2027** · Kshitij `~Jan 15–17` · Tryst **Jan 29–31, 2027** · Cognizance `~Mar 2027` | ✅ Prize | school + college students, India | HS / UG / PG |
+| [IIT fest hackathons](#iit-fest-hackathons) | Shaastra **Jan 2–6, 2027** · Kshitij `~Jan 15–17` · Techkriti **Jan 28–31** · Tryst **Jan 29–31** · Cognizance **Mar 12–14** · Techfest next `~Dec 2027` | ✅ Prize | school + college students, India | HS / UG / PG |
 | [HackWithInfy](#hackwithinfy-infosys) | `~Feb 2027` (opened Feb 6 in 2025 and 2026; not announced) | ✅ Prize + PPI | final/pre-final year, India | UG |
 | [FOSS Hack](../open-source/README.md#foss-united-grants--foss-hack) | `~Feb 2027` | ✅ ₹ prizes | FOSS builders, India | UG / PG |
 | [JPMorgan Code for Good](#jpmorgan-code-for-good-india) | ⚠️ Unverified: India apps `~Feb–Apr 2027` (not open yet) · event ~Jun–Jul | ✅ Travel + PPI | pre-final year, India | UG |
@@ -50,6 +50,20 @@
 | [Cal Hacks](#cal-hacks-berkeley) | Next: `~Sep 2027` (13.0 apps closed Sep 20, 2026) | ✅ Limited travel stipends | UG/PG/new grads | UG / PG |
 | [MHacks](#mhacks-michigan) | Next: `~Sep 2027` (2026 apps closed Sep 12; event Oct 3–4) | ❌ Limited | UG/PG students | UG / PG |
 | [Gen AI Exchange Hackathon (Google Cloud India)](#gen-ai-exchange-hackathon-google-cloud-india) | No 2026 edition announced; next `TBA` | ✅ Prize | developers/students, India | UG / PG |
+| [Bharatiya Antariksh Hackathon (ISRO)](#bharatiya-antariksh-hackathon-isro) | Next: `~Jun 2027` (2026 ideas closed Jul 1) | ✅ Finalists' II AC travel | students at Indian institutions, teams of 3–4 | UG / PG / PhD |
+| [e-Yantra Robotics Competition (IIT Bombay)](#e-yantra-robotics-competition-iit-bombay) | Next: `~Aug 2027` (2026-27 closed Aug 25, 2026) | ✅ ₹10 lakh pool + internships (₹3,000 per team fee) | UG/PG students, teams of 2–4 from one college | UG / PG |
+| [TECHgium (L&T Technology Services)](#techgium-lt-technology-services) | Next: `~Sep–Oct 2027` (10th edition closed Oct 2026) | ✅ ₹18 lakh pool | 2nd year+ engineering UG/PG, via a registered college | UG / PG |
+| [Cyber Security Innovation Challenge (MeitY, DSCI)](#cyber-security-innovation-challenge-meity-dsci) | ⚠️ Unverified: 2.0 opened Dec 15, 2026; registration cutoff not published | ✅ ₹5 lakh top prize | UG/PG students in India, 26 or younger, teams of 1–3 | UG / PG |
+| [Atlassian Codegeist](#atlassian-codegeist) | Next: `~Oct–Dec 2027` (2026 closes Dec 22, 2026) | ✅ $120k prizes | adults, solo or team, online | UG / PG / PhD |
+| [Twilio Voice AI Hackathon](#twilio-voice-ai-hackathon) | **Jan 25, 2027** (5 pm PT) | ✅ $30k prizes | age of majority, India OK | UG / PG / PhD |
+| [Nebius AI Builder Hackathon](#nebius-ai-builder-hackathon) | **Mar 11, 2027** (12 pm PT) | ✅ $50k prizes | adults in listed countries, India included | UG / PG / PhD |
+| [Cloud9 x JetBrains Hackathon](#cloud9-x-jetbrains-hackathon) | **Jan 12, 2027** (11 am PT) | ✅ $25k prizes | age of majority, India OK | UG / PG / PhD |
+| [Kaggle: Name That LLM](#kaggle-name-that-llm) | **Jan 6, 2027** (accept rules) · final **Jan 14** | ✅ $50k prizes | anyone on Kaggle | UG / PG / PhD |
+| [Kaggle: Generalist Gaming Agent](#kaggle-generalist-gaming-agent) | **Feb 22, 2027** (accept rules) · final **Mar 1** | ✅ $50k prizes | anyone on Kaggle | UG / PG / PhD |
+| [ITU AI Agents for RAN Challenge (Zindi)](#itu-ai-agents-for-ran-challenge-zindi) | **Feb 5, 2027** | ✅ €10k top prize + MWC travel | open to all | UG / PG / PhD |
+| [AMD Physical AI Safety Challenge (Zindi)](#amd-physical-ai-safety-challenge-zindi) | **Feb 14, 2027** (phase 1) | ✅ $5k top prize | open to all, teams up to 4 | UG / PG / PhD |
+| [Green Rising Methane Challenge (Zindi)](#green-rising-methane-challenge-zindi) | **Apr 17, 2027** (opens Jan 15) | ✅ $10k prizes | open to all | UG / PG / PhD |
+| [Where the Wild Features Are (DrivenData)](#where-the-wild-features-are-drivendata) | **Jan 19, 2027** (23:59 UTC) | ✅ $50k prizes | 18+, India OK | UG / PG / PhD |
 
 ---
 
@@ -115,6 +129,168 @@ One-off hackathons that clear the [quality bar](../CONTRIBUTING.md#drops-one-off
 
 ---
 
+### Twilio Voice AI Hackathon
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=age-limit; format=remote; edition=one-off; expires=2027-01-25 -->
+> **Type:** Voice agent build challenge | **Location:** Online | **Funded:** ✅ $30,000; $7,500 for each of two track winners
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 25, 2027**, 5 pm PT |
+| Who | Individuals of the age of majority, teams or organisations. Residents of Brazil, Quebec, Russia and sanctioned places are excluded |
+| Stage | UG / PG / PhD |
+
+**What it is:** Build an AI voice agent on Twilio. Two tracks each pay $7,500 and $3,000, plus six honorable mentions of $1,500.
+
+**Reality check:** Trial accounts lack Conversation Relay, so request the $25 promo code. Codes are not being filled between Dec 23 and Jan 4.
+
+**Apply:** [twilio.devpost.com](https://twilio.devpost.com/)
+
+---
+
+### Nebius AI Builder Hackathon
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=age-limit; format=remote; edition=one-off; expires=2027-03-11 -->
+> **Type:** AI app build challenge on Nebius and NVIDIA | **Location:** Online | **Funded:** ✅ $20,000, $15,000, $10,000 cash and a $5,000 NVIDIA bonus, plus partner credit prizes
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Mar 11, 2027**, 12 pm PT |
+| Who | Age of majority and resident of an eligible country; India is on the list |
+| Stage | UG / PG / PhD |
+
+**What it is:** Build a project on Nebius cloud. There are three overall places and bonus prizes for using NVIDIA, Tavily or Composio.
+
+**Reality check:** You need the sponsor's platform for the project, and credits have to be on your account before the deadline, so sign up early.
+
+**Apply:** [nebiusaibuilderhackathon.devpost.com](https://nebiusaibuilderhackathon.devpost.com/)
+
+---
+
+### Cloud9 x JetBrains Hackathon
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=age-limit; format=remote; edition=one-off; expires=2027-01-12 -->
+> **Type:** Esports data and tooling hackathon | **Location:** Online | **Funded:** ✅ $25,000 cash listed, plus JetBrains subscriptions for winners
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 12, 2027**, 11 am PT |
+| Who | Individuals of the age of majority, teams or organisations. Brazil, Quebec, Russia and sanctioned places are excluded |
+| Stage | UG / PG / PhD |
+
+**What it is:** Build tools for Cloud9 esports problems such as scouting and draft strategy, using JetBrains tools. Seven cash prizes.
+
+**Reality check:** A JetBrains student licence does not work for activating the free AI Ultimate code, so read that step first.
+
+**Apply:** [cloud9.devpost.com](https://cloud9.devpost.com/)
+
+---
+
+### Kaggle: Name That LLM
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=; format=remote; edition=one-off; expires=2027-01-14 -->
+> **Type:** Text classification competition | **Location:** Online | **Funded:** ✅ $50,000 across the top 10 teams
+
+| Field | Details |
+|-------|---------|
+| Deadline | Accept the rules by **Jan 6, 2027**; final submission **Jan 14, 2027**, 11:59 pm UTC |
+| Who | Open Kaggle competition, free |
+| Stage | UG / PG / PhD |
+
+**What it is:** Identify which of 18 language models wrote a short text.
+
+**Reality check:** Over 10,000 teams have joined, so treat it as a place for a medal and a portfolio write-up, not for prize money.
+
+**Apply:** [kaggle.com/competitions/name-that-llm](https://www.kaggle.com/competitions/name-that-llm)
+
+---
+
+### Kaggle: Generalist Gaming Agent
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=; format=remote; edition=one-off; expires=2027-03-01 -->
+> **Type:** Game-playing agent competition | **Location:** Online | **Funded:** ✅ $50,000; $16,000 for 1st, $6,000 for 5th
+
+| Field | Details |
+|-------|---------|
+| Deadline | Accept the rules by **Feb 22, 2027**; final submission **Mar 1, 2027**, 11:59 pm UTC |
+| Who | Open Kaggle competition, free |
+| Stage | UG / PG / PhD |
+
+**What it is:** Submit one notebook whose agent plays games it has never seen, offline on a single GPU. Four games are given for practice and the other 28 stay hidden.
+
+**Reality check:** Tuning to the four practice games will not carry over. Offline runtime limits rule out calling a hosted model.
+
+**Apply:** [kaggle.com/competitions/generalist-gaming-agent](https://www.kaggle.com/competitions/generalist-gaming-agent)
+
+---
+
+### ITU AI Agents for RAN Challenge (Zindi)
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai,ee; region=remote; funding=prize; citizenship=any; gates=; format=remote; edition=one-off; expires=2027-02-05 -->
+> **Type:** Telecom AI agent challenge by ITU | **Location:** Online | **Funded:** ✅ €10,000, €5,000, €2,500, €1,500, €1,000; top three also get up to €3,300 to attend MWC Barcelona
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Feb 5, 2027** |
+| Who | Zindi account holders; the listing does not limit nationality. Free |
+| Stage | UG / PG / PhD |
+
+**What it is:** Build an AI agent that reasons about and solves radio network problems.
+
+**Reality check:** The travel money does not arrange a Spanish visa for you, and winners must hand over code and proof of identity and residence.
+
+**Apply:** [zindi.africa/competitions/ai-agents-for-ran-challenge](https://zindi.africa/competitions/ai-agents-for-ran-challenge)
+
+---
+
+### AMD Physical AI Safety Challenge (Zindi)
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=; format=remote; edition=one-off; expires=2027-03-14 -->
+> **Type:** Robot safety ML challenge | **Location:** Online | **Funded:** ✅ $5,000, $3,000, $2,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | Phase 1 closes **Feb 14, 2027**; the top 40 verified teams run Phase 2 to Mar 14 |
+| Who | Open to all. To win you must join the free AMD AI Developer Program, earn the ROCm Associate certification and use AMD hardware or software |
+| Stage | UG / PG / PhD |
+
+**What it is:** Predict from simulated sensor data whether a robot should continue, slow or stop near people.
+
+**Reality check:** The certification is a condition for Phase 2, so do it in January, not after the shortlist. Code is due 48 hours after the email.
+
+**Apply:** [zindi.africa/competitions/amd-global-physical-ai-safety-challenge](https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge)
+
+---
+
+### Green Rising Methane Challenge (Zindi)
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=; format=remote; edition=one-off; expires=2027-04-17 -->
+> **Type:** Climate forecasting challenge | **Location:** Online | **Funded:** ✅ $10,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | Opens **Jan 15, 2027**, closes **Apr 17, 2027** |
+| Who | Open to all, free with a Zindi account |
+| Stage | UG / PG / PhD |
+
+**What it is:** Forecast methane levels five days ahead at monitoring stations on six continents. Forecasts are scored against measurements taken afterwards.
+
+**Reality check:** Full rules were still marked as coming soon on the listing, so check the prize split and data licence once it opens.
+
+**Apply:** [zindi.africa/competitions/green-rising-methane-innovation-challenge](https://zindi.africa/competitions/green-rising-methane-innovation-challenge)
+
+---
+
+### Where the Wild Features Are (DrivenData)
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai,edu; region=remote; funding=prize; citizenship=any; gates=age-limit; format=remote; edition=one-off; expires=2027-02-08 -->
+> **Type:** Speech modelling challenge with MIT Gabrieli Lab | **Location:** Online | **Funded:** ✅ $50,000: $20,000, $15,000, $10,000, $5,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | Signups and Phase 1 close **Jan 19, 2027**, 23:59 UTC; invited teams send a write-up by Feb 8 |
+| Who | People 18 or older and legal residents of a country not under US sanctions; teams allowed, organisations not |
+| Stage | UG / PG / PhD |
+
+**What it is:** Predict kindergarteners' end-of-year reading scores from literacy screening audio, then explain which speech features matter.
+
+**Reality check:** Only the top 15 leaderboard teams get to write up, and prizes are not decided on leaderboard rank alone.
+
+**Apply:** [K-12 AI Infrastructure competition page](https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/)
+
+---
+
 ## India: national & community
 
 ### Smart India Hackathon (SIH)
@@ -177,7 +353,7 @@ One-off hackathons that clear the [quality bar](../CONTRIBUTING.md#drops-one-off
 
 | Field | Details |
 |-------|---------|
-| Deadline | Techfest (IIT Bombay) `~Dec 16–18, 2026` (third-party listing; confirm on techfest.org) · Shaastra (IIT Madras) **Jan 2–6, 2027**, with some events (Verilog Verse, Reverse Engineering Challenge, Analog Circuit Design) running an online round in Dec · Kshitij (IIT Kharagpur) `~Jan 15–17, 2027`, not confirmed on ktj.in · Tryst (IIT Delhi) **Jan 29–31, 2027** (moved earlier than 2026) · Cognizance (IIT Roorkee) `~Mar 2027` |
+| Deadline | Shaastra (IIT Madras) **Jan 2–6, 2027** · Kshitij (IIT Kharagpur) `~Jan 15–17, 2027`, not confirmed on ktj.in · Techkriti (IIT Kanpur) **Jan 28–31, 2027** · Tryst (IIT Delhi) **Jan 29–31, 2027** · Cognizance (IIT Roorkee) **Mar 12–14, 2027** · Techfest (IIT Bombay) is over for this year, next `~Dec 2027` |
 | Who | College students from any institute; Techfest also has school categories |
 | Stage | HS / UG / PG |
 
@@ -185,7 +361,80 @@ One-off hackathons that clear the [quality bar](../CONTRIBUTING.md#drops-one-off
 
 **Reality check:** Good for first-timers and robotics teams; prize money is real but the prestige is regional. Techfest's robotics events are the most competitive.
 
-**Apply:** [techfest.org](https://techfest.org/) · [shaastra.org](https://www.shaastra.org/) · [ktj.in](https://ktj.in/) · [tryst-iitd.org](https://tryst-iitd.org/) · [cognizance.org.in](https://www.cognizance.org.in/)
+**Apply:** [techfest.org](https://techfest.org/) · [shaastra.org](https://www.shaastra.org/) · [ktj.in](https://ktj.in/) · [techkriti.org](https://techkriti.org/) · [tryst-iitdelhi.org](https://tryst-iitdelhi.org/) · [cognizance.org.in](https://www.cognizance.org.in/)
+
+---
+
+### Bharatiya Antariksh Hackathon (ISRO)
+<!-- tags: stage=ug,pg,phd; field=cs,ai,ee,physics; region=india; funding=prize; citizenship=any; gates=team,enrolled-only; format=hybrid -->
+> **Type:** National space-tech hackathon run by ISRO with Hack2skill | **Location:** Online idea round, then a 30-hour finale | **Funded:** ✅ II AC fare reimbursed for finalists; possible ISRO internship consideration
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jun 2027`. 2026: registration and idea submission Jun 10 to Jul 1, shortlist Jul 20, grand finale Aug 6–7 |
+| Who | UG, PG and PhD students currently enrolled at an Indian institution; working professionals are out. Teams of 3–4, colleges can be mixed. Free |
+| Stage | UG / PG / PhD |
+
+**What it is:** You pick one of ISRO's problem statements (satellite imagery, space science, AI) and submit a proposal. Shortlisted teams build at a 30-hour finale with ISRO scientists mentoring.
+
+**Reality check:** The first round is a written proposal on a specific ISRO problem, so read the data it names before writing. The internship is a chance to be considered, not a promise.
+
+**Apply:** [hack2skill.com/event/bah2026](https://hack2skill.com/event/bah2026) (the 2027 page will be new)
+
+---
+
+### e-Yantra Robotics Competition (IIT Bombay)
+<!-- tags: stage=ug,pg; field=cs,ee,mech; region=india; funding=prize; citizenship=any; gates=team,enrolled-only; format=hybrid -->
+> **Type:** Six-month project-based robotics competition | **Location:** Online stages, finale at IIT Bombay | **Funded:** ✅ ₹10,00,000 finale pool; 6–8 week paid summer internship at IIT Bombay for top performers
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Aug 2027`. 2026-27: registration Aug 1–25, finale Mar 2027 |
+| Who | Bachelor's and Master's students in engineering, science, polytechnic or arts colleges, 2–4 per team from the same college. International teams allowed |
+| Fee | ₹3,000 per team ($60 international) for the season |
+| Stage | UG / PG |
+
+**What it is:** You learn robotics through simulation tasks, and teams that clear Stage 1 get a hardware kit on loan for Stage 2. The top 5–6 teams compete live at IIT Bombay.
+
+**Reality check:** Only the top teams reach the kit stage and 5–6 reach the finale. Internship shortlisting is on individual performance and includes an interview.
+
+**Apply:** [portal.e-yantra.org](https://portal.e-yantra.org/)
+
+---
+
+### TECHgium (L&T Technology Services)
+<!-- tags: stage=ug,pg; field=cs,ai,ee,mech; region=india; funding=prize; citizenship=any; gates=enrolled-only; format=hybrid -->
+> **Type:** Corporate engineering innovation contest | **Location:** Online stages, then a finale | **Funded:** ✅ ₹18 lakh pool in the 10th edition (₹10L, ₹5L, ₹3L)
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep–Oct 2027`. An LTTS notice for the 10th edition closed registration and abstracts on Oct 10, 2026 |
+| Who | Engineering students in 2nd, pre-final or final year of UG/PG, any discipline, solo or up to 4. Free. Your institute registers first and gives you a code |
+| Stage | UG / PG |
+
+**What it is:** You solve LTTS challenge statements: first a concept, then a technical paper presented online, then later build rounds.
+
+**Reality check:** Students cannot sign up until the college has registered and shared its code, so ask your placement officer early.
+
+**Apply:** [ltts.techgium.com](https://ltts.techgium.com/)
+
+---
+
+### Cyber Security Innovation Challenge (MeitY, DSCI)
+<!-- tags: stage=ug,pg; field=cs; region=india; funding=prize; citizenship=indian-only; gates=age-limit,enrolled-only; format=hybrid -->
+> **Type:** Government cybersecurity build challenge run by DSCI and C-DAC Hyderabad | **Location:** Online stages, then a grand finale | **Funded:** ✅ ₹5L, ₹3.5L, ₹2.5L, ₹1L per domain across ten domains, up to ₹30,000 development reimbursement at Stage 3
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: no cutoff on the DSCI page. The 2.0 run is planned from Dec 2026 to Apr 2027, so register now |
+| Who | Bachelor's or Master's students at recognised Indian institutions (the DSCI page says B.Tech/M.Tech and Indian citizens) and early-stage innovators, 26 or younger, teams of 1–3. Free |
+| Stage | UG / PG |
+
+**What it is:** Pick a problem statement, submit an idea, then build an MVP and a beta with mentor support. Winners may get IP and patent filing help.
+
+**Reality check:** It runs for about four months with three build gates, so it suits a team that can keep working through exams. The DSCI page and FAQ disagree on a few details, so read the rule book.
+
+**Apply:** [DSCI challenge page](https://www.dsci.in/content/cyber-security-innovation-challenge-2.0)
 
 ---
 
@@ -532,7 +781,7 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 | Field | Details |
 |-------|---------|
-| Deadline | Event **Jan 16–17, 2027** at the UBC Life Sciences Institute (12th edition, 24 hours, in person); the site has a hacker application open, closing `~Dec 19, 2026`. |
+| Deadline | Next: `~Nov–Dec 2027`. Applications for the 2027 event (**Jan 16–17, 2027**, UBC Life Sciences Institute, 24 hours, in person) closed `~Dec 19, 2026` |
 | Who | Students |
 | Stage | UG |
 
@@ -548,7 +797,7 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 
 | Field | Details |
 |-------|---------|
-| Deadline | Event **Jan 15–17, 2027** at the Myhal Centre (14th edition). Applications closed `~Nov 29, 2026` per the organisers' announcement; check portal.uofthacks.com for a waitlist. Same circuit as DeltaHacks in Hamilton, Jan 9–10, 2027. |
+| Deadline | Next: `~Nov 2027`. Applications for the 2027 event (**Jan 15–17, 2027**, Myhal Centre, 14th edition) closed `~Nov 29, 2026`; check portal.uofthacks.com for a waitlist. DeltaHacks in Hamilton runs Jan 9–10, 2027 on the same circuit |
 | Who | Students |
 | Stage | UG |
 
@@ -740,6 +989,24 @@ Most of these are hiring funnels disguised as hackathons: winners get pre-placem
 **Reality check:** The cash is small; the point is the path. Apart's own pipeline runs sprint → Studio → Fellowship → published research, and the fellowship has no separate application: your sprint project is the application. Pick a narrow question and finish the write-up, which is what judges score.
 
 **Apply:** [apartresearch.com/sprints](https://apartresearch.com/sprints)
+
+---
+
+### Atlassian Codegeist
+<!-- tags: stage=ug,pg,phd,grad; field=cs,ai; region=remote; funding=prize; citizenship=any; gates=; format=remote -->
+> **Type:** Annual app-building hackathon on Atlassian's Forge platform | **Location:** Online | **Funded:** ✅ $120,000; three first prizes of $15,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Oct–Dec 2027`. 2026 ran Oct 27 to Dec 22, 12 pm PT, winners around Feb 15, 2027 |
+| Who | Anyone who has reached the age of majority, solo, team or organisation. Check the excluded-country list in the rules |
+| Stage | UG / PG / PhD |
+
+**What it is:** You build a Forge app for Jira, Confluence and other Atlassian tools. Besides the category prizes there are $1,500 bonus awards and swag for the first 300 eligible entries.
+
+**Reality check:** Over 12,000 people registered in 2026. Bonus prizes with a narrow requirement are a better target than the three first places.
+
+**Apply:** [codegeist2026.devpost.com](https://codegeist2026.devpost.com/) (each year has a new page)
 
 ---
 

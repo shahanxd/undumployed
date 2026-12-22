@@ -59,6 +59,27 @@
 | [Breakthrough Junior Challenge](#breakthrough-junior-challenge) | 2026 closed Sep 15 · Next: `~May–Sep 2027` | ✅ $250k scholarship + $50k teacher + $100k lab | ages 13–18 | HS |
 | [Science Olympiads (NSE → INO → OCSC)](#science-olympiads-2026-27-nse--ino--ocsc--iphoichoiboioaa) | Next: NSE 2027 enrolment `~Aug–Sep 2027` (2026 enrolment closed Sep 14; NSE Nov 21–22, INO Jan 30–31 for enrolled students) | ✅ Free; international trips funded | classes ≤12, India | HS |
 | [Wharton Global HS Investment Competition](#wharton-global-high-school-investment-competition) | 2026-27 closed **Sep 11, 2026** · Global Finale Apr 29–30, 2027 · Next: `~Aug–Sep 2027` | ❌ Free to enter; finalists self-fund travel | HS teams via teacher | HS |
+| [Queen's Commonwealth Writing Competition](#queens-commonwealth-writing-competition) | Next: `~Apr 2027` | ✅ London week for regional winners | 18 or under, Commonwealth | HS |
+| [Commonwealth Short Story Prize](#commonwealth-short-story-prize) | ⚠️ Unverified: **Mar 5, 2027** (opens Jan 22) | ✅ £2,500 regional, £5,000 overall | 18+, Commonwealth citizens | UG / PG / PhD |
+| [New York Times Learning Network Student Contests](#new-york-times-learning-network-student-contests) | **Feb 17, 2027** (STEM video; more windows to Aug) | ❌ Publication only | ages 13–19 in middle or high school | HS |
+| [Willem C. Vis International Commercial Arbitration Moot](#willem-c-vis-international-commercial-arbitration-moot) | Next: `~Nov 2027` (registration Sep to Nov) | ❌ €800 team fee | law student teams | UG / PG |
+| [Price Media Law Moot Court](#price-media-law-moot-court) | Next: `~Nov 2027` (South Asia registration) | ❌ Team fee; self-funded | law student teams | UG / PG |
+| [Manfred Lachs Space Law Moot Court (Asia Pacific)](#manfred-lachs-space-law-moot-court-asia-pacific) | **Jan 15, 2027** (registration fee) | ❌ SGD 400–800 team fee | law student teams | UG / PG |
+| [FDI International Arbitration Moot](#fdi-international-arbitration-moot) | **Jun 1, 2027** (registration; opens Jan 1) | ❌ €250 team fee via South Asia regional | law student teams | UG / PG |
+| [Stetson Environmental Moot (India Rounds)](#stetson-environmental-moot-india-rounds) | Next: `~Nov 2027` | ❌ Team fee; self-funded travel | law student teams | UG / PG |
+| [Henry Dunant Memorial Moot (India)](#henry-dunant-memorial-moot-india) | Next: `~Aug 2027` | ✅ Winner advances to Hong Kong | law student teams, India | UG / PG |
+| [The Earth Prize](#the-earth-prize) | **Jan 10, 2027** (register) · submit **Jan 31** | ✅ $10,000 to each of 7 regional winners | ages 13–19 in school | HS |
+| [National Geographic Slingshot Challenge](#national-geographic-slingshot-challenge) | **Feb 5, 2027** | ✅ Up to $10,000 | ages 13–18, global | HS |
+| [CERN Beamline for Schools](#cern-beamline-for-schools) | **Mar 12, 2027** | ✅ Winners' trip fully covered | school teams, ages 16–19 | HS |
+| [Zayed Sustainability Prize: Global High Schools](#zayed-sustainability-prize-global-high-schools) | Next: `~Jun 2027` | ✅ $150,000 to winning schools | high school student teams | HS |
+| [Commonwealth Youth Awards](#commonwealth-youth-awards) | **Jan 31, 2027** | ✅ £1,000 per finalist, £5,000 overall | ages 15–29 with 12+ months of work | HS / UG / PG |
+| [TVS Credit E.P.I.C](#tvs-credit-epic) | Next: `~Aug 2027` | ✅ ₹1 lakh per track + PPI chance | college students, India | UG / PG |
+| [Flipkart WiRED](#flipkart-wired) | Next: `~Jul 2027` | ✅ Prizes + PPI/PPO chance | B-school students, India | PG |
+| [KPIT Sparkle](#kpit-sparkle) | Next: `~Jun–Oct 2027` | ✅ ₹17 lakh+ prizes | UG science and engineering | UG |
+| [IEEE Signal Processing Cup](#ieee-signal-processing-cup) | Next: `~Oct 2027` | ✅ $5,000 + finalist travel grants | UG teams with faculty | UG |
+| [RoboSub](#robosub) | **Apr 1, 2027** (registration) | ❌ $1,750 team fee | high school and college teams | HS / UG / PG |
+| [SAE Aero Design](#sae-aero-design) | Next: `~Sep 2027` (registration lottery) | ❌ $1,850 team fee | university teams | UG / PG |
+| [NASA Human Exploration Rover Challenge](#nasa-human-exploration-rover-challenge) | Next: `~Sep 2027` (proposals) | ❌ Teams self-fund | school and UG teams worldwide | HS / UG |
 
 ---
 
@@ -215,6 +236,25 @@ The competition is the payoff of a year-long social-enterprise project: your cam
 
 ---
 
+### Commonwealth Youth Awards
+<!-- tags: stage=hs,ug,pg,phd,grad; field=policy,any; region=global; funding=prize; citizenship=any; gates=age-limit,work-experience; format=remote -->
+> **Type:** Award for youth-led development work | **Location:** Online nomination | **Funded:** ✅ Cash prizes for 20 finalists
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 31, 2027**, 11:59 pm GMT |
+| Who | Commonwealth citizens aged 15 to 29 with at least 12 months of development work, paid or voluntary, tied to an SDG |
+| Prize | 20 finalists get £1,000; five regional winners £2,000 more; the Commonwealth Young Person of the Year gets £5,000 in total |
+| Stage | HS / UG / PG |
+
+**What it is:** The Commonwealth Secretariat's award for young people already running something that helps their community. You can apply yourself or be nominated.
+
+**Reality check:** An idea is not enough; you need a year of work you can show evidence for.
+
+**Apply:** [thecommonwealth.org](https://thecommonwealth.org/news/nominations-2027-commonwealth-youth-awards-open)
+
+---
+
 ## Corporate case & brand challenges (India)
 
 Almost all run on **Unstop**; prizes are ₹ lakhs plus pre-placement interviews. Dates drift; treat windows as `~`.
@@ -294,6 +334,44 @@ Almost all run on **Unstop**; prizes are ₹ lakhs plus pre-placement interviews
 | Stage | UG / PG |
 
 **Apply:** [tatacrucible.com](https://www.tatacrucible.com/)
+
+---
+
+### TVS Credit E.P.I.C
+<!-- tags: stage=ug,pg; field=business,cs,econ,math; region=india; funding=prize; citizenship=any; gates=enrolled-only; format=hybrid -->
+> **Type:** Corporate campus challenge | **Location:** India (online rounds, then finals) | **Funded:** ✅ ₹1,00,000, ₹75,000 and ₹50,000 per track
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Aug 2027` (season 8 ran Jul to Oct 2026) |
+| Who | Full-time students; tracks in Analytics, Finance, Strategy and IT have different course and year rules (Strategy is for B-school students; IT for B.Tech years 2 to 4, M.Tech and MBA IT) |
+| Prize | Per track: ₹1 lakh, ₹75,000, ₹50,000 and a ₹25,000 jury award; top performers may get internship or trainee interviews |
+| Stage | UG / PG |
+
+**What it is:** TVS Credit's yearly challenge with an online test, a case round and a jury finale. Unlike most corporate case contests, several tracks are open beyond top B-schools.
+
+**Reality check:** Season 8 had over 1.55 lakh registrations. Read each track's eligibility before picking, because the one named after your degree is not always the best fit.
+
+**Apply:** [tvscredit.com/about-us/epic](https://www.tvscredit.com/about-us/epic/)
+
+---
+
+### Flipkart WiRED
+<!-- tags: stage=ug,pg; field=business; region=india; funding=prize; citizenship=any; gates=enrolled-only; format=hybrid -->
+> **Type:** B-school case challenge | **Location:** India | **Funded:** ✅ Rewards, internship and placement interview chances
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jul 2027` (season 10 registration ran Jul 20 to early Aug 2026) |
+| Who | Students at any Indian B-school, any year or specialisation; teams of one to three |
+| Prize | PPIs and PPOs for strong teams, rewards and merchandise |
+| Stage | PG |
+
+**What it is:** Flipkart's B-school case competition, with Business, HR and Supply Chain tracks. It starts with an online judgement quiz and moves to case submissions.
+
+**Reality check:** Every member has to take the first-round test, and it decides whether the team advances. Season 10's business track alone drew about 28,000 registrations.
+
+**Apply:** [mycareernet.co/events/flipkart-earlycareers-wired](https://mycareernet.co/events/flipkart-earlycareers-wired-10-0)
 
 ---
 
@@ -431,6 +509,177 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 ---
 
+### Queen's Commonwealth Writing Competition
+<!-- tags: stage=hs; field=humanities; region=global; funding=prize; citizenship=any; gates=age-limit; format=remote -->
+> **Type:** Youth writing competition | **Location:** Online | **Funded:** ✅ London awards week for winners
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Apr 2027` (the 2026 round closed Apr 30, 2026) |
+| Who | 18 or under, national or resident of a Commonwealth country, so students in India qualify |
+| Format | Up to 1,000 words on a set prompt |
+| Prize | A winner from each of five regions, invited to London for a week of events; one overall winner; Gold, Silver and Bronze certificates |
+| Stage | HS |
+
+**What it is:** The Royal Commonwealth Society's schools writing competition, running since 1883. It was called the Essay Competition until 2026, when it opened up to other forms of writing.
+
+**Reality check:** The 2025 round drew 53,434 entries, so a certificate is the usual outcome. 2027 prompts and dates were not out when checked.
+
+**Apply:** [royalcwsociety.org/writing-competition](https://royalcwsociety.org/writing-competition)
+
+---
+
+### Commonwealth Short Story Prize
+<!-- tags: stage=ug,pg,phd,grad; field=humanities,media; region=global; funding=prize; citizenship=any; gates=age-limit; format=remote -->
+> **Type:** Fiction prize | **Location:** Online | **Funded:** ✅ £2,500 per region, £5,000 to the overall winner
+
+| Field | Details |
+|-------|---------|
+| Deadline | ⚠️ Unverified: entries **Jan 22 to Mar 5, 2027**, as reported from a Foundation letter; the official page only says the prize returns in January 2027 |
+| Who | Commonwealth citizens aged 18 or over, so Indian passport holders qualify |
+| Format | One unpublished story of 2,000 to 5,000 words; check the 2027 rules on languages and AI use |
+| Prize | Five regional winners get £2,500; the overall winner gets £5,000 in total; winners are published by Granta |
+| Stage | UG / PG / PhD |
+
+**What it is:** An annual short fiction prize run by the Commonwealth Foundation, open to first-time writers. Asia is its own region, and a shortlisting is a real publishing credential.
+
+**Reality check:** Nearly 8,000 entries a year compete for five regional places. The 2027 rules are being rewritten after AI allegations in 2026, so read them before submitting.
+
+**Apply:** [commonwealthfoundation.com/short-story-prize](https://commonwealthfoundation.com/short-story-prize)
+
+---
+
+### New York Times Learning Network Student Contests
+<!-- tags: stage=hs; field=media,humanities,any; region=remote; funding=unpaid; citizenship=any; gates=age-limit,enrolled-only; format=remote -->
+> **Type:** Series of student writing and media contests | **Location:** Online | **Funded:** ❌ No cash; winners are published by The New York Times
+
+| Field | Details |
+|-------|---------|
+| Deadline | STEM interview video **Jan 6 to Feb 17, 2027** · Open Letter **Feb 17 to Mar 31** · Podcast **Mar 31 to May 12** · Summer Reading in June, July and August |
+| Who | Ages 13 to 19 in middle or high school, anywhere in the world; entries in English |
+| Prize | Winners published on the Learning Network |
+| Stage | HS |
+
+**What it is:** A year-round calendar of short contests in writing, audio and video. A byline from any of them is a credential admissions readers recognise.
+
+**Reality check:** College students cannot enter, and machine-translated or AI-written entries are not allowed. Parent permission is needed.
+
+**Apply:** [nytimes.com/our-2026-27-student-contest-calendar](https://www.nytimes.com/2026/07/30/learning/our-2026-27-student-contest-calendar.html)
+
+---
+
+### Willem C. Vis International Commercial Arbitration Moot
+<!-- tags: stage=ug,pg; field=law; region=europe; funding=unpaid; citizenship=any; gates=team,enrolled-only; format=in-person -->
+> **Type:** International arbitration moot | **Location:** Vienna, Austria | **Funded:** ❌ €800 registration fee plus travel
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Nov 2027` (34th Moot form closed Nov 12, 2026; oral rounds Mar 19 to 25, 2027) |
+| Who | Law students from any country, entering as a university team |
+| Cost | €800 registration, plus travel and stay in Vienna |
+| Stage | UG / PG |
+
+**What it is:** Teams write memoranda for both sides of a commercial sales dispute, then argue it before practising arbitrators. Students from about 80 countries take part.
+
+**Reality check:** Submitting the claimant memorandum in December is part of registration, so the season's real work starts in October. Budget for Vienna or find a college sponsor before signing up.
+
+**Apply:** [vismoot.org](https://www.vismoot.org/)
+
+---
+
+### Price Media Law Moot Court
+<!-- tags: stage=ug,pg; field=law,media; region=india,uk; funding=unpaid; citizenship=any; gates=team,enrolled-only; format=hybrid -->
+> **Type:** Media law moot run by the University of Oxford | **Location:** South Asia rounds online; finals in Oxford | **Funded:** ❌ Registration fee; teams fund their own Oxford trip
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Nov 2027` (2026-27 registration closed Nov 23, 2026; South Asia rounds Feb 4 to 7, 2027; Oxford finals Apr 12 to 16, 2027) |
+| Who | University teams; India competes in the South Asia rounds, co-hosted with NLU Delhi |
+| Stage | UG / PG |
+
+**What it is:** A moot on freedom of expression and media law with regional rounds feeding the Oxford finals. The South Asia round is online, which keeps the first stage cheap.
+
+**Reality check:** Memorials are due in December, a month after registration closes. The number of Oxford places per region depends on how many teams register.
+
+**Apply:** [law.ox.ac.uk/south-asia-rounds](https://www.law.ox.ac.uk/south-asia-rounds-2026-2027)
+
+---
+
+### Manfred Lachs Space Law Moot Court (Asia Pacific)
+<!-- tags: stage=ug,pg; field=law; region=southeast-asia; funding=unpaid; citizenship=any; gates=team,enrolled-only; format=in-person -->
+> **Type:** Space law moot | **Location:** Singapore (oral rounds) | **Funded:** ❌ Registration fee plus travel
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Jan 15, 2027** (initial fee) · memorials **Feb 25** · oral rounds **May 25 to 29, 2027** |
+| Who | Law student teams from the Asia Pacific region, including India |
+| Cost | SGD 800, or SGD 400 for teams from a country with an authorised national funding round; SGD 700 more if you qualify |
+| Stage | UG / PG |
+
+**What it is:** The International Institute of Space Law's moot, on disputes over activities in outer space. The Asia Pacific winner goes to the World Finals held alongside the International Astronautical Congress.
+
+**Reality check:** Only teams picked on memorials get to argue in Singapore. Check with the regional organiser whether India's lower fee applies before paying.
+
+**Apply:** [iisl.space/asia-pacific-manfred-lachs](https://iisl.space/asia-pacific-manfred-lachs-space-law-moot-court-competition/)
+
+---
+
+### FDI International Arbitration Moot
+<!-- tags: stage=ug,pg; field=law; region=india,global; funding=unpaid; citizenship=any; gates=team,enrolled-only; format=hybrid -->
+> **Type:** Investment treaty arbitration moot | **Location:** South Asia regional (in person and online), then global rounds | **Funded:** ❌ Team fee and travel; the organisers run a support fund for regional entrants
+
+| Field | Details |
+|-------|---------|
+| Deadline | Registration **Jan 1 to Jun 1, 2027** (08:00 CET) |
+| Who | University teams; Indian teams must go through the South Asia regional |
+| Cost | €250 through the South Asia regional |
+| Stage | UG / PG |
+
+**What it is:** Teams argue a dispute between a foreign investor and a state. It is one of the main moots for students aiming at international arbitration.
+
+**Reality check:** Skipping the regional is not an option for Indian teams, and a global round trip is the expensive part.
+
+**Apply:** [fdimoot.org](https://fdimoot.org/teams)
+
+---
+
+### Stetson Environmental Moot (India Rounds)
+<!-- tags: stage=ug,pg; field=law; region=india,north-america; funding=unpaid; citizenship=any; gates=team,enrolled-only; format=in-person -->
+> **Type:** International environmental law moot | **Location:** India rounds, then Florida, USA | **Funded:** ❌ Fee and travel paid by teams
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Nov 2027` (the 31st India rounds ran Dec 3 to 5, 2026 at RGNUL Patiala; international finals Apr 14 to 17, 2027) |
+| Who | Law student teams; teams from India and Nepal must qualify through the India rounds, organised with Surana & Surana |
+| Stage | UG / PG |
+
+**What it is:** A long-running environmental law moot. The top Indian teams move on to the international finals at Stetson University.
+
+**Reality check:** Forty institutions competed in the 2026 India rounds for a handful of finals places, and you pay your own way to Florida.
+
+**Apply:** [stetson.edu/law/international/iemcc](https://www.stetson.edu/law/international/iemcc)
+
+---
+
+### Henry Dunant Memorial Moot (India)
+<!-- tags: stage=ug,pg; field=law,policy; region=india; funding=prize; citizenship=any; gates=team,enrolled-only; format=in-person -->
+> **Type:** Humanitarian law moot by ICRC and the Indian Society of International Law | **Location:** New Delhi | **Funded:** ✅ National winner advances to the Asia-Pacific round
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Aug 2027` (registration for the 25th edition opened Jul 23, 2026; finals were Nov 20 to 22, 2026) |
+| Who | Teams of three from Indian law schools, one per institution |
+| Prize | The winning team represents India at the Asia-Pacific round in Hong Kong |
+| Stage | UG / PG |
+
+**What it is:** India's national moot on international humanitarian law, run by the Red Cross delegation itself. Oral rounds are held at ISIL in New Delhi.
+
+**Reality check:** One team per college means an internal selection comes first, and memorials are due in September.
+
+**Apply:** [blogs.icrc.org/new-delhi](https://blogs.icrc.org/new-delhi/2026/07/23/opening-of-registrations-for-the-25th-henry-dunant-memorial-moot-court-competition-india-national-rounds-silver-jubilee)
+
+---
+
 ## School science fairs & research (HS)
 
 ### IRIS National Fair (India)
@@ -529,6 +778,83 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 **Reality check:** It's a funding problem as much as a science one, so start hunting for sponsors before registration opens in January.
 
 **Apply:** [competition.igem.org/registration](https://competition.igem.org/registration) · [jamboree.igem.org](https://jamboree.igem.org/)
+
+---
+
+### The Earth Prize
+<!-- tags: stage=hs; field=any,bio,policy; region=remote; funding=prize; citizenship=any; gates=age-limit,enrolled-only; format=remote -->
+> **Type:** Environmental solutions competition | **Location:** Online | **Funded:** ✅ $100,000+ prize pool
+
+| Field | Details |
+|-------|---------|
+| Deadline | Register by **Jan 10, 2027**; project due **Jan 31, 2027** |
+| Who | Aged 13 to 19 in secondary education, any country; solo or teams of up to five. University students are not eligible |
+| Prize | Seven regional winners get $10,000 each to carry out the idea (Asia is its own region); 35 scholar teams get $500 |
+| Stage | HS |
+
+**What it is:** You propose a fix for an environmental problem, with online workshops and mentoring along the way. Scholar teams then refine it before regional winners are picked.
+
+**Reality check:** The money is for building the project, so ideas with a small tested prototype travel further than posters. The overall winner is chosen by public vote.
+
+**Apply:** [theearthprize.org/competition](https://www.theearthprize.org/competition)
+
+---
+
+### National Geographic Slingshot Challenge
+<!-- tags: stage=hs; field=any,bio; region=remote; funding=prize; citizenship=any; gates=age-limit; format=remote -->
+> **Type:** Environmental video challenge | **Location:** Online | **Funded:** ✅ Awards up to $10,000
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Feb 5, 2027** |
+| Who | Ages 13 to 18; under-18s need a guardian's consent |
+| Format | A one-minute video pitching a solution to an environmental problem |
+| Prize | Up to $10,000 to carry out the idea |
+| Stage | HS |
+
+**What it is:** National Geographic Society's youth challenge. The entry is small enough to make in a weekend once you have a real idea.
+
+**Reality check:** Judging rests on one minute of video, so pick a local problem you have seen yourself and show what you have tried.
+
+**Apply:** [nationalgeographic.org/society/projects/slingshot](https://www.nationalgeographic.org/society/projects/slingshot/)
+
+---
+
+### CERN Beamline for Schools
+<!-- tags: stage=hs; field=physics; region=europe; funding=full; citizenship=any; gates=team,age-limit; format=in-person -->
+> **Type:** Particle physics experiment competition | **Location:** CERN, DESY or ELSA (Switzerland and Germany) | **Funded:** ✅ Travel, accommodation and meals for winning teams
+
+| Field | Details |
+|-------|---------|
+| Deadline | **Mar 12, 2027**, 23:59 CET (submissions opened Dec 1, 2026); experiments late Sep 2027 |
+| Who | Teams of at least five students plus an adult coach, ages 16 to 19, in high school or a gap year; any country |
+| Prize | Five winning teams run their experiment on a real beamline; up to nine students and two coaches per team are funded |
+| Stage | HS |
+
+**What it is:** Your team proposes an experiment for a particle accelerator beam. No prior particle physics is expected, and a written proposal is the only mandatory step.
+
+**Reality check:** Only five teams in the world win. Members must be at least 16 at the time of the September visit to travel, and a teacher or other adult has to coach.
+
+**Apply:** [beamlineforschools.cern](https://beamlineforschools.cern/how-to-take-part/)
+
+---
+
+### Zayed Sustainability Prize: Global High Schools
+<!-- tags: stage=hs; field=any,bio,med,policy; region=global,middle-east; funding=prize; citizenship=any; gates=team,enrolled-only; format=remote -->
+> **Type:** School sustainability project award | **Location:** Online; ceremony in the UAE | **Funded:** ✅ $150,000 per winning school, $25,000 per finalist
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jun 2027` (the last round opened Jan 26 and closed Jun 22, 2026) |
+| Who | Students at a high school apply with school management support; South Asia is one of six regions |
+| Prize | $150,000 for one school in each region; $25,000 for finalist schools. The money funds the project |
+| Stage | HS |
+
+**What it is:** Students design a health, food, energy, water or climate project for their school or community, and winners get the money to build it.
+
+**Reality check:** The money goes to the school project, not to students. You need management on board and a plan that can be running within one to two years.
+
+**Apply:** [zayedsustainabilityprize.com/faq](https://zayedsustainabilityprize.com/faq)
 
 ---
 
@@ -857,6 +1183,82 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 ---
 
+### KPIT Sparkle
+<!-- tags: stage=ug; field=mech,ee,cs,ai; region=india; funding=prize; citizenship=any; gates=faculty-first; format=hybrid -->
+> **Type:** Student engineering innovation contest | **Location:** Pune, India (finale) | **Funded:** ✅ ₹17 lakh+ in prizes; no entry fee
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Jun–Oct 2027` (KPIT Sparkle 2027 registration closed Oct 31, 2026; finale Mar 2027) |
+| Who | Undergraduates in science or engineering; solo or up to five, plus a mentor |
+| Prize | ₹17 lakh+ across winners; teams keep their IP |
+| Stage | UG |
+
+**What it is:** KPIT's idea-to-prototype contest around mobility, AI, robotics and energy. Shortlisted teams build a working prototype for the finale.
+
+**Reality check:** A mentor is required and an idea alone stops at the first filter; plan to have a prototype video by December.
+
+**Apply:** [sparkle.kpit.com](https://sparkle.kpit.com/)
+
+---
+
+### IEEE Signal Processing Cup
+<!-- tags: stage=ug; field=ee,cs,ai; region=global; funding=prize; citizenship=any; gates=team,faculty-first; format=remote -->
+> **Type:** Annual signal processing challenge | **Location:** Online; finals at ICASSP or ICIP | **Funded:** ✅ $5,000, $2,500 and $1,500 plus travel support
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Oct 2027` team registration (2027 Cup closed Oct 25, 2026; finals May 16 to 21, 2027) |
+| Who | A faculty supervisor, 3 to 10 undergraduates and optionally one graduate tutor; at least three undergraduates need IEEE SPS student membership |
+| Prize | Three finalist teams compete for cash; up to three members each get free registration and up to $1,700 in intercontinental travel, reimbursed |
+| Stage | UG |
+
+**What it is:** A new real-world data problem every year, scored openly. Indian teams can compete on equal terms since the first two phases are remote.
+
+**Reality check:** Only three teams are funded to the finals, and the SPS memberships must be in place when you register.
+
+**Apply:** [signalprocessingsociety.org/signal-processing-cup](https://signalprocessingsociety.org/community-involvement/signal-processing-cup)
+
+---
+
+### RoboSub
+<!-- tags: stage=hs,ug,pg; field=mech,ee,cs,ai; region=north-america; funding=unpaid; citizenship=any; gates=team; format=in-person -->
+> **Type:** Autonomous underwater vehicle competition | **Location:** Irvine, California, USA | **Funded:** ❌ Entry fee and travel paid by teams
+
+| Field | Details |
+|-------|---------|
+| Deadline | Registration **Dec 1, 2026 to Apr 1, 2027**; competition **Aug 10 to 15, 2027** |
+| Who | High school or college teams of at least three, 75% or more full-time students |
+| Cost | $1,750 registration, plus the vehicle and travel |
+| Stage | HS / UG / PG |
+
+**What it is:** RoboNation's competition to build a submarine that completes tasks on its own. Teams from outside the US take part.
+
+**Reality check:** This needs a sponsor. Vehicle, fee, flights and US visas add up, so line up college funding before April.
+
+**Apply:** [robosub.org/programs/2027](https://robosub.org/programs/2027)
+
+---
+
+### SAE Aero Design
+<!-- tags: stage=ug,pg; field=mech,ee; region=north-america; funding=unpaid; citizenship=any; gates=team,enrolled-only; format=in-person -->
+> **Type:** Radio-controlled aircraft design competition | **Location:** Florida and California, USA | **Funded:** ❌ Entry fee and travel paid by teams
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027` lottery sign-up (2027 lottery ran Sep 16 to 30, 2026; East Mar 5 to 7 and West Apr 9 to 11, 2027) |
+| Who | University teams |
+| Cost | $1,850 registration per event |
+| Stage | UG / PG |
+
+**What it is:** Teams design, document and fly a cargo aircraft to set rules, scored on the design report, presentation and flights. It is a standard line on aerospace resumes.
+
+**Reality check:** Places are capped and handed out by lottery, so missing the two week sign-up window loses the season. Visa timing is tight for Indian teams.
+
+**Apply:** [saeaerodesign.com](https://www.saeaerodesign.com/cdsweb/reg/Upcomingcomplist.aspx)
+
+---
+
 ## Space
 
 ### University Rover Challenge (URC)
@@ -922,6 +1324,25 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 **Apply:** [nss.org/nss-space-settlement-contest](https://nss.org/nss-space-settlement-contest/) · entry portal [spacesettlement.awardsplatform.com](https://spacesettlement.awardsplatform.com/)
 
 Also: **NASA Space Apps** → [`hackathons`](../hackathons/README.md#nasa-space-apps-challenge); **Smart India Hackathon** → [`hackathons`](../hackathons/README.md#smart-india-hackathon-sih); **ICPC** → [`competitive-programming.md`](competitive-programming.md#icpc-india-regionals-2026-27).
+
+---
+
+### NASA Human Exploration Rover Challenge
+<!-- tags: stage=hs,ug; field=mech,ee; region=north-america; funding=unpaid; citizenship=any; gates=team,faculty-first; format=in-person -->
+> **Type:** NASA engineering design challenge | **Location:** Huntsville, Alabama, USA | **Funded:** ❌ No travel funding listed
+
+| Field | Details |
+|-------|---------|
+| Deadline | Next: `~Sep 2027` proposals (2027 proposals were due Sep 17, 2026; event Apr 22 to 24, 2027) |
+| Who | International schools and colleges may apply; one proposal per institution for each division |
+| Format | Human-powered or remote-controlled rover divisions, over a nine month design and review cycle |
+| Stage | HS / UG |
+
+**What it is:** One of the few NASA competitions open to non-US institutions. Selected teams pass design and readiness reviews before driving their rover on an obstacle course.
+
+**Reality check:** Selection is by written proposal, and the build, flights and visas are on you. Start the funding search when the handbook drops in August.
+
+**Apply:** [nasa.gov/roverchallenge](https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/)
 
 ---
 

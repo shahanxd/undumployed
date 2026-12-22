@@ -72,6 +72,7 @@ export const GATES = [
 ];
 export const SORTS = [
   ['deadline', 'Deadline'],
+  ['start', 'When to start'],
   ['name', 'Name'],
   ['relevance', 'Best match'],
 ];
@@ -164,6 +165,15 @@ export function sortItems(items, f) {
   if (f.sort === 'relevance' && f.q) {
     const t = tokens(f.q);
     return items.sort((a, b) => relevance(b, t) - relevance(a, t) || a.name.localeCompare(b.name));
+  }
+  if (f.sort === 'start') {
+    // anything you should already have started comes first, the tightest deadline on top
+    const today = new Date().setHours(0, 0, 0, 0);
+    const at = (o) => Math.max(+o.start, today);
+    return items.sort((a, b) => {
+      if (!a.start || !b.start) return (a.start ? 0 : 1) - (b.start ? 0 : 1) || KIND_ORDER[a.kind] - KIND_ORDER[b.kind] || a.name.localeCompare(b.name);
+      return at(a) - at(b) || a.date - b.date || a.name.localeCompare(b.name);
+    });
   }
   return items.sort((a, b) => {
     const k = KIND_ORDER[a.kind] - KIND_ORDER[b.kind];

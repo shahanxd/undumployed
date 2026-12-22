@@ -90,7 +90,7 @@ Almost nothing formal is open to you, and that is fine. This is the year to beco
 - Competitive programming: Codeforces/AtCoder weekly; ICPC (teams register by ~late Sep and sit an online prelim in early Oct; 1st years do compete). Details in [Competitive programming](../competitions/competitive-programming.md).
 - Research in India that takes 1st-years: IIT Gandhinagar SRIP (any bachelor's student, all disciplines; ~Feb–Mar), JNCASR's Summer Research Fellowship (1st–2nd-year BSc in life sciences; ~Jan 31), IISER Pune and IISER Bhopal summer programmes (unpaid). The IAS SRFP opens to you in 2nd year. See [Research India](../internships/research-india.md).
 - Student communities: GDG on Campus, Microsoft Student Ambassadors (rolling, no application), AWS Cloud Clubs (now AWS Student Builder Groups; 18+, captain apps ~early Oct), Notion Campus Leaders (~Apr–May). More in [Ambassador programmes](../communities/ambassador-programs.md).
-- Perks: GitHub Student Pack, Azure for Students, JetBrains, Figma, and Google AI Pro free for Indian college students 18+ (redeem by Dec 31, 2026). See [Student perks](../student-perks/README.md).
+- Perks: GitHub Student Pack, Azure for Students, JetBrains, Figma, and Google AI Plus free for Indian college students 18+ (redeem by Dec 31, 2026). See [Student perks](../student-perks/README.md).
 - Case comps with no year limit: Tata Imagination Challenge (~Aug–Sep), Tata Crucible Campus Quiz (~Feb–Mar), Hult Prize campus round (Sep–Feb; every teammate 18+). See [Case, business & research](../competitions/case-business-and-research.md).
 
 **Calendar**

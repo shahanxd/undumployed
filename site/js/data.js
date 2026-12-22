@@ -46,6 +46,11 @@ function prepOpp(o) {
     o.date = o.expiresDate;
     o.days = Math.round((o.date - TODAY) / DAY);
   }
+  // When to start, counting back from the deadline by the slowest thing it asks for.
+  const lead = Math.max(0, ...(o.needs || []).map((n) => db.meta.needs[n]?.days || 0));
+  o.start = o.date && (o.kind === 'exact' || o.kind === 'approx') && o.days >= 0 ? new Date(o.date.getFullYear(), o.date.getMonth(), o.date.getDate() - lead) : null;
+  o.startDays = o.start ? Math.round((o.start - TODAY) / DAY) : null;
+  o.tight = o.kind === 'exact' && o.days < lead * 0.4; // still open, but there isn't time to do it properly
   o.sourceUrl = (o.sourceUrl || '').replace('{repo}', REPO).replace('/blob/master/', `/blob/${BRANCH}/`);
   o.search = [o.name, o.type, o.location, o.who, o.what, o.section, o.categoryLabel, o.stipend, o.stageText]
     .join(' ').toLowerCase();
@@ -65,6 +70,15 @@ function prepEvent(e) {
 let loading = null;
 /** Loads the four JSON files once. Every caller shares the same promise. */
 let postings = null;
+let lists = null;
+/** Shortlists and labs (lists.json). Small, and only fetched where they're shown. */
+export function loadLists() {
+  if (!lists) {
+    lists = fetch(`${DATA_BASE}lists.json`, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`lists.json: ${r.status}`); return r.json(); });
+    lists.catch(() => { lists = null; });
+  }
+  return lists;
+}
 /** Open roles from company job boards (postings.json, refreshed every few hours by a GitHub Action). */
 export function loadPostings() {
   if (!postings) {

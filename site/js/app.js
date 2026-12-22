@@ -9,15 +9,23 @@ import { perksPage } from './perks.js';
 import { guidesPage, guidePage } from './guides.js';
 import { savedPage } from './saved.js';
 import { hiringPage } from './hiring.js';
+import { listsPage, listPage } from './lists.js';
 import { openOpportunity, openEvent, closeDrawer, isOpen } from './drawer.js';
 import { esc, toast, syncSaveButtons, stateHtml, loadingHtml } from './ui.js';
 
-const PAGES = { home: landingPage, browse: browsePage, deadlines: deadlinesPage, events: eventsPage, perks: perksPage, guides: guidesPage, guide: guidePage, saved: savedPage, hiring: hiringPage };
+const PAGES = { home: landingPage, browse: browsePage, deadlines: deadlinesPage, events: eventsPage, perks: perksPage, guides: guidesPage, guide: guidePage, saved: savedPage, hiring: hiringPage, lists: listsPage, list: listPage };
 const UPDATES_IN_PLACE = new Set(['browse', 'deadlines', 'events', 'perks', 'saved', 'hiring']);
 const TITLES = {
   home: 'undumployed · internships, fellowships and scholarships for students',
-  browse: 'Opportunities · undumployed', deadlines: 'Deadlines · undumployed', events: 'Events · undumployed',
-  perks: 'Perks · undumployed', hiring: 'Hiring now · undumployed', guides: 'Guides · undumployed', saved: 'Saved · undumployed',
+  // what people search for; the same titles as SECTIONS in scripts/build_pages.py
+  browse: 'Internships, fellowships and scholarships for students · undumployed',
+  hiring: 'Internships and new-grad jobs hiring now in India and remote · undumployed',
+  deadlines: 'Internship and scholarship deadlines, month by month · undumployed',
+  events: 'Conferences, expos and college fests for students · undumployed',
+  perks: 'Free student perks, tools and discounts · undumployed',
+  guides: 'How to apply: guides for students · undumployed',
+  lists: 'Shortlists of internships and scholarships · undumployed',
+  saved: 'Saved · undumployed',
 };
 const ISSUES = 'https://github.com/shahanxd/undumployed/issues/new/choose';
 
@@ -80,13 +88,16 @@ async function route() {
   const base = baseOf(r, params);
   const baseParams = new URLSearchParams(params);
   baseParams.delete('from');
-  const key = base === 'guide' ? `guide/${id}` : `${base}?${baseParams}`;
+  baseParams.delete('list');
+  // an entry opened over a shortlist remembers which one it came from
+  const pageId = isDrawer ? params.get('list') || '' : id;
+  const key = base === 'guide' || base === 'list' ? `${base}/${pageId}` : `${base}?${baseParams}`;
 
   if (!isDrawer) closeDrawer();
   setNav(base);
   if (current.key !== key) {
     if (current.base === base && UPDATES_IN_PLACE.has(base) && current.page?.update) current.page.update(baseParams);
-    else await render(base, baseParams, id);
+    else await render(base, baseParams, pageId);
     current.key = key;
     current.base = base;
   }
@@ -97,7 +108,7 @@ async function route() {
     // an old link carries the full id; show the short address instead
     const entry = ok && (r === 'o' ? db.byId : db.evById).get(id);
     if (entry && entry.anchor !== id) history.replaceState(history.state, '', urlFor(r, params, entry.anchor));
-    if (!ok) { toast('That one isn’t in the list any more.'); replaceUrl(urlFor(base, baseParams)); }
+    if (!ok) { toast('That one isn’t in the list any more.'); replaceUrl(urlFor(base, baseParams, base === 'list' ? pageId : '')); }
   } else {
     lastBase = base;
   }
@@ -190,7 +201,7 @@ function boot() {
   // Links from before the site had real addresses (/#/browse) still work.
   const fromOldLink = () => { if (location.hash.startsWith('#/')) { history.replaceState(null, '', location.hash.slice(1)); return true; } return false; };
   fromOldLink();
-  window.addEventListener('hashchange', () => { if (fromOldLink()) route(); });
+  window.addEventListener('hashchange', () => { if (fromOldLink()) route(); else if (location.hash.startsWith('#take=')) location.reload(); });
   window.addEventListener('popstate', route);
   window.addEventListener('routechange', route);
   route();

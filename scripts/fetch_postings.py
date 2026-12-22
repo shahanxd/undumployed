@@ -34,7 +34,7 @@ JOBS_PER_COMPANY = 40     # jobs (India or remote) kept per company, newest firs
 BOARD_SECONDS = 120       # one board's limit
 RUN_SECONDS = 10 * 60     # the whole run's limit, well inside the workflow's
 KEEP_DAYS = 7             # a board's roles are kept this long after it was last read
-WORKDAY_TURNS = 4         # Workday boards are split into this many groups, one group per run
+WORKDAY_PER_RUN = 12      # Workday boards read per run, longest-unread first
 ABROAD_PER_COMPANY = 10  # internships and new-grad roles abroad kept per company: the page is mainly for students in India
 
 INTERN = re.compile(r"\b(interns?|internships?|co-?op|apprentice(ship)?|trainee|summer (analyst|associate|engineer|student))\b", re.I)
@@ -145,6 +145,8 @@ def workday(ref):
         for offset in (0, 20):
             page = get(f"https://{host}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text})
             for j in page.get("jobPostings", []):
+                if not (j.get("title") and j.get("externalPath")):
+                    continue  # Workday sends the odd blank row; one shouldn't cost the whole board
                 yield j["title"], j.get("locationsText", ""), f"https://{host}/en-US/{site}{j['externalPath']}", j.get("postedOn")
             time.sleep(4)
             if offset + 20 >= page.get("total", 0):
@@ -267,13 +269,19 @@ def keep(title: str, place: str):
     return kind, area, where
 
 
-WORKDAY_REFUSED = False  # set once Workday turns this run away; its other boards then wait for the next run
+WORKDAY_REFUSED = set()  # Workday clusters (wd1, wd3, ...) that turned this run away: each limits requests on its own
+WORKDAY_READ = []        # Workday boards read so far this run
+RESTING = "resting"      # not tried this run: its last known roles are kept and it isn't a failure
+
+
+def cluster(ref: str) -> str:
+    m = re.search(r"\bwd\d+", ref)
+    return m[0] if m else ref
 
 
 def collect(c):
-    global WORKDAY_REFUSED
-    if c["kind"] == "workday" and WORKDAY_REFUSED:
-        return c, [], "skipped: Workday asked this run to slow down"
+    if c["kind"] == "workday" and (cluster(c["ref"]) in WORKDAY_REFUSED or len(WORKDAY_READ) >= WORKDAY_PER_RUN):
+        return c, [], RESTING
     try:
         found, started = [], time.monotonic()
         for title, place, url, posted in READERS[c["kind"]](c["ref"]):
@@ -282,12 +290,14 @@ def collect(c):
             hit = keep(title, place)
             if hit:
                 found.append({"company": c["company"], "tier": c["tier"], "title": re.sub(r"\s+", " ", title).strip(),
-                              "location": re.sub(r"\s+", " ", place or "").strip(" /,") or "Remote",
+                              "location": re.sub(r"\s+", " ", (place or "").split(" ~ ")[0]).strip(" /,") or "Remote",
                               "url": url, "type": hit[0], "area": hit[1], "where": hit[2], "posted": day(posted)})
+        if c["kind"] == "workday":
+            WORKDAY_READ.append(c["company"])
         return c, found, None
     except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError, TooSlow, OSError) as e:
         if c["kind"] == "workday" and getattr(e, "code", None) == 429:
-            WORKDAY_REFUSED = True
+            WORKDAY_REFUSED.add(cluster(c["ref"]))
         return c, [], f"{type(e).__name__}: {e}"[:120]
 
 
@@ -296,26 +306,26 @@ def main():
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"postings": []}
     first_seen = {p["id"]: p["firstSeen"] for p in old.get("postings", [])}
     postings, failed = [], []
-    # Workday boards take turns: each run reads a quarter of them, one at a time, so each is read once a day
-    # (the job runs every six hours). The rest keep their last known roles until their turn.
+    # read: the last day each board was read in full. A board that hasn't been for KEEP_DAYS loses its kept roles,
+    # so nothing stale lingers while a board keeps failing.
+    read = dict(old.get("read") or {p["company"]: (old.get("updated") or TODAY.isoformat())[:10] for p in old.get("postings", [])})
+    fresh = lambda name: (TODAY - dt.date.fromisoformat(read.get(name, "2000-01-01"))).days <= KEEP_DAYS
+    # Workday boards are read one at a time, longest-unread first, WORKDAY_PER_RUN a run, and not twice in a day.
+    # When a Workday cluster refuses, its other boards rest and the next cluster's get their chance.
     # Everything else is read every run, eight at a time. All of it within RUN_SECONDS: a board still going
     # when time's up counts as failed for this run, and its last known roles are kept too.
-    turn = dt.datetime.now(dt.timezone.utc).hour // 6 % WORKDAY_TURNS
-    workdays = sorted((c for c in watched if c["kind"] == "workday"), key=lambda c: c["company"])
-    resting = [c for i, c in enumerate(workdays) if i % WORKDAY_TURNS != turn]
-    reading = [c for c in watched if c not in resting]
+    workdays = sorted((c for c in watched if c["kind"] == "workday"), key=lambda c: (read.get(c["company"], ""), c["company"]))
+    resting = [c for c in workdays if read.get(c["company"]) == TODAY.isoformat()]
+    reading = [c for c in watched if c["kind"] != "workday"] + [c for c in workdays if c not in resting]
     pools = [ThreadPoolExecutor(8), ThreadPoolExecutor(1)]
     futures = {pools[c["kind"] == "workday"].submit(collect, c): c for c in reading}
     done, late = wait(futures, timeout=RUN_SECONDS)
     results = [f.result() for f in done] + [(futures[f], [], f"still running after {RUN_SECONDS}s") for f in late]
     for pool in pools:
         pool.shutdown(wait=False, cancel_futures=True)
-    rest = {c["company"] for c in resting}
+    rest = {c["company"] for c in resting} | {c["company"] for c, _, err in results if err == RESTING}
+    results = [r for r in results if r[2] != RESTING]
     postings += [p for p in old.get("postings", []) if p["company"] in rest]
-    # read: the last day each board was read in full. A board that hasn't been for KEEP_DAYS loses its kept roles,
-    # so nothing stale lingers while a board keeps failing.
-    read = dict(old.get("read") or {p["company"]: (old.get("updated") or TODAY.isoformat())[:10] for p in old.get("postings", [])})
-    fresh = lambda name: (TODAY - dt.date.fromisoformat(read.get(name, "2000-01-01"))).days <= KEEP_DAYS
     postings = [p for p in postings if fresh(p["company"])]
     for c, found, err in results:
         if err:
