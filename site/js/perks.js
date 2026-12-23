@@ -33,7 +33,7 @@ export const perksPage = {
     st = { q: params.get('q') || '', india: params.get('india') === '1' };
     main.innerHTML = `
 <section class="page container">
-  <div class="page-head"><h1>Perks</h1><p>Being a student is expensive. These help a little: free software, cloud credits, AI tools, courses and discounts. Most just need a college email or the GitHub Student Pack. Checked in ${esc(db.meta.lastVerified)}.</p></div>
+  <div class="page-head"><h1>Perks</h1><p>Being a student is expensive. These help a little: free software, cloud credits, AI tools, courses and discounts. Most just need a college email or the GitHub Student Pack. Updated ${esc(db.meta.lastVerified)}.</p></div>
   <div class="toolbar">
     <div class="search-field" style="width:min(100%,24rem)">${icon('i-search')}<input id="pk-q" type="search" placeholder="Search perks" aria-label="Search perks" autocomplete="off" value="${esc(st.q)}"></div>
     <label class="check"><input type="checkbox" id="pk-india" ${st.india ? 'checked' : ''}> Only ones that work in India</label>

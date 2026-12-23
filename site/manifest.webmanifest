@@ -1,7 +1,7 @@
 {
   "name": "undumployed",
   "short_name": "undumployed",
-  "description": "A hand-checked list of internships, fellowships, scholarships, competitions and events for students.",
+  "description": "A free, open-source list of internships, fellowships, scholarships, competitions and events for students.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

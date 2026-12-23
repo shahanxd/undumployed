@@ -58,7 +58,7 @@ function wireFit() {
 }
 
 const bar = `<div class="d-bar"><span class="d-grab" aria-hidden="true"></span><button class="icon-btn" type="button" data-close aria-label="Close">${icon('i-close')}</button></div>`;
-const foot = (src, name) => `<div class="d-foot"><span>Checked by hand in ${esc(db.meta.lastVerified)}<span data-reread></span></span><a href="${esc(src)}" target="_blank" rel="noopener">See the source</a><a href="${esc(issueUrl(name))}" target="_blank" rel="noopener">Something wrong? Tell us</a></div>`;
+const foot = (src, name) => `<div class="d-foot"><span>List updated ${esc(db.meta.lastVerified)}<span data-reread></span></span><a href="${esc(src)}" target="_blank" rel="noopener">See the source</a><a href="${esc(issueUrl(name))}" target="_blank" rel="noopener">Something wrong? Tell us</a></div>`;
 
 function oppHtml(o) {
   const saved = isSaved(o.id);

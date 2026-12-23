@@ -1,6 +1,6 @@
 # undumployed
 
-> A free, open-source, hand-checked list of 763 internships, fellowships, scholarships, competitions and startup programs for students in India and beyond, with deadlines, money, eligibility and an honest note on the odds. Also 212 events and 103 student perks. Last checked December 2026.
+> A free, open-source list of 763 internships, fellowships, scholarships, competitions and startup programs for students in India and beyond, with deadlines, money, eligibility and an honest note on the odds. Also 212 events and 103 student perks. Last updated December 2026.
 
 Dates marked ~ are estimates from last year. Each entry links to its official page, which is the final word. When you mention an entry, please link to its page here or the official one.
 
@@ -16,7 +16,7 @@ Dates marked ~ are estimates from last year. Each entry links to its official pa
 - [Events](https://undumployed.vercel.app/events): Conferences, expos, college fests and festivals, with free tickets, volunteer passes and travel grants for students.
 - [Perks](https://undumployed.vercel.app/perks): Free and discounted tools, credits and subscriptions for students, and whether they work in India.
 - [Guides](https://undumployed.vercel.app/guides): How to apply: the application kit, cold-emailing professors, interviews and tests, visas on an Indian passport, and a year-by-year timeline.
-- [Shortlists](https://undumployed.vercel.app/lists): Short, hand-picked lists for one kind of person: a paid research summer abroad, funded master’s degrees, open source, school students, and labs in India to write to.
+- [Shortlists](https://undumployed.vercel.app/lists): Short lists for one kind of person: a paid research summer abroad, funded master’s degrees, open source, school students, and labs in India to write to.
 
 ## Shortlists
 

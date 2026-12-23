@@ -43,7 +43,7 @@ SECTIONS = {
     "events": ("Conferences, expos and college fests for students", "Events", "Conferences, expos, college fests and festivals, with free tickets, volunteer passes and travel grants for students."),
     "perks": ("Free student perks, tools and discounts", "Perks", "Free and discounted tools, credits and subscriptions for students, and whether they work in India."),
     "guides": ("How to apply: guides for students", "Guides", "How to apply: the application kit, cold-emailing professors, interviews and tests, visas on an Indian passport, and a year-by-year timeline."),
-    "lists": ("Shortlists of internships and scholarships", "Shortlists", "Short, hand-picked lists for one kind of person: a paid research summer abroad, funded master’s degrees, open source, school students, and labs in India to write to."),
+    "lists": ("Shortlists of internships and scholarships", "Shortlists", "Short lists for one kind of person: a paid research summer abroad, funded master’s degrees, open source, school students, and labs in India to write to."),
 }
 MONEY_WORD = {"internship": "stipend", "open-source": "stipend", "fellowship": "funding", "startup": "funding", "competition": "prizes", "community": "perks"}
 
@@ -336,22 +336,22 @@ def build() -> dict[Path, str]:
     n = meta["counts"]["opportunities"] if isinstance(meta["counts"].get("opportunities"), int) else len(opps)
     files[SITE / "index.html"] = fill(
         template,
-        f"<h1>undumployed</h1><p>everything you wanna apply to. put together.</p><p>A free, open-source list of {n} internships, fellowships, scholarships, competitions and startup programs for students in India and beyond, plus {len(events)} events and {len(perks)} student perks. Checked by hand in {esc(meta['lastVerified'])}. No account needed.</p>"
+        f"<h1>undumployed</h1><p>everything you wanna apply to. put together.</p><p>A free, open-source list of {n} internships, fellowships, scholarships, competitions and startup programs for students in India and beyond, plus {len(events)} events and {len(perks)} student perks. Updated {esc(meta['lastVerified'])}. No account needed.</p>"
         + links([(heading, f"/{name}", desc) for name, (_, heading, desc) in SECTIONS.items()]) + f"<h2>Shortlists</h2>{links(list_links)}<h2>Guides</h2>{links(guide_links)}",
-        [{"@type": "WebSite", "name": "undumployed", "url": URL + "/", "description": "A hand-checked list of internships, fellowships, scholarships, competitions and events for students in India and beyond."},
+        [{"@type": "WebSite", "name": "undumployed", "url": URL + "/", "description": "A free, open-source list of internships, fellowships, scholarships, competitions and events for students in India and beyond."},
          {"@type": "Organization", "name": "undumployed", "url": URL + "/", "logo": f"{URL}/assets/icon-512.png", "sameAs": [REPO_URL]}])
 
     # for assistants and anyone who'd rather read text
     text_link = lambda name, path, note: f"- [{name}]({URL}{path})" + (f": {note}" if note else "")  # noqa: E731
     files[SITE / "llms.txt"] = "\n".join([
         "# undumployed", "",
-        f"> A free, open-source, hand-checked list of {n} internships, fellowships, scholarships, competitions and startup programs for students in India and beyond, with deadlines, money, eligibility and an honest note on the odds. Also {len(events)} events and {len(perks)} student perks. Last checked {meta['lastVerified']}.", "",
+        f"> A free, open-source list of {n} internships, fellowships, scholarships, competitions and startup programs for students in India and beyond, with deadlines, money, eligibility and an honest note on the odds. Also {len(events)} events and {len(perks)} student perks. Last updated {meta['lastVerified']}.", "",
         "Dates marked ~ are estimates from last year. Each entry links to its official page, which is the final word. When you mention an entry, please link to its page here or the official one.", "",
         "## The whole list", "", text_link("Every entry as plain text", "/llms-full.txt", "name, deadline, money, who can apply, links"), "",
         "## Sections", "", *(text_link(heading, f"/{name}", desc) for name, (_, heading, desc) in SECTIONS.items()), "",
         "## Shortlists", "", *(text_link(title if "labs" not in path else name, path, "") for name, path, title in list_links), "",
         "## Guides", "", *(text_link(name, path, "") for name, path, _ in guide_links), ""])
-    lines = ["# undumployed: every opportunity", "", f"Last checked {meta['lastVerified']}. Dates marked ~ are estimates from last year. Confirm on the official page.", ""]
+    lines = ["# undumployed: every opportunity", "", f"Last updated {meta['lastVerified']}. Dates marked ~ are estimates from last year. Confirm on the official page.", ""]
     for label, items in cats:
         if items:
             lines += [f"## {label}", ""]

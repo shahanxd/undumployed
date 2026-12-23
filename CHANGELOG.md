@@ -2,6 +2,12 @@
 
 All notable changes to this collection. Dates are when the sweep was done.
 
+## 2026-12-23: Wording, a license, and visit counts
+
+- The site no longer says every entry was checked by hand. It says when the list was last updated, and entries we couldn't confirm still say so.
+- Added a license: MIT for the code, CC BY 4.0 for the list.
+- The site counts page visits with Vercel Web Analytics. No cookies, and searches, filters and shared lists are left out.
+
 ## 2026-12-22: Every page watched, and twice the companies
 
 - **Every entry is now reread daily.** A script opens the official page behind each opportunity and event once a day and looks for the dates. If a page still says what we say, the entry says so. If it gives a new date, the entry points it out and it goes on [a list for a person to check](sources/watch.md). The script never edits an entry. About four in five pages can be read this way; the rest are drawn by JavaScript, are PDFs, or turn scripts away.

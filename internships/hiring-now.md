@@ -2,7 +2,7 @@
 
 The [Hiring now](https://undumployed.vercel.app/hiring) page lists internships, new-grad roles and jobs that are open right now: internships and new-grad roles anywhere, and other jobs in India or remote, leaving out senior ones. It's built for students in India: India and remote roles are shown first, and each company's roles abroad are capped at ten. Boards that couldn't be read in the last run are listed under `failed` in `site/data/postings.json`. Every few hours `scripts/fetch_postings.py` reads the public job board of each company below and keeps the roles that fit. A role shows up within hours of being posted and disappears once the company takes it down.
 
-These are collected automatically, not hand-checked like the rest of the list. Each one links to the company's own application page.
+These are collected automatically. Each one links to the company's own application page.
 
 **Add a company:** add a row with its job board. Open a job on its careers page and look at the address:
 
@@ -22,7 +22,7 @@ SuccessFactors, Phenom, Eightfold, Radancy and RippleHire sites work too; how ea
 
 **Their own careers search, read one by one:** Google, Apple, Amazon, JPMorgan Chase, Goldman Sachs, Accenture, Infosys, IBM, Zoho, Cognizant, Atlassian, ServiceNow and Tata Elxsi.
 
-**Not watched, because the site turns scripts away, needs a login, or can't be read reliably:** TCS, Tech Mahindra, Reliance, Larsen & Toubro, Adani, Airtel, ICICI Bank, Flipkart, Myntra, Zomato, IndiGo, Meta, Citadel, D. E. Shaw, McKinsey, Bain, AMD, Schneider Electric and Siemens. Some of their programs are in the hand-checked list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
+**Not watched, because the site turns scripts away, needs a login, or can't be read reliably:** TCS, Tech Mahindra, Reliance, Larsen & Toubro, Adani, Airtel, ICICI Bank, Flipkart, Myntra, Zomato, IndiGo, Meta, Citadel, D. E. Shaw, McKinsey, Bain, AMD, Schneider Electric and Siemens. Some of their programs are in the main list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
 
 **726 companies**
 

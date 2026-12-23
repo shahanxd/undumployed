@@ -107,7 +107,7 @@ function codaHtml() {
   <div class="about">
     <div class="section-head"><h2 id="about-h">What’s undumployed</h2></div>
     <p>An <a href="https://github.com/shahanxd/undumployed" rel="noopener">open-source</a> list of opportunities for all em friends who’re ready to get out there for something better.<br>
-      Checked and verified in ${esc(db.meta.lastVerified)}.<br>
+      Last updated ${esc(db.meta.lastVerified)}.<br>
       Something off? <a href="https://github.com/shahanxd/undumployed/issues/new/choose" rel="noopener">Open an issue</a> or <a href="/guide/contributing">fix the file</a>.</p>
   </div>
   ${dedicationHtml()}
