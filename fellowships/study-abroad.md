@@ -528,7 +528,7 @@
 
 **Reality check:** A supervisor willing to back you is the real gate, so email prospective supervisors in Sep–Oct 2026. Round 1 has the most funding left.
 
-**Apply:** [imperial.ac.uk → President's PhD Scholarships](https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/scholarships/presidents-phd-scholarships/)
+**Apply:** [imperial.ac.uk → President's PhD Scholarships 2027–28](https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php)
 
 ---
 
@@ -660,7 +660,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan–Mar 2027` internal deadlines (nomination by the university, no direct application) |
+| Deadline | `~Jan–Mar 2027` internal deadlines (nomination by the university, no direct application). ⚠️ Unverified: we found no 2027 call yet, and Toronto's awards page no longer mentions it, so ask your department whether it's nominating this year |
 | Duration | 4 years |
 | Who | International PhD applicants with first-class records; nominated by the admitting department |
 | Stipend | CAD 40,000/yr |
@@ -670,7 +670,7 @@
 
 **Reality check:** Apply early (Dec–Jan) to the PhD program and ask the department if they nominate for OTS.
 
-**Apply:** Via each Ontario university's graduate school, e.g. [UofT OTS page](https://www.sgs.utoronto.ca/awards/ontario-trillium-scholarship/)
+**Apply:** Via each Ontario university's graduate school, e.g. [UofT's awards for international students](https://www.sgs.utoronto.ca/awards-category/international-awards/)
 
 ---
 
@@ -935,7 +935,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Mar 2027` (annual; 2026 round closed Mar 2026) |
+| Deadline | `~Mar 2027` (annual; the 2026 round closed Mar 12, and HEA says it will publish the 2027 call on its page) |
 | Duration | 1 year |
 | Who | Non-EU/EEA applicants (India eligible) holding an offer from an Irish HEI; taught master's, research master's/PhD (1 year of it), or final year of UG |
 | Stipend | €10,000 + full tuition waiver for that year |
@@ -945,7 +945,7 @@
 
 **Reality check:** Requires an Irish offer first; apply to universities by Jan–Feb.
 
-**Apply:** [hea.ie → GOI-IES](https://hea.ie/policy/internationalisation/government-of-ireland-international-education-scholarship-programme/)
+**Apply:** [hea.ie → GOI-IES](https://hea.ie/policy/internationalisation/goi-ies/)
 
 ---
 
@@ -1002,7 +1002,7 @@
 
 **Reality check:** Waivers are common at Finnish universities (30–50% of admits get something); Danish full scholarships are rare (a handful per department).
 
-**Apply:** [studyindenmark.dk → Scholarships](https://studyindenmark.dk/study-options/tuition-fees-scholarships) · [studyinfinland.fi → Scholarships](https://www.studyinfinland.fi/scholarships)
+**Apply:** [studyindenmark.dk → Scholarships](https://studyindenmark.dk/study-options/tuition-fees-and-scholarships/scholarships) · [studyinfinland.fi → Scholarships](https://www.studyinfinland.fi/scholarships)
 
 ---
 
@@ -1442,7 +1442,7 @@
 
 **Reality check:** Embassy-track research applicants must get a Japanese professor's provisional acceptance letter after the first screening, so start emailing labs in May–Jun.
 
-**Apply:** [in.emb-japan.go.jp → Scholarships](https://www.in.emb-japan.go.jp/itpr_en/scholarship.html) · [studyinjapan.go.jp](https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html)
+**Apply:** [in.emb-japan.go.jp → Scholarships](https://www.in.emb-japan.go.jp/Education/japanese_government_scholarships.html) · [studyinjapan.go.jp](https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html)
 
 ---
 
@@ -1558,7 +1558,7 @@
 
 **Reality check:** You need admission to a Taiwanese university by about June. Tuition cover is capped at NT$40,000 a semester and the stipend is modest, so check what your programme actually charges.
 
-**Apply:** [TECC India → Taiwan Scholarship](https://www.roc-taiwan.org/in_en/post/1466.html) · [Study in Taiwan](https://www.studyintaiwan.org/scholarship)
+**Apply:** [Taiwan's Ministry of Education → Taiwan Scholarship](https://taiwanscholarship.moe.gov.tw/web/index.aspx) · [TECC India](https://www.roc-taiwan.org/in_en/index.html) · [Study in Taiwan](https://www.studyintaiwan.org/scholarship)
 
 ---
 
@@ -1619,7 +1619,7 @@
 
 **Reality check:** Interviews (online) Jan–Feb; a shortlist of preferred supervisors on the application matters.
 
-**Apply:** [a-star.edu.sg → SINGA](https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa)
+**Apply:** [a-star.edu.sg → Scholarships](https://www.a-star.edu.sg/scholarships) → SINGA
 
 ---
 
@@ -1867,7 +1867,7 @@
 
 **Reality check:** Cornell is need-aware for internationals. This endowment reserves aid for Indian students, but a high-need applicant is not better placed here than at the need-blind schools above, such as Harvard, Yale, Princeton, Dartmouth and Brown.
 
-**Apply:** [finaid.cornell.edu → International](https://finaid.cornell.edu/types-aid/grants-scholarships) · [Cornell admissions](https://admissions.cornell.edu/)
+**Apply:** [finaid.cornell.edu → Types of aid](https://finaid.cornell.edu/types-of-aid) · [Cornell admissions](https://admissions.cornell.edu/)
 
 ---
 

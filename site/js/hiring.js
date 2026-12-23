@@ -8,7 +8,8 @@ const WHERE = [['', 'India and remote'], ['india', 'India'], ['abroad', 'Abroad'
 const TYPES = [['', 'All roles'], ['intern', 'Internships'], ['grad', 'New grad'], ['job', 'Jobs']];
 const TAG = { intern: 'Intern', grad: 'New grad', job: 'Job' };
 const AREAS = [['', 'Any field'], ['software', 'Software'], ['data', 'Data, ML and research'], ['hardware', 'Electronics and hardware'],
-  ['core', 'Mechanical, electrical and core'], ['product', 'Product and design'], ['business', 'Business and finance']];
+  ['core', 'Mechanical, electrical and core'], ['science', 'Life sciences and healthcare'], ['product', 'Product and design'], ['business', 'Business and finance'],
+  ['marketing', 'Marketing, media and sales'], ['people', 'HR, law and policy'], ['supply', 'Supply chain, retail and hotels'], ['other', 'Everything else']];
 const NEAR = { india: 0, remote: 1, abroad: 2 };
 const PAGE = 60;
 
@@ -98,7 +99,7 @@ export const hiringPage = {
     const tiers = [...new Set(data.postings.map((p) => p.tier))].sort();
     main.innerHTML = `
 <section class="page container">
-  <div class="page-head"><h1>Hiring now</h1><p>Internships, new-grad roles and jobs open right now at ${data.companies} companies, from big tech and quant firms to fintech, product companies and startups. Read from each company’s own job board every few hours, so you apply on their site. Senior roles are left out.</p></div>
+  <div class="page-head"><h1>Hiring now</h1><p>Internships, new-grad roles and jobs open right now at ${data.companies} companies, from big tech and banks to consulting, manufacturing, pharma and startups. Read from each company’s own job board every few hours, so you apply on their site. Senior roles are left out.</p></div>
   <div class="toolbar hn-bar">
     <div class="search-field hn-search">${icon('i-search')}<input id="hn-q" type="search" placeholder="Search roles or companies" aria-label="Search roles or companies" autocomplete="off" value="${esc(st.q)}"></div>
     ${select('hn-where', 'Where', WHERE, st.where)}

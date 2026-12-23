@@ -460,7 +460,7 @@ RBI and SEBI internships are in [government-and-non-tech.md](government-and-non-
 
 **Reality check:** Almost 100% referral/DM driven; a cold LinkedIn application rarely works, a well-argued 1-page memo on a portfolio company sometimes does. Expect long hours and little structure.
 
-**Apply:** [peakxv.com/careers](https://www.peakxv.com/careers/) · [accel.com/careers](https://www.accel.com/careers) · [lsvp.com/careers](https://lsvp.com/careers/) · [blume.vc/careers](https://blume.vc/careers) · [antler.co/careers](https://www.antler.co/careers)
+**Apply:** [careers.peakxv.com](https://careers.peakxv.com/) · [accel.com/careers](https://www.accel.com/careers) · [lsvp.com/careers](https://lsvp.com/careers/) · [blume.vc/careers](https://blume.vc/careers) · [antler.co/careers](https://www.antler.co/careers)
 
 ---
 

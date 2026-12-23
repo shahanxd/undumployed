@@ -23,7 +23,7 @@
 | [ICLR 2027 Financial Assistance](#icml--iclr-financial-assistance) | `~Feb–Mar 2027` (ICLR 2026: opened Feb 5, closed Mar 1; ICLR 2027 is Apr 26-30, California) | ✅ Registration ± travel | Students, authors first | UG / PG / PhD |
 | [SIGGRAPH 2027 Student Volunteers](#siggraph-student-volunteer-program) | Team leaders **Jan 12, 2027** · volunteers **Feb 9, 2027** | ✅ Registration + some travel | Students (any level) | UG / PG / PhD |
 | [CHI 2027 Student Travel Grants](#acm-sigchi-student-travel-grants) | SV lottery closes **Feb 1, 2027**; SIGCHI travel awards: see entry | ✅ Partial | HCI students | UG / PG / PhD |
-| [Newton International Fellowship](#newton-international-fellowships-royal-society--british-academy) | `~Mar 2027` (2026 round: Jan 15–Mar 11) | ✅ Up to £280k over 2 yrs | Postdoc ≤5 yrs' experience, non-UK | Postdoc |
+| [Newton International Fellowship](#newton-international-fellowships-royal-society--british-academy) | **Mar 10, 2027** (opens Jan 13) | ✅ Up to £280k over 2 yrs | Postdoc ≤5 yrs' experience, non-UK | Postdoc |
 | [Google PhD Fellowship (India)](#google-phd-fellowship) | `~Mar–Apr 2027` (university nominates) | ✅ $50k (early-stage) / $10k (late) | PhD at Indian universities, nominated | PhD |
 | [MATS Summer 2027](#mats-ml-alignment--theory-scholars) | `~Mar–Apr 2027` | ✅ $1,600/week + housing + compute | Strong ML/maths/CS (or policy); 18+, any stage | UG / PG / PhD |
 | [MLSS 2027](#mlss-machine-learning-summer-schools) | `~Mar–Apr 2027` | ✅ Low fee; travel grants | Grad students in ML | PG / PhD |
@@ -34,7 +34,7 @@
 | [ICML 2027 Financial Assistance](#icml--iclr-financial-assistance) | `~Apr–May 2027` | ✅ Registration ± travel | Students, authors first | UG / PG / PhD |
 | [CVPR 2027 Student Travel / Doctoral Consortium](#cvpr--iccv-student-travel-grants) | `~Apr–May 2027` | ✅ Partial | Student authors | UG / PG / PhD |
 | [PIBBSS Fellowship](#pibbss-principles-of-intelligence-fellowship) | `~Apr–Jul 2027` (next cohort) | ✅ $3,000/mo + housing + flight | PhD-level researchers from other disciplines | PG / PhD / Postdoc |
-| [HFSP Postdoctoral Fellowship](#hfsp-postdoctoral-fellowships) | `~May 2027` (letter of intent) | ✅ 3-yr salary + research allowance | PhD ≤3 yrs, life sciences, must move country | Postdoc |
+| [HFSP Postdoctoral Fellowship](#hfsp-postdoctoral-fellowships) | **May 11, 2027** (letter of intent) | ✅ 3-yr salary + research allowance | PhD ≤3 yrs, life sciences, must move country | Postdoc |
 | [GYSS 2028 (Singapore)](#global-young-scientists-summit-gyss) | `~Jul–Aug 2027` via a partner institution's internal call (GYSS 2027 calls closed Jul–Aug 2026) | ✅ Hotel + local transport + meals (no airfare) | PhD students / postdocs ≤35 | PhD |
 | [MSCA Postdoctoral Fellowships](#msca-postdoctoral-fellowships) | `~Sep 2027` | ✅ ~€5,000+/mo gross | PhD ≤8 yrs, move to Europe | Postdoc |
 | [Anthropic Fellows Program](#anthropic-fellows-program) | Rolling: open now for the Jan 2027 cohort | ✅ $3,850/week + ~$15k/mo compute | Strong coders with US/UK/Canada work authorization | PG / PhD / professionals |
@@ -494,7 +494,7 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Mar 2027` (annual; the 2026 round ran Jan 15–Mar 11, 2026, with results in Aug; 2027 dates not yet announced) |
+| Deadline | **Mar 10, 2027**; opens Jan 13, 2027, decisions by Aug 31, 2027 (annual) |
 | Duration | 2 years |
 | Who | Non-UK citizens based outside the UK; PhD (or thesis defended) by the closing date and ≤5 years' full-time postdoc experience (Royal Society rule from the 2026 round; was 7); natural sciences (Royal Society) or humanities/social sciences (British Academy); a UK sponsor, who may back only one application per round |
 | Stage | Postdoc |
@@ -528,7 +528,7 @@ The fully funded way for an Indian citizen registered for a PhD in India to spen
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~May 2027` letter of intent (2026 cycle: LOI by May 12, 2026; full proposals Sep 24, 2026) |
+| Deadline | Letter of intent by **May 11, 2027**, but you must start it in ProposalCentral before May 4 (the portal opens Mar 10). Invited full proposals by Sep 21, 2027 |
 | Duration | 3 years |
 | Who | PhD ≤3 years before the full-proposal deadline; must move to a new country; no >12 months with the proposed host; at least one lead-author paper. Cross-Disciplinary track for physicists/CS/engineers entering life sciences |
 | Stage | Postdoc |
@@ -1032,7 +1032,7 @@ Most IITs, IISc, IISERs, NITs, IIITs, DU, JNU and central universities have a st
 | Who | Engineering students (Bachelor's, Master's or PhD) at recognised Indian institutes, graduating within about two years (2025 edition: 2026 or 2027 graduates). Two-stage screening: a written test, then a proctored coding test; top 3,000 selected |
 | Stage | UG / PG |
 
-**Apply:** [scaler.com/partnerships/amazon](https://www.scaler.com/partnerships/amazon), the registration page run by Amazon's partner Scaler and linked from [Amazon's July 2026 announcement](https://press.aboutamazon.com/in/2026/8/amazons-machine-learning-summer-school-turns-five-over-12-000-students-trained-in-ai-ml-skills-across-india)
+**Apply:** Watch [Amazon India's press page](https://press.aboutamazon.com/in/2026/8/amazons-machine-learning-summer-school-turns-five-over-12-000-students-trained-in-ai-ml-skills-across-india) from May 2027. Registration runs on a partner's page that changes each year; the 2026 one has been taken down
 
 ---
 

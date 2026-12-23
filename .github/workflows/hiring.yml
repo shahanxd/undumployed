@@ -12,6 +12,7 @@ on:
     paths:
       - internships/hiring-now.md
       - scripts/fetch_postings.py
+      - scripts/career_sites.py
       - .github/workflows/hiring.yml
 
 permissions:

@@ -79,10 +79,20 @@ export function loadLists() {
   }
   return lists;
 }
+let watch = null;
+/** What the daily reread of official pages found (watch.json, written by scripts/watch_pages.py). */
+export function loadWatch() {
+  if (!watch) {
+    watch = fetch(`${DATA_BASE}watch.json`, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`watch.json: ${r.status}`); return r.json(); });
+    watch.catch(() => { watch = null; });
+  }
+  return watch;
+}
 /** Open roles from company job boards (postings.json, refreshed every few hours by a GitHub Action). */
 export function loadPostings() {
   if (!postings) {
-    postings = fetch(`${DATA_BASE}postings.json`, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`postings.json: ${r.status}`); return r.json(); });
+    postings = fetch(`${DATA_BASE}postings.json`, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`postings.json: ${r.status}`); return r.json(); })
+      .then((d) => { for (const p of d.postings) p.tier ||= d.tiers?.[p.company]; return d; });
     postings.catch(() => { postings = null; });
   }
   return postings;

@@ -1,5 +1,5 @@
 // The detail panel for one opportunity or event.
-import { db, fmtDays, fmtDate, fmtMonth } from './data.js';
+import { db, fmtDays, fmtDate, fmtDay, fmtMonth, parseISO, loadWatch } from './data.js';
 import { esc, icon, inline, block, plain, CAT_SHORT, toast, copyText } from './ui.js';
 import { isSaved, parseUrl, urlFor, replaceUrl, reducedMotion, getMe } from './state.js';
 import { googleEvent, downloadDates } from './cal.js';
@@ -58,7 +58,7 @@ function wireFit() {
 }
 
 const bar = `<div class="d-bar"><span class="d-grab" aria-hidden="true"></span><button class="icon-btn" type="button" data-close aria-label="Close">${icon('i-close')}</button></div>`;
-const foot = (src, name) => `<div class="d-foot"><span>Checked by hand in ${esc(db.meta.lastVerified)}</span><a href="${esc(src)}" target="_blank" rel="noopener">See the source</a><a href="${esc(issueUrl(name))}" target="_blank" rel="noopener">Something wrong? Tell us</a></div>`;
+const foot = (src, name) => `<div class="d-foot"><span>Checked by hand in ${esc(db.meta.lastVerified)}<span data-reread></span></span><a href="${esc(src)}" target="_blank" rel="noopener">See the source</a><a href="${esc(issueUrl(name))}" target="_blank" rel="noopener">Something wrong? Tell us</a></div>`;
 
 function oppHtml(o) {
   const saved = isSaved(o.id);
@@ -66,7 +66,7 @@ function oppHtml(o) {
   const money = String(o.stipend || o.funded || '').replace(/^\s*(?:✅|❌|⚠️)️?\s*/u, '');
   const extra = Object.entries(o.table || {}).filter(([k, v]) => !SKIP.has(k) && plain(v));
   const facts = [
-    ['Deadline', `${inline(o.deadline)}<span class="hint">${esc(deadlineHint(o))}</span>${o.drop && o.expiresDate ? `<span class="hint">A one-off: this edition isn’t expected to come round again. It’s over on ${esc(fmtDate(o.expiresDate))}.</span>` : ''}${o.unverified ? '<span class="hint is-warn">We couldn’t confirm this on the official site this round, so double-check before you plan around it.</span>' : ''}`],
+    ['Deadline', `${inline(o.deadline)}<span class="hint">${esc(deadlineHint(o))}</span>${o.drop && o.expiresDate ? `<span class="hint">A one-off: this edition isn’t expected to come round again. It’s over on ${esc(fmtDate(o.expiresDate))}.</span>` : ''}${o.unverified ? '<span class="hint is-warn">We couldn’t confirm this on the official site this round, so double-check before you plan around it.</span>' : ''}<span data-watch></span>`],
     startFact(o),
     o.who && ['Who', inline(o.who)],
     money && ['Money', inline(money)],
@@ -96,7 +96,7 @@ function oppHtml(o) {
 
 function eventHtml(e) {
   const facts = [
-    ['Dates', `${inline(e.dates)}${e.date ? `<span class="hint">${e.past ? 'Already happened.' : `Starts ${esc(fmtDays(e.days))}.`}</span>` : ''}${e.unverified ? '<span class="hint is-warn">The dates aren’t confirmed yet.</span>' : ''}`],
+    ['Dates', `${inline(e.dates)}${e.date ? `<span class="hint">${e.past ? 'Already happened.' : `Starts ${esc(fmtDays(e.days))}.`}</span>` : ''}${e.unverified ? '<span class="hint is-warn">The dates aren’t confirmed yet.</span>' : ''}<span data-watch></span>`],
     e.location && ['Where', inline(e.location)],
     e.access && ['Access', inline(e.access)],
     e.cost && ['Cost', inline(e.cost)],
@@ -116,6 +116,22 @@ function eventHtml(e) {
   ${e.what ? `<div class="d-section"><h3>What it is</h3>${block(e.what)}</div>` : ''}
   ${foot(e.sourceUrl, e.name)}
 </div>`;
+}
+
+/** Adds what the last automatic reread of the official page found, once it has loaded. */
+function showWatch(x) {
+  loadWatch().then((w) => {
+    if (current?.item !== x || !w.read[x.id]) return;
+    const day = (iso) => fmtDay(parseISO(iso));
+    const news = w.news[x.id];
+    const say = !news ? (w.same.includes(x.id) ? `The official page still said this on ${day(w.read[x.id])}.` : '')
+      : news.kind === 'open' ? `The official page started saying applications are open on ${day(news.date)}. Have a look.`
+        : `The official page ${news.kind === 'moved' ? 'now says' : 'gives'} ${fmtDate(parseISO(news.date))}. A script read this on ${day(news.since)}, so check it there.`;
+    const spot = drawer.querySelector('[data-watch]');
+    if (say && spot) spot.outerHTML = `<span class="hint${news ? ' is-warn' : ''}">${esc(say)}</span>`;
+    const foot = drawer.querySelector('[data-reread]');
+    if (foot) foot.textContent = `, page reread on ${day(w.read[x.id])}`;
+  }).catch(() => {});
 }
 
 function show() {
@@ -140,6 +156,7 @@ export function openOpportunity(id, didPush) {
   drawer.innerHTML = oppHtml(o);
   show();
   wireFit();
+  showWatch(o);
   const cal = drawer.querySelector('#d-cal');
   if (cal) bindMenu(cal, drawer.querySelector('#d-cal-menu'));
   document.title = oppTitle(o);
@@ -152,6 +169,7 @@ export function openEvent(id, didPush) {
   pushed = didPush;
   drawer.innerHTML = eventHtml(e);
   show();
+  showWatch(e);
   document.title = `${e.name} · dates, cost, what students get`;
   return true;
 }

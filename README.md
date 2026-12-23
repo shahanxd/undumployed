@@ -43,6 +43,7 @@ made in delhi, mostly with students in india in mind (class 9 to phd, any field)
 | **Dec 31** | [PM Scholarship Scheme (KSB)](fellowships/india.md#pm-scholarship-scheme-ksb) | ₹2.5–3k/mo | Wards of ex-servicemen/ex-Coast Guard |
 | **Dec 31** | [Tata Capital Pankh Scholarship](fellowships/india.md#tata-capital-pankh-scholarship) | Up to ₹18,000 | Class 11–12, general degree, diploma, ITI; 60%+ |
 | **Dec 31** | [Winter of Code programs (India)](open-source/README.md#winter-of-code-programs-india) | Certificates | beginners, India |
+| **Jan 1** | [FIRST Tech Challenge India](competitions/case-business-and-research.md#first-tech-challenge-india) | ~₹50,622 per qualifier + kit | ages 12–18 teams |
 | **Jan 1** | [NYU Abu Dhabi UG](fellowships/study-abroad.md#nyu-abu-dhabi-undergraduate) | Full need | Class 12 |
 | **Jan 1** | [US need-blind full-need UG](fellowships/study-abroad.md#us-need-blind-full-need-universities) | Full need | Class 12, financial need |
 | **Jan 2** | [Tata Scholarship at Cornell](fellowships/study-abroad.md#tata-scholarship-at-cornell) | Full need | Indian UG applicants, need-based |
@@ -64,7 +65,6 @@ made in delhi, mostly with students in india in mind (class 9 to phd, any field)
 | **Jan 6** | [NFL Big Data Bowl 2027 (Kaggle)](competitions/case-business-and-research.md#nfl-big-data-bowl-2027-kaggle) | $100k pool, $45k student track + Combine trip for finalists | students (own track), online |
 | **Jan 6** | [Weidenfeld-Hoffmann (Oxford)](fellowships/study-abroad.md#weidenfeld-hoffmann-scholarships-oxford) | Full | Master's, leadership, developing countries |
 | **Jan 7** | [Conrad Challenge](competitions/case-business-and-research.md#conrad-challenge) | Prizes/scholarships; aid for the stage fee | ages 13–18, global |
-| **Jan 8** | [FIRST Tech Challenge India](competitions/case-business-and-research.md#first-tech-challenge-india) | ~₹50,622 per qualifier + kit | ages 12–18 teams |
 | **Jan 10** | [Aspire Leaders Program](fellowships/india.md#aspire-leaders-program) | Free | Age 18–29, first-generation or limited-income university students and grads |
 | **Jan 10** | [IIASA Young Scientists Summer Program (YSSP)](internships/research-global.md#iiasa-young-scientists-summer-program-yssp) | Depends on your country's IIASA member body | PhD students |
 | **Jan 10** | [The Earth Prize](competitions/case-business-and-research.md#the-earth-prize) | $10,000 to each of 7 regional winners | ages 13–19 in school |
@@ -82,7 +82,7 @@ made in delhi, mostly with students in india in mind (class 9 to phd, any field)
 | **Jan 14** | [Geneva Graduate Institute Financial Aid](fellowships/study-abroad.md#geneva-graduate-institute-financial-aid) | Up to CHF 20,000/yr | Master's and PhD in international affairs |
 | **Jan 14** | [KAIST UG international scholarship](fellowships/study-abroad.md#kaist-undergraduate-international-scholarship) | Tuition + KRW 350k/mo | Class 12 |
 | **Jan 14** | [MPIA Summer Internship (Heidelberg)](internships/research-global.md#mpia-summer-internship-heidelberg) | ~€1,000/mo net + travel | UG / MSc worldwide, astronomy |
-| **Jan 15** | [EY Techathon](competitions/case-business-and-research.md#ey-techathon) | ₹3 lakh grand prize + PPI | students, India |
+| **Jan 14** | [Season of KDE](open-source/README.md#season-of-kde) | Swag + certificate | anyone, code + non-code |
 | **Jan 15** | [GSEA (Global Student Entrepreneur Awards)](competitions/case-business-and-research.md#gsea-global-student-entrepreneur-awards) | Cash + global final trip | student business owners, 18–30 |
 | **Jan 15** | [ITU Secretary-General's Youth Advisory Board](fellowships/research-and-networking.md#itu-secretary-generals-youth-advisory-board) | Funded Geneva trip | Aged 18–28 on Jun 1, 2027 |
 | **Jan 15** | [JNCASR: North-East Summer Research Fellowship (NE-SRF)](internships/research-india.md#jncasr-north-east-summer-research-fellowship-ne-srf) | ₹25,000 consolidated, paid on completion | UG/PG students domiciled in the eight NE states |
@@ -94,6 +94,8 @@ made in delhi, mostly with students in india in mind (class 9 to phd, any field)
 | **Jan 15** | [Purdue SURF](internships/research-global.md#purdue-surf) | $6,500 stipend | UG, incl. international institutions |
 | **Jan 15** | [Stipendium Hungaricum (Hungary)](fellowships/study-abroad.md#stipendium-hungaricum-hungary) | Tuition-free + HUF 43,700/mo + housing | Bachelor's / master's / PhD, nominated via UGC |
 | **Jan 15** | [TIIP: Academia Sinica](internships/research-global.md#tiip-academia-sinica-taiwan) | Stipend + half airfare | final-yr UG / MSc |
+| **Jan 17** | [EY Techathon](competitions/case-business-and-research.md#ey-techathon) | ₹3 lakh grand prize + PPI | students, India |
+| **Jan 17** | [Perimeter PSI START](internships/research-global.md#perimeter-psi-start) | Paid | pre-grad physics |
 
 ⚡ = a [drop](drops.md): a one-off that won't come round again.
 
@@ -117,7 +119,7 @@ Also open right now: [Microsoft Imagine Cup 2027 (registration open)](hackathons
 | [communities/](communities/README.md) | 40 | Ambassador programs, brand insider & beta programs |
 | [student-perks/](student-perks/README.md) | 103 | Free & discounted tools, credits, subscriptions, travel |
 | [drops.md](drops.md) | n/a | One-off and limited-edition opportunities, generated from the entries tagged `edition=one-off` in every folder |
-| [sources/](sources/watchlist.md) | n/a | Where we look for new entries and drops. Sources, never apply links |
+| [sources/](sources/watchlist.md) | n/a | Where we look for new entries and drops (never apply links), and [watch.md](sources/watch.md): what changed on official pages since we last checked |
 | [guides/](guides/README.md) | 6 | Timeline by year, application kit, cold email, interviews & tests, visas |
 | [site/](site/README.md) | n/a | The website. Static, no build step; reads JSON generated from the markdown by `scripts/build_site_data.py` |
 

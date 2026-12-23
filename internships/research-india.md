@@ -1771,7 +1771,7 @@
 
 **Reality check:** Only via a participating college, and only if a professor is willing to run the project: ask your T&P cell or your CSE/ECE department. Not an on-site lab internship.
 
-**Apply:** [samsungprism.com](https://www.samsungprism.com/) (through your college's PRISM coordinator)
+**Apply:** [samsungprism.com](https://www.samsungprism.com/) (through your college's PRISM coordinator; the site wasn't answering when we checked in December 2026)
 
 ---
 

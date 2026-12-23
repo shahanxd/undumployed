@@ -45,7 +45,7 @@
 | [GSI/FAIR Summer Student](#gsifair-summer-student-program) | `~Jan 31, 2027` (opens Dec) | ✅ Daily allowance + housing | UG (3 yrs done) / MSc physics | UG / PG |
 | [Kupcinet-Getz (Weizmann)](#kupcinet-getz-weizmann) | **Jan 20, 2027** (open now) | ✅ Full | UG / MSc sci, GPA 3.6+ | UG / PG |
 | [NTU Global Connect](#ntu-global-connect-programme) | `~Feb 15, 2027` | ✅ SGD 5,000 + housing | UG / MSc (by research), any country | UG / PG |
-| [DESY Summer Student](#desy-summer-student-programme) | `~Jan 31, 2027` (opens ~mid-Dec) | ✅ €28.50/day + hostel | UG physics / computing | UG |
+| [DESY Summer Student](#desy-summer-student-programme) | **Jan 31, 2027** (open now) | ✅ €28.50/day + hostel | UG physics / computing | UG |
 | [CUHK SURP](#cuhk-surp) | `~mid-Feb 2027` | ❌ Fee-paying (~US$2,700 incl. housing) | overseas UG, any field | UG |
 | [Charpak Summer Training](#charpak-summer-training-scholarship) | `~Feb–Mar 2027` | ✅ €700/mo | Indian UG/PG <30 with French lab invite | UG / PG |
 | [LASR Labs](#lasr-labs) | Next: not announced (Winter 2027 closed; Summer 2027 cohort TBA) | ✅ £15,000 | ML-capable | PG / PhD |
@@ -306,7 +306,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | `~Jan 31, 2027`: DESY says the 2027 call is not open yet and expects it from mid-Dec 2026 to Jan 31; reference letters due Feb 16, 2027; applicants hear by end of March |
+| Deadline | **Jan 31, 2027**: applications opened Dec 10, 2026; reference letters due Feb 16, 2027; applicants hear by end of March |
 | Duration | 7.5 weeks, Jul 20 to Sep 9, 2027 (the full period is mandatory) |
 | Who | Undergraduates in physics or related (scientific computing, engineering) who will have completed ≥3 years by summer; any nationality |
 | Stipend | €28.50/day + DESY hostel free + at least partial travel reimbursement |
@@ -940,7 +940,7 @@
 
 **Reality check:** You choose from the published supervisor/project list. Email the supervisor first for a soft yes, then apply. Rolling means no rush, but the 4-month lead time means a May start needs a December application.
 
-**Apply:** [a-star.edu.sg → SIPGA](https://www.a-star.edu.sg/Scholarships/for-undergraduate-studies/singapore-international-pre-graduate-award-sipga)
+**Apply:** [a-star.edu.sg → Scholarships](https://www.a-star.edu.sg/scholarships) → SIPGA
 
 ---
 

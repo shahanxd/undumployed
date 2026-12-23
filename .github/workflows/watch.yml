@@ -1,0 +1,39 @@
+name: Page watch
+
+# Rereads the official page behind every entry once a day and commits what it found: sources/watch.md (for a person
+# to work through), sources/watch-state.json (its memory) and site/data/watch.json (the line in each entry's panel).
+# It never edits an entry.
+on:
+  schedule:
+    - cron: "41 1 * * *" # 7:11 am in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: page-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the date reader
+        run: python scripts/watch_pages.py --test
+      - name: Reread every page
+        run: python scripts/watch_pages.py
+      - name: Commit what it found
+        run: |
+          git add sources/watch.md sources/watch-state.json site/data/watch.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "update page watch"
+          git pull --rebase --quiet
+          git push

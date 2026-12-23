@@ -2,7 +2,7 @@
 
 One-off and limited-edition opportunities: a hackathon a lab runs once, a sponsored sprint, a first cohort. They're announced a few weeks ahead and gone a month later, so they get their own list. Each one is a normal entry in its category file (a hackathon drop is also under [Hackathons](hackathons/README.md)), and this page is **generated** from them by `scripts/build_drops.py`.
 
-**Built:** Dec 21, 2026 · **What gets in:** [the quality bar](CONTRIBUTING.md#drops-one-off-opportunities) · Spotted a good one? [Tell us](https://github.com/shahanxd/undumployed/issues/new?template=spotted-a-drop.yml)
+**Built:** Dec 22, 2026 · **What gets in:** [the quality bar](CONTRIBUTING.md#drops-one-off-opportunities) · Spotted a good one? [Tell us](https://github.com/shahanxd/undumployed/issues/new?template=spotted-a-drop.yml)
 
 ---
 

@@ -26,14 +26,14 @@
 | [Jessup Moot](#jessup-international-law-moot-court) | Next: ~Nov 2027 | ✅ Travel for India winners to DC | law students | UG / PG |
 | [Shell Eco-marathon](#shell-eco-marathon) | 2027 season registration open · APME 2027 (Qatar) cancelled · events: US **Apr 6–10, 2027**, Poland **Jun 8–12**, Brazil Sep 2027 (US technical-registration phase closed Dec 8, 2026) | ✅ Prizes | university teams | UG |
 | [DD Robocon India 2027](#dd-abu-robocon-india) | **Dec 31, 2026** (pre-registration) · finals Jul 1–4, 2027 | ✅ Travel to ABU Robocon (Solo, Indonesia) for winner | engineering college teams | UG |
-| [FIRST Tech Challenge India](#first-tech-challenge-india) | Registration open (2026-27) · regional qualifiers from **Jan 8, 2027** · nationals Feb 2027, Pune | ❌ ~₹50,622 per qualifier + kit | ages 12–18 teams | HS |
+| [FIRST Tech Challenge India](#first-tech-challenge-india) | Registration open (2026-27) · first qualifier video due **Jan 1, 2027**, regionals from Jan 8 · nationals Feb 2027, Pune | ❌ ~₹50,622 per qualifier + kit | ages 12–18 teams | HS |
 | [Diamond Challenge](#diamond-challenge) | **Jan 14, 2027** (5 pm EST) | ✅ $100k pool | HS, global | HS |
 | [ACM CHI Student Research Competition](#acm-chi-student-competitions) | **Jan 21, 2027** (CHI 2027, Pittsburgh, May 10–14) | ❌ No travel funding; winners get US$500/300/200 | students, HCI | UG / PG / PhD |
 | [St. Gallen Global Essay Competition](#st-gallen-symposium-global-essay-competition) | **Feb 1, 2027** (23:59 UTC-12) | ✅ Trip to Switzerland + CHF prizes | master's/PhD students born 1997 or later | PG / PhD |
 | [NSS Space Settlement Contest](#nss-gerard-k-oneill-space-settlement-contest) | **Feb 15, 2027** (portal opened Dec 1, 2026) | ✅ Certificates; $5k scholarship at ISDC; $15 entry fee | K-12, global | HS |
 | [Blue Ocean Student Entrepreneur Competition](#blue-ocean-student-entrepreneur-competition) | **Feb 21, 2027** | ✅ Cash ($1,000 top prize) | HS, global | HS |
 | [CFA Research Challenge](#cfa-institute-research-challenge) | India local rounds `~Jan–Feb 2027` · regionals Apr 6–9, 2027 · global **May 14, 2027** | ✅ Travel for advancing teams | teams of 3–5, via university | UG / PG |
-| [EY Techathon](#ey-techathon) | **Jan 15, 2027** (registration and idea submission; Round 2 to ~Feb 28; finale `~Mar 15`) | ✅ ₹3 lakh grand prize + PPI | students, India | UG / PG |
+| [EY Techathon](#ey-techathon) | **Jan 17, 2027** (idea submission; register by Jan 15; Round 2 to ~Feb 28; finale `~Mar 15`) | ✅ ₹3 lakh grand prize + PPI | students, India | UG / PG |
 | [WUDC 2027 (Ottawa)](#world-universities-debating-championship-wudc) | Next: via society `~Aug–Oct 2027` (WUDC 2027: Dec 27, 2026–Jan 4, 2027) | ❌ Self-funded via society | university debaters | UG / PG |
 | [Harvard WorldMUN / HMUN India](#model-un-worldmun--hmun-india) | WorldMUN applications `~Feb 2027` (conference ~Mar 2027) · HMUN India `~Apr–Jun 2027` | ❌ Self-funded (some scholarships) | UG / HS | HS / UG |
 | [IESO (Earth Science Olympiad)](#indian-earth-science-olympiad--ieso) | Entrance test **Feb 6, 2027**, 10:30 am–12:00 noon (registration dates not posted yet; 2026 registration closed Jan 12) | ✅ IESO trip | classes 9–12, India | HS |
@@ -297,7 +297,7 @@ Almost all run on **Unstop**; prizes are ₹ lakhs plus pre-placement interviews
 
 | Field | Details |
 |-------|---------|
-| Deadline | Techathon 7.0 ("AI for a Billion Voices", voice-first AI for Indian languages) launched Dec 9, 2026: register with team details and a problem statement by **Jan 15, 2027** (EY India). About 150 teams are shortlisted across three categories (AI for Every Citizen, Worker, Business) for solution development; the in-person grand finale is `~Mar 15, 2027` (date per the Unstop listing). 6.0 ran Sep 2025 to Feb 2026. |
+| Deadline | Techathon 7.0 ("AI for a Billion Voices", voice-first AI for Indian languages) launched Dec 9, 2026: ideas are due **Jan 17, 2027**, 11:59 PM IST (EY's page). Other listings say registration closes Jan 15, so register before then. About 150 teams are shortlisted across three categories (AI for Every Citizen, Worker, Business) for solution development; the in-person grand finale is `~Mar 15, 2027` (date per the Unstop listing). 6.0 ran Sep 2025 to Feb 2026. |
 | Who | Indian citizens 18+ enrolled in any degree/diploma course (any discipline) at an Indian college; solo or teams of up to 5 (max 2 non-students) |
 | Stage | UG / PG |
 
@@ -974,13 +974,13 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 | Field | Details |
 |-------|---------|
-| Deadline | `Rolling`: several datathons a year (Europe, Americas, APAC/India-inclusive online editions); apply per event ~1–2 months before |
+| Deadline | `Rolling`: several datathons a year (Europe, Americas, APAC/India-inclusive online editions); apply per event ~1–2 months before. Next: Women's Datathon, Miami, Feb 5–7, 2027, apply by **Jan 11, 2027** |
 | Who | UG, PG and PhD students 18+ with strong stats/ML; selective admission (résumé + short assessment) |
 | Stage | UG / PG / PhD |
 
-**Reality check:** The live calendar is on Correlation One, not Citadel's own site. A top-3 finish is one of the strongest quant-research internship signals available to an Indian student without a target-school degree.
+**Reality check:** Citadel and Citadel Securities list the next event on their own pages; Correlation One runs the application and the test. A top-3 finish is one of the strongest quant-research internship signals available to an Indian student without a target-school degree.
 
-**Apply:** [correlation-one.com/datathons](https://www.correlation-one.com/datathons) · [citadel.com/careers/students](https://www.citadel.com/careers/students/)
+**Apply:** [citadelsecurities.com → Datathons](https://www.citadelsecurities.com/careers/programs-and-events/datathons) · [citadel.com → Datathons](https://www.citadel.com/careers/programs-and-events/datathons)
 
 ---
 
@@ -1139,7 +1139,7 @@ For quant/trading: [IMC Prosperity](competitive-programming.md#imc-prosperity), 
 
 | Field | Details |
 |-------|---------|
-| Deadline | Registration open with no published cut-off; slots are limited, so register before the January qualifiers. The 2026-27 (BIOBUZZ) season kicked off **Sep 12, 2026**. Regional qualifiers **Jan 8–31, 2027** (Ahmedabad and Hyderabad Jan 8–10; Pune `~Jan 15–17`; Delhi NCR Jan 22–24; Bengaluru Jan 29–31; Mumbai Jan 30–31). India National Championship **Feb 2027**, Pune (`~Feb 11–14`); FIRST Championship Apr 2027. |
+| Deadline | Registration open with no published cut-off; slots are limited, so register now: FIRST India's page asks for a short team video by **Jan 1, 2027**. The 2026-27 (BIOBUZZ) season kicked off **Sep 12, 2026**. Regional qualifiers Jan 8–31, 2027 (Ahmedabad and Hyderabad Jan 8–10; Pune `~Jan 15–17`; Delhi NCR Jan 22–24; Bengaluru Jan 29–31; Mumbai Jan 30–31). India National Championship **Feb 2027**, Pune (`~Feb 11–14`); FIRST Championship Apr 2027. |
 | Who | Ages 12–18 (grades 7–12); school or community teams (FIRST India suggests 15–20 students) with at least 2 coaches; get a FIRST team number on firstinspires.org first, then pay the FTC India qualifier fee |
 | Stage | HS |
 
@@ -1356,7 +1356,7 @@ Sources, not entries:
 - **MLH**: season calendar of affiliated hackathons. [mlh.com/seasons/2027/events](https://www.mlh.com/seasons/2027/events)
 - **HackerEarth**: hiring challenges and ML hackathons. [hackerearth.com/challenges](https://www.hackerearth.com/challenges/)
 - **Kaggle**: data-science competitions. [kaggle.com/competitions](https://www.kaggle.com/competitions)
-- **Correlation One**: datathon calendar (Citadel and others). [correlation-one.com/datathons](https://www.correlation-one.com/datathons)
+- **Correlation One**: datathon calendar (Citadel and others). [correlation-one.com](https://www.correlation-one.com/)
 
 ---
 

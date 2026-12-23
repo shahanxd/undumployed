@@ -187,7 +187,7 @@
 
 **Reality check:** Getting in is about a faculty connection or a well-targeted email to the lab's HRD/training cell naming a group and scientist. Security clearance means no foreign nationals and often no remote work. Unpaid.
 
-**Apply:** [drdo.gov.in → Careers → Internship/Training](https://www.drdo.gov.in/drdo/careers) then individual lab pages
+**Apply:** [drdo.gov.in → Vacancies](https://www.drdo.gov.in/drdo/en/offerings/vacancies) then individual lab pages
 
 ---
 

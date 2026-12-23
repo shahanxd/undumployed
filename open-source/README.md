@@ -11,7 +11,7 @@
 | [Hacktoberfest](#hacktoberfest) | Next: ~Oct 2027 | ❌ Free to join | anyone, online or at a local Fest | HS / UG / PG / PhD |
 | [Winter of Code programs (India)](#winter-of-code-programs-india) | SWoC: **Aug 20–Dec 31, 2026** (projects announced Dec 15; coding Jan 1–Mar 30) · KWoC: not announced | ❌ Certificates | beginners, India | HS / UG |
 | [MLH Fellowship](#mlh-fellowship) | Spring 2027: runs `~Jan 25–Apr 16, 2027`; apply rolling until pods fill (confirm on the site) | ✅ "educational stipend" (historically up to $5,000) | 18+, any country | UG / PG |
-| [Season of KDE](#season-of-kde) | `~Jan 14, 2027` (work Jan 23–Mar 20) | ❌ Swag + certificate | anyone, code + non-code | HS / UG / PG |
+| [Season of KDE](#season-of-kde) | **Jan 14, 2027** (work from Jan 23) | ❌ Swag + certificate | anyone, code + non-code | HS / UG / PG |
 | [Outreachy](#outreachy) | May 2027 cohort: `~early Feb 2027` (Dec 2026 closed) | ✅ $7,000 / 13 wks | underrepresented in tech, 18+ | UG / PG / PhD / non-students |
 | [GirlScript Summer of Code](#girlscript-summer-of-code-gssoc) | `~Feb 2027` registration | ❌ Certificates, swag | beginners, any branch | HS / UG |
 | [LFX Mentorship](#lfx-mentorship) | Spring 2027: CNCF apps `~Feb 3–16`, term Mar 8–May 28 · OpenSSF: **Dec 4–17, 2026** | ✅ $3,000–6,600 by country | anyone 18+, intermediate coder | UG / PG / PhD |
@@ -337,7 +337,7 @@
 
 | Field | Details |
 |-------|---------|
-| Deadline | 2026: contributor apps closed **Jan 14, 2026**; work Jan 23–Mar 20, 2026. Next: apps close `~Jan 14, 2027`, work `~Jan 23–Mar 20, 2027` (KDE's timeline as relayed; confirm on mentorship.kde.org/sok). |
+| Deadline | Contributor applications close **Jan 14, 2027**; projects announced Jan 21, work starts Jan 23, results Mar 27, 2027 (KDE's own timeline). |
 | Duration | ~8 weeks, Jan–Mar |
 | Who | Anyone; code (Qt/C++/QML, Python), documentation, translation, promo, design |
 | Stage | HS / UG / PG |

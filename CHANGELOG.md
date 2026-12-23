@@ -2,6 +2,14 @@
 
 All notable changes to this collection. Dates are when the sweep was done.
 
+## 2026-12-22: Every page watched, and twice the companies
+
+- **Every entry is now reread daily.** A script opens the official page behind each opportunity and event once a day and looks for the dates. If a page still says what we say, the entry says so. If it gives a new date, the entry points it out and it goes on [a list for a person to check](sources/watch.md). The script never edits an entry. About four in five pages can be read this way; the rest are drawn by JavaScript, are PDFs, or turn scripts away.
+- Its first run confirmed five dates we only had as estimates: DESY (Jan 31, now open), Season of KDE (Jan 14), Newton International Fellowships (Mar 10), HFSP's letter of intent (May 11) and FIRST Tech Challenge India's qualifier video (Jan 1). EY Techathon's ideas are due Jan 17, not Jan 15. Dead links are replaced in 13 entries.
+- **Hiring now reads 726 companies**, up from 342, and covers far more than tech: IT services and consulting, pharma and healthcare, energy and infrastructure, consumer, retail and travel, and media join the list. New ones include Accenture, Infosys, Wipro, HCLTech, Cognizant, Deloitte, EY, KPMG, PwC, HDFC Bank, Axis Bank, Kotak, HSBC, Microsoft, IBM, Oracle, Qualcomm, Mahindra, Tata Motors, Tata Steel, Sun Pharma, Cipla, Unilever and Nestlé. The Field filter has matching choices.
+- Corrected: eight companies whose job board belonged to a different company with the same name (Navi, Slice, Zomato, BlueStone, Fi Money, Circle, Runway and Magic). Four now have the right board; the rest are gone until we find one.
+- Not watched, because their sites turn scripts away or need a login: TCS, Reliance, Larsen & Toubro, Flipkart, Meta and [a few others](internships/hiring-now.md).
+
 ## 2026-12-21: Deep sweep, across every board
 
 - **228 new entries**, the biggest addition so far: 187 opportunities and 41 events, plus 9 student perks. About 50 opportunity boards were read by script, some 4,200 leads were cut down to the ones not already here, and each entry was then written from the organiser's own page where it could be read. Anything that couldn't be confirmed says so.

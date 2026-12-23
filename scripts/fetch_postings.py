@@ -5,7 +5,7 @@ Usage:  python scripts/fetch_postings.py          # writes site/data/postings.js
 
 A GitHub Action runs this every few hours. It only reads the public job lists companies publish for
 their own careers pages (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday, Amazon,
-Eightfold), keeps internships and new-grad roles anywhere, and other jobs in India or remote that
+Eightfold, and the careers systems and single employers in career_sites.py), keeps internships and new-grad roles anywhere, and other jobs in India or remote that
 aren't senior, notes where each is, and remembers the day it was first seen. A role that's gone from its board is dropped. The file
 is only rewritten when the set of roles changes, so a quiet run makes no commit.
 
@@ -14,7 +14,6 @@ No third-party dependencies.
 from __future__ import annotations
 
 import datetime as dt
-import hashlib
 import json
 import os
 import re
@@ -25,16 +24,20 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, wait
 from pathlib import Path
 
+import career_sites
+
 ROOT = Path(__file__).resolve().parent.parent
 LIST = ROOT / "internships" / "hiring-now.md"
 OUT = ROOT / "site" / "data" / "postings.json"
 HEADERS = {"User-Agent": "undumployed-hiring-now/1.0 (+https://github.com/shahanxd/undumployed)", "Accept": "application/json"}
 TODAY = dt.date.today()
-JOBS_PER_COMPANY = 40     # jobs (India or remote) kept per company, newest first
+JOBS_PER_COMPANY = 25     # jobs (India or remote) kept per company, newest first
 BOARD_SECONDS = 120       # one board's limit
 RUN_SECONDS = 10 * 60     # the whole run's limit, well inside the workflow's
+FIELDS = ("company", "title", "location", "url", "type", "area", "where", "firstSeen")  # what the page needs; it downloads all of this
 KEEP_DAYS = 7             # a board's roles are kept this long after it was last read
-WORKDAY_PER_RUN = 12      # Workday boards read per run, longest-unread first
+WORKDAY_PER_RUN = 110     # Workday boards read per run, longest-unread first
+WORKDAY_PAUSE = 1.5       # seconds between two requests to one Workday cluster
 ABROAD_PER_COMPANY = 10  # internships and new-grad roles abroad kept per company: the page is mainly for students in India
 
 INTERN = re.compile(r"\b(interns?|internships?|co-?op|apprentice(ship)?|trainee|summer (analyst|associate|engineer|student))\b", re.I)
@@ -42,16 +45,23 @@ GRAD = re.compile(r"\b(new grad(uate)?s?|graduate (engineer|program(me)?|analyst
                   r"campus (hire|hiring)|fresher|early[- ]career|entry[- ]level|class of 202\d|202\d grad(uate)?s?|recent grad(uate)?s?)\b", re.I)
 LEVELLED = re.compile(r"\b(ii|iii|iv|l[4-9]|sde[- ]?[23]|swe[- ]?[23]|[5-9]\+? ?(years|yrs))\b", re.I)  # mid-career jobs
 SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|director|head of|vp|team lead(er)?|expert|specialist ii|vice president|architect)\b", re.I)
+NOT_A_JOB = re.compile(r"\breferrals? only\b|\b(test|dummy) (requisition|job|posting)\b|\bdo not apply\b|\bno applications accepted\b|\btesting only\b|\btalent (pool|community|network)\b|^general application|\bexpressions? of interest\b|^connect with us\b", re.I)
 INDIA = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|new delhi|gurgaon|gurugram|noida|chennai|kolkata|ahmedabad|"
                    r"jaipur|kochi|chandigarh|indore|coimbatore|thiruvananthapuram|trivandrum|mysuru|mysore|vadodara|bhubaneswar|goa)\b", re.I)
 REMOTE_OK = re.compile(r"\b(anywhere|worldwide|global|apac|asia)\b", re.I)
-AREAS = [
+AREAS = [  # the first that matches wins, so the narrow ones come first
+    ("software", re.compile(r"\b(software|swe|sde|developer|full[- ]?stack|back-?end|front-?end|devops|sre|programmer)\b", re.I)),
+    ("science", re.compile(r"\b(clinical|pharma\w*|medical|medicine|biolog\w*|bio(tech|process|statistic|informatic|medical|similar)\w*|drug|regulatory affairs|toxicolog\w*|microbiolog\w*|"
+                           r"chemist|chemistry|laborator\w*|lab (technician|analyst|assistant)|formulation|analytical development|nurs(e|ing)|physician|doctor|patient|hospital|health ?care|genom\w*|vaccine\w*|epidemiolog\w*|agronom\w*|food (technolog|scien)\w*)", re.I)),
+    ("people", re.compile(r"\b(hr|human resources?|people (ops|operations|partner|analyst|team)|recruit\w*|talent|legal|law(yer)?|counsel|paralegal|compliance|company secretar\w*|policy|public affairs|learning (and|&) development)\b", re.I)),
+    ("marketing", re.compile(r"\b(marketing|brand|content|social media|communications?|journalis\w*|editor(ial)?|copywrit\w*|public relations|pr|advertis\w*|media|sales|account (executive|manager)|business development|customer (success|service|support|care|experience)|relationship (officer|executive)|client (service|servicing)|merchandis\w*|seo|technical writer|writer)\b", re.I)),
     ("data", re.compile(r"\b(data|machine learning|ml|ai|research|scientist|analytics|quant(itative)?|statistic)", re.I)),
     ("hardware", re.compile(r"\b(hardware|electronics?|embedded|firmware|silicon|vlsi|asic|fpga|soc|rtl|analog|rf|design verification|dft|physical design|semiconductor|circuit|pcb)", re.I)),
-    ("core", re.compile(r"\b(mechanical|electrical|civil|chemical|manufactur|production|quality|maintenance|automotive|vehicle|powertrain|aerospace|propulsion|avionics|cae|cad|process engineer|instrumentation|power|thermal|hvac|structural|materials|metallurg|plant|robotics|mechatronics|industrial|battery|energy)", re.I)),
-    ("software", re.compile(r"\b(software|swe|sde|developer|engineer(ing)?|backend|back-end|frontend|front-end|full[- ]?stack|mobile|android|ios|devops|sre|infrastructure|security|platform|systems)", re.I)),
-    ("product", re.compile(r"\b(product|design|ux|ui|creative)", re.I)),
-    ("business", re.compile(r"\b(business|finance|financial|analyst|marketing|sales|operations|ops|hr|people|legal|strategy|consult|account|growth|content|trading)", re.I)),
+    ("core", re.compile(r"\b(mechanical|electrical|civil|chemical|manufactur|production|quality|maintenance|automotive|vehicle|powertrain|aerospace|propulsion|avionics|cae|cad|process engineer|instrumentation|power|thermal|hvac|structural|materials|metallurg|plant|robotics|mechatronics|industrial|battery|energy|ehs|site engineer|safety|technician|operator|field service|apprentice|architectur|geotech|environment|surveyor|bim)", re.I)),
+    ("product", re.compile(r"\b(product|designer|design|ux|ui|creative|animat\w*|game artist)", re.I)),
+    ("supply", re.compile(r"\b(supply chain|logistics|procurement|warehouse|buyer|purchas\w*|import|export|store|retail|hotel|guest|front office|housekeeping|kitchen|chef|food (and|&) beverage|f&b|restaurant|cabin crew|airport|ground staff|beauty|commis|bakery|material planner|demand planner|planner|sourcing|packaging|transportation|ocean|travel)", re.I)),
+    ("software", re.compile(r"\b(engineer(ing)?|mobile|android|ios|infrastructure|(cyber ?)?security|platform|systems?|technology|application|cloud|network|sap|salesforce|it support|technical support|technical (consultant|specialist)|tester|testing|test automation|qa|sdet)\b", re.I)),
+    ("business", re.compile(r"\b(business|finance|financial|analyst|operations|ops|strategy|consult\w*|account\w*|audit\w*|tax\w*|growth|trading|risk|bank\w*|loan\w*|credit|investment|treasury|insurance|actuar\w*|economi\w*|underwrit\w*|claims?|payroll|wealth|funds?|billing|teller|branch|investor relations|project (management|coordinator|specialist)|program (management|coordinator)|pmo|process (associate|executive|specialist|excellence)|transformation|commercial|corporate|administrative|facilities|private equity|m&a|equity|payments?|order management|reporting|controller)\b", re.I)),
 ]
 
 
@@ -88,10 +98,12 @@ def day(value) -> str | None:
     if m:
         n = 0 if m.group(1).lower() == "today" else 1 if m.group(1).lower() == "yesterday" else int(m.group(2))
         return (TODAY - dt.timedelta(days=n)).isoformat()
-    try:
-        return dt.datetime.strptime(s.strip(), "%B %d, %Y").date().isoformat()  # Amazon
-    except ValueError:
-        return None
+    for form in ("%B %d, %Y", "%b %d, %Y", "%d/%m/%Y", "%m/%d/%y", "%d %b %Y", "%d-%b-%Y"):  # Amazon, then the SuccessFactors sites
+        try:
+            return min(dt.datetime.strptime(s.strip(), form).date(), TODAY).isoformat()
+        except ValueError:
+            pass
+    return None
 
 
 # ---------------------------------------------------------------- one reader per kind of job board
@@ -140,15 +152,15 @@ def smartrecruiters(ref):
 def workday(ref):
     m = re.match(r"([a-z0-9-]+)\.(wd\d+)/(.+)", ref)
     host, tenant, site = (f"{m[1]}.{m[2]}.myworkdayjobs.com", m[1], m[3]) if m else ref.split("/", 2)
-    # A few requests per board, a few seconds apart: Workday throttles shared machines like GitHub's quickly.
-    for text in ("intern", "India"):
-        for offset in (0, 20):
+    # A few requests per board, spaced out: Workday throttles shared machines like GitHub's quickly.
+    for text, offsets in (("India", (0, 20, 40)), ("intern", (0,))):
+        for offset in offsets:
             page = get(f"https://{host}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text})
             for j in page.get("jobPostings", []):
                 if not (j.get("title") and j.get("externalPath")):
                     continue  # Workday sends the odd blank row; one shouldn't cost the whole board
                 yield j["title"], j.get("locationsText", ""), f"https://{host}/en-US/{site}{j['externalPath']}", j.get("postedOn")
-            time.sleep(4)
+            time.sleep(WORKDAY_PAUSE)
             if offset + 20 >= page.get("total", 0):
                 break
 
@@ -163,8 +175,8 @@ def amazon(_ref):
 
 def eightfold(ref):
     host, domain = ref.split("/", 1)
-    for text in ("intern", "graduate"):
-        page = get(f"https://{host}/api/apply/v2/jobs?domain={domain}&start=0&num=100&query={text}")
+    for search in ("query=intern", "query=graduate", "location=India", "location=India&start=100"):
+        page = get(f"https://{host}/api/apply/v2/jobs?domain={domain}&num=100&{search}" + ("" if "start=" in search else "&start=0"))
         for j in page.get("positions", []):
             place = " / ".join(j.get("locations") or [j.get("location", "")])
             yield j["name"], place, j.get("canonicalPositionUrl") or f"https://{host}/careers/job/{j['id']}", j.get("t_create")
@@ -235,7 +247,7 @@ def goldman(_ref):
 
 
 READERS = {"google": google, "apple": apple, "jpmorgan": jpmorgan, "goldman": goldman,"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workable": workable, "smartrecruiters": smartrecruiters,
-           "workday": workday, "amazon": amazon, "eightfold": eightfold}
+           "workday": workday, "amazon": amazon, "eightfold": eightfold, **career_sites.READERS}
 
 
 def companies():
@@ -247,9 +259,15 @@ def companies():
     return rows
 
 
+def area(title: str) -> str:
+    return next((a for a, rx in AREAS if rx.search(title)), "other")
+
+
 def keep(title: str, place: str):
     """(kind, area, where) if the role belongs on the page, else None. where is india, remote or abroad."""
     title = title.replace("_", " ")  # "IN_RBAI_Senior Engineer"
+    if NOT_A_JOB.search(title):
+        return None
     kind = "intern" if INTERN.search(title) else "grad" if GRAD.search(title) else "job"
     # "Sr. Executive, Trainee Engagement" is not for students; "Senior Analyst Intern" still is
     if SENIOR.search(title) and not re.search(r"\bintern(ship)?s?\b|associate product manager|\bapm\b", title, re.I):
@@ -257,7 +275,8 @@ def keep(title: str, place: str):
     if kind == "job" and LEVELLED.search(title):
         return None
     remote = re.search(r"\bremote\b", f"{title} {place}", re.I)
-    if INDIA.search(place) or INDIA.search(title):
+    shown, _, hint = place.partition(" ~ ")
+    if INDIA.search(shown) or (INDIA.search(f"{title} {hint}") and not career_sites.ELSEWHERE.search(shown)):  # "India Options Trader" in Singapore isn't in India
         where = "india"
     elif remote and (REMOTE_OK.search(place) or not re.sub(r"(?i)[\s()]|remote", "", place)):
         where = "remote"
@@ -265,12 +284,11 @@ def keep(title: str, place: str):
         where = "abroad"
     if kind == "job" and where == "abroad":
         return None  # jobs abroad would bury everything else, and mostly need a work visa
-    area = next((a for a, rx in AREAS if rx.search(title)), "other")
-    return kind, area, where
+    return kind, area(title), where
 
 
 WORKDAY_REFUSED = set()  # Workday clusters (wd1, wd3, ...) that turned this run away: each limits requests on its own
-WORKDAY_READ = []        # Workday boards read so far this run
+WORKDAY_READ = []        # Workday boards read so far this run (the clusters share this count)
 RESTING = "resting"      # not tried this run: its last known roles are kept and it isn't a failure
 
 
@@ -289,7 +307,7 @@ def collect(c):
                 raise TooSlow(f"over {BOARD_SECONDS}s")
             hit = keep(title, place)
             if hit:
-                found.append({"company": c["company"], "tier": c["tier"], "title": re.sub(r"\s+", " ", title).strip(),
+                found.append({"company": c["company"], "title": re.sub(r"\s+", " ", title).strip(),
                               "location": re.sub(r"\s+", " ", (place or "").split(" ~ ")[0]).strip(" /,") or "Remote",
                               "url": url, "type": hit[0], "area": hit[1], "where": hit[2], "posted": day(posted)})
         if c["kind"] == "workday":
@@ -304,24 +322,26 @@ def collect(c):
 def main():
     watched = companies()
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"postings": []}
-    first_seen = {p["id"]: p["firstSeen"] for p in old.get("postings", [])}
+    first_seen = {p["url"]: p["firstSeen"] for p in old.get("postings", [])}
     postings, failed = [], []
     # read: the last day each board was read in full. A board that hasn't been for KEEP_DAYS loses its kept roles,
     # so nothing stale lingers while a board keeps failing.
     read = dict(old.get("read") or {p["company"]: (old.get("updated") or TODAY.isoformat())[:10] for p in old.get("postings", [])})
     fresh = lambda name: (TODAY - dt.date.fromisoformat(read.get(name, "2000-01-01"))).days <= KEEP_DAYS
-    # Workday boards are read one at a time, longest-unread first, WORKDAY_PER_RUN a run, and not twice in a day.
-    # When a Workday cluster refuses, its other boards rest and the next cluster's get their chance.
-    # Everything else is read every run, eight at a time. All of it within RUN_SECONDS: a board still going
+    # Workday boards are read longest-unread first, WORKDAY_PER_RUN a run, and not twice in a day. Each Workday cluster
+    # is its own queue, one board at a time, because each limits requests on its own; one that refuses rests until the next run.
+    # Everything else is read every run, sixteen at a time. All of it within RUN_SECONDS: a board still going
     # when time's up counts as failed for this run, and its last known roles are kept too.
     workdays = sorted((c for c in watched if c["kind"] == "workday"), key=lambda c: (read.get(c["company"], ""), c["company"]))
     resting = [c for c in workdays if read.get(c["company"]) == TODAY.isoformat()]
     reading = [c for c in watched if c["kind"] != "workday"] + [c for c in workdays if c not in resting]
-    pools = [ThreadPoolExecutor(8), ThreadPoolExecutor(1)]
-    futures = {pools[c["kind"] == "workday"].submit(collect, c): c for c in reading}
+    pools, queue = {"": ThreadPoolExecutor(16)}, lambda c: cluster(c["ref"]) if c["kind"] == "workday" else ""
+    for c in reading:
+        pools.setdefault(queue(c), ThreadPoolExecutor(1))
+    futures = {pools[queue(c)].submit(collect, c): c for c in reading}
     done, late = wait(futures, timeout=RUN_SECONDS)
     results = [f.result() for f in done] + [(futures[f], [], f"still running after {RUN_SECONDS}s") for f in late]
-    for pool in pools:
+    for pool in pools.values():
         pool.shutdown(wait=False, cancel_futures=True)
     rest = {c["company"] for c in resting} | {c["company"] for c, _, err in results if err == RESTING}
     results = [r for r in results if r[2] != RESTING]
@@ -337,8 +357,7 @@ def main():
             continue
         read[c["company"]] = TODAY.isoformat()
         for p in found:
-            p["id"] = hashlib.sha1(p["url"].encode()).hexdigest()[:12]
-            p["firstSeen"] = first_seen.get(p["id"]) or min(p["posted"] or TODAY.isoformat(), TODAY.isoformat())
+            p["firstSeen"] = first_seen.get(p["url"]) or min(p["posted"] or TODAY.isoformat(), TODAY.isoformat())
             postings.append(p)
     # Per company, keep the newest JOBS_PER_COMPANY jobs and ABROAD_PER_COMPANY roles abroad, so a few big hirers
     # don't bury the rest and the page stays about India. Internships and new-grad roles in India are never capped.
@@ -354,17 +373,20 @@ def main():
     postings = capped
     seen, unique = set(), []
     for p in sorted(postings, key=lambda p: (p["firstSeen"], p["company"], p["title"]), reverse=True):
-        if p["id"] not in seen:
-            seen.add(p["id"])
-            unique.append(p)
+        if p["url"] not in seen:
+            seen.add(p["url"])
+            unique.append({k: v for k, v in p.items() if k in FIELDS} | {"area": area(p["title"].replace("_", " "))})
     # failed: boards that couldn't be read this run, so a wrong or retired board is easy to spot and fix
     watching = {c["company"] for c in watched}
     read = {k: v for k, v in sorted(read.items()) if k in watching}
-    data = {"updated": old.get("updated"), "companies": len(watched), "failed": sorted(failed), "read": read, "postings": unique}
-    if ([p["id"] for p in unique] != [p["id"] for p in old.get("postings", [])] or data["companies"] != old.get("companies")
+    data = {"updated": old.get("updated"), "companies": len(watched), "failed": sorted(failed), "read": read,
+            "tiers": {c["company"]: c["tier"] for c in watched}, "postings": unique}
+    if (unique != old.get("postings") or data["tiers"] != old.get("tiers") or data["companies"] != old.get("companies")
             or data["failed"] != old.get("failed") or data["read"] != old.get("read")):
         data["updated"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-        OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8", newline="\n")
+        rows = ",\n".join(json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in unique)  # a line each, so a commit shows what changed
+        head = json.dumps({**data, "postings": []}, ensure_ascii=False, separators=(",", ":"))
+        OUT.write_text(f"{head[:-2]}\n{rows}\n]}}\n", encoding="utf-8", newline="\n")
         here = sum(1 for p in unique if p["where"] != "abroad")
         print(f"wrote {OUT.relative_to(ROOT)}: {len(unique)} roles ({here} in India or remote) at {len({p['company'] for p in unique})} of {len(watched)} companies")
     else:
