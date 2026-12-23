@@ -2,11 +2,11 @@
 
 The [Hiring now](https://undumployed.vercel.app/hiring) page lists internships, new-grad roles and jobs that are open right now: internships and new-grad roles anywhere, and other jobs in India or remote, leaving out senior ones. It's built for students in India: India and remote roles are shown first, and each company's roles abroad are capped at ten. Boards that couldn't be read in the last run are listed under `failed` in `site/data/postings.json`. Every few hours `scripts/fetch_postings.py` reads the public job board of each company below and keeps the roles that fit. A role shows up within hours of being posted and disappears once the company takes it down.
 
-These are collected automatically, not hand-checked like the rest of the list. Each one links to the company's own application page.
+These are collected automatically. Each one links to the company's own application page.
 
 **Add a company:** add a row with its job board. The board is where its careers page sends you: `greenhouse:<id>` for `boards.greenhouse.io/<id>`, `lever:<id>` for `jobs.lever.co/<id>`, `ashby:<id>` for `jobs.ashbyhq.com/<id>`, `smartrecruiters:<id>` for `jobs.smartrecruiters.com/<id>`, `workable:<id>` for `apply.workable.com/<id>`, `workday:<tenant>.wd<n>/<site>` for `<tenant>.wd<n>.myworkdayjobs.com/<site>`. Tiers: Big tech, Quant & trading, Banks, payments & fintech, Product & software, AI labs & AI startups, Indian product & startups, Core engineering & manufacturing, Chips & hardware.
 
-Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search instead of a common job board; the fetcher has a reader for each (`google:`, `apple:`, `jpmorgan:`, `goldman:`). Not watched yet: Microsoft, Meta, Citadel, D. E. Shaw, Flipkart, PhonePe and Zoho, whose careers sites either block automated reading or load roles in a way that can't be read reliably. Their programs are in the hand-checked list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
+Google, Apple, JPMorgan Chase and Goldman Sachs have their own careers search instead of a common job board; the fetcher has a reader for each (`google:`, `apple:`, `jpmorgan:`, `goldman:`). Not watched yet: Microsoft, Meta, Citadel, D. E. Shaw, Flipkart, PhonePe and Zoho, whose careers sites either block automated reading or load roles in a way that can't be read reliably. Their programs are in the main list ([tech companies](tech-companies.md), [finance and quant](finance-quant-consulting.md)).
 
 **342 companies**
 

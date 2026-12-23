@@ -2,6 +2,12 @@
 
 All notable changes to this collection. Dates are when the sweep was done.
 
+## 2026-12-23: Wording, a license, and visit counts
+
+- The site no longer says every entry was checked by hand. It says when the list was last updated, and entries we couldn't confirm still say so.
+- Added a license: MIT for the code, CC BY 4.0 for the list.
+- The site counts page visits with Vercel Web Analytics. No cookies, and searches, filters and shared lists are left out.
+
 ## 2026-12-21: Deep sweep, across every board
 
 - **228 new entries**, the biggest addition so far: 187 opportunities and 41 events, plus 9 student perks. About 50 opportunity boards were read by script, some 4,200 leads were cut down to the ones not already here, and each entry was then written from the organiser's own page where it could be read. Anything that couldn't be confirmed says so.

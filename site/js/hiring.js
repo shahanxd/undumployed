@@ -109,7 +109,7 @@ export const hiringPage = {
   <p class="result-bar" id="hn-count"></p>
   <div class="hn-note" id="hn-note"></div>
   <div id="hn-list"></div>
-  <p class="muted-note hn-foot">Collected automatically, not hand-checked like the rest of the list. A role leaves this page when the company takes it down. <a href="${LIST_URL}" rel="noopener">See the companies we read</a>, or add one.</p>
+  <p class="muted-note hn-foot">Collected automatically from company job boards. A role leaves this page when the company takes it down. <a href="${LIST_URL}" rel="noopener">See the companies we read</a>, or add one.</p>
 </section>`;
     refresh();
     main.querySelector('#hn-q').addEventListener('input', (e) => { st.q = e.target.value.trim(); st.shown = PAGE; refresh(); sync(); });

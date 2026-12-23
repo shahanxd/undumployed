@@ -1,6 +1,6 @@
 # undumployed
 
-every funded opportunity a student can actually apply to: internships, fellowships, scholarships, startup money, hackathons, competitions, open-source programs, events, communities and free perks. each one checked against the official source, with a reality check on who actually gets in.
+every funded opportunity a student can actually apply to: internships, fellowships, scholarships, startup money, hackathons, competitions, open-source programs, events, communities and free perks. each one links to the official source, with a reality check on who actually gets in.
 
 made in delhi, mostly with students in india in mind (class 9 to phd, any field), but most of it is open to anyone. 900+ entries. no aggregators, no affiliate links, no paid "internships".
 
@@ -25,7 +25,7 @@ made in delhi, mostly with students in india in mind (class 9 to phd, any field)
 | **Competitive** | [🏆 Hackathons](hackathons/README.md) · [⌨️ Competitive programming](competitions/competitive-programming.md) · [📊 Case, business, science & research competitions](competitions/case-business-and-research.md) |
 | **Wanting to go somewhere** | [🎪 Events](events/README.md): tech, research conferences, India (incl. college fests), arts & culture, student design awards |
 | **Wanting a community / a badge** | [🤝 Ambassador programs](communities/ambassador-programs.md) · [🔑 Brand insider & beta programs](communities/brand-insider-programs.md) |
-| **Broke** | [🎁 Free stuff for students](student-perks/README.md), 100+ verified perks: GitHub pack, JetBrains, Azure, Google AI Plus, Notion, Figma, Spotify ₹69… |
+| **Broke** | [🎁 Free stuff for students](student-perks/README.md), 100+ perks: GitHub pack, JetBrains, Azure, Google AI Plus, Notion, Figma, Spotify ₹69… |
 | **Applying and need help** | [📝 Application kit](guides/application-kit.md) · [✉️ Cold-emailing a professor](guides/how-to-cold-email.md) · [🎤 Interviews & tests](guides/interviews-and-tests.md) · [🛂 Visas on an Indian passport](guides/visas-for-indian-passport.md) |
 
 ---
@@ -142,3 +142,11 @@ Maintainers: after editing entries, run `python scripts/build_deadlines.py`, `py
 ## Contributing
 
 Add what's missing, fix what's wrong, remove what's dead. Format and rules in [CONTRIBUTING.md](CONTRIBUTING.md). The reality check is mandatory. That's the whole point of this repo.
+
+---
+
+## License
+
+The code (`site/`, `scripts/`, `api/`) is under the [MIT License](LICENSE). The list itself, meaning the markdown files and the data built from them, is under [CC BY 4.0](LICENSE-CONTENT.md): use it, share it and change it, and credit undumployed with a link. Company, university and program names and logos belong to their owners.
+
+The website counts page visits with Vercel Web Analytics, which sets no cookies. Searches, filters and shared-list links are removed from the address before it is counted, and your saved list and profile stay in your browser.

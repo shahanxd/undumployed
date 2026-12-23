@@ -207,7 +207,7 @@ function boot() {
   route();
 
   loadAll().then(() => {
-    document.getElementById('footer-meta').innerHTML = `Every entry was checked by hand in ${esc(db.meta.lastVerified)}. Things change fast, so if something looks off, <a href="${ISSUES}" rel="noopener">tell us</a> and we’ll fix it.`;
+    document.getElementById('footer-meta').innerHTML = `List updated ${esc(db.meta.lastVerified)}. Things change fast, so confirm on the official page. If something looks off, <a href="${ISSUES}" rel="noopener">tell us</a> and we’ll fix it.`;
   }).catch(() => {});
 }
 
