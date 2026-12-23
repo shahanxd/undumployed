@@ -37,7 +37,7 @@
 | [Red Dot: Design Concept / Junior Prize 2027](#red-dot-design-concept--junior-prize-2027) | `~Jan–May 2027` | Online | Paid (reduced student fee) | Students |
 | [James Dyson Award 2027](#james-dyson-award-2027) | `~Mar–Jul 2027` | Online | **Free** | Engineering/design students & recent grads |
 | [iF Design Talent Award 2027](#if-design-talent-award-2027) | ⚠️ Unverified: `~Feb 2027` | Online | **Free** | Students & graduates |
-| [Kyoorius Young Blood Awards](#kyoorius-young-blood-awards) | **Jan 1, 2027** | Online (India) | **Free** | Creatives 28 and under; ₹1 lakh for winners |
+| [Kyoorius Young Blood Awards](#kyoorius-young-blood-awards) | **Jan 18, 2027** | Online (India) | **Free** | Creatives 28 and under; ₹1 lakh for winners |
 | [Saint-Gobain Architecture Student Contest](#saint-gobain-architecture-student-contest) | ⚠️ Unverified: India stage **Jan 1, 2027** (global registration **Mar 31, 2027**) | National rounds, then Madrid | **Free** in India (as listed) | Architecture students; €12,500 in international prizes |
 | [UIA-HYP Cup](#uia-hyp-cup) | Next: `~Sep 2027` (registration) | Online | Check fee on registration | Architecture students; top prize RMB 80,000 |
 | [Adobe Certified Professional World Championship](#adobe-certified-professional-world-championship) | **Jun 15, 2027** (pass the exam by then) | Washington DC, USA (final) | Paid certification exam | Ages 13 to 22; $8,000 first prize |
@@ -410,7 +410,7 @@ Most are free or low-fee (each entry gives the cost) and judged by working profe
 
 | Field | Details |
 |-------|---------|
-| Deadline | **Jan 1, 2027** |
+| Deadline | **Jan 18, 2027** |
 | Who | 28 or younger on Dec 31, 2026; students of any subject or young working creatives; individuals only |
 | Prize | Red Elephant trophy, ₹1,00,000, a Designyatra 2027 pass with travel and stay; nominees get a Baby Red Elephant |
 | Stage | UG / PG |

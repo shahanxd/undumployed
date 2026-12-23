@@ -313,7 +313,7 @@ def collect(c):
         if c["kind"] == "workday":
             WORKDAY_READ.append(c["company"])
         return c, found, None
-    except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError, TooSlow, OSError) as e:
+    except Exception as e:  # noqa: BLE001  one odd board must never stop the run: its last known roles are kept
         if c["kind"] == "workday" and getattr(e, "code", None) == 429:
             WORKDAY_REFUSED.add(cluster(c["ref"]))
         return c, [], f"{type(e).__name__}: {e}"[:120]

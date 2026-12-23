@@ -32,7 +32,6 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 | **Dec 27–30, 2026** | [40C3: Chaos Communication Congress](tech-global.md#40c3-chaos-communication-congress) | Hamburg, Germany | Tech | Need-based "Friends" tickets; free streams |
 | **January 2027** | | | | |
 | `~Jan 2027` | [Kshitij / Spring Fest 2027 (IIT Kharagpur)](india.md#kshitij--spring-fest-2027-iit-kharagpur) | Kharagpur | India | Competitions |
-| **Jan 1, 2027** | [Kyoorius Young Blood Awards](arts-culture.md#kyoorius-young-blood-awards) | Online (India) | Arts / culture | Creatives 28 and under; ₹1 lakh for winners |
 | ⚠️ Unverified: India stage **Jan… | [Saint-Gobain Architecture Student Contest](arts-culture.md#saint-gobain-architecture-student-contest) | National rounds, then Madrid | Arts / culture | Architecture students; €12,500 in internati… |
 | **Jan 2–10, 2027** | [Shaastra / Saarang 2027 (IIT Madras)](india.md#shaastra--saarang-2027-iit-madras) | Chennai | India | Competitions |
 | **Jan 6–9, 2027** | [CES 2027](tech-global.md#ces-2027) | Las Vegas, USA | Tech | $149 standard pass if booked by Nov 30 |
@@ -45,6 +44,7 @@ Generated from the four files by `scripts/build_events_calendar.py`. Bold dates 
 | **Jan 14–17, 2027** | [Mumbai Gallery Weekend 2027](arts-culture.md#mumbai-gallery-weekend-2027) | Galleries across Mumbai | Arts / culture | Four days of new shows |
 | **Jan 14–21, 2027** | [Pune International Film Festival 2027](india.md#pune-international-film-festival-2027) | Pune | India | ₹800 for the week, 18+ |
 | **Jan 17, 2027** | [Tata Mumbai Marathon 2027](india.md#tata-mumbai-marathon-2027) | Mumbai | India | Dream Run open to all |
+| **Jan 18, 2027** | [Kyoorius Young Blood Awards](arts-culture.md#kyoorius-young-blood-awards) | Online (India) | Arts / culture | Creatives 28 and under; ₹1 lakh for winners |
 | **Jan 20–22, 2027** | [Grace Hopper Celebration India 2027](india.md#grace-hopper-celebration-india-2027) | KTPO, Bengaluru | India | Under-25 day, free hackathon |
 | **Jan 21–24, 2027** | [Kerala Literature Festival 2027](india.md#kerala-literature-festival-2027) | Kozhikode Beach | India | Free entry; student pass ₹899 |
 | `~Jan 21–31, 2027` | [Sundance Film Festival 2027](arts-culture.md#sundance-film-festival-2027) | Boulder, Colorado, USA | Arts / culture | Ignite ticket package (18–25) |
