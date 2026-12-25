@@ -13,10 +13,14 @@
 
 | Entry | Link | Days in a row | |
 |-------|------|---------------:|---|
-| [GKS: Global Korea Scholarship](../fellowships/study-abroad.md#gks-global-korea-scholarship) | [page](https://www.studyinkorea.go.kr/en/sub/gks/allnew_invite.do) | 3 | |
-| [HackPrinceton](../hackathons/README.md#hackprinceton) | [page](https://hackprinceton.com/) | 3 | |
-| [UBS, Nomura, HSBC, Wells Fargo India](../internships/finance-quant-consulting.md#ubs-nomura-hsbc-wells-fargo-india) | [page](https://www.ubs.com/global/en/careers/students.html) | 3 | |
-| [Samsung PRISM](../internships/research-india.md#samsung-prism) | [page](https://www.samsungprism.com/) | 3 | |
-| [Sony India Software Centre](../internships/tech-companies.md#sony-india-software-centre) | [page](https://www.sony.co.in/electronics/careers) | 3 | |
+| [Topcoder](../competitions/competitive-programming.md#topcoder) | [page](https://www.topcoder.com/marathon-match-tournament) | 3 | |
+| [Rio Carnival 2027](../events/arts-culture.md#rio-carnival-2027) | [page](https://riocarnaval.org/en/) | 3 | |
+| [GKS: Global Korea Scholarship](../fellowships/study-abroad.md#gks-global-korea-scholarship) | [page](https://www.studyinkorea.go.kr/en/sub/gks/allnew_invite.do) | 4 | |
+| [NUS / NTU Research Scholarships](../fellowships/study-abroad.md#nus--ntu-research-scholarships) | [page](https://www.nus.edu.sg/gradstudies/scholarships) | 3 | |
+| [HackPrinceton](../hackathons/README.md#hackprinceton) | [page](https://hackprinceton.com/) | 4 | |
+| [UBS, Nomura, HSBC, Wells Fargo India](../internships/finance-quant-consulting.md#ubs-nomura-hsbc-wells-fargo-india) | [page](https://www.ubs.com/global/en/careers/students.html) | 4 | |
+| [PM Internship Scheme](../internships/government-and-non-tech.md#pm-internship-scheme) | [page](https://pminternship.mca.gov.in/) | 3 | |
+| [Samsung PRISM](../internships/research-india.md#samsung-prism) | [page](https://www.samsungprism.com/) | 4 | |
+| [Sony India Software Centre](../internships/tech-companies.md#sony-india-software-centre) | [page](https://www.sony.co.in/electronics/careers) | 4 | |
 
-*972 pages watched. 175 have never been readable by script (drawn by JavaScript, a PDF, or closed to robots), so those still need a person.*
+*972 pages watched. 174 have never been readable by script (drawn by JavaScript, a PDF, or closed to robots), so those still need a person.*
