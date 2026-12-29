@@ -14,15 +14,15 @@
 
 | Entry | Link | Days in a row | |
 |-------|------|---------------:|---|
-| [Topcoder](../competitions/competitive-programming.md#topcoder) | [page](https://www.topcoder.com/marathon-match-tournament) | 6 | |
-| [Rio Carnival 2027](../events/arts-culture.md#rio-carnival-2027) | [page](https://riocarnaval.org/en/) | 6 | |
-| [GKS: Global Korea Scholarship](../fellowships/study-abroad.md#gks-global-korea-scholarship) | [page](https://www.studyinkorea.go.kr/en/sub/gks/allnew_invite.do) | 7 | |
-| [NUS / NTU Research Scholarships](../fellowships/study-abroad.md#nus--ntu-research-scholarships) | [page](https://www.nus.edu.sg/gradstudies/scholarships) | 6 | |
-| [Stipendium Hungaricum (Hungary)](../fellowships/study-abroad.md#stipendium-hungaricum-hungary) | [page](https://stipendiumhungaricum.hu/apply/) | 5 | |
-| [HackPrinceton](../hackathons/README.md#hackprinceton) | [page](https://hackprinceton.com/) | 7 | |
-| [UBS, Nomura, HSBC, Wells Fargo India](../internships/finance-quant-consulting.md#ubs-nomura-hsbc-wells-fargo-india) | [page](https://www.ubs.com/global/en/careers/students.html) | 7 | |
-| [PM Internship Scheme](../internships/government-and-non-tech.md#pm-internship-scheme) | [page](https://pminternship.mca.gov.in/) | 6 | |
-| [Samsung PRISM](../internships/research-india.md#samsung-prism) | [page](https://www.samsungprism.com/) | 7 | |
-| [Sony India Software Centre](../internships/tech-companies.md#sony-india-software-centre) | [page](https://www.sony.co.in/electronics/careers) | 7 | |
+| [Topcoder](../competitions/competitive-programming.md#topcoder) | [page](https://www.topcoder.com/marathon-match-tournament) | 7 | |
+| [Rio Carnival 2027](../events/arts-culture.md#rio-carnival-2027) | [page](https://riocarnaval.org/en/) | 7 | |
+| [GKS: Global Korea Scholarship](../fellowships/study-abroad.md#gks-global-korea-scholarship) | [page](https://www.studyinkorea.go.kr/en/sub/gks/allnew_invite.do) | 8 | |
+| [NUS / NTU Research Scholarships](../fellowships/study-abroad.md#nus--ntu-research-scholarships) | [page](https://www.nus.edu.sg/gradstudies/scholarships) | 7 | |
+| [Stipendium Hungaricum (Hungary)](../fellowships/study-abroad.md#stipendium-hungaricum-hungary) | [page](https://stipendiumhungaricum.hu/apply/) | 6 | |
+| [HackPrinceton](../hackathons/README.md#hackprinceton) | [page](https://hackprinceton.com/) | 8 | |
+| [UBS, Nomura, HSBC, Wells Fargo India](../internships/finance-quant-consulting.md#ubs-nomura-hsbc-wells-fargo-india) | [page](https://www.ubs.com/global/en/careers/students.html) | 8 | |
+| [PM Internship Scheme](../internships/government-and-non-tech.md#pm-internship-scheme) | [page](https://pminternship.mca.gov.in/) | 7 | |
+| [Samsung PRISM](../internships/research-india.md#samsung-prism) | [page](https://www.samsungprism.com/) | 8 | |
+| [Sony India Software Centre](../internships/tech-companies.md#sony-india-software-centre) | [page](https://www.sony.co.in/electronics/careers) | 8 | |
 
-*972 pages watched. 174 have never been readable by script (drawn by JavaScript, a PDF, or closed to robots), so those still need a person.*
+*972 pages watched. 173 have never been readable by script (drawn by JavaScript, a PDF, or closed to robots), so those still need a person.*
