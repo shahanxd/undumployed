@@ -18,10 +18,14 @@
 
 | Entry | Link | Days in a row | |
 |-------|------|---------------:|---|
-| [Rio Carnival 2027](../events/arts-culture.md#rio-carnival-2027) | [page](https://riocarnaval.org/en/) | 10 | |
-| [HackPrinceton](../hackathons/README.md#hackprinceton) | [page](https://hackprinceton.com/) | 11 | |
-| [UBS, Nomura, HSBC, Wells Fargo India](../internships/finance-quant-consulting.md#ubs-nomura-hsbc-wells-fargo-india) | [page](https://www.ubs.com/global/en/careers/students.html) | 11 | |
-| [Samsung PRISM](../internships/research-india.md#samsung-prism) | [page](https://www.samsungprism.com/) | 11 | |
-| [Sony India Software Centre](../internships/tech-companies.md#sony-india-software-centre) | [page](https://www.sony.co.in/electronics/careers) | 11 | |
+| [Zayed Sustainability Prize: Global High Schools](../competitions/case-business-and-research.md#zayed-sustainability-prize-global-high-schools) | [page](https://zayedsustainabilityprize.com/faq) | 3 | |
+| [Topcoder](../competitions/competitive-programming.md#topcoder) | [page](https://www.topcoder.com/marathon-match-tournament) | 3 | |
+| [Rio Carnival 2027](../events/arts-culture.md#rio-carnival-2027) | [page](https://riocarnaval.org/en/) | 11 | |
+| [GKS: Global Korea Scholarship](../fellowships/study-abroad.md#gks-global-korea-scholarship) | [page](https://www.studyinkorea.go.kr/en/sub/gks/allnew_invite.do) | 3 | |
+| [NUS / NTU Research Scholarships](../fellowships/study-abroad.md#nus--ntu-research-scholarships) | [page](https://www.nus.edu.sg/gradstudies/scholarships) | 3 | |
+| [HackPrinceton](../hackathons/README.md#hackprinceton) | [page](https://hackprinceton.com/) | 12 | |
+| [UBS, Nomura, HSBC, Wells Fargo India](../internships/finance-quant-consulting.md#ubs-nomura-hsbc-wells-fargo-india) | [page](https://www.ubs.com/global/en/careers/students.html) | 12 | |
+| [Samsung PRISM](../internships/research-india.md#samsung-prism) | [page](https://www.samsungprism.com/) | 12 | |
+| [Summer of Bitcoin](../open-source/README.md#summer-of-bitcoin) | [page](https://www.summerofbitcoin.org/apply) | 3 | |
 
 *972 pages watched. 170 have never been readable by script (drawn by JavaScript, a PDF, or closed to robots), so those still need a person.*
